@@ -4,7 +4,7 @@
     {
       "id": "ferryman",
       "name": "Ferryman",
-      "look": { "body": "man", "colours": { "shirt": ["c","b","B","C"], "hair": ["t","s","S","m"] } },
+      "look": { "body": "man", "colours": { "shirt": ["c","b","B","C"], "legs": ["S","m","M","k"] } },
       "line": "The crossing is short. Shall I take you over to the other island?",
       "choices": [
         { "id": "travel", "text": "Yes, take me across.", "effect": "travel" },
@@ -123,7 +123,7 @@
     {
       "id": "trader",
       "name": "Trader",
-      "look": { "body": "man", "colours": { "shirt": ["h","g","G","F"], "belt": ["z","y","Y","H"] } },
+      "look": { "body": "man", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["h","g","G","F"], "belt": ["z","y","Y","H"], "hair": ["V","v","w","W"] } },
       "line": "Welcome, friend. Bread, cheese, and fair prices.",
       "choices": [
         { "id": "chat", "text": "What's new with you?", "effect": "say", "next": "news" },
@@ -165,7 +165,7 @@
     {
       "id": "house-agent",
       "name": "House agent",
-      "look": { "body": "man", "colours": { "shirt": ["N","A","D","m"], "sleeve": ["X","i","N","A"], "hair": ["w","W","x","k"] } },
+      "look": { "body": "man", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["N","A","D","m"], "sleeve": ["X","i","N","A"], "legs": ["S","m","M","k"], "hair": ["t","s","S","m"] } },
       "line": "Welcome home. Rent is taken from the gold in your depot each month; after a few days of reminders an unpaid house is lost. What shall I see to?",
       "choices": [
         { "id": "give-up", "text": "I give this house up.", "effect": "house-give-up", "next": "gave-up" },
@@ -185,7 +185,7 @@
     {
       "id": "house-guide",
       "name": "House guide",
-      "look": { "body": "man", "colours": { "shirt": ["E","r","R","I"], "belt": ["z","y","Y","H"] } },
+      "look": { "body": "man", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["E","r","R","I"], "belt": ["z","y","Y","H"], "hair": ["y","Q","I","k"] } },
       "line": "Welcome, look around as you like, but please touch nothing. This house is for sale for {price} gold.",
       "choices": [
         { "id": "buy", "text": "I will buy it ({price} gold).", "effect": "house-buy", "next": "sold" },
@@ -205,7 +205,7 @@
     {
       "id": "home-maker",
       "name": "Home maker",
-      "look": { "body": "man", "colours": { "shirt": ["h","g","G","F"], "belt": ["z","y","Y","H"] } },
+      "look": { "body": "man", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["Z","n","f","F"], "belt": ["z","y","Y","H"], "hair": ["z","y","Y","H"] } },
       "line": "I make homes better: moves, floors above and below. Shall I come to yours?",
       "choices": [
         { "id": "visit", "text": "Come to my house.", "effect": "say", "next": "where" },
@@ -279,7 +279,7 @@
     {
       "id": "boatman",
       "name": "Boatman",
-      "look": { "body": "man", "colours": { "shirt": ["X","i","N","A"], "sleeve": ["c","b","B","C"], "hair": ["v","w","W","x"] } },
+      "look": { "body": "man", "colours": { "shirt": ["X","i","N","A"], "sleeve": ["c","b","B","C"], "legs": ["c","b","B","C"] } },
       "line": "The boat leaves in {departure}.",
       "choices": [
         { "id": "board", "text": "I want to sail.", "effect": "board", "next": "board-ok" },
@@ -306,7 +306,7 @@
     {
       "id": "smith",
       "name": "Smith",
-      "look": { "body": "man", "colours": { "shirt": ["S","m","M","k"], "legs": ["S","m","M","k"], "belt": ["w","W","x","k"], "hair": ["w","W","x","k"] } },
+      "look": { "body": "man", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["S","m","M","k"], "legs": ["S","m","M","k"], "belt": ["v","w","W","x"], "hair": ["M","k","k","k"] } },
       "line": "Bring me two of a kind and some coins, and I will make one better piece of them.",
       "choices": [
         { "id": "merge", "text": "Let's merge two pieces.", "effect": "merge" },
@@ -317,7 +317,7 @@
     {
       "id": "thomas",
       "name": "Thomas",
-      "look": { "body": "man", "colours": { "shirt": ["v","w","W","x"], "hair": ["t","s","S","m"] } },
+      "look": { "body": "man", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["v","w","W","x"], "hair": ["x","x","k","k"] } },
       "line": "Good to see you, my child. Mind the mud, it clings to boots.",
       "choices": [
         { "id": "fight", "text": "How do I fight a beast?", "effect": "say", "next": "fight" },
@@ -408,7 +408,7 @@
     {
       "id": "martha",
       "name": "Martha",
-      "look": { "body": "woman", "colours": { "shirt": ["K","J","r","R"], "hair": ["v","w","W","x"] } },
+      "look": { "body": "woman", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["K","J","r","R"], "hair": ["V","v","w","W"] } },
       "line": "Come in, my dear, the kettle is on.",
       "choices": [
         { "id": "herbs", "text": "Where do I find herbs?", "effect": "say", "next": "herbs" },
@@ -490,7 +490,7 @@
     {
       "id": "hanna",
       "name": "Hanna",
-      "look": { "body": "woman", "colours": { "shirt": ["h","g","G","F"], "hair": ["z","y","Y","H"] } },
+      "look": { "body": "woman", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["h","g","G","F"], "hair": ["z","y","Y","H"] } },
       "line": "Hello! I know where everybody is.",
       "choices": [
         { "id": "where", "text": "Where is everyone?", "effect": "say", "next": "places" },
@@ -541,7 +541,7 @@
     {
       "id": "victor",
       "name": "Old Victor",
-      "look": { "body": "man", "colours": { "shirt": ["N","A","D","m"], "hair": ["t","s","S","m"] } },
+      "look": { "body": "man", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["N","A","D","m"], "legs": ["N","A","D","m"], "hair": ["X","T","t","s"] } },
       "line": "There you are, child. The old boat still floats, and so do I.",
       "choices": [
         { "id": "sea", "text": "Can I sail with you?", "effect": "say", "next": "sea" },
@@ -585,7 +585,7 @@
     {
       "id": "agnes",
       "name": "Agnes",
-      "look": { "body": "woman", "colours": { "shirt": ["c","b","B","C"], "sleeve": ["X","i","N","A"] } },
+      "look": { "body": "woman", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["c","b","B","C"], "sleeve": ["X","i","N","A"], "hair": ["M","k","k","k"] } },
       "line": "Welcome, child. Mind the loom, the thread tangles.",
       "choices": [
         { "id": "skin", "text": "How do I skin a corpse?", "effect": "say", "next": "skin" },
@@ -708,7 +708,7 @@
     {
       "id": "helen",
       "name": "Helen",
-      "look": { "body": "woman", "colours": { "shirt": ["E","r","R","I"], "hair": ["w","W","x","k"] } },
+      "look": { "body": "woman", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["E","r","R","I"], "hair": ["y","Q","I","k"] } },
       "line": "Welcome, child. Bread, cheese, and fair prices.",
       "choices": [
         { "id": "buying", "text": "What do you buy?", "effect": "say", "next": "buying" },
@@ -748,7 +748,7 @@
     {
       "id": "simon",
       "name": "Simon",
-      "look": { "body": "man", "colours": { "shirt": ["h","g","G","F"], "sleeve": ["v","w","W","x"] } },
+      "look": { "body": "man", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["V","o","u","U"], "sleeve": ["v","w","W","x"], "hair": ["y","Q","I","k"] } },
       "line": "Hail, child. Fir Wood is quiet today, mostly.",
       "choices": [
         { "id": "firs", "text": "How do I cut firs?", "effect": "say", "next": "firs" },
@@ -879,7 +879,7 @@
     {
       "id": "jacob",
       "name": "Jacob",
-      "look": { "body": "man", "colours": { "shirt": ["v","w","W","x"], "belt": ["S","m","M","k"], "hair": ["w","W","x","k"] } },
+      "look": { "body": "man", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["v","w","W","x"], "belt": ["S","m","M","k"], "hair": ["M","k","k","k"] } },
       "line": "Come in, child. Bring me two of a kind and some coins, and I will make one better piece of them.",
       "choices": [
         { "id": "ore", "text": "How do I mine ore?", "effect": "say", "next": "ore" },
@@ -982,7 +982,7 @@
     {
       "id": "nicholas",
       "name": "Nicholas",
-      "look": { "body": "man", "colours": { "shirt": ["c","b","B","C"], "belt": ["z","y","Y","H"] } },
+      "look": { "body": "man", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["L","n","a","l"], "belt": ["z","y","Y","H"], "legs": ["v","w","W","x"], "hair": ["z","y","Y","H"] } },
       "line": "Good day, child. I keep the book of the houses and the rent.",
       "choices": [
         { "id": "house", "text": "How do I buy a house?", "effect": "say", "next": "house" },
@@ -1073,7 +1073,7 @@
     {
       "id": "anselm",
       "name": "Brother Anselm",
-      "look": { "body": "man", "parts": ["hood", "plain-shirt", "plain-trousers", "plain-boots"], "colours": { "shirt": ["v","w","W","x"], "sleeve": ["v","w","W","x"], "hair": ["t","s","S","m"] } },
+      "look": { "body": "man", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["v","w","W","x"], "sleeve": ["v","w","W","x"], "hair": ["t","s","S","m"] } },
       "line": "Peace, child. The chapel is open to all.",
       "choices": [
         { "id": "chapel", "text": "What is the chapel for?", "effect": "say", "next": "chapel" },
@@ -1164,7 +1164,7 @@
     {
       "id": "edda",
       "name": "Edda",
-      "look": { "body": "woman", "parts": ["hood", "plain-shirt", "plain-trousers", "plain-boots"], "colours": { "shirt": ["N","A","D","m"], "sleeve": ["N","A","D","m"], "hair": ["t","s","S","m"] } },
+      "look": { "body": "woman", "parts": ["hood","plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["N","A","D","m"], "sleeve": ["N","A","D","m"], "hair": ["t","s","S","m"] } },
       "line": "Few climb this far. The mountain keeps its own counsel, and so do I.",
       "choices": [
         { "id": "mountain", "text": "What is this mountain?", "effect": "say", "next": "mountain" },
@@ -1263,7 +1263,7 @@
     {
       "id": "greta",
       "name": "Greta",
-      "look": { "body": "woman", "colours": { "shirt": ["z","y","Y","H"], "hair": ["v","w","W","x"] } },
+      "look": { "body": "woman", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["z","y","Y","H"], "hair": ["x","x","k","k"] } },
       "line": "Welcome in. Sit where you like; there is bread and cheese for anyone who is hungry.",
       "choices": [
         { "id": "trade", "text": "Let's trade.", "effect": "trade" },
@@ -1280,7 +1280,7 @@
     {
       "id": "osric",
       "name": "Osric",
-      "look": { "body": "man", "parts": ["hood", "plain-shirt", "plain-trousers", "plain-boots"], "colours": { "shirt": ["L","g","G","F"], "sleeve": ["h","G","F","l"], "legs": ["v","w","W","x"] } },
+      "look": { "body": "man", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["h","g","G","F"], "sleeve": ["h","g","G","F"], "legs": ["v","w","W","x"], "hair": ["y","Q","I","k"] } },
       "line": "Quiet, friend. A deer hears a boot from a long way off.",
       "choices": [
         { "id": "stalk", "text": "How do I stalk game?", "effect": "say", "next": "stalk" },

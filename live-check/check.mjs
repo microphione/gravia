@@ -683,11 +683,11 @@ var e = {
 						"B",
 						"C"
 					],
-					hair: [
-						"t",
-						"s",
+					legs: [
 						"S",
-						"m"
+						"m",
+						"M",
+						"k"
 					]
 				}
 			},
@@ -991,6 +991,11 @@ var e = {
 			name: "Trader",
 			look: {
 				body: "man",
+				parts: [
+					"plain-shirt",
+					"plain-trousers",
+					"plain-boots"
+				],
 				colours: {
 					shirt: [
 						"h",
@@ -1003,6 +1008,12 @@ var e = {
 						"y",
 						"Y",
 						"H"
+					],
+					hair: [
+						"V",
+						"v",
+						"w",
+						"W"
 					]
 				}
 			},
@@ -1090,6 +1101,11 @@ var e = {
 			name: "House agent",
 			look: {
 				body: "man",
+				parts: [
+					"plain-shirt",
+					"plain-trousers",
+					"plain-boots"
+				],
 				colours: {
 					shirt: [
 						"N",
@@ -1103,11 +1119,17 @@ var e = {
 						"N",
 						"A"
 					],
-					hair: [
-						"w",
-						"W",
-						"x",
+					legs: [
+						"S",
+						"m",
+						"M",
 						"k"
+					],
+					hair: [
+						"t",
+						"s",
+						"S",
+						"m"
 					]
 				}
 			},
@@ -1141,6 +1163,11 @@ var e = {
 			name: "House guide",
 			look: {
 				body: "man",
+				parts: [
+					"plain-shirt",
+					"plain-trousers",
+					"plain-boots"
+				],
 				colours: {
 					shirt: [
 						"E",
@@ -1153,6 +1180,12 @@ var e = {
 						"y",
 						"Y",
 						"H"
+					],
+					hair: [
+						"y",
+						"Q",
+						"I",
+						"k"
 					]
 				}
 			},
@@ -1183,14 +1216,25 @@ var e = {
 			name: "Home maker",
 			look: {
 				body: "man",
+				parts: [
+					"plain-shirt",
+					"plain-trousers",
+					"plain-boots"
+				],
 				colours: {
 					shirt: [
-						"h",
-						"g",
-						"G",
+						"Z",
+						"n",
+						"f",
 						"F"
 					],
 					belt: [
+						"z",
+						"y",
+						"Y",
+						"H"
+					],
+					hair: [
 						"z",
 						"y",
 						"Y",
@@ -1384,11 +1428,11 @@ var e = {
 						"B",
 						"C"
 					],
-					hair: [
-						"v",
-						"w",
-						"W",
-						"x"
+					legs: [
+						"c",
+						"b",
+						"B",
+						"C"
 					]
 				}
 			},
@@ -1435,6 +1479,11 @@ var e = {
 			name: "Smith",
 			look: {
 				body: "man",
+				parts: [
+					"plain-shirt",
+					"plain-trousers",
+					"plain-boots"
+				],
 				colours: {
 					shirt: [
 						"S",
@@ -1449,15 +1498,15 @@ var e = {
 						"k"
 					],
 					belt: [
+						"v",
 						"w",
 						"W",
-						"x",
-						"k"
+						"x"
 					],
 					hair: [
-						"w",
-						"W",
-						"x",
+						"M",
+						"k",
+						"k",
 						"k"
 					]
 				}
@@ -1479,6 +1528,11 @@ var e = {
 			name: "Thomas",
 			look: {
 				body: "man",
+				parts: [
+					"plain-shirt",
+					"plain-trousers",
+					"plain-boots"
+				],
 				colours: {
 					shirt: [
 						"v",
@@ -1487,10 +1541,10 @@ var e = {
 						"x"
 					],
 					hair: [
-						"t",
-						"s",
-						"S",
-						"m"
+						"x",
+						"x",
+						"k",
+						"k"
 					]
 				}
 			},
@@ -1716,6 +1770,11 @@ var e = {
 			name: "Martha",
 			look: {
 				body: "woman",
+				parts: [
+					"plain-shirt",
+					"plain-trousers",
+					"plain-boots"
+				],
 				colours: {
 					shirt: [
 						"K",
@@ -1724,10 +1783,10 @@ var e = {
 						"R"
 					],
 					hair: [
+						"V",
 						"v",
 						"w",
-						"W",
-						"x"
+						"W"
 					]
 				}
 			},
@@ -1948,6 +2007,11 @@ var e = {
 			name: "Hanna",
 			look: {
 				body: "woman",
+				parts: [
+					"plain-shirt",
+					"plain-trousers",
+					"plain-boots"
+				],
 				colours: {
 					shirt: [
 						"h",
@@ -2052,6 +2116,11 @@ var e = {
 			name: "Old Victor",
 			look: {
 				body: "man",
+				parts: [
+					"plain-shirt",
+					"plain-trousers",
+					"plain-boots"
+				],
 				colours: {
 					shirt: [
 						"N",
@@ -2059,11 +2128,17 @@ var e = {
 						"D",
 						"m"
 					],
-					hair: [
-						"t",
-						"s",
-						"S",
+					legs: [
+						"N",
+						"A",
+						"D",
 						"m"
+					],
+					hair: [
+						"X",
+						"T",
+						"t",
+						"s"
 					]
 				}
 			},
@@ -2159,6 +2234,11 @@ var e = {
 			name: "Agnes",
 			look: {
 				body: "woman",
+				parts: [
+					"plain-shirt",
+					"plain-trousers",
+					"plain-boots"
+				],
 				colours: {
 					shirt: [
 						"c",
@@ -2171,6 +2251,12 @@ var e = {
 						"i",
 						"N",
 						"A"
+					],
+					hair: [
+						"M",
+						"k",
+						"k",
+						"k"
 					]
 				}
 			},
@@ -2502,6 +2588,11 @@ var e = {
 			name: "Helen",
 			look: {
 				body: "woman",
+				parts: [
+					"plain-shirt",
+					"plain-trousers",
+					"plain-boots"
+				],
 				colours: {
 					shirt: [
 						"E",
@@ -2510,9 +2601,9 @@ var e = {
 						"I"
 					],
 					hair: [
-						"w",
-						"W",
-						"x",
+						"y",
+						"Q",
+						"I",
 						"k"
 					]
 				}
@@ -2615,18 +2706,29 @@ var e = {
 			name: "Simon",
 			look: {
 				body: "man",
+				parts: [
+					"plain-shirt",
+					"plain-trousers",
+					"plain-boots"
+				],
 				colours: {
 					shirt: [
-						"h",
-						"g",
-						"G",
-						"F"
+						"V",
+						"o",
+						"u",
+						"U"
 					],
 					sleeve: [
 						"v",
 						"w",
 						"W",
 						"x"
+					],
+					hair: [
+						"y",
+						"Q",
+						"I",
+						"k"
 					]
 				}
 			},
@@ -2991,6 +3093,11 @@ var e = {
 			name: "Jacob",
 			look: {
 				body: "man",
+				parts: [
+					"plain-shirt",
+					"plain-trousers",
+					"plain-boots"
+				],
 				colours: {
 					shirt: [
 						"v",
@@ -3005,9 +3112,9 @@ var e = {
 						"k"
 					],
 					hair: [
-						"w",
-						"W",
-						"x",
+						"M",
+						"k",
+						"k",
 						"k"
 					]
 				}
@@ -3302,14 +3409,31 @@ var e = {
 			name: "Nicholas",
 			look: {
 				body: "man",
+				parts: [
+					"plain-shirt",
+					"plain-trousers",
+					"plain-boots"
+				],
 				colours: {
 					shirt: [
-						"c",
-						"b",
-						"B",
-						"C"
+						"L",
+						"n",
+						"a",
+						"l"
 					],
 					belt: [
+						"z",
+						"y",
+						"Y",
+						"H"
+					],
+					legs: [
+						"v",
+						"w",
+						"W",
+						"x"
+					],
+					hair: [
 						"z",
 						"y",
 						"Y",
@@ -3535,7 +3659,6 @@ var e = {
 			look: {
 				body: "man",
 				parts: [
-					"hood",
 					"plain-shirt",
 					"plain-trousers",
 					"plain-boots"
@@ -4083,6 +4206,11 @@ var e = {
 			name: "Greta",
 			look: {
 				body: "woman",
+				parts: [
+					"plain-shirt",
+					"plain-trousers",
+					"plain-boots"
+				],
 				colours: {
 					shirt: [
 						"z",
@@ -4091,10 +4219,10 @@ var e = {
 						"H"
 					],
 					hair: [
-						"v",
-						"w",
-						"W",
-						"x"
+						"x",
+						"x",
+						"k",
+						"k"
 					]
 				}
 			},
@@ -4125,29 +4253,34 @@ var e = {
 			look: {
 				body: "man",
 				parts: [
-					"hood",
 					"plain-shirt",
 					"plain-trousers",
 					"plain-boots"
 				],
 				colours: {
 					shirt: [
-						"L",
+						"h",
 						"g",
 						"G",
 						"F"
 					],
 					sleeve: [
 						"h",
+						"g",
 						"G",
-						"F",
-						"l"
+						"F"
 					],
 					legs: [
 						"v",
 						"w",
 						"W",
 						"x"
+					],
+					hair: [
+						"y",
+						"Q",
+						"I",
+						"k"
 					]
 				}
 			},
@@ -5628,36 +5761,36 @@ function G(e, t) {
 		return a === void 0 ? V("unknown-type", H(r, e)) : a(t, r);
 	};
 }
-var K = U(1, ke), q = U(0, Ae), J = U(0, 24), Ke = U(0, 24), Y = Le(64), qe = Le(64, /^[a-z0-9-]+$/), X = Ue({
+var K = U(1, ke), q = U(0, Ae), J = U(0, 24), Y = U(0, 24), X = Le(64), Ke = Le(64, /^[a-z0-9-]+$/), Z = Ue({
 	x: q,
 	y: q
-}, {}), Je = U(1, 100), Ye = U(0, 16), Z = We(G("type", {
+}, {}), qe = U(1, 100), Je = U(0, 16), Ye = G("type", {
 	corpse: {
-		kind: Y,
+		kind: X,
 		x: q,
 		y: q,
-		level: Ye,
+		level: Je,
 		born: U(0, Oe)
 	},
 	chest: {
 		x: q,
 		y: q,
-		level: Ye
+		level: Je
 	},
 	quest: {
 		x: q,
 		y: q,
-		level: Ye
+		level: Je
 	},
 	depot: {
 		x: q,
 		y: q,
-		level: Ye,
+		level: Je,
 		page: U(0, p / 25 - 1)
 	}
-})), Xe = G("side", {
+}), Q = We(Ye), Xe = G("side", {
 	backpack: { slot: J },
-	container: { slot: Ke },
+	container: { slot: Y },
 	worn: { slot: U(0, l.length - 1) },
 	ground: {
 		x: q,
@@ -5670,48 +5803,54 @@ var K = U(1, ke), q = U(0, Ae), J = U(0, 24), Ke = U(0, 24), Y = Le(64), qe = Le
 	},
 	active: { slot: U(0, 4) },
 	withdraw: {
-		from: Ke,
+		from: Y,
 		to: J,
-		ref: Z
+		ref: Q
 	},
 	deposit: {
 		from: J,
-		to: Ke,
-		ref: Z
+		to: Y,
+		ref: Q
 	},
 	arrange: {
-		from: Ke,
-		to: Ke,
-		ref: Z
+		from: Y,
+		to: Y,
+		ref: Q
 	},
-	quickLoot: { ref: Z },
-	close: { ref: Z },
+	quickLoot: { ref: Q },
+	close: { ref: Q },
 	page: {
 		page: U(0, p / 25 - 1),
-		ref: Z
+		ref: Q
 	},
 	put: {
 		from: Xe,
 		to: Xe,
-		ref: Z
+		ref: Q
+	},
+	transfer: {
+		from: Y,
+		to: Y,
+		ref: Ye,
+		toRef: Ye
 	},
 	enter: { place: Xe },
 	leave: {}
 }), Qe = G("type", {
 	buy: {
 		npc: K,
-		item: Y,
-		count: Je
+		item: X,
+		count: qe
 	},
 	sell: {
 		npc: K,
-		item: Y,
-		count: Je
+		item: X,
+		count: qe
 	}
 }), $e = G("op", {
 	put: {
 		slot: J,
-		count: Je,
+		count: qe,
 		price: U(1, De)
 	},
 	price: {
@@ -5722,52 +5861,52 @@ var K = U(1, ke), q = U(0, Ae), J = U(0, 24), Ke = U(0, 24), Y = Le(64), qe = Le
 	close: {},
 	buy: {
 		line: U(0, 7),
-		kind: Y,
+		kind: X,
 		price: U(1, De),
-		count: Je
+		count: qe
 	}
 }), et = G("kind", {
 	item: {
-		from: X,
-		to: X
+		from: Z,
+		to: Z
 	},
 	npc: {
 		npc: K,
-		to: X
+		to: Z
 	},
 	thing: {
-		from: X,
-		to: X
+		from: Z,
+		to: Z
 	},
 	corpse: {
-		from: X,
-		to: X
+		from: Z,
+		to: Z
 	}
 }), tt = Ge({
 	seq: U(1, Oe),
 	dir: U(0, 16)
 }, {
 	face: U(0, 3),
-	action: Y,
-	choice: Y,
+	action: X,
+	choice: X,
 	target: Re(K),
 	stance: W(["sword", "shield"]),
 	sneak: W([!0, !1]),
 	inventory: Ze,
-	profession: Y,
+	profession: X,
 	talk: Ge({
 		npc: K,
-		choice: Y
-	}, { house: qe }),
+		choice: X
+	}, { house: Ke }),
 	trade: Qe,
 	merge: Ge({
 		npc: K,
-		kind: Y
+		kind: X
 	}, {}),
 	houseList: Ge({
 		op: W(["add", "remove"]),
 		list: W(u),
-		name: Y
+		name: X
 	}, {}),
 	houseEdit: Ge({ kind: W([
 		"wall",
@@ -5777,15 +5916,15 @@ var K = U(1, ke), q = U(0, Ae), J = U(0, 24), Ke = U(0, 24), Y = Le(64), qe = Le
 	]) }, {}),
 	homeMaker: G("service", {
 		stairs: { joint: U(0, 5) },
-		bed: { from: X },
-		chest: { from: X }
+		bed: { from: Z },
+		chest: { from: Z }
 	}),
 	stall: $e,
 	shove: et,
 	respawn: W([!0])
 }), nt = G("type", {
-	outfit: { id: Y },
-	companion: { kind: Y },
+	outfit: { id: X },
+	companion: { kind: X },
 	claimDaily: {},
 	pickRest: {
 		activity: W(Object.keys({
@@ -5809,21 +5948,21 @@ G("type", {
 	ping: {},
 	command: { command: nt }
 });
-var Q = U(0, 2 ** 53 - 1);
+var rt = U(0, 2 ** 53 - 1);
 G("type", {
 	welcome: {
-		protocol: Q,
+		protocol: rt,
 		content: Ve,
-		playerId: Q,
-		tick: Q,
-		tickHz: Q
+		playerId: rt,
+		tick: rt,
+		tickHz: rt
 	},
 	snapshot: {
-		ack: Q,
+		ack: rt,
 		state: Be,
 		whole: He,
 		creatures: ze(Be),
-		gone: ze(Q)
+		gone: ze(rt)
 	},
 	chat: {
 		from: Ve,
@@ -5834,8 +5973,8 @@ G("type", {
 	refused: { problem: W(Me) }
 });
 // src/live/live-read.ts
-var rt = 3;
-function it(e, t) {
+var it = 3;
+function at(e, t) {
 	try {
 		return {
 			ok: !0,
@@ -5848,25 +5987,25 @@ function it(e, t) {
 		};
 	}
 }
-function at(e, t) {
-	return `${e} cannot be used: ${t.slice(0, rt).join(" ")}`;
-}
 function ot(e, t) {
+	return `${e} cannot be used: ${t.slice(0, it).join(" ")}`;
+}
+function st(e, t) {
 	let r = {};
 	for (let t of n) {
-		let n = it(t, e[t]);
+		let n = at(t, e[t]);
 		if (!n.ok) return n;
 		r[t] = n.value;
 	}
 	let i = Se(r["monsters.json"], t.items);
 	if (i.length > 0) return {
 		ok: !1,
-		reason: at("monsters.json", i)
+		reason: ot("monsters.json", i)
 	};
 	let a = r["monsters.json"], o = ce(r["maps/test.json"], r["tiles.json"], a.monsters.map((e) => e.id), t.npcs.npcs.map((e) => e.id), t.items.items);
 	return o.length > 0 ? {
 		ok: !1,
-		reason: at("The live map", o)
+		reason: ot("The live map", o)
 	} : {
 		ok: !0,
 		files: {
@@ -5877,7 +6016,7 @@ function ot(e, t) {
 	};
 }
 // src/live/live-payload.ts
-var st = "test", ct = "Live map save ", lt = /^gravia-live-save 1 sha256=([0-9a-f]{64})$/, ut = /^[A-Za-z0-9+/]+={0,2}$/, dt = /^[0-9a-f]{16}$/, ft = /^[0-9A-Za-z._-]{1,64}$/, pt = /[\p{C}\p{Zl}\p{Zp}]/u, mt = [
+var ct = "test", lt = "Live map save ", ut = /^gravia-live-save 1 sha256=([0-9a-f]{64})$/, dt = /^[A-Za-z0-9+/]+={0,2}$/, ft = /^[0-9a-f]{16}$/, pt = /^[0-9A-Za-z._-]{1,64}$/, mt = /[\p{C}\p{Zl}\p{Zp}]/u, ht = [
 	"format",
 	"expectedRev",
 	"build",
@@ -5885,8 +6024,8 @@ var st = "test", ct = "Live map save ", lt = /^gravia-live-save 1 sha256=([0-9a-
 	"nonce",
 	"note",
 	"files"
-], ht = "the save is too big for one GitHub issue";
-function gt(e) {
+], gt = "the save is too big for one GitHub issue";
+function _t(e) {
 	return Uint8Array.from(atob(e), (e) => e.charCodeAt(0));
 }
 function $(e) {
@@ -5896,44 +6035,44 @@ function $(e) {
 		reason: e
 	};
 }
-function _t(e) {
-	if (e.length > 60200) return $(ht);
+function vt(e) {
+	if (e.length > 60200) return $(gt);
 	let t = e.split("\n");
 	if (t.length !== 2) return $("the body must be a header line and one data line");
-	let n = lt.exec(t[0]);
+	let n = ut.exec(t[0]);
 	if (n === null) return $("the header line is not \"gravia-live-save 1 sha256=<hex>\"");
 	let r = t[1];
-	return !ut.test(r) || r.length % 4 != 0 ? $("the data line is not base64") : {
+	return !dt.test(r) || r.length % 4 != 0 ? $("the data line is not base64") : {
 		ok: !0,
 		sha256: n[1],
 		base64: r
 	};
 }
-function vt(e) {
+function yt(e) {
 	return typeof e == "object" && !!e && !Array.isArray(e);
 }
-function yt(e) {
+function bt(e) {
 	let t;
 	try {
 		t = JSON.parse(e);
 	} catch {
 		return $("the payload is not valid JSON");
 	}
-	if (!vt(t)) return $("the payload is not a JSON object");
-	for (let e of Object.keys(t)) if (!mt.includes(e)) return $(`unknown key "${e}"`);
+	if (!yt(t)) return $("the payload is not a JSON object");
+	for (let e of Object.keys(t)) if (!ht.includes(e)) return $(`unknown key "${e}"`);
 	if (t.format !== 1) return $("format must be 1");
 	let { expectedRev: r, build: i, savedAt: o, nonce: s, files: c } = t;
 	if (typeof r != "number" || !Number.isInteger(r) || r < 1) return $("expectedRev must be a positive whole number");
-	if (typeof i != "string" || !ft.test(i)) return $("build is not a build id");
+	if (typeof i != "string" || !pt.test(i)) return $("build is not a build id");
 	if (typeof o != "string" || !a.test(o) || Number.isNaN(Date.parse(o))) return $("savedAt must be an ISO 8601 UTC time");
-	if (typeof s != "string" || !dt.test(s)) return $("nonce must be 16 hex characters");
+	if (typeof s != "string" || !ft.test(s)) return $("nonce must be 16 hex characters");
 	if (Object.hasOwn(t, "note")) {
 		let e = t.note;
 		if (typeof e != "string") return $("note must be a string");
 		if (Array.from(e).length > 200) return $("note is over 200 characters");
-		if (pt.test(e)) return $("note has a character that cannot be shown");
+		if (mt.test(e)) return $("note has a character that cannot be shown");
 	}
-	if (!vt(c)) return $("files must be an object");
+	if (!yt(c)) return $("files must be an object");
 	for (let e of Object.keys(c)) if (!n.includes(e)) return $(`unknown file "${e}"`);
 	let l = {};
 	for (let e of n) {
@@ -5954,12 +6093,12 @@ function yt(e) {
 		payload: u
 	};
 }
-async function bt(e, t, n = c) {
-	let r = _t(e);
+async function xt(e, t, n = c) {
+	let r = vt(e);
 	if (!r.ok) return r;
 	let i;
 	try {
-		let e = await t(gt(r.base64));
+		let e = await t(_t(r.base64));
 		i = new TextDecoder("utf-8", {
 			fatal: !0,
 			ignoreBOM: !0
@@ -5967,9 +6106,9 @@ async function bt(e, t, n = c) {
 	} catch {
 		return $("the data is not valid compressed text");
 	}
-	return await n(i) === r.sha256 ? yt(i) : $("the sha-256 of the payload differs from the header");
+	return await n(i) === r.sha256 ? bt(i) : $("the sha-256 of the payload differs from the header");
 }
-function xt(e, t) {
+function St(e, t) {
 	let n = t.getTime() - Date.parse(e);
 	return Number.isNaN(n) || n > 18e5 ? {
 		ok: !1,
@@ -5977,22 +6116,22 @@ function xt(e, t) {
 		reason: "the save waited too long for the checker and is not applied"
 	} : { ok: !0 };
 }
-function St(e, t) {
-	let n = ot(e.files, t);
+function Ct(e, t) {
+	let n = st(e.files, t);
 	return n.ok ? n.files.map.name === "test" ? {
 		ok: !0,
 		...n.files
 	} : {
 		ok: !1,
 		verdict: "invalid",
-		reason: `The live map is named "${st}" and cannot be renamed.`
+		reason: `The live map is named "${ct}" and cannot be renamed.`
 	} : {
 		ok: !1,
 		verdict: "invalid",
 		reason: n.reason
 	};
 }
-async function Ct(e, t, r, i = c) {
+async function wt(e, t, r, i = c) {
 	let a = {};
 	for (let t of n) a[t] = await i(e.files[t]);
 	if (n.every((e) => a[e] === t.files[e])) return {
@@ -6020,8 +6159,8 @@ async function Ct(e, t, r, i = c) {
 	};
 }
 // src/live/live-check-entry.ts
-var wt = {
+var Tt = {
 	items: e,
 	npcs: t
 };
-export { ct as LIVE_TITLE_PREFIX, St as checkLivePayload, xt as checkLivePayloadAge, bt as decodeLivePayload, wt as known, Ct as nextManifest, s as parseLiveManifest, _t as splitLiveBody };
+export { lt as LIVE_TITLE_PREFIX, Ct as checkLivePayload, St as checkLivePayloadAge, xt as decodeLivePayload, Tt as known, wt as nextManifest, s as parseLiveManifest, vt as splitLiveBody };
