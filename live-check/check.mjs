@@ -16,7 +16,7 @@ var e = {
 			kind: "food",
 			weight: 300,
 			heal: 10,
-			fedMs: 3e5,
+			fedMs: 12e5,
 			value: 5
 		},
 		{
@@ -26,7 +26,7 @@ var e = {
 			kind: "food",
 			weight: 300,
 			heal: 20,
-			fedMs: 6e5,
+			fedMs: 18e5,
 			value: 6
 		},
 		{
@@ -61,6 +61,17 @@ var e = {
 			kind: "other",
 			weight: 300,
 			value: 12,
+			slot: "helmet",
+			armour: 1,
+			visibility: 30
+		},
+		{
+			id: "hood",
+			name: "Hood",
+			stackLimit: 1,
+			kind: "other",
+			weight: 250,
+			value: 8,
 			slot: "helmet",
 			armour: 1,
 			visibility: 30
@@ -573,7 +584,7 @@ var e = {
 			kind: "food",
 			weight: 400,
 			heal: 30,
-			fedMs: 72e4,
+			fedMs: 18e5,
 			poisonMs: 2e4,
 			value: 12
 		},
@@ -612,7 +623,7 @@ var e = {
 			kind: "food",
 			weight: 150,
 			heal: 5,
-			fedMs: 12e4,
+			fedMs: 6e5,
 			value: 3
 		},
 		{
@@ -3659,6 +3670,7 @@ var e = {
 			look: {
 				body: "man",
 				parts: [
+					"hood",
 					"plain-shirt",
 					"plain-trousers",
 					"plain-boots"
@@ -4253,6 +4265,7 @@ var e = {
 			look: {
 				body: "man",
 				parts: [
+					"hood",
 					"plain-shirt",
 					"plain-trousers",
 					"plain-boots"
@@ -5607,9 +5620,9 @@ function Se(e, t) {
 		}
 		if (B(e, "experience", 0, 1e6, s, n), e.critChance !== void 0 && B(e, "critChance", 0, 100, s, n), e.single !== void 0 && e.single !== !0 && n.push(`${s}: "single" must be true when it is written.`), e.noticeTiles !== void 0 && B(e, "noticeTiles", 1, 7, s, n), e.poison !== void 0) {
 			let t = e.poison;
-			if (!L(t)) n.push(`${s}: "poison" must be an object with "chance" and "ms".`);
+			if (!L(t)) n.push(`${s}: "poison" must be an object with "ms".`);
 			else {
-				z(t, ["chance", "ms"], `${s} poison`, n), B(t, "chance", 1, 100, `${s} poison`, n);
+				z(t, ["ms", "chance"], `${s} poison`, n);
 				let e = t.ms;
 				(!R(e) || e < 1e3 || e > 6e5 || e % 1e3 != 0) && n.push(`${s} poison: "ms" must be a whole number of seconds in milliseconds, from 1000 to 600000.`);
 			}

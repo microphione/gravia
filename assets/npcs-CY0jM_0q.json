@@ -1073,7 +1073,7 @@
     {
       "id": "anselm",
       "name": "Brother Anselm",
-      "look": { "body": "man", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["v","w","W","x"], "sleeve": ["v","w","W","x"], "hair": ["t","s","S","m"] } },
+      "look": { "body": "man", "parts": ["hood","plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["v","w","W","x"], "sleeve": ["v","w","W","x"], "hair": ["t","s","S","m"] } },
       "line": "Peace, child. The chapel is open to all.",
       "choices": [
         { "id": "chapel", "text": "What is the chapel for?", "effect": "say", "next": "chapel" },
@@ -1280,7 +1280,7 @@
     {
       "id": "osric",
       "name": "Osric",
-      "look": { "body": "man", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["h","g","G","F"], "sleeve": ["h","g","G","F"], "legs": ["v","w","W","x"], "hair": ["y","Q","I","k"] } },
+      "look": { "body": "man", "parts": ["hood","plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["h","g","G","F"], "sleeve": ["h","g","G","F"], "legs": ["v","w","W","x"], "hair": ["y","Q","I","k"] } },
       "line": "Quiet, friend. A deer hears a boot from a long way off.",
       "choices": [
         { "id": "stalk", "text": "How do I stalk game?", "effect": "say", "next": "stalk" },
