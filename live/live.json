@@ -1,10 +1,11 @@
 {
   "format": 2,
-  "rev": 15,
-  "savedAt": "2026-11-28T19:25:51.412Z",
+  "rev": 16,
+  "savedAt": "2026-11-29T14:52:06.253Z",
   "by": "script",
+  "note": "2.111 round 4: the handyman's house in town (T-084)",
   "files": {
-    "maps/test.json": "7bc8b55a80f4a2160bb1306d4e6d355b7c0f9657c9794c96aaaffdfe3fcf0302",
+    "maps/test.json": "927ef26b8f8574183a80ce6b42f0ba2d5851f00fc7b8dfd1e25423dcdb753396",
     "tiles.json": "a4ae913c7ed9855a4fbec969994d65c1f1066199df8a8eade980c824ef24b76e",
     "monsters.json": "273860564bea272b46112ce7317aee0c1afed1cb401de6aaca66841bd003608d"
   }

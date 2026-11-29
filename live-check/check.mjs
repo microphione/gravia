@@ -1155,15 +1155,50 @@ var e = {
 				text: "Not now.",
 				effect: "end"
 			}],
-			nodes: [{
-				id: "gave-up",
-				line: "The house is no longer yours. Farewell.",
-				choices: [{
-					id: "gave-up-back",
-					text: "Farewell.",
-					effect: "say"
-				}]
-			}],
+			nodes: [
+				{
+					id: "gave-up",
+					line: "The house is no longer yours. Farewell.",
+					choices: [{
+						id: "gave-up-back",
+						text: "Farewell.",
+						effect: "say"
+					}]
+				},
+				{
+					id: "extend",
+					line: "It is yours now. Shall I send for the worker to extend the house now? He charges {price} gold for coming, and each job is paid on top.",
+					choices: [{
+						id: "extend-yes",
+						text: "Yes, send for him ({price} gold).",
+						effect: "house-maker-visit",
+						next: "extend-sent"
+					}, {
+						id: "extend-no",
+						text: "Not now.",
+						effect: "say",
+						next: "extend-later"
+					}]
+				},
+				{
+					id: "extend-sent",
+					line: "He will be here shortly.",
+					choices: [{
+						id: "extend-sent-back",
+						text: "Thank you.",
+						effect: "end"
+					}]
+				},
+				{
+					id: "extend-later",
+					line: "The handyman has his own house in town, by the market square. Find him and he sends the worker when you order.",
+					choices: [{
+						id: "extend-later-back",
+						text: "Thank you.",
+						effect: "end"
+					}]
+				}
+			],
 			houseAgent: { rent: {
 				gold: 1,
 				reminderDays: 3
@@ -1224,7 +1259,7 @@ var e = {
 		},
 		{
 			id: "home-maker",
-			name: "Home maker",
+			name: "House worker",
 			look: {
 				body: "man",
 				parts: [
@@ -1253,14 +1288,8 @@ var e = {
 					]
 				}
 			},
-			line: "I make homes better: moves, floors above and below. Shall I come to yours?",
+			line: "Good day. I work here until my hours are up. What shall it be?",
 			choices: [
-				{
-					id: "visit",
-					text: "Come to my house.",
-					effect: "say",
-					next: "where"
-				},
 				{
 					id: "move",
 					text: "Move something.",
@@ -1281,31 +1310,8 @@ var e = {
 			],
 			nodes: [
 				{
-					id: "where",
-					line: "Gladly. Which house?",
-					choices: [{
-						id: "visit-home",
-						text: "To my house.",
-						effect: "house-maker-visit",
-						next: "coming"
-					}, {
-						id: "where-back",
-						text: "Never mind.",
-						effect: "say"
-					}]
-				},
-				{
-					id: "coming",
-					line: "I will be at your house directly. Mind the floors I have to work on.",
-					choices: [{
-						id: "coming-back",
-						text: "Thank you.",
-						effect: "say"
-					}]
-				},
-				{
 					id: "move",
-					line: "I move things inside your house, once I am there. What shall it be?",
+					line: "I move things inside your house. What shall it be?",
 					choices: [
 						{
 							id: "move-stairs",
@@ -1412,14 +1418,80 @@ var e = {
 				}
 			],
 			houseMaker: { prices: {
-				floorUp: 40,
-				floorDown: 40,
-				stairs: 12,
-				bed: 8,
-				chest: 8,
-				dropUp: 15,
-				dropDown: 15
+				visit: 15,
+				floorUp: 300,
+				floorDown: 300,
+				stairs: 25,
+				bed: 10,
+				chest: 10,
+				dropUp: 100,
+				dropDown: 100
 			} }
+		},
+		{
+			id: "handyman",
+			name: "Handyman",
+			look: {
+				body: "man",
+				colours: {
+					shirt: [
+						"E",
+						"r",
+						"R",
+						"I"
+					],
+					sleeve: [
+						"h",
+						"g",
+						"G",
+						"F"
+					],
+					hair: [
+						"t",
+						"s",
+						"S",
+						"m"
+					]
+				}
+			},
+			line: "I look after the houses of Linden. Want work done on yours? I send a worker.",
+			choices: [
+				{
+					id: "send",
+					text: "Send the worker to my house ({price} gold).",
+					effect: "house-maker-visit",
+					next: "sent"
+				},
+				{
+					id: "does",
+					text: "What does he do?",
+					effect: "say",
+					next: "does"
+				},
+				{
+					id: "bye",
+					text: "Not now.",
+					effect: "end"
+				}
+			],
+			nodes: [{
+				id: "sent",
+				line: "He is on his way. He will be at your house shortly.",
+				choices: [{
+					id: "sent-back",
+					text: "Thank you.",
+					effect: "say"
+				}]
+			}, {
+				id: "does",
+				line: "Beds and chests moved, stairs moved, floors above and below, a floor taken away. He names his price before each job.",
+				choices: [{
+					id: "does-back",
+					text: "Thank you.",
+					effect: "say"
+				}]
+			}],
+			houseHandyman: !0
 		},
 		{
 			id: "boatman",
