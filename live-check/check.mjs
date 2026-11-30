@@ -6143,6 +6143,7 @@ var q = W(1, Oe), J = W(0, ke), Ge = W(0, 24), Y = W(0, 24), X = Ie(64), Ke = Ie
 	face: W(0, 3),
 	action: X,
 	choice: X,
+	at: Z,
 	target: Le(q),
 	stance: G(["sword", "shield"]),
 	sneak: G([!0, !1]),
