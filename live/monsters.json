@@ -285,7 +285,8 @@
       "loot": [
         { "item": "troll-tooth", "chance": 40, "count": 1 },
         { "item": "gold-coin", "chance": 100, "count": 15, "countMax": 40 },
-        { "item": "plank-shield-2", "chance": 3, "count": 1 }
+        { "item": "plank-shield-2", "chance": 3, "count": 1 },
+        { "item": "night-stiletto", "chance": 1, "count": 1 }
       ]
     },
     {
@@ -303,13 +304,14 @@
       "loot": [
         { "item": "horn-fragment", "chance": 80, "count": 1 },
         { "item": "gold-coin", "chance": 100, "count": 20, "countMax": 50 },
-        { "item": "leather-cap-2", "chance": 4, "count": 1 }
+        { "item": "leather-cap-2", "chance": 4, "count": 1 },
+        { "item": "hornsteel-blade", "chance": 1, "count": 1 }
       ]
     },
     {
       "id": "cairn-lord",
       "name": "Cairn lord",
-      "health": 235,
+      "health": 275,
       "speed": 64,
       "body": 256,
       "damage": { "min": 12, "max": 26 },
