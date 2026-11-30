@@ -1322,7 +1322,7 @@ var e = {
 				},
 				{
 					id: "extend-later",
-					line: "The handyman has his own house in town, by the market square. Find him and he sends the worker when you order.",
+					line: "The handyman sits in the reeve's office, across High Street from the green. Find him and he sends the worker when you order.",
 					choices: [{
 						id: "extend-later-back",
 						text: "Thank you.",
@@ -5293,8 +5293,9 @@ function ce(e, t, n, r, i, a) {
 				"id",
 				"price",
 				"sign",
-				"area"
-			], c, n), ne(a.id) ? t.has(a.id) ? n.push(`${c} has the same id as an earlier house.`) : t.add(a.id) : n.push(`${c}: id must be made of the characters a to z, 0 to 9 and "-" only.`);
+				"area",
+				"island"
+			], c, n), a.island !== void 0 && !ne(a.island) && n.push(`${c}: island must be made of the characters a to z, 0 to 9 and "-" only.`), ne(a.id) ? t.has(a.id) ? n.push(`${c} has the same id as an earlier house.`) : t.add(a.id) : n.push(`${c}: id must be made of the characters a to z, 0 to 9 and "-" only.`);
 			let u = a.price;
 			(!j(u) || u < 1 || u > 1e6) && n.push(`${c}: price must be a whole number from 1 to 1000000.`);
 			let d = a.area, f;

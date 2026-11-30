@@ -196,7 +196,7 @@
         },
         {
           "id": "extend-later",
-          "line": "The handyman has his own house in town, by the market square. Find him and he sends the worker when you order.",
+          "line": "The handyman sits in the reeve's office, across High Street from the green. Find him and he sends the worker when you order.",
           "choices": [
             { "id": "extend-later-back", "text": "Thank you.", "effect": "end" }
           ]
