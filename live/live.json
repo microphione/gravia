@@ -1,12 +1,12 @@
 {
   "format": 2,
-  "rev": 16,
-  "savedAt": "2026-11-29T14:52:06.253Z",
+  "rev": 17,
+  "savedAt": "2026-11-30T06:24:20.736Z",
   "by": "script",
-  "note": "2.111 round 4: the handyman's house in town (T-084)",
+  "note": "2.65 Gdonsk town (voyage off), 2.99 cave torch tiles 212-220, 2.150 house chest movable",
   "files": {
-    "maps/test.json": "927ef26b8f8574183a80ce6b42f0ba2d5851f00fc7b8dfd1e25423dcdb753396",
-    "tiles.json": "a4ae913c7ed9855a4fbec969994d65c1f1066199df8a8eade980c824ef24b76e",
+    "maps/test.json": "293cf8fb05ebf6c58677c47d4c5247353fae021d7b670cbb7e5f8c59e794f563",
+    "tiles.json": "cdc4ad8a117c22708c31317f1009203418ea7e2406614284a8c4419127fe71f3",
     "monsters.json": "273860564bea272b46112ce7317aee0c1afed1cb401de6aaca66841bd003608d"
   }
 }
