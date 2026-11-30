@@ -617,6 +617,136 @@ var e = {
 			light: !0
 		},
 		{
+			id: "old-pitchfork",
+			name: "Old rusty pitchfork",
+			stackLimit: 1,
+			kind: "weapon",
+			weight: 2500,
+			value: 3,
+			attack: {
+				min: 3,
+				max: 5
+			},
+			skill: "polearm"
+		},
+		{
+			id: "oak-club",
+			name: "Oak club",
+			stackLimit: 1,
+			kind: "weapon",
+			weight: 1800,
+			value: 90,
+			attack: {
+				min: 3,
+				max: 6
+			},
+			skill: "blunt"
+		},
+		{
+			id: "flint-dagger",
+			name: "Flint dagger",
+			stackLimit: 1,
+			kind: "weapon",
+			weight: 600,
+			value: 100,
+			attack: {
+				min: 4,
+				max: 5
+			},
+			skill: "blade"
+		},
+		{
+			id: "ash-pitchfork",
+			name: "Ash pitchfork",
+			stackLimit: 1,
+			kind: "weapon",
+			weight: 2200,
+			value: 180,
+			attack: {
+				min: 4,
+				max: 6
+			},
+			skill: "polearm"
+		},
+		{
+			id: "iron-cleaver",
+			name: "Iron cleaver",
+			stackLimit: 1,
+			kind: "weapon",
+			weight: 1400,
+			value: 200,
+			attack: {
+				min: 4,
+				max: 6
+			},
+			skill: "blade"
+		},
+		{
+			id: "studded-mace",
+			name: "Studded mace",
+			stackLimit: 1,
+			kind: "weapon",
+			weight: 3e3,
+			value: 400,
+			attack: {
+				min: 4,
+				max: 7
+			},
+			skill: "blunt"
+		},
+		{
+			id: "steel-dirk",
+			name: "Steel dirk",
+			stackLimit: 1,
+			kind: "weapon",
+			weight: 800,
+			value: 450,
+			attack: {
+				min: 5,
+				max: 6
+			},
+			skill: "blade"
+		},
+		{
+			id: "cairn-keepers-fork",
+			name: "Cairn-keeper's fork",
+			stackLimit: 1,
+			kind: "weapon",
+			weight: 2e3,
+			value: 800,
+			attack: {
+				min: 5,
+				max: 7
+			},
+			skill: "polearm"
+		},
+		{
+			id: "hornsteel-blade",
+			name: "Hornsteel blade",
+			stackLimit: 1,
+			kind: "weapon",
+			weight: 1600,
+			value: 800,
+			attack: {
+				min: 5,
+				max: 7
+			},
+			skill: "blade"
+		},
+		{
+			id: "night-stiletto",
+			name: "Night stiletto",
+			stackLimit: 1,
+			kind: "weapon",
+			weight: 700,
+			value: 800,
+			attack: {
+				min: 6,
+				max: 6
+			},
+			skill: "blade"
+		},
+		{
 			id: "apple",
 			name: "Apple",
 			stackLimit: 10,
@@ -1588,7 +1718,7 @@ var e = {
 					]
 				}
 			},
-			line: "Bring me two of a kind and some coins, and I will make one better piece of them.",
+			line: "Bring me two of a kind and some coins, and I will make one better piece of them. My blades and maces hang by the forge.",
 			choices: [{
 				id: "merge",
 				text: "Let's merge two pieces.",
@@ -2734,6 +2864,14 @@ var e = {
 					{
 						item: "torch",
 						price: 12
+					},
+					{
+						item: "oak-club",
+						price: 90
+					},
+					{
+						item: "ash-pitchfork",
+						price: 180
 					}
 				],
 				buys: [
@@ -3278,11 +3416,11 @@ var e = {
 				},
 				{
 					id: "forge",
-					line: "Use my forge with three iron ore and two logs in your backpack and an iron shield comes of them. Two equal pieces and coins, and I merge them into one better.",
+					line: "Use my forge with three iron ore and two logs in your backpack and an iron shield comes of them. Two equal pieces and coins, and I merge them into one better. I sell blades and maces too, and buy what the hunt leaves.",
 					choices: [
 						{
 							id: "forge-sell",
-							text: "Do you buy anything from the hunt?",
+							text: "What do you sell and buy?",
 							effect: "trade"
 						},
 						{
@@ -3455,7 +3593,24 @@ var e = {
 			],
 			smith: { feePercent: 50 },
 			shop: {
-				sells: [],
+				sells: [
+					{
+						item: "flint-dagger",
+						price: 100
+					},
+					{
+						item: "iron-cleaver",
+						price: 200
+					},
+					{
+						item: "studded-mace",
+						price: 400
+					},
+					{
+						item: "steel-dirk",
+						price: 450
+					}
+				],
 				buys: [
 					{
 						item: "bear-claw",
@@ -3959,7 +4114,7 @@ var e = {
 				},
 				{
 					id: "hand-in-thanks",
-					line: "A cold shard of old stone. The hill only kept its watch; take this charm.",
+					line: "A cold shard of old stone. The hill only kept its watch; take this charm, and this old fork of the keepers.",
 					choices: [{
 						id: "thanks-back",
 						text: "Glad to help.",

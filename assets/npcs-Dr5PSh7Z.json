@@ -340,7 +340,7 @@
       "id": "smith",
       "name": "Smith",
       "look": { "body": "man", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["S","m","M","k"], "legs": ["S","m","M","k"], "belt": ["v","w","W","x"], "hair": ["M","k","k","k"] } },
-      "line": "Bring me two of a kind and some coins, and I will make one better piece of them.",
+      "line": "Bring me two of a kind and some coins, and I will make one better piece of them. My blades and maces hang by the forge.",
       "choices": [
         { "id": "merge", "text": "Let's merge two pieces.", "effect": "merge" },
         { "id": "bye", "text": "Goodbye.", "effect": "end" }
@@ -763,7 +763,9 @@
           { "item": "cheese", "price": 5 },
           { "item": "small-health-potion", "price": 15 },
           { "item": "small-mana-potion", "price": 15 },
-          { "item": "torch", "price": 12 }
+          { "item": "torch", "price": 12 },
+          { "item": "oak-club", "price": 90 },
+          { "item": "ash-pitchfork", "price": 180 }
         ],
         "buys": [
           { "item": "rat-tail", "price": 1 },
@@ -939,9 +941,9 @@
         },
         {
           "id": "forge",
-          "line": "Use my forge with three iron ore and two logs in your backpack and an iron shield comes of them. Two equal pieces and coins, and I merge them into one better.",
+          "line": "Use my forge with three iron ore and two logs in your backpack and an iron shield comes of them. Two equal pieces and coins, and I merge them into one better. I sell blades and maces too, and buy what the hunt leaves.",
           "choices": [
-            { "id": "forge-sell", "text": "Do you buy anything from the hunt?", "effect": "trade" },
+            { "id": "forge-sell", "text": "What do you sell and buy?", "effect": "trade" },
             { "id": "teach-smithing", "text": "Teach me to forge. ({price} zloty)", "effect": "teach", "lesson": "smithing", "price": 40, "next": "taught-smithing", "requires": [{ "type": "level", "min": 5 }, { "type": "quest", "quest": "boars-in-the-wood", "state": "done" }, { "type": "quest", "quest": "iron-for-the-gate", "state": "none" }] },
             { "id": "teach-merging", "text": "Show me how two become one. ({price} zloty)", "effect": "teach", "lesson": "merging", "price": 50, "next": "taught-merging", "requires": [{ "type": "level", "min": 5 }, { "type": "quest", "quest": "boars-in-the-wood", "state": "done" }, { "type": "quest", "quest": "iron-for-the-gate", "state": "none" }] },
             { "id": "forge-back", "text": "I see.", "effect": "say" }
@@ -1002,7 +1004,12 @@
       ],
       "smith": { "feePercent": 50 },
       "shop": {
-        "sells": [],
+        "sells": [
+          { "item": "flint-dagger", "price": 100 },
+          { "item": "iron-cleaver", "price": 200 },
+          { "item": "studded-mace", "price": 400 },
+          { "item": "steel-dirk", "price": 450 }
+        ],
         "buys": [
           { "item": "bear-claw", "price": 8 },
           { "item": "warg-fang", "price": 12 },
@@ -1173,7 +1180,7 @@
         },
         {
           "id": "hand-in-thanks",
-          "line": "A cold shard of old stone. The hill only kept its watch; take this charm.",
+          "line": "A cold shard of old stone. The hill only kept its watch; take this charm, and this old fork of the keepers.",
           "choices": [
             { "id": "thanks-back", "text": "Glad to help.", "effect": "say" }
           ]
