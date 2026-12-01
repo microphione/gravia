@@ -264,6 +264,7 @@
     { "id": 274, "name": "coffin-ajar", "image": "coffin-ajar", "layer": 1, "blocks": true },
     { "id": 275, "name": "bog", "image": "bog", "layer": 0, "blocks": false, "walkCost": 140 },
     { "id": 276, "name": "bog-2", "image": "bog-2", "layer": 0, "blocks": false, "walkCost": 140 },
-    { "id": 277, "name": "bog-edge", "image": "bog-edge", "layer": 0, "blocks": false, "walkCost": 115 }
+    { "id": 277, "name": "bog-edge", "image": "bog-edge", "layer": 0, "blocks": false, "walkCost": 115 },
+    { "id": 278, "name": "letter-box", "image": "letter-box", "layer": 1, "blocks": true, "mailbox": true }
   ]
 }

@@ -1409,6 +1409,34 @@
           "choices": [{ "id": "after-back", "text": "I see.", "effect": "say" }]
         }
       ]
+    },
+    {
+      "id": "postman",
+      "name": "Postman",
+      "look": { "body": "man", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["c","b","B","C"], "sleeve": ["c","b","B","C"], "legs": ["S","m","M","k"], "belt": ["z","y","Y","H"], "hair": ["w","W","x","k"] } },
+      "line": "Letters and parcels, carried to any town that has a letter box. What can I do for you?",
+      "choices": [
+        { "id": "send", "text": "How do I send a parcel?", "effect": "say", "next": "send" },
+        { "id": "rent", "text": "Can I pay my rent from here?", "effect": "say", "next": "rent" },
+        { "id": "trade", "text": "Let's trade.", "effect": "trade" },
+        { "id": "bye", "text": "Goodbye.", "effect": "end" }
+      ],
+      "nodes": [
+        {
+          "id": "send",
+          "line": "Buy a parcel and open it. Write a name and a town on its label, pack your things inside, then drop it on the letter box. With a wrong address it stays lying on the box.",
+          "choices": [{ "id": "send-back", "text": "Let me ask something else.", "effect": "say" }]
+        },
+        {
+          "id": "rent",
+          "line": "Send gold to your own name and the town of your house. It waits in your depot there, and the rent is taken from it, even from inside the parcel.",
+          "choices": [{ "id": "rent-back", "text": "Let me ask something else.", "effect": "say" }]
+        }
+      ],
+      "shop": {
+        "sells": [{ "item": "parcel", "price": 10 }],
+        "buys": []
+      }
     }
   ]
 }
