@@ -1,11 +1,11 @@
 {
   "format": 2,
-  "rev": 19,
-  "savedAt": "2026-11-30T14:44:47.783Z",
+  "rev": 20,
+  "savedAt": "2026-12-01T02:49:54.559Z",
   "by": "script",
-  "note": "2.111 r5: Gdonsk houses keyed, linden-5 for sale, the handyman in the reeve's office",
+  "note": "2.99 step 6: the arena rooms and the first house's cellar in the cave set",
   "files": {
-    "maps/test.json": "2bd9e90599faf19b41efe4df6bc26d9fa119268d32f49bf5fd7c85a7ed55f11b",
+    "maps/test.json": "2f401fe226108890b05d37019c44930dac6af557a8b9bb7d1a2b028529e23352",
     "tiles.json": "cdc4ad8a117c22708c31317f1009203418ea7e2406614284a8c4419127fe71f3",
     "monsters.json": "523825ae2f356cb5bc44c393f468bdd07ca234b404f830fbf6d25165eb55e7ae"
   }
