@@ -55,6 +55,14 @@ var e = {
 			slot: "backpack"
 		},
 		{
+			id: "parcel",
+			name: "Parcel",
+			stackLimit: 1,
+			kind: "other",
+			weight: 400,
+			value: 10
+		},
+		{
 			id: "leather-cap",
 			name: "Leather cap",
 			stackLimit: 1,
