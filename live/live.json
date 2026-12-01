@@ -1,12 +1,11 @@
 {
   "format": 2,
-  "rev": 21,
-  "savedAt": "2026-12-01T07:05:08.942Z",
+  "rev": 22,
+  "savedAt": "2026-12-01T14:30:43.152Z",
   "by": "script",
-  "note": "2.102 W0: three towns (mainland, linden, gdonsk)",
   "files": {
-    "maps/test.json": "047a838ca9b1d2a882188c080658fbf42a55c9c4922d1035e5bc7734808d4a2f",
-    "tiles.json": "cdc4ad8a117c22708c31317f1009203418ea7e2406614284a8c4419127fe71f3",
+    "maps/test.json": "6657a5ce7c106a89006cb4cffe6d7347181eedd3eb06ab0f206fc738576f735a",
+    "tiles.json": "ec50cb274d001ea6d7682b9368ef424abb439c23b2ceba94eaf1b93b8b94dff8",
     "monsters.json": "523825ae2f356cb5bc44c393f468bdd07ca234b404f830fbf6d25165eb55e7ae"
   }
 }
