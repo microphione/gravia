@@ -157,7 +157,9 @@
         ],
         "buys": [
           { "item": "rat-tail", "price": 1 },
-          { "item": "rat-corpse", "price": 5, "freshOnly": true }
+          { "item": "rat-corpse", "price": 5, "freshOnly": true },
+          { "item": "cheese", "price": 3 },
+          { "item": "grey-fang", "price": 10 }
         ],
         "purse": { "cap": 100, "refillGold": 1, "refillEveryMs": 10000 }
       }
@@ -773,9 +775,12 @@
           { "item": "boar-tusk", "price": 3 },
           { "item": "boar-hide", "price": 4 },
           { "item": "wolf-pelt", "price": 8 },
+          { "item": "wolf-fang", "price": 4 },
           { "item": "burrow-tail", "price": 2 },
           { "item": "spider-silk", "price": 5 },
-          { "item": "goblin-ear", "price": 6 }
+          { "item": "goblin-ear", "price": 6 },
+          { "item": "cheese", "price": 3 },
+          { "item": "grey-fang", "price": 10 }
         ],
         "purse": { "cap": 100, "refillGold": 1, "refillEveryMs": 10000 }
       }

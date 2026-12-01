@@ -482,6 +482,14 @@ var e = {
 			value: 8
 		},
 		{
+			id: "wolf-fang",
+			name: "Wolf fang",
+			stackLimit: 10,
+			kind: "other",
+			weight: 100,
+			value: 6
+		},
+		{
 			id: "warden-shard",
 			name: "Warden's shard",
 			stackLimit: 1,
@@ -1231,14 +1239,25 @@ var e = {
 						price: 30
 					}
 				],
-				buys: [{
-					item: "rat-tail",
-					price: 1
-				}, {
-					item: "rat-corpse",
-					price: 5,
-					freshOnly: !0
-				}],
+				buys: [
+					{
+						item: "rat-tail",
+						price: 1
+					},
+					{
+						item: "rat-corpse",
+						price: 5,
+						freshOnly: !0
+					},
+					{
+						item: "cheese",
+						price: 3
+					},
+					{
+						item: "grey-fang",
+						price: 10
+					}
+				],
 				purse: {
 					cap: 100,
 					refillGold: 1,
@@ -2905,6 +2924,10 @@ var e = {
 						price: 8
 					},
 					{
+						item: "wolf-fang",
+						price: 4
+					},
+					{
 						item: "burrow-tail",
 						price: 2
 					},
@@ -2915,6 +2938,14 @@ var e = {
 					{
 						item: "goblin-ear",
 						price: 6
+					},
+					{
+						item: "cheese",
+						price: 3
+					},
+					{
+						item: "grey-fang",
+						price: 10
 					}
 				],
 				purse: {

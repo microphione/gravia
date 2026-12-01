@@ -19,7 +19,6 @@
       "loot": [
         { "item": "rat-tail", "chance": 70, "count": 1 },
         { "item": "cheese", "chance": 30, "count": 1 },
-        { "item": "gold-coin", "chance": 100, "count": 1, "countMax": 2 },
         { "item": "leather-cap-1", "chance": 1, "count": 1 },
         { "item": "taming-bell", "chance": 6, "count": 1 }
       ]
@@ -76,7 +75,6 @@
       "loot": [
         { "item": "rat-tail", "chance": 100, "count": 1 },
         { "item": "cheese", "chance": 45, "count": 1 },
-        { "item": "gold-coin", "chance": 100, "count": 2, "countMax": 3 },
         { "item": "grey-fang", "chance": 50, "count": 1 }
       ]
     },
@@ -120,7 +118,6 @@
       "loot": [
         { "item": "rat-tail", "chance": 100, "count": 1 },
         { "item": "cheese", "chance": 60, "count": 1 },
-        { "item": "gold-coin", "chance": 100, "count": 2, "countMax": 4 },
         { "item": "leather-cap-1", "chance": 2, "count": 1 },
         { "item": "taming-bell", "chance": 12, "count": 1 }
       ]
@@ -137,13 +134,10 @@
       "flees": "hurt",
       "leashTiles": 6,
       "noticeTiles": 4,
-      "respawnMs": 60000,
+      "respawnMs": 180000,
       "experience": 30,
       "hide": { "item": "boar-hide", "count": 1 },
-      "loot": [
-        { "item": "boar-tusk", "chance": 60, "count": 1 },
-        { "item": "gold-coin", "chance": 100, "count": 1, "countMax": 3 }
-      ]
+      "loot": [{ "item": "boar-tusk", "chance": 100, "count": 1 }]
     },
     {
       "id": "wolf",
@@ -156,11 +150,11 @@
       "critChance": 10,
       "leashTiles": 8,
       "noticeTiles": 6,
-      "respawnMs": 90000,
+      "respawnMs": 420000,
       "experience": 80,
       "hide": { "item": "wolf-pelt", "count": 1 },
       "loot": [
-        { "item": "gold-coin", "chance": 100, "count": 2, "countMax": 5 },
+        { "item": "wolf-fang", "chance": 100, "count": 1 },
         { "item": "leather-cap-1", "chance": 2, "count": 1 }
       ]
     },
@@ -176,13 +170,12 @@
       "flees": "hurt",
       "leashTiles": 6,
       "noticeTiles": 4,
-      "respawnMs": 60000,
+      "respawnMs": 120000,
       "experience": 7,
       "hide": { "item": "rat-hide", "count": 1 },
       "loot": [
         { "item": "burrow-tail", "chance": 70, "count": 1 },
-        { "item": "cheese", "chance": 25, "count": 1 },
-        { "item": "gold-coin", "chance": 100, "count": 1, "countMax": 3 }
+        { "item": "cheese", "chance": 25, "count": 1 }
       ]
     },
     {
@@ -197,12 +190,9 @@
       "poison": { "ms": 10000 },
       "leashTiles": 6,
       "noticeTiles": 5,
-      "respawnMs": 60000,
+      "respawnMs": 300000,
       "experience": 50,
-      "loot": [
-        { "item": "spider-silk", "chance": 60, "count": 1 },
-        { "item": "gold-coin", "chance": 100, "count": 2, "countMax": 6 }
-      ]
+      "loot": [{ "item": "spider-silk", "chance": 80, "count": 1 }]
     },
     {
       "id": "gully-goblin",
@@ -214,7 +204,7 @@
       "attackIntervalMs": 2000,
       "critChance": 10,
       "leashTiles": 7,
-      "respawnMs": 75000,
+      "respawnMs": 360000,
       "experience": 105,
       "loot": [
         { "item": "goblin-ear", "chance": 80, "count": 1 },
@@ -233,7 +223,7 @@
       "critChance": 10,
       "leashTiles": 7,
       "noticeTiles": 3,
-      "respawnMs": 90000,
+      "respawnMs": 600000,
       "experience": 190,
       "loot": [
         { "item": "bone-dust", "chance": 70, "count": 1 },
@@ -252,7 +242,7 @@
       "critChance": 10,
       "leashTiles": 7,
       "noticeTiles": 4,
-      "respawnMs": 100000,
+      "respawnMs": 300000,
       "experience": 260,
       "hide": { "item": "bear-hide", "count": 1 },
       "loot": [
@@ -271,13 +261,10 @@
       "critChance": 10,
       "leashTiles": 8,
       "noticeTiles": 7,
-      "respawnMs": 100000,
+      "respawnMs": 900000,
       "experience": 330,
       "hide": { "item": "wolf-pelt", "count": 1 },
-      "loot": [
-        { "item": "gold-coin", "chance": 100, "count": 8, "countMax": 20 },
-        { "item": "warg-fang", "chance": 60, "count": 1 }
-      ]
+      "loot": [{ "item": "warg-fang", "chance": 100, "count": 1 }]
     },
     {
       "id": "stone-troll",
@@ -290,7 +277,7 @@
       "critChance": 10,
       "leashTiles": 7,
       "noticeTiles": 3,
-      "respawnMs": 110000,
+      "respawnMs": 900000,
       "experience": 480,
       "loot": [
         { "item": "troll-tooth", "chance": 40, "count": 1 },
@@ -310,7 +297,7 @@
       "critChance": 10,
       "leashTiles": 8,
       "noticeTiles": 6,
-      "respawnMs": 120000,
+      "respawnMs": 600000,
       "experience": 650,
       "loot": [
         { "item": "horn-fragment", "chance": 80, "count": 1 },
