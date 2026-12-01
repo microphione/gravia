@@ -13,7 +13,8 @@
       "flees": "hurt",
       "leashTiles": 6,
       "noticeTiles": 4,
-      "respawnMs": 30000,
+      "respawnMs": 120000,
+      "respawnMaxMs": 420000,
       "experience": 4,
       "hide": { "item": "rat-hide", "count": 1 },
       "loot": [
@@ -134,7 +135,8 @@
       "flees": "hurt",
       "leashTiles": 6,
       "noticeTiles": 4,
-      "respawnMs": 180000,
+      "respawnMs": 120000,
+      "respawnMaxMs": 420000,
       "experience": 30,
       "hide": { "item": "boar-hide", "count": 1 },
       "loot": [{ "item": "boar-tusk", "chance": 100, "count": 1 }]
@@ -150,7 +152,8 @@
       "critChance": 10,
       "leashTiles": 8,
       "noticeTiles": 6,
-      "respawnMs": 420000,
+      "respawnMs": 120000,
+      "respawnMaxMs": 420000,
       "experience": 80,
       "hide": { "item": "wolf-pelt", "count": 1 },
       "loot": [
@@ -171,6 +174,7 @@
       "leashTiles": 6,
       "noticeTiles": 4,
       "respawnMs": 120000,
+      "respawnMaxMs": 420000,
       "experience": 7,
       "hide": { "item": "rat-hide", "count": 1 },
       "loot": [
@@ -190,7 +194,8 @@
       "poison": { "ms": 10000 },
       "leashTiles": 6,
       "noticeTiles": 5,
-      "respawnMs": 300000,
+      "respawnMs": 120000,
+      "respawnMaxMs": 420000,
       "experience": 50,
       "loot": [{ "item": "spider-silk", "chance": 80, "count": 1 }]
     },
@@ -204,7 +209,8 @@
       "attackIntervalMs": 2000,
       "critChance": 10,
       "leashTiles": 7,
-      "respawnMs": 360000,
+      "respawnMs": 120000,
+      "respawnMaxMs": 420000,
       "experience": 105,
       "loot": [
         { "item": "goblin-ear", "chance": 80, "count": 1 },
@@ -223,7 +229,8 @@
       "critChance": 10,
       "leashTiles": 7,
       "noticeTiles": 3,
-      "respawnMs": 600000,
+      "respawnMs": 120000,
+      "respawnMaxMs": 420000,
       "experience": 190,
       "loot": [
         { "item": "bone-dust", "chance": 70, "count": 1 },
@@ -242,7 +249,8 @@
       "critChance": 10,
       "leashTiles": 7,
       "noticeTiles": 4,
-      "respawnMs": 300000,
+      "respawnMs": 120000,
+      "respawnMaxMs": 420000,
       "experience": 260,
       "hide": { "item": "bear-hide", "count": 1 },
       "loot": [
@@ -261,7 +269,8 @@
       "critChance": 10,
       "leashTiles": 8,
       "noticeTiles": 7,
-      "respawnMs": 900000,
+      "respawnMs": 120000,
+      "respawnMaxMs": 420000,
       "experience": 330,
       "hide": { "item": "wolf-pelt", "count": 1 },
       "loot": [{ "item": "warg-fang", "chance": 100, "count": 1 }]
@@ -277,7 +286,8 @@
       "critChance": 10,
       "leashTiles": 7,
       "noticeTiles": 3,
-      "respawnMs": 900000,
+      "respawnMs": 120000,
+      "respawnMaxMs": 420000,
       "experience": 480,
       "loot": [
         { "item": "troll-tooth", "chance": 40, "count": 1 },
@@ -297,7 +307,8 @@
       "critChance": 10,
       "leashTiles": 8,
       "noticeTiles": 6,
-      "respawnMs": 600000,
+      "respawnMs": 120000,
+      "respawnMaxMs": 420000,
       "experience": 650,
       "loot": [
         { "item": "horn-fragment", "chance": 80, "count": 1 },
@@ -338,7 +349,8 @@
       "flees": "always",
       "leashTiles": 4,
       "noticeTiles": 6,
-      "respawnMs": 60000,
+      "respawnMs": 120000,
+      "respawnMaxMs": 420000,
       "experience": 2,
       "hide": { "item": "hare-pelt", "count": 1 },
       "loot": [{ "item": "cheese", "chance": 30, "count": 1 }]
@@ -356,7 +368,8 @@
       "flees": "always",
       "leashTiles": 4,
       "noticeTiles": 7,
-      "respawnMs": 90000,
+      "respawnMs": 120000,
+      "respawnMaxMs": 420000,
       "experience": 6,
       "loot": [{ "item": "venison", "chance": 60, "count": 1 }]
     }
