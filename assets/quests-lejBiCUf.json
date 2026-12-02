@@ -227,6 +227,29 @@
       }
     },
     {
+      "id": "a-light-for-the-chapel",
+      "name": "A light for the chapel",
+      "giver": "anselm",
+      "want": {
+        "item": "torch",
+        "count": 2
+      },
+      "minLevel": 5,
+      "reward": {
+        "items": [
+          {
+            "item": "hazel-wand",
+            "count": 1
+          },
+          {
+            "item": "gold-coin",
+            "count": 20
+          }
+        ],
+        "standing": []
+      }
+    },
+    {
       "id": "venison-for-the-larder",
       "name": "Venison for the larder",
       "giver": "osric",
@@ -249,6 +272,29 @@
         ],
         "standing": [],
         "teaches": ["sneaking"]
+      }
+    },
+    {
+      "id": "hands-that-mend",
+      "name": "Hands that mend",
+      "giver": "martha",
+      "want": {
+        "item": "healing-herb",
+        "count": 5
+      },
+      "minLevel": 7,
+      "reward": {
+        "items": [
+          {
+            "item": "mending-charm",
+            "count": 1
+          },
+          {
+            "item": "gold-coin",
+            "count": 30
+          }
+        ],
+        "standing": []
       }
     },
     {
@@ -603,7 +649,9 @@
         "logs-for-the-hearths",
         "boars-in-the-wood",
         "iron-for-the-gate",
+        "a-light-for-the-chapel",
         "venison-for-the-larder",
+        "hands-that-mend",
         "the-hill-wakes"
       ]
     },

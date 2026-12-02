@@ -779,6 +779,64 @@ var e = {
 			skill: "blade"
 		},
 		{
+			id: "sling",
+			name: "Sling",
+			stackLimit: 1,
+			kind: "weapon",
+			weight: 300,
+			value: 40,
+			shot: {
+				range: 4,
+				min: 2,
+				max: 5,
+				intervalMs: 2400,
+				skill: "distance",
+				ammo: "pebble"
+			}
+		},
+		{
+			id: "pebble",
+			name: "Pebble",
+			stackLimit: 50,
+			kind: "other",
+			weight: 30,
+			value: 1,
+			ammoBreakPercent: 25
+		},
+		{
+			id: "hazel-wand",
+			name: "Hazel wand",
+			stackLimit: 1,
+			kind: "weapon",
+			weight: 400,
+			value: 60,
+			shot: {
+				range: 4,
+				min: 4,
+				max: 8,
+				intervalMs: 2800,
+				skill: "magic",
+				mana: 5
+			}
+		},
+		{
+			id: "mending-charm",
+			name: "Mending charm",
+			stackLimit: 1,
+			kind: "other",
+			weight: 100,
+			value: 60,
+			shot: {
+				range: 0,
+				min: 11,
+				max: 11,
+				intervalMs: 2e3,
+				skill: "healing",
+				mana: 10,
+				target: "self"
+			}
+		},
+		{
 			id: "apple",
 			name: "Apple",
 			stackLimit: 10,
@@ -2074,6 +2132,20 @@ var e = {
 					next: "work"
 				},
 				{
+					id: "mend",
+					text: "Is there more to healing?",
+					effect: "say",
+					next: "mend",
+					requires: [{
+						type: "level",
+						min: 7
+					}, {
+						type: "quest",
+						quest: "mothers-remedy",
+						state: "done"
+					}]
+				},
+				{
 					id: "bye",
 					text: "Goodbye.",
 					effect: "end"
@@ -2268,8 +2340,89 @@ var e = {
 						text: "I see.",
 						effect: "say"
 					}]
+				},
+				{
+					id: "mend",
+					line: "A potion heals slowly, my dear, and some hurts cannot wait. There is an older way, with the hands.",
+					choices: [
+						{
+							id: "ask-mend",
+							text: "Will you show me?",
+							effect: "quest-start",
+							quest: "hands-that-mend",
+							next: "mend-yes",
+							requires: [
+								{
+									type: "level",
+									min: 7
+								},
+								{
+									type: "quest",
+									quest: "mothers-remedy",
+									state: "done"
+								},
+								{
+									type: "quest",
+									quest: "hands-that-mend",
+									state: "none"
+								}
+							]
+						},
+						{
+							id: "hand-in-mend",
+							text: "I have the herbs for the charm.",
+							effect: "quest-done",
+							quest: "hands-that-mend",
+							next: "mend-thanks",
+							requires: [{
+								type: "quest",
+								quest: "hands-that-mend",
+								state: "active"
+							}]
+						},
+						{
+							id: "mend-trade",
+							text: "I have lost my charm.",
+							effect: "trade",
+							requires: [{
+								type: "quest",
+								quest: "hands-that-mend",
+								state: "done"
+							}]
+						},
+						{
+							id: "mend-back",
+							text: "Never mind.",
+							effect: "say"
+						}
+					]
+				},
+				{
+					id: "mend-yes",
+					line: "Bring me five healing herbs from the meadow, fresh and whole. I shall tie them into a charm for you.",
+					choices: [{
+						id: "mend-yes-back",
+						text: "I will bring them.",
+						effect: "say"
+					}]
+				},
+				{
+					id: "mend-thanks",
+					line: "Good leaves. Keep the charm in your quick slot and use it when you are hurt; it costs some mana.",
+					choices: [{
+						id: "mend-thanks-back",
+						text: "Thank you, mother.",
+						effect: "say"
+					}]
 				}
-			]
+			],
+			shop: {
+				sells: [{
+					item: "mending-charm",
+					price: 60
+				}],
+				buys: []
+			}
 		},
 		{
 			id: "hanna",
@@ -4258,6 +4411,16 @@ var e = {
 							effect: "trade"
 						},
 						{
+							id: "chapel-dim",
+							text: "It is dim in here, brother.",
+							effect: "say",
+							next: "light",
+							requires: [{
+								type: "level",
+								min: 5
+							}]
+						},
+						{
 							id: "chapel-abbey",
 							text: "Did the chapel ever lose a book?",
 							effect: "say",
@@ -4274,6 +4437,82 @@ var e = {
 							effect: "say"
 						}
 					]
+				},
+				{
+					id: "light",
+					line: "The lamps burn low, and the nights are long. A little light would make the chapel kinder.",
+					choices: [
+						{
+							id: "ask-light",
+							text: "I can bring you torches.",
+							effect: "quest-start",
+							quest: "a-light-for-the-chapel",
+							next: "light-yes",
+							requires: [{
+								type: "level",
+								min: 5
+							}, {
+								type: "quest",
+								quest: "a-light-for-the-chapel",
+								state: "none"
+							}]
+						},
+						{
+							id: "hand-in-light",
+							text: "I have the torches.",
+							effect: "quest-done",
+							quest: "a-light-for-the-chapel",
+							next: "light-thanks",
+							requires: [{
+								type: "quest",
+								quest: "a-light-for-the-chapel",
+								state: "active"
+							}]
+						},
+						{
+							id: "after-light",
+							text: "About the light...",
+							effect: "say",
+							next: "light-after",
+							requires: [{
+								type: "quest",
+								quest: "a-light-for-the-chapel",
+								state: "done"
+							}]
+						},
+						{
+							id: "light-back",
+							text: "Never mind.",
+							effect: "say"
+						}
+					]
+				},
+				{
+					id: "light-yes",
+					line: "Two torches would do, and Helen sells them at her stall on the green. Bring them to me, and I shall repay you.",
+					choices: [{
+						id: "light-yes-back",
+						text: "I will fetch them.",
+						effect: "say"
+					}]
+				},
+				{
+					id: "light-thanks",
+					line: "Warm and bright, thank you. Take these coins and this hazel wand, child: it throws a spark of the chapel's own light.",
+					choices: [{
+						id: "light-thanks-back",
+						text: "Glad to help.",
+						effect: "say"
+					}]
+				},
+				{
+					id: "light-after",
+					line: "The chapel is bright now. Hold the wand in your quick slot, and it will cost you a little mana.",
+					choices: [{
+						id: "light-after-back",
+						text: "I see.",
+						effect: "say"
+					}]
 				},
 				{
 					id: "abbey",
@@ -4846,6 +5085,19 @@ var e = {
 					next: "work"
 				},
 				{
+					id: "trade",
+					text: "Do you sell a sling?",
+					effect: "trade",
+					requires: [{
+						type: "level",
+						min: 6
+					}, {
+						type: "quest",
+						quest: "venison-for-the-larder",
+						state: "done"
+					}]
+				},
+				{
 					id: "bye",
 					text: "Goodbye.",
 					effect: "end"
@@ -4987,7 +5239,17 @@ var e = {
 						effect: "say"
 					}]
 				}
-			]
+			],
+			shop: {
+				sells: [{
+					item: "sling",
+					price: 40
+				}, {
+					item: "pebble",
+					price: 1
+				}],
+				buys: []
+			}
 		},
 		{
 			id: "ruth",
