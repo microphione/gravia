@@ -484,6 +484,98 @@
         ],
         "standing": []
       }
+    },
+    {
+      "id": "grain-thieves",
+      "name": "Grain thieves",
+      "giver": "ruth",
+      "want": {
+        "item": "rat-tail",
+        "count": 6
+      },
+      "minLevel": 3,
+      "reward": {
+        "items": [
+          {
+            "item": "bread",
+            "count": 3
+          },
+          {
+            "item": "gold-coin",
+            "count": 10
+          }
+        ],
+        "standing": []
+      }
+    },
+    {
+      "id": "torn-chart",
+      "name": "The torn chart",
+      "giver": "victor",
+      "want": {
+        "item": "chart-scrap",
+        "count": 3
+      },
+      "minLevel": 5,
+      "reward": {
+        "items": [
+          {
+            "item": "leather-cap-1",
+            "count": 1
+          },
+          {
+            "item": "gold-coin",
+            "count": 40
+          }
+        ],
+        "standing": []
+      }
+    },
+    {
+      "id": "wolves-on-the-ridge",
+      "name": "Wolves on the ridge",
+      "giver": "ruth",
+      "want": {
+        "item": "wolf-pelt",
+        "count": 4
+      },
+      "minLevel": 6,
+      "reward": {
+        "items": [
+          {
+            "item": "health-potion",
+            "count": 2
+          },
+          {
+            "item": "gold-coin",
+            "count": 50
+          }
+        ],
+        "standing": []
+      }
+    },
+    {
+      "id": "abbey-book",
+      "name": "The abbey's book",
+      "giver": "anselm",
+      "want": {
+        "item": "abbey-psalter",
+        "count": 1
+      },
+      "minLevel": 7,
+      "reward": {
+        "items": [
+          {
+            "item": "linen-trousers-2",
+            "count": 1
+          },
+          {
+            "item": "gold-coin",
+            "count": 80
+          }
+        ],
+        "standing": []
+      }
     }
   ],
   "stories": [
@@ -531,6 +623,19 @@
         "warg-trail",
         "the-maze",
         "cairn-lord"
+      ]
+    },
+    {
+      "id": "east-of-the-crag",
+      "name": "East of the Crag",
+      "zone": "linden-isle",
+      "opensAtLevel": 1,
+      "xpPercent": 0,
+      "quests": [
+        "grain-thieves",
+        "torn-chart",
+        "wolves-on-the-ridge",
+        "abbey-book"
       ]
     }
   ],

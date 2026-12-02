@@ -435,7 +435,15 @@
           "id": "after",
           "line": "They keep coming down from the north. Something is wrong up there.",
           "choices": [
+            { "id": "after-ruth", "text": "Who else needs a hand?", "effect": "say", "next": "ruth", "requires": [{ "type": "quest", "quest": "granary-rats", "state": "done" }] },
             { "id": "after-back", "text": "I see.", "effect": "say" }
+          ]
+        },
+        {
+          "id": "ruth",
+          "line": "Ruth the miller, past the Crag on the Mill Road. She has rats of her own.",
+          "choices": [
+            { "id": "ruth-back", "text": "I will look for her.", "effect": "say" }
           ]
         }
       ]
@@ -568,7 +576,31 @@
           "id": "outside",
           "line": "Simon has a hut by Fir Wood in the north-west. The quarry is in the north-east, and the herb meadow to the east.",
           "choices": [
+            { "id": "maze", "text": "Is there a maze anywhere?", "effect": "say", "next": "maze" },
+            { "id": "lookout", "text": "Where is grandfather's lookout?", "effect": "say", "next": "lookout" },
+            { "id": "glade", "text": "Is there any secret place?", "effect": "say", "next": "glade" },
             { "id": "outside-back", "text": "Thank you.", "effect": "say" }
+          ]
+        },
+        {
+          "id": "maze",
+          "line": "Past the Crag, beside the old manor's walls, grows a hedge maze. Nobody I know has found the middle of it.",
+          "choices": [
+            { "id": "maze-back", "text": "Thank you.", "effect": "say" }
+          ]
+        },
+        {
+          "id": "lookout",
+          "line": "Grandfather talks of a lookout hill, far in the north-east beyond the Crag. He says you can see the whole coast from its top.",
+          "choices": [
+            { "id": "lookout-back", "text": "Thank you.", "effect": "say" }
+          ]
+        },
+        {
+          "id": "glade",
+          "line": "They say there is a glade in the east wood that has no path to it. If you ever find it, keep it to yourself.",
+          "choices": [
+            { "id": "glade-back", "text": "I will.", "effect": "say" }
           ]
         }
       ]
@@ -589,7 +621,39 @@
           "id": "sea",
           "line": "The sea is wide and I row it only once. My boat needs mending first; come back when you are level 8 and we shall see.",
           "choices": [
+            { "id": "chart", "text": "Is there anything you need first?", "effect": "say", "next": "chart", "requires": [{ "type": "quest", "quest": "grain-thieves", "state": "done" }] },
             { "id": "sea-back", "text": "I will wait.", "effect": "say" }
+          ]
+        },
+        {
+          "id": "chart",
+          "line": "A boat is no use without a chart, and mine was my father's. It lies torn in pieces.",
+          "choices": [
+            { "id": "ask-chart", "text": "I will look for the pieces.", "effect": "quest-start", "quest": "torn-chart", "next": "chart-yes", "requires": [{ "type": "level", "min": 5 }, { "type": "quest", "quest": "grain-thieves", "state": "done" }, { "type": "quest", "quest": "torn-chart", "state": "none" }] },
+            { "id": "hand-in-chart", "text": "I have the three chart scraps.", "effect": "quest-done", "quest": "torn-chart", "next": "chart-thanks", "requires": [{ "type": "quest", "quest": "torn-chart", "state": "active" }] },
+            { "id": "after-chart", "text": "About the chart...", "effect": "say", "next": "chart-after", "requires": [{ "type": "quest", "quest": "torn-chart", "state": "done" }] },
+            { "id": "chart-back", "text": "Never mind.", "effect": "say" }
+          ]
+        },
+        {
+          "id": "chart-yes",
+          "line": "My father's sea chart was torn in three and hidden past the Crag: on the lookout, on the lake's islet and in the old manor's maze. Bring me the pieces, and I will know the way out once my boat is mended.",
+          "choices": [
+            { "id": "chart-yes-back", "text": "I will bring them.", "effect": "say" }
+          ]
+        },
+        {
+          "id": "chart-thanks",
+          "line": "The three pieces fit. No fog will turn me round now; take my old cap and a few coins.",
+          "choices": [
+            { "id": "chart-thanks-back", "text": "Glad to help.", "effect": "say" }
+          ]
+        },
+        {
+          "id": "chart-after",
+          "line": "The chart lies flat on my knee, and I read it every evening.",
+          "choices": [
+            { "id": "chart-after-back", "text": "I see.", "effect": "say" }
           ]
         },
         {
@@ -1086,7 +1150,7 @@
         },
         {
           "id": "bounty-after",
-          "line": "The carts roll safer now. The reeve does not forget.",
+          "line": "The carts roll safer now. They say goblins have dug up into the old abbey far in the east, too.",
           "choices": [
             { "id": "bounty-after-back", "text": "I see.", "effect": "say" }
           ]
@@ -1163,7 +1227,39 @@
           "line": "Here you rest, and here you wake if you fall in the wild. A fall costs you, so be careful.",
           "choices": [
             { "id": "chapel-sell", "text": "Do you take what the dead leave?", "effect": "trade" },
+            { "id": "chapel-abbey", "text": "Did the chapel ever lose a book?", "effect": "say", "next": "abbey", "requires": [{ "type": "quest", "quest": "wolves-on-the-ridge", "state": "done" }] },
             { "id": "chapel-back", "text": "Thank you, brother.", "effect": "say" }
+          ]
+        },
+        {
+          "id": "abbey",
+          "line": "The first book of our chapel was left behind when the old abbey fell. I have longed to read it again.",
+          "choices": [
+            { "id": "ask-abbey", "text": "I will search for it.", "effect": "quest-start", "quest": "abbey-book", "next": "abbey-yes", "requires": [{ "type": "level", "min": 7 }, { "type": "quest", "quest": "wolves-on-the-ridge", "state": "done" }, { "type": "quest", "quest": "abbey-book", "state": "none" }] },
+            { "id": "hand-in-abbey", "text": "I have the abbey psalter.", "effect": "quest-done", "quest": "abbey-book", "next": "abbey-thanks", "requires": [{ "type": "quest", "quest": "abbey-book", "state": "active" }] },
+            { "id": "after-abbey", "text": "About the old book...", "effect": "say", "next": "abbey-after", "requires": [{ "type": "quest", "quest": "abbey-book", "state": "done" }] },
+            { "id": "abbey-back", "text": "Never mind.", "effect": "say" }
+          ]
+        },
+        {
+          "id": "abbey-yes",
+          "line": "The old abbey in the south-east kept the first book of our chapel. Goblins hold the ruin now; the psalter lies in the undercroft.",
+          "choices": [
+            { "id": "abbey-yes-back", "text": "I will go with a light.", "effect": "say" }
+          ]
+        },
+        {
+          "id": "abbey-thanks",
+          "line": "The psalter, whole! The brothers who wrote it would bless you; wear these, the cloth is good.",
+          "choices": [
+            { "id": "abbey-thanks-back", "text": "Glad to help.", "effect": "say" }
+          ]
+        },
+        {
+          "id": "abbey-after",
+          "line": "The psalter lies on the chapel desk, and the brothers read from it each morning.",
+          "choices": [
+            { "id": "abbey-after-back", "text": "I see.", "effect": "say" }
           ]
         },
         {
@@ -1412,6 +1508,89 @@
           "id": "after",
           "line": "The larder is full. Stay low and the wood will hold few surprises for you.",
           "choices": [{ "id": "after-back", "text": "I see.", "effect": "say" }]
+        }
+      ]
+    },
+    {
+      "id": "ruth",
+      "name": "Ruth",
+      "look": { "body": "woman", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["X","i","N","A"], "sleeve": ["v","w","W","x"], "belt": ["z","y","Y","H"], "hair": ["u","U","x","k"] } },
+      "line": "Mind the flour, it gets into everything. Welcome to the old mill.",
+      "choices": [
+        { "id": "mill", "text": "What is this mill?", "effect": "say", "next": "mill" },
+        { "id": "grain", "text": "Do you need a hand?", "effect": "say", "next": "grain" },
+        { "id": "ridge", "text": "What of the Ridge Way?", "effect": "say", "next": "ridge", "requires": [{ "type": "quest", "quest": "grain-thieves", "state": "done" }] },
+        { "id": "bye", "text": "Goodbye.", "effect": "end" }
+      ],
+      "nodes": [
+        {
+          "id": "mill",
+          "line": "This mill ground the grain of the whole east once. I keep what is left of it, and the granary beside it.",
+          "choices": [
+            { "id": "mill-back", "text": "Thank you.", "effect": "say" }
+          ]
+        },
+        {
+          "id": "grain",
+          "line": "Flour does not keep when the rats find the sacks.",
+          "choices": [
+            { "id": "ask-grain", "text": "I can chase them out.", "effect": "quest-start", "quest": "grain-thieves", "next": "grain-yes", "requires": [{ "type": "level", "min": 3 }, { "type": "quest", "quest": "granary-rats", "state": "done" }, { "type": "quest", "quest": "grain-thieves", "state": "none" }] },
+            { "id": "hand-in-grain", "text": "I have the six rat tails.", "effect": "quest-done", "quest": "grain-thieves", "next": "grain-thanks", "requires": [{ "type": "quest", "quest": "grain-thieves", "state": "active" }] },
+            { "id": "after-grain", "text": "About the grain thieves...", "effect": "say", "next": "grain-after", "requires": [{ "type": "quest", "quest": "grain-thieves", "state": "done" }] },
+            { "id": "grain-back", "text": "Never mind.", "effect": "say" }
+          ]
+        },
+        {
+          "id": "grain-yes",
+          "line": "Rats have got into my granary, and they eat more than I grind. Bring me six of their tails and you shall have bread.",
+          "choices": [
+            { "id": "grain-yes-back", "text": "I will see to it.", "effect": "say" }
+          ]
+        },
+        {
+          "id": "grain-thanks",
+          "line": "Six tails, and the sacks are safe for a while. Here is bread from my own flour.",
+          "choices": [
+            { "id": "grain-thanks-back", "text": "Glad to help.", "effect": "say" }
+          ]
+        },
+        {
+          "id": "grain-after",
+          "line": "The sacks stay full since you came by. My thanks again.",
+          "choices": [
+            { "id": "grain-after-back", "text": "I see.", "effect": "say" }
+          ]
+        },
+        {
+          "id": "ridge",
+          "line": "The Ridge Way runs north of the meadows, and my carts must use it.",
+          "choices": [
+            { "id": "ask-ridge", "text": "I will deal with the wolves.", "effect": "quest-start", "quest": "wolves-on-the-ridge", "next": "ridge-yes", "requires": [{ "type": "level", "min": 6 }, { "type": "quest", "quest": "grain-thieves", "state": "done" }, { "type": "quest", "quest": "wolves-on-the-ridge", "state": "none" }] },
+            { "id": "hand-in-ridge", "text": "I have the four wolf pelts.", "effect": "quest-done", "quest": "wolves-on-the-ridge", "next": "ridge-thanks", "requires": [{ "type": "quest", "quest": "wolves-on-the-ridge", "state": "active" }] },
+            { "id": "after-ridge", "text": "About the wolves...", "effect": "say", "next": "ridge-after", "requires": [{ "type": "quest", "quest": "wolves-on-the-ridge", "state": "done" }] },
+            { "id": "ridge-back", "text": "Never mind.", "effect": "say" }
+          ]
+        },
+        {
+          "id": "ridge-yes",
+          "line": "Wolves come down from the lookout and chase my cart on the Ridge Way. Bring me four of their pelts, and the carters will know the road is safe.",
+          "choices": [
+            { "id": "ridge-yes-back", "text": "I will bring them.", "effect": "say" }
+          ]
+        },
+        {
+          "id": "ridge-thanks",
+          "line": "Four pelts, and the carters will drink to you. Take these potions, the road is long.",
+          "choices": [
+            { "id": "ridge-thanks-back", "text": "Glad to help.", "effect": "say" }
+          ]
+        },
+        {
+          "id": "ridge-after",
+          "line": "The carts roll quietly on the Ridge Way now.",
+          "choices": [
+            { "id": "ridge-after-back", "text": "I see.", "effect": "say" }
+          ]
         }
       ]
     },

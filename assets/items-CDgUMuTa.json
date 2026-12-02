@@ -63,6 +63,8 @@
     { "id": "venison", "name": "Venison", "stackLimit": 10, "kind": "food", "weight": 400, "heal": 30, "fedMs": 1800000, "poisonMs": 20000, "value": 12 },
     { "id": "old-ledger", "name": "Old ledger", "stackLimit": 1, "kind": "other", "weight": 300, "value": 0 },
     { "id": "cairn-seal", "name": "Cairn seal", "stackLimit": 1, "kind": "other", "weight": 300, "value": 0 },
+    { "id": "chart-scrap", "name": "Chart scrap", "stackLimit": 10, "kind": "other", "weight": 20, "value": 0 },
+    { "id": "abbey-psalter", "name": "Abbey psalter", "stackLimit": 1, "kind": "other", "weight": 400, "value": 0 },
     { "id": "torch", "name": "Torch", "stackLimit": 1, "kind": "other", "weight": 500, "value": 5, "slot": "shield", "armour": 0, "visibility": 100, "light": true },
     { "id": "old-pitchfork", "name": "Old rusty pitchfork", "stackLimit": 1, "kind": "weapon", "weight": 2500, "value": 3, "attack": { "min": 3, "max": 5 }, "skill": "polearm" },
     { "id": "oak-club", "name": "Oak club", "stackLimit": 1, "kind": "weapon", "weight": 1800, "value": 90, "attack": { "min": 3, "max": 6 }, "skill": "blunt" },
