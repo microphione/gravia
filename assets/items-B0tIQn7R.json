@@ -60,6 +60,8 @@
     { "id": "troll-tooth", "name": "Troll tooth", "stackLimit": 10, "kind": "other", "weight": 250, "value": 40 },
     { "id": "horn-fragment", "name": "Horn fragment", "stackLimit": 10, "kind": "other", "weight": 300, "value": 60 },
     { "id": "hare-pelt", "name": "Hare pelt", "stackLimit": 20, "kind": "other", "weight": 100, "value": 3 },
+    { "id": "adder-skin", "name": "Adder skin", "stackLimit": 20, "kind": "other", "weight": 60, "value": 5 },
+    { "id": "fox-pelt", "name": "Fox pelt", "stackLimit": 20, "kind": "other", "weight": 200, "value": 4 },
     { "id": "venison", "name": "Venison", "stackLimit": 10, "kind": "food", "weight": 400, "heal": 30, "fedMs": 1800000, "poisonMs": 20000, "value": 12 },
     { "id": "old-ledger", "name": "Old ledger", "stackLimit": 1, "kind": "other", "weight": 300, "value": 0 },
     { "id": "cairn-seal", "name": "Cairn seal", "stackLimit": 1, "kind": "other", "weight": 300, "value": 0 },

@@ -555,6 +555,29 @@
       }
     },
     {
+      "id": "snakes-in-the-reeds",
+      "name": "Snakes in the reeds",
+      "giver": "bram",
+      "want": {
+        "item": "adder-skin",
+        "count": 5
+      },
+      "minLevel": 4,
+      "reward": {
+        "items": [
+          {
+            "item": "linen-trousers-1",
+            "count": 1
+          },
+          {
+            "item": "gold-coin",
+            "count": 25
+          }
+        ],
+        "standing": []
+      }
+    },
+    {
       "id": "torn-chart",
       "name": "The torn chart",
       "giver": "victor",
@@ -681,6 +704,7 @@
       "xpPercent": 0,
       "quests": [
         "grain-thieves",
+        "snakes-in-the-reeds",
         "torn-chart",
         "wolves-on-the-ridge",
         "abbey-book"

@@ -594,6 +594,22 @@ var e = {
 			value: 3
 		},
 		{
+			id: "adder-skin",
+			name: "Adder skin",
+			stackLimit: 20,
+			kind: "other",
+			weight: 60,
+			value: 5
+		},
+		{
+			id: "fox-pelt",
+			name: "Fox pelt",
+			stackLimit: 20,
+			kind: "other",
+			weight: 200,
+			value: 4
+		},
+		{
 			id: "venison",
 			name: "Venison",
 			stackLimit: 10,
@@ -3132,13 +3148,24 @@ var e = {
 			],
 			shop: {
 				sells: [],
-				buys: [{
-					item: "bear-hide",
-					price: 7
-				}, {
-					item: "hare-pelt",
-					price: 2
-				}],
+				buys: [
+					{
+						item: "bear-hide",
+						price: 7
+					},
+					{
+						item: "hare-pelt",
+						price: 2
+					},
+					{
+						item: "adder-skin",
+						price: 3
+					},
+					{
+						item: "fox-pelt",
+						price: 2
+					}
+				],
 				purse: {
 					cap: 100,
 					refillGold: 1,
@@ -5435,6 +5462,11 @@ var e = {
 								},
 								{
 									type: "quest",
+									quest: "winter-jerkin",
+									state: "done"
+								},
+								{
+									type: "quest",
 									quest: "wolves-on-the-ridge",
 									state: "none"
 								}
@@ -5493,6 +5525,164 @@ var e = {
 					line: "The carts roll quietly on the Ridge Way now.",
 					choices: [{
 						id: "ridge-after-back",
+						text: "I see.",
+						effect: "say"
+					}]
+				}
+			]
+		},
+		{
+			id: "bram",
+			name: "Bram",
+			look: {
+				body: "man",
+				parts: [
+					"plain-shirt",
+					"plain-trousers",
+					"plain-boots"
+				],
+				colours: {
+					shirt: [
+						"c",
+						"b",
+						"S",
+						"m"
+					],
+					sleeve: [
+						"c",
+						"b",
+						"S",
+						"m"
+					],
+					legs: [
+						"S",
+						"m",
+						"M",
+						"k"
+					],
+					hair: [
+						"t",
+						"s",
+						"S",
+						"m"
+					]
+				}
+			},
+			line: "Mind the nets. They snag more boots than fish.",
+			choices: [
+				{
+					id: "who",
+					text: "Who are you?",
+					effect: "say",
+					next: "who"
+				},
+				{
+					id: "hand",
+					text: "Do you need a hand?",
+					effect: "say",
+					next: "hand"
+				},
+				{
+					id: "bye",
+					text: "Goodbye.",
+					effect: "end"
+				}
+			],
+			nodes: [
+				{
+					id: "who",
+					line: "Bram, and I keep the jetty and mend the nets. The islet is a short walk on planks.",
+					choices: [{
+						id: "who-back",
+						text: "Thank you.",
+						effect: "say"
+					}]
+				},
+				{
+					id: "hand",
+					line: "The fen creeps closer to my door every spring.",
+					choices: [
+						{
+							id: "ask-adders",
+							text: "I can thin out the adders.",
+							effect: "quest-start",
+							quest: "snakes-in-the-reeds",
+							next: "adders-yes",
+							requires: [
+								{
+									type: "level",
+									min: 4
+								},
+								{
+									type: "quest",
+									quest: "grain-thieves",
+									state: "done"
+								},
+								{
+									type: "quest",
+									quest: "winter-jerkin",
+									state: "done"
+								},
+								{
+									type: "quest",
+									quest: "snakes-in-the-reeds",
+									state: "none"
+								}
+							]
+						},
+						{
+							id: "hand-in-adders",
+							text: "I have the five adder skins.",
+							effect: "quest-done",
+							quest: "snakes-in-the-reeds",
+							next: "adders-thanks",
+							requires: [{
+								type: "quest",
+								quest: "snakes-in-the-reeds",
+								state: "active"
+							}]
+						},
+						{
+							id: "after-adders",
+							text: "About the adders...",
+							effect: "say",
+							next: "adders-after",
+							requires: [{
+								type: "quest",
+								quest: "snakes-in-the-reeds",
+								state: "done"
+							}]
+						},
+						{
+							id: "hand-back",
+							text: "Never mind.",
+							effect: "say"
+						}
+					]
+				},
+				{
+					id: "adders-yes",
+					line: "Adders nest in the fen and bite my legs while I mend the nets. Skin five of them and I will see you dressed for wet ground.",
+					choices: [{
+						id: "adders-yes-back",
+						text: "I will bring them.",
+						effect: "say"
+					}]
+				},
+				{
+					id: "adders-thanks",
+					line: "Five good skins. These trousers have kept many a fisherman dry.",
+					choices: [{
+						id: "adders-thanks-back",
+						text: "Glad to help.",
+						effect: "say"
+					}]
+				},
+				{
+					id: "adders-after",
+					line: "The reeds are quieter now.",
+					choices: [{
+						id: "adders-after-back",
 						text: "I see.",
 						effect: "say"
 					}]

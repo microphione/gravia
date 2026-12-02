@@ -372,6 +372,40 @@
       "respawnMaxMs": 420000,
       "experience": 6,
       "loot": [{ "item": "venison", "chance": 60, "count": 1 }]
+    },
+    {
+      "id": "fen-adder",
+      "name": "Fen adder",
+      "health": 50,
+      "speed": 86,
+      "body": 128,
+      "damage": { "min": 2, "max": 6 },
+      "attackIntervalMs": 1800,
+      "critChance": 10,
+      "leashTiles": 6,
+      "noticeTiles": 5,
+      "respawnMs": 120000,
+      "respawnMaxMs": 420000,
+      "experience": 50,
+      "hide": { "item": "adder-skin", "count": 1 }
+    },
+    {
+      "id": "fox",
+      "name": "Fox",
+      "health": 15,
+      "speed": 109,
+      "body": 128,
+      "damage": { "min": 0, "max": 0 },
+      "attackIntervalMs": 2000,
+      "critChance": 10,
+      "passive": true,
+      "flees": "always",
+      "leashTiles": 4,
+      "noticeTiles": 6,
+      "respawnMs": 120000,
+      "respawnMaxMs": 420000,
+      "experience": 3,
+      "hide": { "item": "fox-pelt", "count": 1 }
     }
   ]
 }
