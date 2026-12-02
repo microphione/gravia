@@ -786,7 +786,7 @@ var e = {
 			weight: 300,
 			value: 40,
 			shot: {
-				range: 4,
+				range: 5,
 				min: 2,
 				max: 5,
 				intervalMs: 2400,
