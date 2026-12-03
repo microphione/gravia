@@ -7275,7 +7275,8 @@ function Me(e, t) {
 			"noticeTiles",
 			"single",
 			"poison",
-			"homeWait"
+			"homeWait",
+			"pushesParcels"
 		], s, n), typeof o != "string" || !/^[a-z0-9-]+$/.test(o) ? n.push(`${s}: the id must be a non-empty string of lower case letters, digits and hyphens.`) : i.has(o) ? n.push(`${s}: the id is used more than once.`) : i.add(o), (typeof e.name != "string" || e.name === "") && n.push(`${s}: the name must be a non-empty string.`), G(e, "health", 1, 1e5, s, n), G(e, "speed", 1, De, s, n);
 		let c = e.body;
 		(!W(c) || c < 2 || c > 256 || c % 2 != 0) && n.push(`${s}: "body" must be an even whole number from 2 to 256.`);
@@ -7284,7 +7285,7 @@ function Me(e, t) {
 			let t = e.respawnMs;
 			G(e, "respawnMaxMs", W(t) && t >= 0 ? t : 0, 864e5, s, n);
 		}
-		if (G(e, "experience", 0, 1e6, s, n), e.critChance !== void 0 && G(e, "critChance", 0, 100, s, n), e.single !== void 0 && e.single !== !0 && n.push(`${s}: "single" must be true when it is written.`), e.homeWait !== void 0) {
+		if (G(e, "experience", 0, 1e6, s, n), e.critChance !== void 0 && G(e, "critChance", 0, 100, s, n), e.single !== void 0 && e.single !== !0 && n.push(`${s}: "single" must be true when it is written.`), e.pushesParcels !== void 0 && typeof e.pushesParcels != "boolean" && n.push(`${s}: "pushesParcels" must be true or false.`), e.homeWait !== void 0) {
 			if (e.homeWait !== !0) n.push(`${s}: "homeWait" must be true when it is written.`);
 			else for (let t of [
 				"rare",
