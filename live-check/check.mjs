@@ -1734,14 +1734,25 @@ var e = {
 				}]
 			}, {
 				id: "does",
-				line: "Beds moved, stairs moved, floors above and below, a floor taken away. He names his price before each job.",
+				line: "Beds moved, stairs moved, floors above and below, a floor taken away. He names his price before each job. I also sell chairs.",
 				choices: [{
+					id: "does-trade",
+					text: "Let's trade.",
+					effect: "trade"
+				}, {
 					id: "does-back",
 					text: "Thank you.",
 					effect: "say"
 				}]
 			}],
-			houseHandyman: !0
+			houseHandyman: !0,
+			shop: {
+				sells: [{
+					item: "chair",
+					price: 20
+				}],
+				buys: []
+			}
 		},
 		{
 			id: "boatman",

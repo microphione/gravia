@@ -284,6 +284,8 @@
     { "id": 294, "name": "bench-east-top", "image": "bench-east-top", "layer": 1, "blocks": true, "joined": "south", "turnsTo": 109 },
     { "id": 295, "name": "bench-east-bottom", "image": "bench-east-bottom", "layer": 1, "blocks": true, "joined": "north", "turnsTo": 110 },
     { "id": 296, "name": "table-top", "image": "table-top", "layer": 1, "blocks": true, "movable": true, "joined": "south", "turnsTo": 111 },
-    { "id": 297, "name": "table-bottom", "image": "table-bottom", "layer": 1, "blocks": true, "movable": true, "joined": "north", "turnsTo": 112 }
+    { "id": 297, "name": "table-bottom", "image": "table-bottom", "layer": 1, "blocks": true, "movable": true, "joined": "north", "turnsTo": 112 },
+    { "id": 298, "name": "cart-left", "image": "cart-left", "layer": 1, "blocks": true },
+    { "id": 299, "name": "cart-right", "image": "cart-right", "layer": 1, "blocks": true }
   ]
 }
