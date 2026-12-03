@@ -1,11 +1,11 @@
 {
   "format": 2,
-  "rev": 30,
-  "savedAt": "2026-12-03T00:21:42.157Z",
+  "rev": 31,
+  "savedAt": "2026-12-03T01:55:04.405Z",
   "by": "script",
   "files": {
     "maps/test.json": "a425ebc0ea42f02132927058dc70999a2197676f34d56fb6b0a30ebc8b0820fe",
-    "tiles.json": "4768f2b145cb40b63a614922451f9771a4bd81a421f4ecd7a6a8533c5c5669e3",
+    "tiles.json": "968ef8092f7819170254c0fde873f184c5121c830c5c22b89818c12bbaa4f10f",
     "monsters.json": "7e59297c970dcce52250b7ae49dde0adca8111a1fe702e70657620a36b2d6e67"
   }
 }

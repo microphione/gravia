@@ -7,7 +7,7 @@
     { "id": "rat-corpse", "name": "Rat corpse", "stackLimit": 1, "kind": "other", "weight": 500, "value": 1 },
     { "id": "gold-coin", "name": "Zloty", "stackLimit": 100, "kind": "other", "weight": 10, "value": 1 },
     { "id": "backpack", "name": "Backpack", "stackLimit": 1, "kind": "other", "weight": 1000, "value": 20, "slot": "backpack" },
-    { "id": "parcel", "name": "Parcel", "stackLimit": 1, "kind": "other", "weight": 400, "value": 10 },
+    { "id": "parcel", "name": "Parcel", "stackLimit": 1, "kind": "other", "weight": 400, "value": 10, "raises": 1 },
     { "id": "leather-cap", "name": "Leather cap", "stackLimit": 1, "kind": "other", "weight": 300, "value": 12, "slot": "helmet", "armour": 1, "visibility": 30 },
     { "id": "hood", "name": "Hood", "stackLimit": 1, "kind": "other", "weight": 250, "value": 8, "slot": "helmet", "armour": 1, "visibility": 30 },
     { "id": "wooden-amulet", "name": "Wooden amulet", "stackLimit": 1, "kind": "other", "weight": 50, "value": 10, "slot": "amulet", "armour": 0 },
