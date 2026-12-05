@@ -7317,7 +7317,7 @@ function Fe(e, t, n, r) {
 	let i = e.item;
 	(typeof i != "string" || t !== void 0 && !t.items.some((e) => e.id === i)) && r.push(`${n}: "item" must be the id of an item in the items file.`), W(e, "count", 1, 3, n, r);
 }
-p(12e4, 20), u.indexOf("amulet"), u.indexOf("amulet");
+p(12e4, 20), u.indexOf("amulet");
 // ../../packages/shared/src/house-floors.ts
 var Ie = {
 	north: {
@@ -7337,7 +7337,7 @@ var Ie = {
 		dy: 0
 	}
 };
-[...te.map((e) => Ie[e])], [...Object.values({
+[...te.map((e) => Ie[e])], u.indexOf("amulet"), [...Object.values({
 	helmet: "straw-hat",
 	armour: "plain-shirt",
 	legs: "plain-trousers",
@@ -7349,7 +7349,16 @@ var Le = [
 	"house-floor-down",
 	"house-give-up"
 ], Re = ["house-floor-drop-up", "house-floor-drop-down"];
-[...Le, ...Re];
+[...Le, ...Re], [
+	[0, -1],
+	[1, 0],
+	[0, 1],
+	[-1, 0],
+	[1, -1],
+	[1, 1],
+	[-1, 1],
+	[-1, -1]
+].slice(0, 4);
 // ../../packages/shared/src/stall.ts
 var ze = 1e5, Be = 2147483647, Ve = 1048574, He = 1023, Ue = ["local", "global"], We = [
 	"too-large",
