@@ -7254,33 +7254,7 @@ function Pe(e, t) {
 			return;
 		}
 		let o = e.id, s = typeof o == "string" ? `monster "${o}"` : `monster entry ${a}`;
-		"speedTilesPerSecond" in e && n.push(`${s}: the key "speedTilesPerSecond" is not part of the format; use "speed" in points, 100 = a new player.`), Ae(Object.fromEntries(Object.entries(e).filter(([e]) => e !== "speedTilesPerSecond")), [
-			"id",
-			"name",
-			"health",
-			"speed",
-			"body",
-			"damage",
-			"attackIntervalMs",
-			"passive",
-			"flees",
-			"leashTiles",
-			"respawnMs",
-			"respawnMaxMs",
-			"experience",
-			"loot",
-			"rare",
-			"boss",
-			"hide",
-			"nameColour",
-			"critChance",
-			"noticeTiles",
-			"single",
-			"poison",
-			"homeWait",
-			"pushesParcels",
-			"switchesTarget"
-		], s, n), typeof o != "string" || !/^[a-z0-9-]+$/.test(o) ? n.push(`${s}: the id must be a non-empty string of lower case letters, digits and hyphens.`) : i.has(o) ? n.push(`${s}: the id is used more than once.`) : i.add(o), (typeof e.name != "string" || e.name === "") && n.push(`${s}: the name must be a non-empty string.`), W(e, "health", 1, 1e5, s, n), W(e, "speed", 1, ke, s, n);
+		"speedTilesPerSecond" in e && n.push(`${s}: the key "speedTilesPerSecond" is not part of the format; use "speed" in points, 100 = a new player.`), Ae(Object.fromEntries(Object.entries(e).filter(([e]) => e !== "speedTilesPerSecond")), /* @__PURE__ */ "id.name.health.speed.body.damage.attackIntervalMs.passive.flees.leashTiles.respawnMs.respawnMaxMs.experience.loot.rare.boss.hide.nameColour.critChance.noticeTiles.single.poison.homeWait.pushesParcels.switchesTarget.slots".split("."), s, n), typeof o != "string" || !/^[a-z0-9-]+$/.test(o) ? n.push(`${s}: the id must be a non-empty string of lower case letters, digits and hyphens.`) : i.has(o) ? n.push(`${s}: the id is used more than once.`) : i.add(o), (typeof e.name != "string" || e.name === "") && n.push(`${s}: the name must be a non-empty string.`), W(e, "health", 1, 1e5, s, n), W(e, "speed", 1, ke, s, n);
 		let c = e.body;
 		(!U(c) || c < 2 || c > 256 || c % 2 != 0) && n.push(`${s}: "body" must be an even whole number from 2 to 256.`);
 		let l = e.damage;
@@ -7288,7 +7262,7 @@ function Pe(e, t) {
 			let t = e.respawnMs;
 			W(e, "respawnMaxMs", U(t) && t >= 0 ? t : 0, 864e5, s, n);
 		}
-		if (W(e, "experience", 0, 1e6, s, n), e.critChance !== void 0 && W(e, "critChance", 0, 100, s, n), e.single !== void 0 && e.single !== !0 && n.push(`${s}: "single" must be true when it is written.`), e.switchesTarget !== void 0 && e.switchesTarget !== !0 && n.push(`${s}: "switchesTarget" must be true when it is written.`), e.pushesParcels !== void 0 && typeof e.pushesParcels != "boolean" && n.push(`${s}: "pushesParcels" must be true or false.`), e.homeWait !== void 0) {
+		if (W(e, "experience", 0, 1e6, s, n), e.critChance !== void 0 && W(e, "critChance", 0, 100, s, n), e.single !== void 0 && e.single !== !0 && n.push(`${s}: "single" must be true when it is written.`), e.switchesTarget !== void 0 && e.switchesTarget !== !0 && n.push(`${s}: "switchesTarget" must be true when it is written.`), e.slots !== void 0 && (e.slots === 0 ? (Array.isArray(e.loot) && e.loot.length > 0 || e.rare !== void 0) && n.push(`${s}: "slots" 0 leaves no corpse to hold its "loot" or "rare" drop.`) : n.push(`${s}: "slots" must be 0 (a corpse that cannot be opened) when it is written; other sizes come with the container sizes from the data.`)), e.pushesParcels !== void 0 && typeof e.pushesParcels != "boolean" && n.push(`${s}: "pushesParcels" must be true or false.`), e.homeWait !== void 0) {
 			if (e.homeWait !== !0) n.push(`${s}: "homeWait" must be true when it is written.`);
 			else for (let t of [
 				"rare",
@@ -7479,6 +7453,13 @@ var at = K(1, Ve), Y = K(0, He), ot = K(0, 24), X = K(0, 24), Z = Xe(64), st = X
 		level: ut
 	},
 	quest: {
+		x: Y,
+		y: Y,
+		level: ut
+	},
+	item: {
+		kind: Z,
+		id: K(0, Be),
 		x: Y,
 		y: Y,
 		level: ut
