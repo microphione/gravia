@@ -7318,13 +7318,142 @@ var Ie = {
 	legs: "plain-trousers",
 	boots: "plain-boots"
 })];
-// ../../packages/shared/src/npc.ts
+// ../../packages/shared/src/npc-effects.ts
 var Le = [
+	"quest",
+	"stageNext",
+	"arrival",
+	"lesson",
+	"price",
+	"service",
+	"comeBack"
+], G = {
+	required: [],
+	allowed: [],
+	by: [],
+	first: !1,
+	textPrice: !1,
+	opens: "none"
+}, Re = {
+	say: G,
+	end: G,
+	travel: {
+		...G,
+		first: !0
+	},
+	board: {
+		...G,
+		first: !0
+	},
+	trade: {
+		...G,
+		by: ["shop"],
+		opens: "shop"
+	},
+	merge: {
+		...G,
+		by: ["smith"],
+		opens: "smith"
+	},
+	"quest-start": {
+		...G,
+		required: ["quest"],
+		allowed: ["quest", "comeBack"]
+	},
+	"quest-done": {
+		...G,
+		required: ["quest"],
+		allowed: ["quest", "stageNext"]
+	},
+	"house-floor-up": {
+		...G,
+		by: ["houseMaker"],
+		textPrice: !0
+	},
+	"house-floor-down": {
+		...G,
+		by: ["houseMaker"],
+		textPrice: !0
+	},
+	"house-give-up": {
+		...G,
+		by: ["houseAgent"],
+		first: !0
+	},
+	"house-floor-drop-up": {
+		...G,
+		by: ["houseMaker"],
+		textPrice: !0
+	},
+	"house-floor-drop-down": {
+		...G,
+		by: ["houseMaker"],
+		textPrice: !0
+	},
+	"house-maker-visit": {
+		...G,
+		by: ["houseHandyman", "houseAgent"],
+		textPrice: !0
+	},
+	"house-move": {
+		...G,
+		required: ["service"],
+		allowed: ["service"],
+		by: ["houseMaker"],
+		textPrice: !0,
+		opens: "placement"
+	},
+	"house-buy": {
+		...G,
+		by: ["houseGuide"],
+		first: !0,
+		textPrice: !0
+	},
+	depart: {
+		...G,
+		required: ["arrival"],
+		allowed: ["arrival"]
+	},
+	teach: {
+		...G,
+		required: ["lesson", "price"],
+		allowed: ["lesson", "price"],
+		textPrice: !0
+	}
+}, ze = [
+	"shop",
+	"smith",
+	"houseAgent",
+	"houseMaker",
+	"houseHandyman",
+	"houseGuide"
+], Be = [
 	"house-floor-up",
 	"house-floor-down",
 	"house-give-up"
-], Re = ["house-floor-drop-up", "house-floor-drop-down"];
-[...Le, ...Re], [
+], Ve = Object.keys(Re);
+function He(e) {
+	return typeof e == "string" && Ve.includes(e) ? Re[e] : void 0;
+}
+function Ue(e, t) {
+	return e?.allowed.includes(t) === !0;
+}
+var We = Ve.filter((e) => Re[e].textPrice && e !== "house-maker-visit");
+`${We.slice(0, -1).join(", ")}${We[We.length - 1]}`, ze.filter((e) => Be.some((t) => Re[t].by.includes(e))), (() => {
+	let e = [];
+	for (let t of Le) {
+		let n = Ve.filter((e) => Ue(He(e), t)), r = e.find((e) => e.effects.join() === n.join());
+		r === void 0 ? e.push({
+			fields: [t],
+			effects: n
+		}) : r.fields.push(t);
+	}
+	return e.map(({ fields: e, effects: t }) => ({
+		fields: e,
+		effects: t,
+		refusal: `${e.map((e) => `"${e}"`).join(" and ")} ${e.length === 1 ? "is" : "are"} only for a ${t.join(" or ")} choice.`
+	}));
+})(), [
 	[0, -1],
 	[1, 0],
 	[0, 1],
@@ -7335,7 +7464,7 @@ var Le = [
 	[-1, -1]
 ].slice(0, 4);
 // ../../packages/shared/src/stall.ts
-var ze = 1e5, Be = 2147483647, Ve = 1048574, He = 1023, Ue = ["local", "global"], We = [
+var Ge = 1e5, Ke = 2147483647, qe = 1048574, Je = 1023, Ye = ["local", "global"], Xe = [
 	"too-large",
 	"not-json",
 	"too-deep",
@@ -7354,207 +7483,207 @@ var ze = 1e5, Be = 2147483647, Ve = 1048574, He = 1023, Ue = ["local", "global"]
 	"stale-seq",
 	"rate-limited",
 	"no-hello"
-], Ge = /^[A-Za-z0-9_-]+$/;
-function G(e, t) {
+], Ze = /^[A-Za-z0-9_-]+$/;
+function K(e, t) {
 	return {
 		ok: !1,
 		problem: e,
 		path: t
 	};
 }
-function Ke(e, t) {
+function Qe(e, t) {
 	return e === "" ? String(t) : `${e}.${t}`;
 }
-function qe(e) {
+function $e(e) {
 	return typeof e == "object" && !!e && !Array.isArray(e);
 }
-var Je = () => null;
-function K(e, t) {
-	return (n, r) => typeof n != "number" || !Number.isInteger(n) ? G("wrong-type", r) : n < e || n > t ? G("out-of-range", r) : null;
+var et = () => null;
+function q(e, t) {
+	return (n, r) => typeof n != "number" || !Number.isInteger(n) ? K("wrong-type", r) : n < e || n > t ? K("out-of-range", r) : null;
 }
-function Ye(e) {
+function tt(e) {
 	for (let t = 0; t < e.length; t += 1) {
 		let n = e.charCodeAt(t);
 		if (n < 32 || n >= 127 && n <= 159) return !0;
 	}
 	return !1;
 }
-function Xe(e, t) {
-	return (n, r) => typeof n == "string" ? n.length > e ? G("too-long", r) : n.length === 0 || Ye(n) || t !== void 0 && !t.test(n) ? G("bad-text", r) : null : G("wrong-type", r);
+function nt(e, t) {
+	return (n, r) => typeof n == "string" ? n.length > e ? K("too-long", r) : n.length === 0 || tt(n) || t !== void 0 && !t.test(n) ? K("bad-text", r) : null : K("wrong-type", r);
 }
-function q(e) {
-	return (t, n) => e.includes(t) ? null : e.some((e) => typeof e == typeof t) ? G("out-of-range", n) : G("wrong-type", n);
+function J(e) {
+	return (t, n) => e.includes(t) ? null : e.some((e) => typeof e == typeof t) ? K("out-of-range", n) : K("wrong-type", n);
 }
-function Ze(e) {
+function rt(e) {
 	return (t, n) => t === null ? null : e(t, n);
 }
-function Qe(e) {
+function it(e) {
 	return (t, n) => {
-		if (!Array.isArray(t)) return G("wrong-type", n);
+		if (!Array.isArray(t)) return K("wrong-type", n);
 		for (let r = 0; r < t.length; r += 1) {
-			let i = e(t[r], Ke(n, r));
+			let i = e(t[r], Qe(n, r));
 			if (i !== null) return i;
 		}
 		return null;
 	};
 }
-var $e = (e, t) => qe(e) ? null : G("wrong-type", t), et = (e, t) => typeof e == "string" ? null : G("wrong-type", t), tt = (e, t) => typeof e == "boolean" ? null : G("wrong-type", t);
-function nt(e, t) {
+var at = (e, t) => $e(e) ? null : K("wrong-type", t), ot = (e, t) => typeof e == "string" ? null : K("wrong-type", t), st = (e, t) => typeof e == "boolean" ? null : K("wrong-type", t);
+function ct(e, t) {
 	return (n, r) => {
-		if (!qe(n)) return G(r === "" ? "not-object" : "wrong-type", r);
-		for (let i of Object.keys(n)) if (!Object.hasOwn(e, i) && !Object.hasOwn(t, i)) return G("extra-field", Ke(r, i));
+		if (!$e(n)) return K(r === "" ? "not-object" : "wrong-type", r);
+		for (let i of Object.keys(n)) if (!Object.hasOwn(e, i) && !Object.hasOwn(t, i)) return K("extra-field", Qe(r, i));
 		for (let [t, i] of Object.entries(e)) {
-			if (!Object.hasOwn(n, t)) return G("missing-field", Ke(r, t));
-			let e = i(n[t], Ke(r, t));
+			if (!Object.hasOwn(n, t)) return K("missing-field", Qe(r, t));
+			let e = i(n[t], Qe(r, t));
 			if (e !== null) return e;
 		}
 		for (let [e, i] of Object.entries(t)) {
-			let t = Object.hasOwn(n, e) ? i(n[e], Ke(r, e)) : null;
+			let t = Object.hasOwn(n, e) ? i(n[e], Qe(r, e)) : null;
 			if (t !== null) return t;
 		}
 		return null;
 	};
 }
-function rt(e) {
+function lt(e) {
 	return Object.assign((t, n) => e(t, n), { optional: !0 });
 }
-function it(e, t) {
-	return nt(e, t);
+function ut(e, t) {
+	return ct(e, t);
 }
-function J(e, t) {
+function Y(e, t) {
 	let n = /* @__PURE__ */ new Map();
 	for (let [r, i] of Object.entries(t)) {
 		let t = Object.entries(i), a = ([, e]) => "optional" in e;
-		n.set(r, nt({
-			[e]: Je,
+		n.set(r, ct({
+			[e]: et,
 			...Object.fromEntries(t.filter((e) => !a(e)))
 		}, Object.fromEntries(t.filter(a))));
 	}
 	return (t, r) => {
-		if (!qe(t)) return G(r === "" ? "not-object" : "wrong-type", r);
+		if (!$e(t)) return K(r === "" ? "not-object" : "wrong-type", r);
 		let i = t[e], a = typeof i == "string" ? n.get(i) : void 0;
-		return a === void 0 ? G("unknown-type", Ke(r, e)) : a(t, r);
+		return a === void 0 ? K("unknown-type", Qe(r, e)) : a(t, r);
 	};
 }
-var at = K(1, Ve), Y = K(0, He), ot = K(0, 24), X = K(0, 24), Z = Xe(64), st = Xe(64, /^[a-z0-9-]+$/), ct = Xe(64, /^[a-z0-9-]+$/), Q = nt({
-	x: Y,
-	y: Y
-}, {}), lt = K(1, 100), ut = K(0, 16), dt = J("type", {
+var dt = q(1, qe), X = q(0, Je), ft = q(0, 24), pt = q(0, 24), Z = nt(64), mt = nt(64, /^[a-z0-9-]+$/), ht = nt(64, /^[a-z0-9-]+$/), Q = ct({
+	x: X,
+	y: X
+}, {}), gt = q(1, 100), _t = q(0, 16), vt = Y("type", {
 	corpse: {
 		kind: Z,
-		x: Y,
-		y: Y,
-		level: ut,
-		born: K(0, Be)
+		x: X,
+		y: X,
+		level: _t,
+		born: q(0, Ke)
 	},
 	chest: {
-		x: Y,
-		y: Y,
-		level: ut
+		x: X,
+		y: X,
+		level: _t
 	},
 	quest: {
-		x: Y,
-		y: Y,
-		level: ut
+		x: X,
+		y: X,
+		level: _t
 	},
 	item: {
 		kind: Z,
-		id: K(0, Be),
-		x: Y,
-		y: Y,
-		level: ut
+		id: q(0, Ke),
+		x: X,
+		y: X,
+		level: _t
 	},
 	depot: {
-		x: Y,
-		y: Y,
-		level: ut,
-		page: K(0, m / 25 - 1),
-		town: ct
+		x: X,
+		y: X,
+		level: _t,
+		page: q(0, m / 25 - 1),
+		town: ht
 	}
-}), ft = rt(dt), pt = J("side", {
-	backpack: { slot: ot },
-	container: { slot: X },
-	worn: { slot: K(0, u.length - 1) },
+}), yt = lt(vt), bt = Y("side", {
+	backpack: { slot: ft },
+	container: { slot: pt },
+	worn: { slot: q(0, u.length - 1) },
 	ground: {
-		x: Y,
-		y: Y
+		x: X,
+		y: X
 	}
-}), mt = J("type", {
+}), xt = Y("type", {
 	move: {
-		from: ot,
-		to: ot
+		from: ft,
+		to: ft
 	},
-	active: { slot: K(0, 4) },
+	active: { slot: q(0, 4) },
 	withdraw: {
-		from: X,
-		to: ot,
-		ref: ft
+		from: pt,
+		to: ft,
+		ref: yt
 	},
 	deposit: {
-		from: ot,
-		to: X,
-		ref: ft
+		from: ft,
+		to: pt,
+		ref: yt
 	},
 	arrange: {
-		from: X,
-		to: X,
-		ref: ft
-	},
-	quickLoot: { ref: ft },
-	close: { ref: ft },
-	page: {
-		page: K(0, m / 25 - 1),
-		ref: ft
-	},
-	put: {
 		from: pt,
 		to: pt,
-		ref: ft
+		ref: yt
+	},
+	quickLoot: { ref: yt },
+	close: { ref: yt },
+	page: {
+		page: q(0, m / 25 - 1),
+		ref: yt
+	},
+	put: {
+		from: bt,
+		to: bt,
+		ref: yt
 	},
 	transfer: {
-		from: X,
-		to: X,
-		ref: dt,
-		toRef: dt
+		from: pt,
+		to: pt,
+		ref: vt,
+		toRef: vt
 	},
-	enter: { place: pt },
+	enter: { place: bt },
 	leave: {}
-}), ht = J("type", {
+}), St = Y("type", {
 	buy: {
-		npc: at,
+		npc: dt,
 		item: Z,
-		count: lt
+		count: gt
 	},
 	sell: {
-		npc: at,
+		npc: dt,
 		item: Z,
-		count: lt
+		count: gt
 	}
-}), gt = J("op", {
+}), Ct = Y("op", {
 	put: {
-		slot: ot,
-		count: lt,
-		price: K(1, ze)
+		slot: ft,
+		count: gt,
+		price: q(1, Ge)
 	},
 	price: {
-		line: K(0, 7),
-		price: K(1, ze)
+		line: q(0, 7),
+		price: q(1, Ge)
 	},
-	take: { line: K(0, 7) },
+	take: { line: q(0, 7) },
 	close: {},
 	buy: {
-		line: K(0, 7),
+		line: q(0, 7),
 		kind: Z,
-		price: K(1, ze),
-		count: lt
+		price: q(1, Ge),
+		count: gt
 	}
-}), _t = J("kind", {
+}), wt = Y("kind", {
 	item: {
 		from: Q,
 		to: Q
 	},
 	npc: {
-		npc: at,
+		npc: dt,
 		to: Q
 	},
 	thing: {
@@ -7565,103 +7694,103 @@ var at = K(1, Ve), Y = K(0, He), ot = K(0, 24), X = K(0, 24), Z = Xe(64), st = X
 		from: Q,
 		to: Q
 	}
-}), vt = it({
-	seq: K(1, Be),
-	dir: K(0, 16)
+}), Tt = ut({
+	seq: q(1, Ke),
+	dir: q(0, 16)
 }, {
-	face: K(0, 3),
+	face: q(0, 3),
 	action: Z,
 	choice: Z,
 	at: Q,
-	target: Ze(at),
-	stance: q(["sword", "shield"]),
-	sneak: q([!0, !1]),
-	inventory: mt,
-	label: it({
+	target: rt(dt),
+	stance: J(["sword", "shield"]),
+	sneak: J([!0, !1]),
+	inventory: xt,
+	label: ut({
 		name: Z,
-		town: ct
+		town: ht
 	}, {}),
 	profession: Z,
-	talk: it({
-		npc: at,
+	talk: ut({
+		npc: dt,
 		choice: Z
-	}, { house: st }),
-	trade: ht,
-	merge: it({
-		npc: at,
+	}, { house: mt }),
+	trade: St,
+	merge: ut({
+		npc: dt,
 		kind: Z
 	}, {}),
-	houseList: it({
-		op: q(["add", "remove"]),
-		list: q(d),
+	houseList: ut({
+		op: J(["add", "remove"]),
+		list: J(d),
 		name: Z
 	}, {}),
-	houseEdit: it({ kind: q([
+	houseEdit: ut({ kind: J([
 		"wall",
 		"door",
 		"window",
 		"remove"
 	]) }, {}),
-	homeMaker: J("service", {
-		stairs: { joint: K(0, 5) },
+	homeMaker: Y("service", {
+		stairs: { joint: q(0, 5) },
 		bed: { from: Q }
 	}),
-	stall: gt,
-	shove: _t,
-	respawn: q([!0])
-}), yt = J("type", {
+	stall: Ct,
+	shove: wt,
+	respawn: J([!0])
+}), Et = Y("type", {
 	outfit: { id: Z },
 	companion: { kind: Z },
 	claimDaily: {},
 	pickRest: {
-		activity: q(Object.keys({
+		activity: J(Object.keys({
 			training: !0,
 			hunting: !0,
 			gathering: !0
 		})),
-		hours: K(1, 72)
+		hours: q(1, 72)
 	}
 });
-J("type", {
+Y("type", {
 	hello: {
-		token: Xe(128, Ge),
-		protocol: K(1, Be)
+		token: nt(128, Ze),
+		protocol: q(1, Ke)
 	},
-	input: { input: vt },
+	input: { input: Tt },
 	say: {
-		channel: q(Ue),
-		text: Xe(200)
+		channel: J(Ye),
+		text: nt(200)
 	},
 	ping: {},
-	command: { command: yt }
+	command: { command: Et }
 });
-var bt = K(0, 2 ** 53 - 1);
-J("type", {
+var Dt = q(0, 2 ** 53 - 1);
+Y("type", {
 	welcome: {
-		protocol: bt,
-		content: et,
-		playerId: bt,
-		tick: bt,
-		tickHz: bt
+		protocol: Dt,
+		content: ot,
+		playerId: Dt,
+		tick: Dt,
+		tickHz: Dt
 	},
 	snapshot: {
-		ack: bt,
-		state: $e,
-		whole: tt,
-		creatures: Qe($e),
-		gone: Qe(bt)
+		ack: Dt,
+		state: at,
+		whole: st,
+		creatures: it(at),
+		gone: it(Dt)
 	},
 	chat: {
-		from: et,
-		channel: q(Ue),
-		text: et
+		from: ot,
+		channel: J(Ye),
+		text: ot
 	},
 	pong: {},
-	refused: { problem: q(We) }
+	refused: { problem: J(Xe) }
 });
 // src/live/live-read.ts
-var xt = 3;
-function St(e, t) {
+var Ot = 3;
+function kt(e, t) {
 	try {
 		return {
 			ok: !0,
@@ -7674,25 +7803,25 @@ function St(e, t) {
 		};
 	}
 }
-function Ct(e, t) {
-	return `${e} cannot be used: ${t.slice(0, xt).join(" ")}`;
+function At(e, t) {
+	return `${e} cannot be used: ${t.slice(0, Ot).join(" ")}`;
 }
-function wt(e, t) {
+function jt(e, t) {
 	let r = {};
 	for (let t of n) {
-		let n = St(t, e[t]);
+		let n = kt(t, e[t]);
 		if (!n.ok) return n;
 		r[t] = n.value;
 	}
 	let i = Pe(r["monsters.json"], t.items);
 	if (i.length > 0) return {
 		ok: !1,
-		reason: Ct("monsters.json", i)
+		reason: At("monsters.json", i)
 	};
 	let a = r["monsters.json"], o = _e(r["maps/test.json"], r["tiles.json"], a.monsters.map((e) => e.id), t.npcs.npcs.map((e) => e.id), t.items.items, a.monsters.filter((e) => e.homeWait === !0).map((e) => e.id));
 	return o.length > 0 ? {
 		ok: !1,
-		reason: Ct("The live map", o)
+		reason: At("The live map", o)
 	} : {
 		ok: !0,
 		files: {
@@ -7703,7 +7832,7 @@ function wt(e, t) {
 	};
 }
 // src/live/live-payload.ts
-var Tt = "test", Et = "Live map save ", Dt = /^gravia-live-save 1 sha256=([0-9a-f]{64})$/, Ot = /^[A-Za-z0-9+/]+={0,2}$/, kt = /^[0-9a-f]{16}$/, At = /^[0-9A-Za-z._-]{1,64}$/, jt = /[\p{C}\p{Zl}\p{Zp}]/u, Mt = [
+var Mt = "test", Nt = "Live map save ", Pt = /^gravia-live-save 1 sha256=([0-9a-f]{64})$/, Ft = /^[A-Za-z0-9+/]+={0,2}$/, It = /^[0-9a-f]{16}$/, Lt = /^[0-9A-Za-z._-]{1,64}$/, Rt = /[\p{C}\p{Zl}\p{Zp}]/u, zt = [
 	"format",
 	"expectedRev",
 	"build",
@@ -7711,8 +7840,8 @@ var Tt = "test", Et = "Live map save ", Dt = /^gravia-live-save 1 sha256=([0-9a-
 	"nonce",
 	"note",
 	"files"
-], Nt = "the save is too big for one GitHub issue";
-function Pt(e) {
+], Bt = "the save is too big for one GitHub issue";
+function Vt(e) {
 	return Uint8Array.from(atob(e), (e) => e.charCodeAt(0));
 }
 function $(e) {
@@ -7722,44 +7851,44 @@ function $(e) {
 		reason: e
 	};
 }
-function Ft(e) {
-	if (e.length > 60200) return $(Nt);
+function Ht(e) {
+	if (e.length > 60200) return $(Bt);
 	let t = e.split("\n");
 	if (t.length !== 2) return $("the body must be a header line and one data line");
-	let n = Dt.exec(t[0]);
+	let n = Pt.exec(t[0]);
 	if (n === null) return $("the header line is not \"gravia-live-save 1 sha256=<hex>\"");
 	let r = t[1];
-	return !Ot.test(r) || r.length % 4 != 0 ? $("the data line is not base64") : {
+	return !Ft.test(r) || r.length % 4 != 0 ? $("the data line is not base64") : {
 		ok: !0,
 		sha256: n[1],
 		base64: r
 	};
 }
-function It(e) {
+function Ut(e) {
 	return typeof e == "object" && !!e && !Array.isArray(e);
 }
-function Lt(e) {
+function Wt(e) {
 	let t;
 	try {
 		t = JSON.parse(e);
 	} catch {
 		return $("the payload is not valid JSON");
 	}
-	if (!It(t)) return $("the payload is not a JSON object");
-	for (let e of Object.keys(t)) if (!Mt.includes(e)) return $(`unknown key "${e}"`);
+	if (!Ut(t)) return $("the payload is not a JSON object");
+	for (let e of Object.keys(t)) if (!zt.includes(e)) return $(`unknown key "${e}"`);
 	if (t.format !== 1) return $("format must be 1");
 	let { expectedRev: r, build: i, savedAt: o, nonce: s, files: c } = t;
 	if (typeof r != "number" || !Number.isInteger(r) || r < 1) return $("expectedRev must be a positive whole number");
-	if (typeof i != "string" || !At.test(i)) return $("build is not a build id");
+	if (typeof i != "string" || !Lt.test(i)) return $("build is not a build id");
 	if (typeof o != "string" || !a.test(o) || Number.isNaN(Date.parse(o))) return $("savedAt must be an ISO 8601 UTC time");
-	if (typeof s != "string" || !kt.test(s)) return $("nonce must be 16 hex characters");
+	if (typeof s != "string" || !It.test(s)) return $("nonce must be 16 hex characters");
 	if (Object.hasOwn(t, "note")) {
 		let e = t.note;
 		if (typeof e != "string") return $("note must be a string");
 		if (Array.from(e).length > 200) return $("note is over 200 characters");
-		if (jt.test(e)) return $("note has a character that cannot be shown");
+		if (Rt.test(e)) return $("note has a character that cannot be shown");
 	}
-	if (!It(c)) return $("files must be an object");
+	if (!Ut(c)) return $("files must be an object");
 	for (let e of Object.keys(c)) if (!n.includes(e)) return $(`unknown file "${e}"`);
 	let l = {};
 	for (let e of n) {
@@ -7780,12 +7909,12 @@ function Lt(e) {
 		payload: u
 	};
 }
-async function Rt(e, t, n = c) {
-	let r = Ft(e);
+async function Gt(e, t, n = c) {
+	let r = Ht(e);
 	if (!r.ok) return r;
 	let i;
 	try {
-		let e = await t(Pt(r.base64));
+		let e = await t(Vt(r.base64));
 		i = new TextDecoder("utf-8", {
 			fatal: !0,
 			ignoreBOM: !0
@@ -7793,9 +7922,9 @@ async function Rt(e, t, n = c) {
 	} catch {
 		return $("the data is not valid compressed text");
 	}
-	return await n(i) === r.sha256 ? Lt(i) : $("the sha-256 of the payload differs from the header");
+	return await n(i) === r.sha256 ? Wt(i) : $("the sha-256 of the payload differs from the header");
 }
-function zt(e, t) {
+function Kt(e, t) {
 	let n = t.getTime() - Date.parse(e);
 	return Number.isNaN(n) || n > 18e5 ? {
 		ok: !1,
@@ -7803,22 +7932,22 @@ function zt(e, t) {
 		reason: "the save waited too long for the checker and is not applied"
 	} : { ok: !0 };
 }
-function Bt(e, t) {
-	let n = wt(e.files, t);
+function qt(e, t) {
+	let n = jt(e.files, t);
 	return n.ok ? n.files.map.name === "test" ? {
 		ok: !0,
 		...n.files
 	} : {
 		ok: !1,
 		verdict: "invalid",
-		reason: `The live map is named "${Tt}" and cannot be renamed.`
+		reason: `The live map is named "${Mt}" and cannot be renamed.`
 	} : {
 		ok: !1,
 		verdict: "invalid",
 		reason: n.reason
 	};
 }
-async function Vt(e, t, r, i = c) {
+async function Jt(e, t, r, i = c) {
 	let a = {};
 	for (let t of n) a[t] = await i(e.files[t]);
 	if (n.every((e) => a[e] === t.files[e])) return {
@@ -7846,8 +7975,8 @@ async function Vt(e, t, r, i = c) {
 	};
 }
 // src/live/live-check-entry.ts
-var Ht = {
+var Yt = {
 	items: e,
 	npcs: t
 };
-export { Et as LIVE_TITLE_PREFIX, Bt as checkLivePayload, zt as checkLivePayloadAge, Rt as decodeLivePayload, Ht as known, Vt as nextManifest, s as parseLiveManifest, Ft as splitLiveBody };
+export { Nt as LIVE_TITLE_PREFIX, qt as checkLivePayload, Kt as checkLivePayloadAge, Gt as decodeLivePayload, Yt as known, Jt as nextManifest, s as parseLiveManifest, Ht as splitLiveBody };
