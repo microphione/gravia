@@ -52,7 +52,8 @@ var e = {
 			kind: "other",
 			weight: 1e3,
 			value: 20,
-			slot: "backpack"
+			slot: "backpack",
+			slots: 20
 		},
 		{
 			id: "parcel",
@@ -61,7 +62,8 @@ var e = {
 			kind: "other",
 			weight: 400,
 			value: 10,
-			raises: 1
+			raises: 1,
+			slots: 8
 		},
 		{
 			id: "leather-cap",
