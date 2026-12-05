@@ -923,7 +923,7 @@ var e = {
 			name: "Chair",
 			stackLimit: 1,
 			kind: "other",
-			weight: 5e3,
+			weight: 4e3,
 			value: 0,
 			thing: 286
 		}
@@ -7278,7 +7278,8 @@ function Pe(e, t) {
 			"single",
 			"poison",
 			"homeWait",
-			"pushesParcels"
+			"pushesParcels",
+			"switchesTarget"
 		], s, n), typeof o != "string" || !/^[a-z0-9-]+$/.test(o) ? n.push(`${s}: the id must be a non-empty string of lower case letters, digits and hyphens.`) : i.has(o) ? n.push(`${s}: the id is used more than once.`) : i.add(o), (typeof e.name != "string" || e.name === "") && n.push(`${s}: the name must be a non-empty string.`), W(e, "health", 1, 1e5, s, n), W(e, "speed", 1, ke, s, n);
 		let c = e.body;
 		(!U(c) || c < 2 || c > 256 || c % 2 != 0) && n.push(`${s}: "body" must be an even whole number from 2 to 256.`);
@@ -7287,7 +7288,7 @@ function Pe(e, t) {
 			let t = e.respawnMs;
 			W(e, "respawnMaxMs", U(t) && t >= 0 ? t : 0, 864e5, s, n);
 		}
-		if (W(e, "experience", 0, 1e6, s, n), e.critChance !== void 0 && W(e, "critChance", 0, 100, s, n), e.single !== void 0 && e.single !== !0 && n.push(`${s}: "single" must be true when it is written.`), e.pushesParcels !== void 0 && typeof e.pushesParcels != "boolean" && n.push(`${s}: "pushesParcels" must be true or false.`), e.homeWait !== void 0) {
+		if (W(e, "experience", 0, 1e6, s, n), e.critChance !== void 0 && W(e, "critChance", 0, 100, s, n), e.single !== void 0 && e.single !== !0 && n.push(`${s}: "single" must be true when it is written.`), e.switchesTarget !== void 0 && e.switchesTarget !== !0 && n.push(`${s}: "switchesTarget" must be true when it is written.`), e.pushesParcels !== void 0 && typeof e.pushesParcels != "boolean" && n.push(`${s}: "pushesParcels" must be true or false.`), e.homeWait !== void 0) {
 			if (e.homeWait !== !0) n.push(`${s}: "homeWait" must be true when it is written.`);
 			else for (let t of [
 				"rare",
