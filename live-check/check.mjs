@@ -6157,7 +6157,8 @@ var te = "none", ne = 2, re = 16, ie = [
 	"openable",
 	"shutterable",
 	"lit",
-	"loot"
+	"loot",
+	"quest"
 ], ae = [
 	"id",
 	"kind",
@@ -7197,27 +7198,27 @@ function Ee(e, t, n) {
 			point: e,
 			index: c
 		};
-		let u = e, d = u.movable, f = u.openable, p = u.shutterable, m = u.lit, h = u.loot;
-		if (d !== void 0 && typeof d != "boolean" && n.push(`${l}: "movable" must be true or false.`), f !== void 0 && f !== !1 && n.push(`${l}: "openable" must be false when present.`), p !== void 0 && p !== !1 && n.push(`${l}: "shutterable" must be false when present.`), m !== void 0 && m !== !1 && n.push(`${l}: "lit" must be false when present.`), d === void 0 && f === void 0 && p === void 0 && m === void 0 && h === void 0 && n.push(`${l} changes nothing: it needs "movable", "openable", "shutterable", "loot" or "lit".`), h !== void 0 && De(h, l, t.items, n), !t.sizeOk || !H(e, l, t.widthTiles, t.heightTiles, t.levelCount, n) || !t.structureOk) return;
-		let g = `${l} at (${e.x}, ${e.y}) on level ${e.level}`, _ = i.get(F(r, e.level, 1, e.x, e.y));
-		if (_ === void 0) {
-			n.push(`${g} has no layer 1 tile under it.`);
+		let u = e, d = u.movable, f = u.openable, p = u.shutterable, m = u.lit, h = u.loot, g = u.quest;
+		if (d !== void 0 && typeof d != "boolean" && n.push(`${l}: "movable" must be true or false.`), f !== void 0 && f !== !1 && n.push(`${l}: "openable" must be false when present.`), p !== void 0 && p !== !1 && n.push(`${l}: "shutterable" must be false when present.`), m !== void 0 && m !== !1 && n.push(`${l}: "lit" must be false when present.`), d === void 0 && f === void 0 && p === void 0 && m === void 0 && h === void 0 && n.push(`${l} changes nothing: it needs "movable", "openable", "shutterable", "loot" or "lit".`), g !== void 0 && !ue(g) && n.push(`${l}: "quest" must be made of the characters a to z, 0 to 9 and "-" only.`), h !== void 0 && De(h, l, t.items, n), !t.sizeOk || !H(e, l, t.widthTiles, t.heightTiles, t.levelCount, n) || !t.structureOk) return;
+		let _ = `${l} at (${e.x}, ${e.y}) on level ${e.level}`, v = i.get(F(r, e.level, 1, e.x, e.y));
+		if (v === void 0) {
+			n.push(`${_} has no layer 1 tile under it.`);
 			return;
 		}
-		let v = a(e.level, e.x, e.y);
-		o.has(v) || o.set(v, {
+		let y = a(e.level, e.x, e.y);
+		o.has(y) || o.set(y, {
 			index: c,
 			point: e,
 			record: u,
-			type: _
+			type: v
 		});
-		let y = _.movable === !0;
-		if (d === !0 && (_.opens !== void 0 || _.gate === !0 || _.depot === !0 || _.herb !== void 0 || _.node !== void 0 || _.quest === !0) ? n.push(`${g} cannot be movable: a door, window, gate, depot, herb, node or quest chest never moves.`) : d === !0 && _.stall === !0 ? n.push(`${g} cannot be movable: a stall stand never moves.`) : d === !0 && _.mailbox === !0 ? n.push(`${g} cannot be movable: a letter box never moves.`) : d === !0 && _.torch !== void 0 ? n.push(`${g} cannot be movable: a torch never moves.`) : d === !0 && t.jumps.has(v) ? n.push(`${g} is on a stairs or portal tile and cannot be movable.`) : typeof d == "boolean" && d === y && n.push(`${g}: "movable" is the tile type's own value and changes nothing.`), f === !1 && _.opens === void 0 && n.push(`${g}: "openable" is only for a window or a door.`), p === !1 && (_.opens !== "window" || _.shutImage === void 0) && n.push(`${g}: "shutterable" is only for a window whose tile type has a "shutImage".`), m === !1 && _.torch === void 0 && n.push(`${g}: "lit" is only for a torch.`), h !== void 0) {
-			if (_.container !== !0) n.push(`${g}: "loot" is only for a container.`);
+		let b = v.movable === !0;
+		if (d === !0 && (v.opens !== void 0 || v.gate === !0 || v.depot === !0 || v.herb !== void 0 || v.node !== void 0 || v.quest === !0) ? n.push(`${_} cannot be movable: a door, window, gate, depot, herb, node or quest chest never moves.`) : d === !0 && v.stall === !0 ? n.push(`${_} cannot be movable: a stall stand never moves.`) : d === !0 && v.mailbox === !0 ? n.push(`${_} cannot be movable: a letter box never moves.`) : d === !0 && v.torch !== void 0 ? n.push(`${_} cannot be movable: a torch never moves.`) : d === !0 && t.jumps.has(y) ? n.push(`${_} is on a stairs or portal tile and cannot be movable.`) : typeof d == "boolean" && d === b && n.push(`${_}: "movable" is the tile type's own value and changes nothing.`), f === !1 && v.opens === void 0 && n.push(`${_}: "openable" is only for a window or a door.`), p === !1 && (v.opens !== "window" || v.shutImage === void 0) && n.push(`${_}: "shutterable" is only for a window whose tile type has a "shutImage".`), m === !1 && v.torch === void 0 && n.push(`${_}: "lit" is only for a torch.`), g !== void 0 && (v.quest !== !0 || h === void 0) && n.push(`${_}: "quest" is only for a quest chest.`), h !== void 0) {
+			if (v.container !== !0) n.push(`${_}: "loot" is only for a container.`);
 			else {
-				(typeof d == "boolean" ? d : y) && n.push(`${g}: a container with "loot" is never movable.`);
+				(typeof d == "boolean" ? d : b) && n.push(`${_}: a container with "loot" is never movable.`);
 				let r = t.areas.find((t) => e.x >= t.x0 && e.x <= t.x1 && e.y >= t.y0 && e.y <= t.y1);
-				r !== void 0 && n.push(`${g}: a container with "loot" cannot stand inside the area of house ${r.index}.`);
+				r !== void 0 && n.push(`${_}: a container with "loot" cannot stand inside the area of house ${r.index}.`);
 			}
 		}
 	});
@@ -7294,6 +7295,7 @@ function ke(e, t, n, r, i) {
 			"level",
 			"sections",
 			"main",
+			"exit",
 			"exitTo"
 		], r, i);
 		let u = e.id;
@@ -7376,11 +7378,13 @@ function ke(e, t, n, r, i) {
 		if (!I(e) || z(i)) return;
 		let a = `Dungeon ${t}`, s = r[r.length - 1]?.box, c = e.main;
 		V(c, `${a} main`, i) && T(c, `${a} main`) && s !== void 0 && (P(s, c.x, c.y, c.level) ? o && n.get(F(u, c.level, 1, c.x, c.y))?.quest !== !0 && i.push(`${a} main at (${c.x}, ${c.y}) on level ${c.level} is not a quest chest.`) : i.push(`${a} main must be inside the box of the last section.`));
-		let l = e.exitTo;
-		if (V(l, `${a} exitTo`, i) && T(l, `${a} exitTo`)) {
-			o && w(l, `${a} exitTo`);
-			let e = C(l);
-			e !== void 0 && i.push(`${a} exitTo at (${l.x}, ${l.y}) on level ${l.level} is inside the box of section ${e.section} of dungeon ${e.dungeon}.`);
+		let l = e.exit;
+		l !== void 0 && V(l, `${a} exit`, i) && T(l, `${a} exit`) && s !== void 0 && (P(s, l.x, l.y, l.level) ? o && w(l, `${a} exit`) : i.push(`${a} exit must be inside the box of the last section.`));
+		let d = e.exitTo;
+		if (V(d, `${a} exitTo`, i) && T(d, `${a} exitTo`)) {
+			o && w(d, `${a} exitTo`);
+			let e = C(d);
+			e !== void 0 && i.push(`${a} exitTo at (${d.x}, ${d.y}) on level ${d.level} is inside the box of section ${e.section} of dungeon ${e.dungeon}.`);
 		}
 	});
 	let D = (e) => `inside the box of section ${e.section} of dungeon ${e.dungeon}`;
