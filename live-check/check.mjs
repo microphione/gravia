@@ -7606,7 +7606,8 @@ var dt = q(1, qe), X = q(0, Je), ft = q(0, 24), pt = q(0, 24), Z = nt(64), mt = 
 	worn: { slot: q(0, u.length - 1) },
 	ground: {
 		x: X,
-		y: X
+		y: X,
+		level: lt(_t)
 	}
 }), xt = Y("type", {
 	move: {
