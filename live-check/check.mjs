@@ -35,7 +35,8 @@ var e = {
 			stackLimit: 1,
 			kind: "other",
 			weight: 500,
-			value: 1
+			value: 1,
+			slots: 25
 		},
 		{
 			id: "gold-coin",
@@ -506,7 +507,8 @@ var e = {
 			stackLimit: 1,
 			kind: "other",
 			weight: 2e3,
-			value: 1
+			value: 1,
+			slots: 25
 		},
 		{
 			id: "wolf-corpse",
@@ -514,7 +516,8 @@ var e = {
 			stackLimit: 1,
 			kind: "other",
 			weight: 1500,
-			value: 1
+			value: 1,
+			slots: 25
 		},
 		{
 			id: "burrow-tail",
@@ -872,7 +875,8 @@ var e = {
 			kind: "other",
 			weight: 12e3,
 			value: 0,
-			thing: 46
+			thing: 46,
+			slots: 25
 		},
 		{
 			id: "bed",
@@ -5893,22 +5897,22 @@ function f(e, t) {
 function p(e, t) {
 	return f(e * t, 1e3);
 }
-// ../../packages/shared/src/depot.ts
-var m = 1e3;
+// ../../packages/shared/src/nest.ts
+var m = "chest", h = 1e3;
 u.indexOf("backpack"), Math.floor(l / 1e3);
-var h = [0];
+var g = [0];
 for (let e = 1; e <= 100; e += 1) {
 	let t = e - 1;
-	h.push(10 * t * t * t + 40 * t * t);
+	g.push(10 * t * t * t + 40 * t * t);
 }
 // ../../packages/shared/src/trades.ts
-var g = [
+var _ = [
 	"mining",
 	"woodcutting",
 	"skinning",
 	"smithing",
 	"tailoring"
-], _ = 3e4, v = 36e5, y = [
+], v = 3e4, y = 36e5, b = [
 	{
 		dx: 0,
 		dy: 0
@@ -6010,36 +6014,36 @@ var g = [
 		dy: 1
 	}
 ];
-function b(e) {
+function x(e) {
 	return e <= 1 ? 1 : e <= 9 ? 9 : 25;
 }
-function x(e, t) {
-	return y.slice(0, b(t)).map((t) => ({
+function S(e, t) {
+	return b.slice(0, x(t)).map((t) => ({
 		x: e.x + t.dx,
 		y: e.y + t.dy
 	}));
 }
-var S = [
+var C = [
 	"id",
 	"name",
 	"level",
 	"minLevel",
 	"homes",
 	"pinned"
-], C = ["x", "y"];
-function w(e) {
+], w = ["x", "y"];
+function T(e) {
 	return typeof e == "object" && !!e && !Array.isArray(e);
 }
-function T(e) {
+function E(e) {
 	return typeof e == "number" && Number.isInteger(e);
 }
-function E(e, t, n) {
+function D(e, t, n) {
 	let r = [];
 	return e.forEach((e, i) => {
 		let a = `${t}[${i}]`;
-		if (!w(e) || !T(e.x) || !T(e.y)) n.push(`${a} must be a tile with whole numbers x and y.`);
+		if (!T(e) || !E(e.x) || !E(e.y)) n.push(`${a} must be a tile with whole numbers x and y.`);
 		else {
-			for (let t of Object.keys(e)) C.includes(t) || n.push(`${a}: the key "${t}" is not part of the format.`);
+			for (let t of Object.keys(e)) w.includes(t) || n.push(`${a}: the key "${t}" is not part of the format.`);
 			r.push({
 				x: e.x,
 				y: e.y,
@@ -6048,20 +6052,20 @@ function E(e, t, n) {
 		}
 	}), r;
 }
-function D(e, t, n) {
+function O(e, t, n) {
 	if (!Array.isArray(e)) return ["markers.spots must be a list."];
 	let r = [];
 	e.length > 200 && r.push("markers.spots has more than 200 spots.");
 	let i = /* @__PURE__ */ new Set();
-	for (let e of Array.isArray(t) ? t : []) w(e) && T(e.x) && T(e.y) && T(e.level) && i.add(`${e.level},${e.x},${e.y}`);
+	for (let e of Array.isArray(t) ? t : []) T(e) && E(e.x) && E(e.y) && E(e.level) && i.add(`${e.level},${e.x},${e.y}`);
 	let a = /* @__PURE__ */ new Map(), o = /* @__PURE__ */ new Map();
 	return e.slice(0, 200).forEach((e, t) => {
 		let s = `markers.spots[${t}]`;
-		if (!w(e)) {
+		if (!T(e)) {
 			r.push(`${s} must be an object.`);
 			return;
 		}
-		for (let t of Object.keys(e)) S.includes(t) || r.push(`${s}: the key "${t}" is not part of the format.`);
+		for (let t of Object.keys(e)) C.includes(t) || r.push(`${s}: the key "${t}" is not part of the format.`);
 		let c = e.id;
 		if (typeof c != "string" || !/^[a-z0-9-]+$/.test(c)) r.push(`${s}: "id" must be a lower-case slug (a to z, 0 to 9 and -).`);
 		else {
@@ -6070,16 +6074,16 @@ function D(e, t, n) {
 		}
 		let l = e.name;
 		(typeof l != "string" || l.length < 1 || l.length > 40) && r.push(`${s}: "name" must be 1 to 40 characters.`);
-		let u = e.level, d = T(u) && u >= 0 && u < n;
+		let u = e.level, d = E(u) && u >= 0 && u < n;
 		d || r.push(`${s}: "level" must be a whole number of a level of the map (0 to ${n - 1}).`);
 		let f = e.minLevel;
-		(!T(f) || f < 1 || f > 100) && r.push(`${s}: "minLevel" must be a whole number from 1 to 100.`);
+		(!E(f) || f < 1 || f > 100) && r.push(`${s}: "minLevel" must be a whole number from 1 to 100.`);
 		let p = e.homes, m = /* @__PURE__ */ new Set();
 		if (!Array.isArray(p)) r.push(`${s}: "homes" must be a list of tiles.`);
 		else if (p.length === 0) r.push(`${s} has no home; a spot needs 1 to 200.`);
 		else {
 			p.length > 200 && r.push(`${s} has more than 200 homes.`);
-			for (let { x: e, y: n, index: a } of E(p.slice(0, 200), `${s}.homes`, r)) {
+			for (let { x: e, y: n, index: a } of D(p.slice(0, 200), `${s}.homes`, r)) {
 				let c = `${s}.homes[${a}]: (${e}, ${n})`, l = `${u},${e},${n}`;
 				if (m.has(`${e},${n}`)) {
 					r.push(`${c} is listed twice in this spot.`);
@@ -6096,51 +6100,51 @@ function D(e, t, n) {
 			if (!Array.isArray(h)) r.push(`${s}: "pinned" must be a list of tiles.`);
 			else {
 				let e = /* @__PURE__ */ new Set();
-				for (let { x: t, y: n, index: i } of E(h, `${s}.pinned`, r)) e.has(`${t},${n}`) ? r.push(`${s}.pinned[${i}]: (${t}, ${n}) is listed twice.`) : m.has(`${t},${n}`) || r.push(`${s}.pinned[${i}]: (${t}, ${n}) is not one of the homes of this spot.`), e.add(`${t},${n}`);
+				for (let { x: t, y: n, index: i } of D(h, `${s}.pinned`, r)) e.has(`${t},${n}`) ? r.push(`${s}.pinned[${i}]: (${t}, ${n}) is listed twice.`) : m.has(`${t},${n}`) || r.push(`${s}.pinned[${i}]: (${t}, ${n}) is not one of the homes of this spot.`), e.add(`${t},${n}`);
 			}
 		}
 	}), r;
 }
 // ../../packages/shared/src/zone.ts
-var O = ["kind", "area"], k = [
+var k = ["kind", "area"], A = [
 	"x0",
 	"y0",
 	"x1",
 	"y1"
 ];
-function A(e) {
+function j(e) {
 	return typeof e == "object" && !!e && !Array.isArray(e);
 }
-function j(e, t, n) {
+function M(e, t, n) {
 	if (!Array.isArray(e)) return ["markers.zones must be a list."];
 	let r = [];
 	return e.forEach((e, i) => {
 		let a = `markers.zones[${i}]`;
-		if (!A(e)) {
+		if (!j(e)) {
 			r.push(`${a} must be an object.`);
 			return;
 		}
-		for (let t of Object.keys(e)) O.includes(t) || r.push(`${a}: the key "${t}" is not part of the format.`);
+		for (let t of Object.keys(e)) k.includes(t) || r.push(`${a}: the key "${t}" is not part of the format.`);
 		e.kind !== "protection" && r.push(`${a}: "kind" must be "protection".`);
 		let o = e.area;
-		if (!A(o)) {
+		if (!j(o)) {
 			r.push(`${a}: "area" must be an object with x0, y0, x1 and y1.`);
 			return;
 		}
-		for (let e of Object.keys(o)) k.includes(e) || r.push(`${a}.area: the key "${e}" is not part of the format.`);
+		for (let e of Object.keys(o)) A.includes(e) || r.push(`${a}.area: the key "${e}" is not part of the format.`);
 		let s = !0;
-		for (let e of k) typeof o[e] == "number" && Number.isInteger(o[e]) || (r.push(`${a}.area: "${e}" must be a whole number.`), s = !1);
+		for (let e of A) typeof o[e] == "number" && Number.isInteger(o[e]) || (r.push(`${a}.area: "${e}" must be a whole number.`), s = !1);
 		if (!s) return;
 		let { x0: c, y0: l, x1: u, y1: d } = o;
 		(c > u || l > d) && r.push(`${a}.area: x0 and y0 must not be greater than x1 and y1.`), Number.isFinite(t) && Number.isFinite(n) && (c < 0 || l < 0 || u >= t || d >= n) && r.push(`${a}.area: the rectangle must lie inside the map (${t} by ${n} tiles).`);
 	}), r;
 }
-var M = ["forge", "loom"], N = [
+var N = ["forge", "loom"], ee = [
 	"north",
 	"south",
 	"west",
 	"east"
-], ee = [
+], te = [
 	"north",
 	"east",
 	"south",
@@ -6149,7 +6153,7 @@ var M = ["forge", "loom"], N = [
 function P(e, t, n, r) {
 	return e.level === r && t >= e.x0 && t <= e.x1 && n >= e.y0 && n <= e.y1;
 }
-var te = "none", ne = 2, re = 16, ie = [
+var ne = "none", re = 2, ie = 16, ae = [
 	"x",
 	"y",
 	"level",
@@ -6159,7 +6163,7 @@ var te = "none", ne = 2, re = 16, ie = [
 	"lit",
 	"loot",
 	"quest"
-], ae = [
+], oe = [
 	"id",
 	"kind",
 	"x",
@@ -6168,7 +6172,7 @@ var te = "none", ne = 2, re = 16, ie = [
 	"facing",
 	"push"
 ];
-function oe(e, t, n, r) {
+function se(e, t, n, r) {
 	if (!Number.isInteger(t) || !Number.isInteger(n) || !Number.isInteger(r)) return 1;
 	let i = e.levels[t];
 	return i === void 0 || n < 0 || r < 0 || n >= e.widthTiles || r >= e.heightTiles ? 1 : i[r * e.widthTiles + n] ?? 1;
@@ -6182,9 +6186,9 @@ function F(e, t, n, r, i) {
 	let l = c[(i - s * 16) * 16 + (r - o * 16)];
 	return l === void 0 ? 0 : l;
 }
-function se(e, t) {
+function ce(e, t) {
 	let n = /* @__PURE__ */ new Map(), r = /* @__PURE__ */ new Map(), i = /* @__PURE__ */ new Set(), a = /* @__PURE__ */ new Set(), o = /* @__PURE__ */ new Set(), s = /* @__PURE__ */ new Set(), c = /* @__PURE__ */ new Set(), l = /* @__PURE__ */ new Set(), u = /* @__PURE__ */ new Set(), d = /* @__PURE__ */ new Set(), f = /* @__PURE__ */ new Set(), p = /* @__PURE__ */ new Map(), m = /* @__PURE__ */ new Map(), h = /* @__PURE__ */ new Map(), g = /* @__PURE__ */ new Map();
-	for (let e of t.tiles) e.walkCost !== void 0 && g.set(e.id, e.walkCost), e.swing !== void 0 && h.set(e.id, N.indexOf(e.swing) + 1), e.herb !== void 0 && p.set(e.id, { item: e.herb }), e.node !== void 0 && p.set(e.id, {
+	for (let e of t.tiles) e.walkCost !== void 0 && g.set(e.id, e.walkCost), e.swing !== void 0 && h.set(e.id, ee.indexOf(e.swing) + 1), e.herb !== void 0 && p.set(e.id, { item: e.herb }), e.node !== void 0 && p.set(e.id, {
 		item: e.node.item,
 		trade: e.node.trade,
 		regrowMs: e.node.regrowMs
@@ -6247,17 +6251,17 @@ function se(e, t) {
 	}, M = g.size === 0 ? j : {
 		...j,
 		costs: x
-	}, ee = E.length === 0 ? M : {
+	}, N = E.length === 0 ? M : {
 		...M,
 		portals: E
-	}, P = S.length === 0 ? ee : {
-		...ee,
+	}, te = S.length === 0 ? N : {
+		...N,
 		herbs: S
-	}, te = C.length === 0 ? P : {
-		...P,
-		workplaces: C
-	}, ne = O.length === 0 ? te : {
+	}, P = C.length === 0 ? te : {
 		...te,
+		workplaces: C
+	}, ne = O.length === 0 ? P : {
+		...P,
 		gates: O
 	}, re = A.length === 0 ? ne : {
 		...ne,
@@ -6274,10 +6278,10 @@ function se(e, t) {
 		towns: se
 	};
 }
-function ce(e, t, n) {
+function le(e, t, n) {
 	return (e ?? []).find((e) => t >= e.area.x0 && t <= e.area.x1 && n >= e.area.y0 && n <= e.area.y1)?.id ?? "none";
 }
-function le(e, t, n, r) {
+function ue(e, t, n, r) {
 	let i = (e) => e.level === t && e.x === n && e.y === r;
 	return (e.stairs ?? []).find(i) ?? (e.portals ?? []).find(i);
 }
@@ -6290,14 +6294,14 @@ function L(e) {
 function R(e) {
 	return typeof e == "string" && e.length > 0;
 }
-function ue(e) {
+function de(e) {
 	return typeof e == "string" && /^[a-z0-9-]+$/.test(e);
 }
-var de = 100, fe = 1e3;
+var fe = 100, pe = 1e3;
 function z(e) {
-	return e.length > de;
+	return e.length > fe;
 }
-function pe(e, t, n, r) {
+function me(e, t, n, r) {
 	let { x0: i, y0: a, x1: o, y1: s } = r, c = (r, i) => t.get(F(e, n, 0, r, i))?.blocks === !1, l = (r, i) => c(r, i) && t.get(F(e, n, 1, r, i))?.blocks !== !0, u = 0;
 	for (let r = a; r <= s; r += 1) for (let d = i; d <= o; d += 1) if ((d === i || d === o || r === a || r === s) && t.get(F(e, n, 1, d, r))?.opens === "door" && c(d, r) && (u += 1, d === i ? l(d - 1, r) : d === o ? l(d + 1, r) : l(d, r + (r === a ? -1 : 1)))) return null;
 	return u === 0 ? "door" : "outside";
@@ -6305,7 +6309,7 @@ function pe(e, t, n, r) {
 function B(e, t, n, r) {
 	for (let i of Object.keys(e)) t.includes(i) || r.push(`${n}: the key "${i}" is not part of the format.`);
 }
-function me(e, t) {
+function he(e, t) {
 	let n = /* @__PURE__ */ new Map();
 	if (!I(e)) return t.push("The tile types file is not an object."), n;
 	B(e, ["format", "tiles"], "The tile types file", t), e.format !== 1 && t.push("The tile types file must have format 1.");
@@ -6329,7 +6333,7 @@ function me(e, t) {
 		let u = e.opens;
 		u === void 0 ? e.openImage !== void 0 && (t.push(`${o}: "openImage" is only allowed with "opens".`), s = !1) : u !== "door" && u !== "window" ? (t.push(`${o}: "opens" must be "door" or "window".`), s = !1) : (c !== 1 && (t.push(`${o}: a tile type that opens must be on layer 1.`), s = !1), l !== !0 && (t.push(`${o}: a tile type that opens must block.`), s = !1), R(e.openImage) || (t.push(`${o}: a tile type that opens needs an "openImage" that is a non-empty string.`), s = !1));
 		let d = e.swing;
-		d !== void 0 && (N.some((e) => e === d) ? u !== "door" && (t.push(`${o}: "swing" is only allowed on a door (a type with "opens": "door").`), s = !1) : (t.push(`${o}: "swing" must be "north", "south", "west" or "east".`), s = !1));
+		d !== void 0 && (ee.some((e) => e === d) ? u !== "door" && (t.push(`${o}: "swing" is only allowed on a door (a type with "opens": "door").`), s = !1) : (t.push(`${o}: "swing" must be "north", "south", "west" or "east".`), s = !1));
 		let f = e.container;
 		f !== void 0 && (f === !0 ? c === 1 ? l === !0 ? u !== void 0 && (t.push(`${o}: a container tile type cannot open.`), s = !1) : (t.push(`${o}: a container tile type must block.`), s = !1) : (t.push(`${o}: a container tile type must be on layer 1.`), s = !1) : (t.push(`${o}: "container" must be true when present.`), s = !1));
 		let p = e.bed;
@@ -6353,8 +6357,8 @@ function me(e, t) {
 			e.workplace,
 			e.depot
 		].some((e) => e !== void 0) && (t.push(`${o}: a gate tile type cannot be a door, window, container, bed, herb, node, workplace or depot.`), s = !1) : (t.push(`${o}: a gate tile type must block.`), s = !1) : (t.push(`${o}: a gate tile type must be on layer 1.`), s = !1) : (t.push(`${o}: "gate" must be true when present.`), s = !1));
-		let _ = e.stall;
-		_ !== void 0 && (_ === !0 ? c === 1 ? l === !0 ? [
+		let g = e.stall;
+		g !== void 0 && (g === !0 ? c === 1 ? l === !0 ? [
 			u,
 			f,
 			p,
@@ -6374,7 +6378,7 @@ function me(e, t) {
 			e.workplace,
 			e.depot,
 			h,
-			_,
+			g,
 			e.quest
 		].some((e) => e !== void 0) && (t.push(`${o}: a letter box tile type cannot be a door, window, container, bed, herb, node, workplace, depot, gate, stall or quest chest.`), s = !1) : (t.push(`${o}: a letter box tile type must block.`), s = !1) : (t.push(`${o}: a letter box tile type must be on layer 1.`), s = !1) : (t.push(`${o}: "mailbox" must be true when present.`), s = !1));
 		let y = e.walkCost;
@@ -6384,7 +6388,7 @@ function me(e, t) {
 			"trade",
 			"item",
 			"regrowMs"
-		], `${o} node`, t), g.some((e) => e === S.trade) || (t.push(`${o}: the node "trade" must be one of ${g.join(", ")}.`), s = !1), R(S.item) || (t.push(`${o}: the node "item" must be the id of an item, a non-empty string.`), s = !1), (!L(S.regrowMs) || S.regrowMs < 1) && (t.push(`${o}: the node "regrowMs" must be a whole number of milliseconds, 1 or more.`), s = !1)) : (t.push(`${o}: "node" must be an object with "trade", "item" and "regrowMs".`), s = !1)), S !== void 0 && !R(e.pickedImage) && (t.push(`${o}: a node tile type needs a "pickedImage" that is a non-empty string.`), s = !1), b === void 0 ? e.pickedImage !== void 0 && S === void 0 && (t.push(`${o}: "pickedImage" is only allowed with "herb" or "node".`), s = !1) : (R(b) || (t.push(`${o}: "herb" must be the id of an item, a non-empty string.`), s = !1), R(e.pickedImage) || (t.push(`${o}: a herb tile type needs a "pickedImage" that is a non-empty string.`), s = !1)), x !== void 0 && x !== !0 && !M.some((e) => e === x) && (t.push(`${o}: "workplace" must be true when present, or "forge" or "loom".`), s = !1), (b !== void 0 || x !== void 0 || S !== void 0) && (c === 1 ? l !== !0 && (t.push(`${o}: a herb or workplace tile type must block.`), s = !1) : (t.push(`${o}: a herb or workplace tile type must be on layer 1.`), s = !1), [
+		], `${o} node`, t), _.some((e) => e === S.trade) || (t.push(`${o}: the node "trade" must be one of ${_.join(", ")}.`), s = !1), R(S.item) || (t.push(`${o}: the node "item" must be the id of an item, a non-empty string.`), s = !1), (!L(S.regrowMs) || S.regrowMs < 1) && (t.push(`${o}: the node "regrowMs" must be a whole number of milliseconds, 1 or more.`), s = !1)) : (t.push(`${o}: "node" must be an object with "trade", "item" and "regrowMs".`), s = !1)), S !== void 0 && !R(e.pickedImage) && (t.push(`${o}: a node tile type needs a "pickedImage" that is a non-empty string.`), s = !1), b === void 0 ? e.pickedImage !== void 0 && S === void 0 && (t.push(`${o}: "pickedImage" is only allowed with "herb" or "node".`), s = !1) : (R(b) || (t.push(`${o}: "herb" must be the id of an item, a non-empty string.`), s = !1), R(e.pickedImage) || (t.push(`${o}: a herb tile type needs a "pickedImage" that is a non-empty string.`), s = !1)), x !== void 0 && x !== !0 && !N.some((e) => e === x) && (t.push(`${o}: "workplace" must be true when present, or "forge" or "loom".`), s = !1), (b !== void 0 || x !== void 0 || S !== void 0) && (c === 1 ? l !== !0 && (t.push(`${o}: a herb or workplace tile type must block.`), s = !1) : (t.push(`${o}: a herb or workplace tile type must be on layer 1.`), s = !1), [
 			u,
 			f,
 			p,
@@ -6402,9 +6406,9 @@ function me(e, t) {
 			b,
 			S,
 			C
-		].some((e) => e !== void 0) ? (t.push(`${o}: a door, window, gate, depot, herb, node or quest chest cannot be movable.`), s = !1) : _ === void 0 ? v !== void 0 && (t.push(`${o}: a letter box cannot be movable.`), s = !1) : (t.push(`${o}: a stall stand cannot be movable.`), s = !1) : (t.push(`${o}: a movable tile type must be on layer 1.`), s = !1) : (t.push(`${o}: "movable" must be true when present.`), s = !1));
+		].some((e) => e !== void 0) ? (t.push(`${o}: a door, window, gate, depot, herb, node or quest chest cannot be movable.`), s = !1) : g === void 0 ? v !== void 0 && (t.push(`${o}: a letter box cannot be movable.`), s = !1) : (t.push(`${o}: a stall stand cannot be movable.`), s = !1) : (t.push(`${o}: a movable tile type must be on layer 1.`), s = !1) : (t.push(`${o}: "movable" must be true when present.`), s = !1));
 		let T = e.joined;
-		T !== void 0 && (N.some((e) => e === T) ? c !== 1 && (t.push(`${o}: a joined tile type must be on layer 1.`), s = !1) : (t.push(`${o}: "joined" must be "north", "south", "west" or "east".`), s = !1));
+		T !== void 0 && (ee.some((e) => e === T) ? c !== 1 && (t.push(`${o}: a joined tile type must be on layer 1.`), s = !1) : (t.push(`${o}: "joined" must be "north", "south", "west" or "east".`), s = !1));
 		let E = e.turnsTo;
 		E !== void 0 && (!L(E) || E < 1) && (t.push(`${o}: "turnsTo" must be the id of a tile type, a whole number of 1 or more.`), s = !1);
 		let D = e.item;
@@ -6421,7 +6425,7 @@ function me(e, t) {
 			x,
 			m,
 			h,
-			_,
+			g,
 			v,
 			C,
 			w,
@@ -6434,16 +6438,16 @@ function me(e, t) {
 			f,
 			u,
 			p,
-			_,
+			g,
 			v,
 			C,
 			k
 		].some((e) => e !== void 0) && (t.push(`${o}: a joined thing, container, door, window, bed, stall, letter box, quest chest or torch cannot be passable.`), s = !1) : (t.push(`${o}: "passable" is only for a movable tile type.`), s = !1) : (t.push(`${o}: "passable" must be true when present.`), s = !1));
-		let ee = e.raises;
-		ee !== void 0 && (ee !== 1 && ee !== 2 && ee !== 3 ? (t.push(`${o}: "raises" must be 1, 2 or 3.`), s = !1) : c !== 1 && (t.push(`${o}: a tile type that raises must be on layer 1.`), s = !1)), s && L(a) && n.set(a, e);
-	}), _e(r, t), n;
+		let M = e.raises;
+		M !== void 0 && (M !== 1 && M !== 2 && M !== 3 ? (t.push(`${o}: "raises" must be 1, 2 or 3.`), s = !1) : c !== 1 && (t.push(`${o}: a tile type that raises must be on layer 1.`), s = !1)), s && L(a) && n.set(a, e);
+	}), ve(r, t), n;
 }
-var he = [
+var ge = [
 	"layer",
 	"blocks",
 	"movable",
@@ -6451,13 +6455,13 @@ var he = [
 	"item",
 	"passable",
 	"raises"
-], ge = /* @__PURE__ */ new Map([
+], _e = /* @__PURE__ */ new Map([
 	["east", "south"],
 	["south", "east"],
 	["west", "north"],
 	["north", "west"]
 ]);
-function _e(e, t) {
+function ve(e, t) {
 	let n = /* @__PURE__ */ new Map(), r = /* @__PURE__ */ new Map();
 	for (let t of e) if (I(t) && L(t.id) && !n.has(t.id)) {
 		n.set(t.id, t);
@@ -6481,21 +6485,21 @@ function _e(e, t) {
 			continue;
 		}
 		let s = n.get(e);
-		for (let r of i.slice(1)) for (let i of he) n.get(r)[i] !== s[i] && t.push(`tile type ${r} turns with tile type ${e} and must have the same ${i}.`);
+		for (let r of i.slice(1)) for (let i of ge) n.get(r)[i] !== s[i] && t.push(`tile type ${r} turns with tile type ${e} and must have the same ${i}.`);
 		for (let e of i) {
 			let i = r.get(e), a = n.get(e).joined, o = n.get(i).joined;
 			if (a === void 0 != (o === void 0)) {
 				t.push(`tile type ${e} and tile type ${i} turn into each other, so both or neither must be "joined".`);
 				break;
 			}
-			if (typeof a == "string" && ge.get(a) !== o) {
+			if (typeof a == "string" && _e.get(a) !== o) {
 				t.push(`tile type ${e}: "joined" must swap between "east" and "south" (the half that stays) or between "west" and "north" (the half that moves) when it turns to tile type ${i}, which has "joined" "${String(o)}".`);
 				break;
 			}
 		}
 	}
 }
-function ve(e, t, n, r) {
+function ye(e, t, n, r) {
 	let i = new Set([...t].filter(([, e]) => e[r] === !0).map(([e]) => e)), a = [];
 	if (i.size === 0) return a;
 	for (let t = 0; t < n; t += 1) (e.levels[t]?.layers[1])?.forEach((n, r) => {
@@ -6509,7 +6513,7 @@ function ve(e, t, n, r) {
 	});
 	return a.sort((e, t) => e.level - t.level || e.y - t.y || e.x - t.x);
 }
-function ye(e, t, n) {
+function be(e, t, n) {
 	if (!Array.isArray(e)) return ["markers.towns must be a list."];
 	let r = [], i = /* @__PURE__ */ new Set(), a = /* @__PURE__ */ new Set(), o = [];
 	return e.forEach((e, s) => {
@@ -6524,9 +6528,9 @@ function ye(e, t, n) {
 			"area"
 		], c, r);
 		let l = e.id;
-		ue(l) ? l === "none" ? r.push(`${c}: the id "${te}" is reserved for the ground that is in no town.`) : i.has(l) ? r.push(`${c} has the same id as an earlier town.`) : i.add(l) : r.push(`${c}: id must be made of the characters a to z, 0 to 9 and "-" only.`);
+		de(l) ? l === "none" ? r.push(`${c}: the id "${ne}" is reserved for the ground that is in no town.`) : i.has(l) ? r.push(`${c} has the same id as an earlier town.`) : i.add(l) : r.push(`${c}: id must be made of the characters a to z, 0 to 9 and "-" only.`);
 		let u = e.name, d = typeof u == "string" ? Array.from(u).length : 0;
-		typeof u != "string" || d < ne || d > re || u !== u.trim() ? r.push(`${c}: name must be ${ne} to ${re} characters with no space at either end.`) : a.has(u.toLowerCase()) ? r.push(`${c} has the same name as an earlier town.`) : a.add(u.toLowerCase());
+		typeof u != "string" || d < re || d > ie || u !== u.trim() ? r.push(`${c}: name must be ${re} to ${ie} characters with no space at either end.`) : a.has(u.toLowerCase()) ? r.push(`${c} has the same name as an earlier town.`) : a.add(u.toLowerCase());
 		let f = e.area;
 		if (!I(f) || ![
 			"x0",
@@ -6558,7 +6562,7 @@ function ye(e, t, n) {
 		}
 	}), r;
 }
-function be(e, t, n, r, i) {
+function xe(e, t, n, r, i) {
 	for (let a = 0; a < r; a += 1) for (let r = n.y0; r <= n.y1; r += 1) for (let o = n.x0; o <= n.x1; o += 1) if (t.get(F(e, a, 1, o, r))?.[i] === !0) return {
 		x: o,
 		y: r,
@@ -6577,11 +6581,11 @@ function H(e, t, n, r, i, a) {
 	let o = !0;
 	return (e.level < 0 || e.level >= i) && (a.push(`${t}: level ${e.level} does not exist.`), o = !1), (e.x < 0 || e.y < 0 || e.x >= n || e.y >= r) && (a.push(`${t}: tile (${e.x}, ${e.y}) is outside the map.`), o = !1), o;
 }
-function xe(e, t, n, r, i, a) {
+function Se(e, t, n, r, i, a) {
 	let o = [];
-	return we(e, t, o, n, r, i, a), z(o) && (o.length = de, o.push(`There are more than ${de} problems; the rest are not listed.`)), o;
+	return Te(e, t, o, n, r, i, a), z(o) && (o.length = fe, o.push(`There are more than ${fe} problems; the rest are not listed.`)), o;
 }
-function Se(e) {
+function Ce(e) {
 	let t = I(e.markers) ? e.markers : {}, n = t.start, r = t.portals, i = t.stairs, a = t.gates, o = t.spawns, s = /* @__PURE__ */ new Map(), c = (e, t) => {
 		I(e) && L(e.x) && L(e.y) && L(e.level) && s.set(`${e.level},${e.x},${e.y}`, t);
 	};
@@ -6591,7 +6595,7 @@ function Se(e) {
 	for (let e of Array.isArray(i) ? i : []) c(I(e) ? e.to : void 0, "a stairs landing");
 	for (let t of Array.isArray(r) ? r : []) c(I(t) && t.toMap === e.name ? t.to : void 0, "a portal landing");
 	for (let e of Array.isArray(a) ? a : []) for (let t of I(e) && Array.isArray(e.to) ? e.to : []) c(t, "a gate landing");
-	let l = t.zones !== void 0 && j(t.zones, Infinity, Infinity).length === 0 ? t.zones : [], u = /* @__PURE__ */ new Set();
+	let l = t.zones !== void 0 && M(t.zones, Infinity, Infinity).length === 0 ? t.zones : [], u = /* @__PURE__ */ new Set();
 	for (let e of Array.isArray(t.npcs) ? t.npcs : []) I(e) && L(e.x) && L(e.y) && L(e.level) && u.add(`${e.level},${e.x},${e.y}`);
 	let d = /* @__PURE__ */ new Map();
 	return (Array.isArray(o) ? o : []).forEach((e, t) => {
@@ -6606,12 +6610,12 @@ function Se(e) {
 		spawnTiles: d
 	};
 }
-function Ce(e, t, n, r, i, a, o, s, c) {
+function we(e, t, n, r, i, a, o, s, c) {
 	let l = e, u = s >= 0 && c >= 0 && s < r && c < i, d = n && u ? t.get(F(l, o, 0, s, c)) : void 0, f = n && u ? t.get(F(l, o, 1, s, c)) : void 0, p = u && (!n || d !== void 0 && !d.blocks && !(f !== void 0 && f.blocks)), m = `${o},${s},${c}`, h = a.taken.has(m) || a.spawnTiles.has(m) || a.npcTilesOf.has(m), g = a.zones.some((e) => s >= e.area.x0 && s <= e.area.x1 && c >= e.area.y0 && c <= e.area.y1);
 	return !p || h || g;
 }
-function we(e, t, n, r, i, a, o) {
-	let s = me(t, n);
+function Te(e, t, n, r, i, a, o) {
+	let s = he(t, n);
 	if (!I(e)) {
 		n.push("The map is not an object.");
 		return;
@@ -6624,7 +6628,7 @@ function we(e, t, n, r, i, a, o) {
 		"levels",
 		"groundLevel",
 		"markers"
-	], "The map", n), e.format !== 1 && n.push("The map must have format 1."), ue(e.name) || n.push("The map name must be made of the characters a to z, 0 to 9 and \"-\" only.");
+	], "The map", n), e.format !== 1 && n.push("The map must have format 1."), de(e.name) || n.push("The map name must be made of the characters a to z, 0 to 9 and \"-\" only.");
 	let c = e.widthChunks, l = e.heightChunks, u = !0;
 	for (let [e, t] of [["widthChunks", c], ["heightChunks", l]]) (!L(t) || t < 1 || t > 64) && (n.push(`${e} must be a whole number from 1 to 64.`), u = !1);
 	let d = e.levels, f = !0;
@@ -6678,7 +6682,7 @@ function we(e, t, n, r, i, a, o) {
 			}
 		});
 	}
-	let h = u && f && n.length === m, g = u ? c * 16 : 0, x = u ? l * 16 : 0, S = Array.isArray(d) ? d.length : 0, C = e.markers;
+	let h = u && f && n.length === m, g = u ? c * 16 : 0, _ = u ? l * 16 : 0, S = Array.isArray(d) ? d.length : 0, C = e.markers;
 	if (!I(C)) {
 		n.push("The map must have a \"markers\" object.");
 		return;
@@ -6700,7 +6704,7 @@ function we(e, t, n, r, i, a, o) {
 		"things"
 	], "markers", n);
 	let w = C.start;
-	if (V(w, "The start marker", n) && u && H(w, "The start marker", g, x, S, n) && h) {
+	if (V(w, "The start marker", n) && u && H(w, "The start marker", g, _, S, n) && h) {
 		let t = `The start marker at (${w.x}, ${w.y}) on level ${w.level}`, r = e, i = s.get(F(r, w.level, 0, w.x, w.y)), a = s.get(F(r, w.level, 1, w.x, w.y));
 		i === void 0 ? n.push(`${t} has no floor tile.`) : i.blocks ? n.push(`${t} is on a floor that cannot be walked on.`) : a !== void 0 && a.blocks && n.push(`${t} is on a solid tile.`);
 	}
@@ -6721,15 +6725,15 @@ function we(e, t, n, r, i, a, o) {
 			let o = `Stairs ${a}`;
 			if (!V(i, o, n, ["to", "facing"]) || !u) return;
 			let c = i.facing;
-			c !== void 0 && !ee.some((e) => e === c) && n.push(`${o} has a facing that is not north, east, south or west.`);
+			c !== void 0 && !te.some((e) => e === c) && n.push(`${o} has a facing that is not north, east, south or west.`);
 			let l = t.get(`${i.level},${i.x},${i.y}`);
-			if (l !== void 0 && l !== a && n.push(`${o} is on the same tile as stairs ${l}.`), H(i, o, g, x, S, n) && h) {
+			if (l !== void 0 && l !== a && n.push(`${o} is on the same tile as stairs ${l}.`), H(i, o, g, _, S, n) && h) {
 				let t = `${o} at (${i.x}, ${i.y}) on level ${i.level}`, r = e, a = s.get(F(r, i.level, 0, i.x, i.y)), c = s.get(F(r, i.level, 1, i.x, i.y));
 				a === void 0 ? n.push(`${t} has no floor tile.`) : a.blocks ? n.push(`${t} is on a floor that cannot be walked on.`) : c !== void 0 && c.blocks && n.push(`${t} is on a solid tile.`);
 			}
 			let d = i.to;
 			if (V(d, `${o} target`, n)) {
-				if (H(d, `${o} target`, g, x, S, n) && h) {
+				if (H(d, `${o} target`, g, _, S, n) && h) {
 					let t = `${o} target at (${d.x}, ${d.y}) on level ${d.level}`, r = s.get(F(e, d.level, 0, d.x, d.y)), i = s.get(F(e, d.level, 1, d.x, d.y));
 					r === void 0 ? n.push(`${t} has no floor tile.`) : r.blocks ? n.push(`${t} is on a floor that cannot be walked on.`) : i !== void 0 && i.blocks && n.push(`${t} is on a solid tile.`);
 				}
@@ -6738,15 +6742,15 @@ function we(e, t, n, r, i, a, o) {
 		});
 	}
 	let E = C.respawn;
-	if (E !== void 0 && V(E, "The respawn marker", n) && u && H(E, "The respawn marker", g, x, S, n) && h) {
+	if (E !== void 0 && V(E, "The respawn marker", n) && u && H(E, "The respawn marker", g, _, S, n) && h) {
 		let t = `The respawn marker at (${E.x}, ${E.y}) on level ${E.level}`, r = e, i = s.get(F(r, E.level, 0, E.x, E.y)), a = s.get(F(r, E.level, 1, E.x, E.y)), o = Array.isArray(T) && T.some((e) => I(e) && e.x === E.x && e.y === E.y && e.level === E.level);
 		i === void 0 ? n.push(`${t} has no floor tile.`) : i.blocks ? n.push(`${t} is on a floor that cannot be walked on.`) : a !== void 0 && a.blocks ? n.push(`${t} is on a solid tile.`) : o && n.push(`${t} is on a stairs tile.`);
 	}
-	let O = C.arrivals;
-	if (O !== void 0 && !Array.isArray(O)) n.push("markers.arrivals must be a list.");
-	else if (O !== void 0) {
+	let D = C.arrivals;
+	if (D !== void 0 && !Array.isArray(D)) n.push("markers.arrivals must be a list.");
+	else if (D !== void 0) {
 		let t = /* @__PURE__ */ new Set();
-		O.forEach((r, i) => {
+		D.forEach((r, i) => {
 			if (z(n)) return;
 			let a = `Arrival ${i}`;
 			if (!I(r)) {
@@ -6760,7 +6764,7 @@ function we(e, t, n, r, i, a, o) {
 				"level"
 			], a, n);
 			let o = r.id;
-			ue(o) ? t.has(o) ? n.push(`${a} has the same id as an earlier arrival.`) : t.add(o) : n.push(`${a}: id must be made of the characters a to z, 0 to 9 and "-" only.`);
+			de(o) ? t.has(o) ? n.push(`${a} has the same id as an earlier arrival.`) : t.add(o) : n.push(`${a}: id must be made of the characters a to z, 0 to 9 and "-" only.`);
 			let c = r.x, l = r.y, d = r.level;
 			if (!L(c) || !L(l) || !L(d)) {
 				n.push(`${a} must have whole numbers x, y and level.`);
@@ -6770,15 +6774,15 @@ function we(e, t, n, r, i, a, o) {
 				x: c,
 				y: l,
 				level: d
-			}, a, g, x, S, n) || !h) return;
-			let f = `${a} at (${c}, ${l}) on level ${d}`, p = e, m = s.get(F(p, d, 0, c, l)), _ = s.get(F(p, d, 1, c, l)), v = (e) => Array.isArray(e) && e.some((e) => I(e) && e.x === c && e.y === l && e.level === d);
-			m === void 0 ? n.push(`${f} has no floor tile.`) : m.blocks ? n.push(`${f} is on a floor that cannot be walked on.`) : _ !== void 0 && _.blocks ? n.push(`${f} is on a solid tile.`) : v(T) ? n.push(`${f} is on a stairs tile.`) : v(C.portals) && n.push(`${f} is on a portal tile.`);
+			}, a, g, _, S, n) || !h) return;
+			let f = `${a} at (${c}, ${l}) on level ${d}`, p = e, m = s.get(F(p, d, 0, c, l)), v = s.get(F(p, d, 1, c, l)), y = (e) => Array.isArray(e) && e.some((e) => I(e) && e.x === c && e.y === l && e.level === d);
+			m === void 0 ? n.push(`${f} has no floor tile.`) : m.blocks ? n.push(`${f} is on a floor that cannot be walked on.`) : v !== void 0 && v.blocks ? n.push(`${f} is on a solid tile.`) : y(T) ? n.push(`${f} is on a stairs tile.`) : y(C.portals) && n.push(`${f} is on a portal tile.`);
 		});
 	}
 	let k = C.houses;
 	if (k !== void 0 && !Array.isArray(k)) n.push("markers.houses must be a list.");
 	else if (k !== void 0) {
-		k.length > fe && n.push(`markers.houses must hold at most ${fe} houses.`);
+		k.length > pe && n.push(`markers.houses must hold at most ${pe} houses.`);
 		let t = /* @__PURE__ */ new Set(), r = /* @__PURE__ */ new Set(), i = [];
 		k.forEach((a, o) => {
 			if (z(n)) return;
@@ -6793,7 +6797,7 @@ function we(e, t, n, r, i, a, o) {
 				"sign",
 				"area",
 				"island"
-			], c, n), a.island !== void 0 && !ue(a.island) && n.push(`${c}: island must be made of the characters a to z, 0 to 9 and "-" only.`), ue(a.id) ? t.has(a.id) ? n.push(`${c} has the same id as an earlier house.`) : t.add(a.id) : n.push(`${c}: id must be made of the characters a to z, 0 to 9 and "-" only.`);
+			], c, n), a.island !== void 0 && !de(a.island) && n.push(`${c}: island must be made of the characters a to z, 0 to 9 and "-" only.`), de(a.id) ? t.has(a.id) ? n.push(`${c} has the same id as an earlier house.`) : t.add(a.id) : n.push(`${c}: id must be made of the characters a to z, 0 to 9 and "-" only.`);
 			let l = a.price;
 			(!L(l) || l < 1 || l > 1e6) && n.push(`${c}: price must be a whole number from 1 to 1000000.`);
 			let d = a.area, f;
@@ -6811,7 +6815,7 @@ function we(e, t, n, r, i, a, o) {
 					"y1"
 				], `${c} area`, n);
 				let e = d.x0, t = d.y0, r = d.x1, i = d.y1;
-				e > r || t > i ? n.push(`${c}: area must have x0 <= x1 and y0 <= y1.`) : u && (e < 0 || t < 0 || r >= g || i >= x) ? n.push(`${c}: area is outside the map.`) : f = {
+				e > r || t > i ? n.push(`${c}: area must have x0 <= x1 and y0 <= y1.`) : u && (e < 0 || t < 0 || r >= g || i >= _) ? n.push(`${c}: area is outside the map.`) : f = {
 					x0: e,
 					y0: t,
 					x1: r,
@@ -6829,35 +6833,35 @@ function we(e, t, n, r, i, a, o) {
 					});
 				}
 				if (f !== void 0 && u && h) {
-					let t = be(e, s, f, S, "depot");
+					let t = xe(e, s, f, S, "depot");
 					t !== void 0 && n.push(`${c} area holds a depot chest at (${t.x}, ${t.y}) on level ${t.level}.`);
-					let r = be(e, s, f, S, "stall");
+					let r = xe(e, s, f, S, "stall");
 					r !== void 0 && n.push(`${c} area holds a stall stand at (${r.x}, ${r.y}) on level ${r.level}.`);
-					let i = be(e, s, f, S, "mailbox");
+					let i = xe(e, s, f, S, "mailbox");
 					i !== void 0 && n.push(`${c} area holds a letter box at (${i.x}, ${i.y}) on level ${i.level}.`);
 				}
-				if (u && H(p, `${c} sign`, g, x, S, n) && h) {
+				if (u && H(p, `${c} sign`, g, _, S, n) && h) {
 					let t = F(e, p.level, 1, p.x, p.y), r = s.get(t);
 					t === 0 || (r === void 0 || !r.blocks ? n.push(`${c} sign at (${p.x}, ${p.y}) on level ${p.level} must be on a solid tile or an empty one.`) : r.opens !== void 0 || r.container === !0 || r.bed === !0 ? n.push(`${c} sign at (${p.x}, ${p.y}) on level ${p.level} cannot be on a door, window, chest or bed.`) : r.depot === !0 ? n.push(`${c} sign at (${p.x}, ${p.y}) on level ${p.level} cannot be on a depot chest.`) : (r.herb !== void 0 || r.node !== void 0 || r.workplace !== void 0) && n.push(`${c} sign at (${p.x}, ${p.y}) on level ${p.level} cannot be on a herb or a workplace.`));
-					let i = f === void 0 ? null : pe(e, s, p.level, f);
+					let i = f === void 0 ? null : me(e, s, p.level, f);
 					i === "door" ? n.push(`${c} has no door on the outer ring of its area on its ground level.`) : i === "outside" && n.push(`${c} has no door on the outer ring of its area with free ground outside it.`);
 				}
 			}
 		});
 	}
-	if (C.zones !== void 0) for (let e of j(C.zones, u ? g : Infinity, u ? x : Infinity)) {
+	if (C.zones !== void 0) for (let e of M(C.zones, u ? g : Infinity, u ? _ : Infinity)) {
 		if (z(n)) break;
 		n.push(e);
 	}
 	if (C.towns !== void 0) {
-		let t = ye(C.towns, u ? g : Infinity, u ? x : Infinity);
+		let t = be(C.towns, u ? g : Infinity, u ? _ : Infinity);
 		for (let e of t) {
 			if (z(n)) break;
 			n.push(e);
 		}
 		if (t.length === 0 && C.towns.length > 0 && u) {
 			let t = C.towns;
-			if (I(w) && L(w.x) && L(w.y) && ce(t, w.x, w.y) === "none" && n.push("The start marker is in no town."), Array.isArray(k) && k.forEach((e, r) => {
+			if (I(w) && L(w.x) && L(w.y) && le(t, w.x, w.y) === "none" && n.push("The start marker is in no town."), Array.isArray(k) && k.forEach((e, r) => {
 				let i = I(e) ? e.area : void 0;
 				if (I(i) && [
 					"x0",
@@ -6865,7 +6869,7 @@ function we(e, t, n, r, i, a, o) {
 					"x1",
 					"y1"
 				].every((e) => L(i[e]))) {
-					let e = (e, n) => ce(t, e, n), a = /* @__PURE__ */ new Set([
+					let e = (e, n) => le(t, e, n), a = /* @__PURE__ */ new Set([
 						e(i.x0, i.y0),
 						e(i.x1, i.y0),
 						e(i.x0, i.y1),
@@ -6877,10 +6881,10 @@ function we(e, t, n, r, i, a, o) {
 				["depot", "depot chest"],
 				["stall", "stall stand"],
 				["mailbox", "letter box"]
-			]) for (let a of ve(e, s, S, r)) ce(t, a.x, a.y) === "none" && !z(n) && n.push(`The ${i} at (${a.x}, ${a.y}) on level ${a.level} is in no town.`);
+			]) for (let a of ye(e, s, S, r)) le(t, a.x, a.y) === "none" && !z(n) && n.push(`The ${i} at (${a.x}, ${a.y}) on level ${a.level} is in no town.`);
 		}
 	}
-	if (C.spots !== void 0) for (let e of D(C.spots, C.spawns, S)) {
+	if (C.spots !== void 0) for (let e of O(C.spots, C.spawns, S)) {
 		if (z(n)) break;
 		n.push(e);
 	}
@@ -6904,35 +6908,35 @@ function we(e, t, n, r, i, a, o) {
 			if (z(n)) return;
 			let s = `Portal ${o}`;
 			if (!V(a, s, n, ["toMap", "to"])) return;
-			let c = u && H(a, s, g, x, S, n), l = a;
-			ue(l.toMap) || n.push(`${s}: toMap must be made of the characters a to z, 0 to 9 and "-" only.`);
+			let c = u && H(a, s, g, _, S, n), l = a;
+			de(l.toMap) || n.push(`${s}: toMap must be made of the characters a to z, 0 to 9 and "-" only.`);
 			let d = l.to, f = V(d, `${s} target`, n);
 			if (f && (d.x < 0 || d.y < 0 || d.level < 0) && n.push(`${s} target: x, y and level cannot be negative.`), l.toMap !== e.name) return;
 			let p = `${a.level},${a.x},${a.y}`, m = t.get(p);
 			if (m !== void 0 && m !== o && n.push(`${s} is on the same tile as portal ${m}.`), r.has(p) && n.push(`${s} is on a stairs tile.`), c && h && i(a, s), f) {
-				u && H(d, `${s} target`, g, x, S, n) && h && i(d, `${s} target`);
+				u && H(d, `${s} target`, g, _, S, n) && h && i(d, `${s} target`);
 				let e = `${d.level},${d.x},${d.y}`;
 				r.has(e) && n.push(`${s} target: tile (${d.x}, ${d.y}) on level ${d.level} is a stairs tile.`), t.has(e) && n.push(`${s} target: tile (${d.x}, ${d.y}) on level ${d.level} is a portal tile.`);
 			}
 		});
 	}
-	let M = C.gates;
-	if (M !== void 0 && !Array.isArray(M)) n.push("markers.gates must be a list.");
-	else if (M !== void 0) {
+	let j = C.gates;
+	if (j !== void 0 && !Array.isArray(j)) n.push("markers.gates must be a list.");
+	else if (j !== void 0) {
 		let t = /* @__PURE__ */ new Set();
 		for (let e of [...Array.isArray(T) ? T : [], ...Array.isArray(A) ? A : []]) I(e) && L(e.x) && L(e.y) && L(e.level) && t.add(`${e.level},${e.x},${e.y}`);
 		let r = [];
-		M.forEach((i, a) => {
+		j.forEach((i, a) => {
 			if (z(n)) return;
 			let o = `Gate ${a}`;
 			if (!V(i, o, n, ["to", "rooms"])) return;
 			let c = i;
-			u && H(i, o, g, x, S, n) && h && s.get(F(e, i.level, 1, i.x, i.y))?.gate !== !0 && n.push(`${o} at (${i.x}, ${i.y}) on level ${i.level} has no gate tile under it.`);
+			u && H(i, o, g, _, S, n) && h && s.get(F(e, i.level, 1, i.x, i.y))?.gate !== !0 && n.push(`${o} at (${i.x}, ${i.y}) on level ${i.level} has no gate tile under it.`);
 			let l = c.to, d = 0;
 			!Array.isArray(l) || l.length === 0 ? n.push(`${o}: "to" must be a non-empty list of places.`) : (d = l.length, l.forEach((r, i) => {
 				let a = `${o} target ${i}`;
 				if (V(r, a, n)) {
-					if (u && H(r, a, g, x, S, n) && h) {
+					if (u && H(r, a, g, _, S, n) && h) {
 						let t = `${a} at (${r.x}, ${r.y}) on level ${r.level}`, i = s.get(F(e, r.level, 0, r.x, r.y)), o = s.get(F(e, r.level, 1, r.x, r.y));
 						i === void 0 ? n.push(`${t} has no floor tile.`) : i.blocks ? n.push(`${t} is on a floor that cannot be walked on.`) : o !== void 0 && o.blocks && n.push(`${t} is on a solid tile.`);
 					}
@@ -6969,14 +6973,14 @@ function we(e, t, n, r, i, a, o) {
 					n.push(`${i} must have x0 not above x1 and y0 not above y1.`);
 					return;
 				}
-				if (u && (h < 0 || h >= S || s < 0 || c < 0 || d >= g || f >= x)) {
+				if (u && (h < 0 || h >= S || s < 0 || c < 0 || d >= g || f >= _)) {
 					n.push(`${i} is outside the map.`);
 					return;
 				}
-				let _ = Array.isArray(l) ? l[t] : void 0;
-				I(_) && L(_.x) && L(_.y) && L(_.level) && (_.level !== h || _.x < s || _.x > d || _.y < c || _.y > f) && n.push(`${o} target ${t} is outside its room.`), p === -1 ? (p = d - s, m = f - c) : (d - s !== p || f - c !== m) && n.push(`${i} is not the same size as the first room of the gate.`);
-				let v = r.find((e) => e.level === h && s <= e.x1 && e.x0 <= d && c <= e.y1 && e.y0 <= f);
-				v !== void 0 && n.push(`${i} overlaps gate ${v.gate} room ${v.room}.`), r.push({
+				let v = Array.isArray(l) ? l[t] : void 0;
+				I(v) && L(v.x) && L(v.y) && L(v.level) && (v.level !== h || v.x < s || v.x > d || v.y < c || v.y > f) && n.push(`${o} target ${t} is outside its room.`), p === -1 ? (p = d - s, m = f - c) : (d - s !== p || f - c !== m) && n.push(`${i} is not the same size as the first room of the gate.`);
+				let y = r.find((e) => e.level === h && s <= e.x1 && e.x0 <= d && c <= e.y1 && e.y0 <= f);
+				y !== void 0 && n.push(`${i} overlaps gate ${y.gate} room ${y.room}.`), r.push({
 					gate: a,
 					room: t,
 					level: h,
@@ -6991,7 +6995,7 @@ function we(e, t, n, r, i, a, o) {
 	let N = C.spawns;
 	if (N !== void 0 && !Array.isArray(N)) n.push("markers.spawns must be a list.");
 	else if (N !== void 0) {
-		let { taken: t, zones: i, npcTilesOf: a, spawnTiles: c } = Se(e);
+		let { taken: t, zones: i, npcTilesOf: a, spawnTiles: c } = Ce(e);
 		N.forEach((l, d) => {
 			if (z(n)) return;
 			let f = `Spawn ${d}`;
@@ -7013,7 +7017,7 @@ function we(e, t, n, r, i, a, o) {
 			let m = l.count, C = m === void 0 || L(m) && m >= 1 && m <= 25;
 			C || n.push(`${f}: count must be a whole number from 1 to 25.`);
 			let w = l.baseMs;
-			w !== void 0 && !(L(w) && w >= 3e4 && w <= 36e5) && n.push(`${f}: baseMs must be a whole number from ${_} to ${v}.`), R(p) && o !== void 0 && !o.includes(p) && (C && m !== void 0 && m > 1 && n.push(`${f}: the kind "${p}" has no home timer, so count must be 1 or absent.`), w !== void 0 && n.push(`${f}: the kind "${p}" has no home timer, so baseMs may not be written.`));
+			w !== void 0 && !(L(w) && w >= 3e4 && w <= 36e5) && n.push(`${f}: baseMs must be a whole number from ${v} to ${y}.`), R(p) && o !== void 0 && !o.includes(p) && (C && m !== void 0 && m > 1 && n.push(`${f}: the kind "${p}" has no home timer, so count must be 1 or absent.`), w !== void 0 && n.push(`${f}: the kind "${p}" has no home timer, so baseMs may not be written.`));
 			let T = l.facing;
 			T !== void 0 && !(L(T) && T >= 0 && T <= 3) && n.push(`${f} has a facing that is not 0 (down), 1 (left), 2 (right) or 3 (up).`);
 			let E = l.x, D = l.y, O = l.level;
@@ -7026,7 +7030,7 @@ function we(e, t, n, r, i, a, o) {
 				x: E,
 				y: D,
 				level: O
-			}, f, g, x, S, n)) return;
+			}, f, g, _, S, n)) return;
 			let j = `${f} at (${E}, ${D}) on level ${O}`;
 			if (h) {
 				let t = e, r = s.get(F(t, O, 0, E, D)), i = s.get(F(t, O, 1, E, D));
@@ -7037,9 +7041,9 @@ function we(e, t, n, r, i, a, o) {
 			let N = i.findIndex((e) => E >= e.area.x0 && E <= e.area.x1 && D >= e.area.y0 && D <= e.area.y1);
 			if (N >= 0 && n.push(`${j} is inside protection zone ${N}, where a monster may not step.`), C && m !== void 0 && m > 1) {
 				let r = 1;
-				for (let n of y.slice(1, b(m))) {
+				for (let n of b.slice(1, x(m))) {
 					let o = E + n.dx, l = D + n.dy;
-					Ce(e, s, h, g, x, {
+					we(e, s, h, g, _, {
 						taken: t,
 						zones: i,
 						npcTilesOf: a,
@@ -7050,9 +7054,9 @@ function we(e, t, n, r, i, a, o) {
 			}
 		});
 	}
-	let P = C.npcs;
-	if (P !== void 0 && !Array.isArray(P)) n.push("markers.npcs must be a list.");
-	else if (P !== void 0) {
+	let ee = C.npcs;
+	if (ee !== void 0 && !Array.isArray(ee)) n.push("markers.npcs must be a list.");
+	else if (ee !== void 0) {
 		let t = /* @__PURE__ */ new Map(), r = (e, n) => {
 			I(e) && L(e.x) && L(e.y) && L(e.level) && t.set(`${e.level},${e.x},${e.y}`, n);
 		};
@@ -7060,74 +7064,74 @@ function we(e, t, n, r, i, a, o) {
 		for (let e of Array.isArray(A) ? A : []) r(e, "a portal tile");
 		for (let e of Array.isArray(T) ? T : []) r(e, "a stairs tile");
 		for (let e of Array.isArray(N) ? N : []) r(e, "the tile of a spawn");
-		for (let e of Array.isArray(O) ? O : []) r(e, "an arrival tile");
+		for (let e of Array.isArray(D) ? D : []) r(e, "an arrival tile");
 		let a = 0;
 		for (let e of Array.isArray(N) ? N : []) {
 			let t = I(e) ? e.count : void 0;
 			a += L(t) && t >= 1 && t <= 25 ? t : 1;
 		}
-		a > 481 && P.some((e) => I(e) && L(e.id) && e.id >= 500) && n.push(`The map has ${a} monsters and an NPC with an id of 500 or more: with more than 481 monsters the monster ids reach 500 and meet the NPC ids.`);
+		a > 481 && ee.some((e) => I(e) && L(e.id) && e.id >= 500) && n.push(`The map has ${a} monsters and an NPC with an id of 500 or more: with more than 481 monsters the monster ids reach 500 and meet the NPC ids.`);
 		let o = /* @__PURE__ */ new Map(), c = /* @__PURE__ */ new Map();
-		P.forEach((e, t) => {
+		ee.forEach((e, t) => {
 			if (I(e) && L(e.x) && L(e.y) && L(e.level)) {
 				let n = `${e.level},${e.x},${e.y}`;
 				o.has(n) || o.set(n, t);
 			}
 			I(e) && L(e.id) && !c.has(e.id) && c.set(e.id, t);
-		}), P.forEach((r, a) => {
+		}), ee.forEach((r, a) => {
 			if (z(n)) return;
 			let l = `NPC ${a}`;
 			if (!I(r)) {
 				n.push(`${l} must be an object.`);
 				return;
 			}
-			B(r, ae, l, n);
+			B(r, oe, l, n);
 			let d = r.id;
 			!L(d) || !(d >= 4 && d <= 18 || d >= 500 && d <= 999) ? n.push(`${l}: id must be a whole number from 4 to 18 or from 500 to 999 (1 to 3 are stand-ins, and monsters are numbered from 19 by spawn order).`) : c.get(d) !== a && n.push(`${l} has the same id as NPC ${c.get(d)}.`);
 			let f = r.kind;
 			R(f) ? i !== void 0 && f !== "trainer" && !i.includes(f) && n.push(`${l}: the kind "${f}" is not a known NPC.`) : n.push(`${l}: kind must be a non-empty string.`);
 			let p = r.facing;
 			p !== void 0 && !(L(p) && p >= 0 && p <= 3) && n.push(`${l} has a facing that is not 0 (down), 1 (left), 2 (right) or 3 (up).`);
-			let m = r.x, _ = r.y, v = r.level;
-			if (!L(m) || !L(_) || !L(v)) {
+			let m = r.x, v = r.y, y = r.level;
+			if (!L(m) || !L(v) || !L(y)) {
 				n.push(`${l} must have whole numbers x, y and level.`);
 				return;
 			}
-			let y = r.push;
-			if (y !== void 0) {
+			let b = r.push;
+			if (b !== void 0) {
 				if (f === "trainer") n.push(`${l}: the trainer cannot be pushed, so it has no push.`);
-				else if (!I(y)) n.push(`${l}: push must be an object.`);
+				else if (!I(b)) n.push(`${l}: push must be an object.`);
 				else {
-					B(y, [
+					B(b, [
 						"x0",
 						"y0",
 						"x1",
 						"y1"
 					], `${l} push`, n);
-					let { x0: e, y0: t, x1: r, y1: i } = y;
-					!L(e) || !L(t) || !L(r) || !L(i) ? n.push(`${l}: push needs whole numbers x0, y0, x1 and y1.`) : e > r || t > i ? n.push(`${l}: push must have x0 <= x1 and y0 <= y1.`) : u && (e < 0 || t < 0 || r >= g || i >= x) ? n.push(`${l}: push is not inside the map.`) : (m < e || m > r || _ < t || _ > i) && n.push(`${l}: push must contain the NPC's own tile.`);
+					let { x0: e, y0: t, x1: r, y1: i } = b;
+					!L(e) || !L(t) || !L(r) || !L(i) ? n.push(`${l}: push needs whole numbers x0, y0, x1 and y1.`) : e > r || t > i ? n.push(`${l}: push must have x0 <= x1 and y0 <= y1.`) : u && (e < 0 || t < 0 || r >= g || i >= _) ? n.push(`${l}: push is not inside the map.`) : (m < e || m > r || v < t || v > i) && n.push(`${l}: push must contain the NPC's own tile.`);
 				}
 			}
-			let b = `${v},${m},${_}`, C = o.get(b);
+			let x = `${y},${m},${v}`, C = o.get(x);
 			if (C !== void 0 && C !== a && n.push(`${l} is on the same tile as NPC ${C}.`), !u || !H({
 				x: m,
-				y: _,
-				level: v
-			}, l, g, x, S, n)) return;
-			let w = `${l} at (${m}, ${_}) on level ${v}`;
+				y: v,
+				level: y
+			}, l, g, _, S, n)) return;
+			let w = `${l} at (${m}, ${v}) on level ${y}`;
 			if (h) {
-				let t = e, r = s.get(F(t, v, 0, m, _)), i = s.get(F(t, v, 1, m, _));
+				let t = e, r = s.get(F(t, y, 0, m, v)), i = s.get(F(t, y, 1, m, v));
 				r === void 0 ? n.push(`${w} has no floor tile.`) : r.blocks ? n.push(`${w} is on a floor that cannot be walked on.`) : i !== void 0 && i.blocks && n.push(`${w} is on a solid tile.`);
 			}
-			let T = t.get(b);
+			let T = t.get(x);
 			T !== void 0 && n.push(`${w} is on ${T}.`);
 		});
 	}
-	let te = C.dungeons === void 0 ? [] : ke(C.dungeons, e, s, {
+	let P = C.dungeons === void 0 ? [] : Ae(C.dungeons, e, s, {
 		sizeOk: u,
 		structureOk: h,
 		widthTiles: g,
-		heightTiles: x,
+		heightTiles: _,
 		levelCount: S
 	}, n), ne = C.things;
 	if (ne !== void 0 && !Array.isArray(ne)) {
@@ -7146,23 +7150,23 @@ function we(e, t, n, r, i, a, o) {
 			x1: n.x1,
 			y1: n.y1
 		});
-	}), Ee(ne ?? [], {
+	}), De(ne ?? [], {
 		map: e,
 		known: s,
 		items: a,
 		sizeOk: u,
 		structureOk: h,
 		widthTiles: g,
-		heightTiles: x,
+		heightTiles: _,
 		levelCount: S,
 		jumps: re,
 		areas: ie
-	}, n), te.length > 0 && n.length === 0) {
-		let r = se(e, t);
-		for (let e of te) Ae(r, e) || n.push(e.problem);
+	}, n), P.length > 0 && n.length === 0) {
+		let r = ce(e, t);
+		for (let e of P) je(r, e) || n.push(e.problem);
 	}
 }
-var Te = {
+var Ee = {
 	north: [
 		0,
 		-1,
@@ -7184,12 +7188,12 @@ var Te = {
 		"west"
 	]
 };
-function Ee(e, t, n) {
+function De(e, t, n) {
 	let { map: r, known: i } = t, a = (e, t, n) => `${e},${t},${n}`, o = /* @__PURE__ */ new Map(), s;
 	e.forEach((e, c) => {
 		if (z(n)) return;
 		let l = `Thing marker ${c}`;
-		if (!V(e, l, n, ie.filter((e) => e !== "x" && e !== "y" && e !== "level"))) return;
+		if (!V(e, l, n, ae.filter((e) => e !== "x" && e !== "y" && e !== "level"))) return;
 		if (s !== void 0) {
 			let t = e.level - s.point.level || e.y - s.point.y || e.x - s.point.x;
 			t === 0 ? n.push(`${l} is on the same tile as thing marker ${s.index}.`) : t < 0 && n.push(`${l} is out of order: thing markers are sorted by level, y, then x.`);
@@ -7199,7 +7203,7 @@ function Ee(e, t, n) {
 			index: c
 		};
 		let u = e, d = u.movable, f = u.openable, p = u.shutterable, m = u.lit, h = u.loot, g = u.quest;
-		if (d !== void 0 && typeof d != "boolean" && n.push(`${l}: "movable" must be true or false.`), f !== void 0 && f !== !1 && n.push(`${l}: "openable" must be false when present.`), p !== void 0 && p !== !1 && n.push(`${l}: "shutterable" must be false when present.`), m !== void 0 && m !== !1 && n.push(`${l}: "lit" must be false when present.`), d === void 0 && f === void 0 && p === void 0 && m === void 0 && h === void 0 && n.push(`${l} changes nothing: it needs "movable", "openable", "shutterable", "loot" or "lit".`), g !== void 0 && !ue(g) && n.push(`${l}: "quest" must be made of the characters a to z, 0 to 9 and "-" only.`), h !== void 0 && De(h, l, t.items, n), !t.sizeOk || !H(e, l, t.widthTiles, t.heightTiles, t.levelCount, n) || !t.structureOk) return;
+		if (d !== void 0 && typeof d != "boolean" && n.push(`${l}: "movable" must be true or false.`), f !== void 0 && f !== !1 && n.push(`${l}: "openable" must be false when present.`), p !== void 0 && p !== !1 && n.push(`${l}: "shutterable" must be false when present.`), m !== void 0 && m !== !1 && n.push(`${l}: "lit" must be false when present.`), d === void 0 && f === void 0 && p === void 0 && m === void 0 && h === void 0 && n.push(`${l} changes nothing: it needs "movable", "openable", "shutterable", "loot" or "lit".`), g !== void 0 && !de(g) && n.push(`${l}: "quest" must be made of the characters a to z, 0 to 9 and "-" only.`), h !== void 0 && Oe(h, l, t.items, n), !t.sizeOk || !H(e, l, t.widthTiles, t.heightTiles, t.levelCount, n) || !t.structureOk) return;
 		let _ = `${l} at (${e.x}, ${e.y}) on level ${e.level}`, v = i.get(F(r, e.level, 1, e.x, e.y));
 		if (v === void 0) {
 			n.push(`${_} has no layer 1 tile under it.`);
@@ -7228,7 +7232,7 @@ function Ee(e, t, n) {
 	};
 	for (let { index: e, point: t, record: s, type: l } of o.values()) {
 		if (l.joined === void 0 || z(n)) continue;
-		let [u, d, f] = Te[l.joined], p = i.get(F(r, t.level, 1, t.x + u, t.y + d));
+		let [u, d, f] = Ee[l.joined], p = i.get(F(r, t.level, 1, t.x + u, t.y + d));
 		if (p?.joined !== f) continue;
 		let m = o.get(a(t.level, t.x + u, t.y + d));
 		m !== void 0 && m.index < e || c(s, l) !== c(m?.record, p) && n.push(`Thing marker ${e} at (${t.x}, ${t.y}) on level ${t.level}: both halves of a joined thing must have the same "movable" (the other half is at (${t.x + u}, ${t.y + d})).`);
@@ -7244,8 +7248,13 @@ function Ee(e, t, n) {
 		});
 	});
 }
-function De(e, t, n, r) {
-	!Array.isArray(e) || e.length < 1 || e.length > 25 ? r.push(`${t}: "loot" must be a list of 1 to 25 stacks.`) : e.forEach((e, i) => {
+function Oe(e, t, n, r) {
+	if (!Array.isArray(e) || e.length < 1 || e.length > 25) {
+		r.push(`${t}: "loot" must be a list of 1 to 25 stacks.`);
+		return;
+	}
+	let i = n?.find((e) => e.id === m)?.slots;
+	i !== void 0 && e.length > i && r.push(`${t}: "loot" has ${e.length} stacks but a chest holds only ${i}.`), e.forEach((e, i) => {
 		let a = `${t} loot stack ${i}`;
 		if (!I(e)) {
 			r.push(`${a} must be an object with "item" and "count".`);
@@ -7258,24 +7267,24 @@ function De(e, t, n, r) {
 		(!L(l) || l < 1 || l > c) && r.push(`${a}: "count" must be a whole number from 1 to ${c}.`);
 	});
 }
-function Oe(e) {
+function ke(e) {
 	return I(e) && L(e.x) && L(e.y) && L(e.level) ? {
 		x: e.x,
 		y: e.y,
 		level: e.level
 	} : void 0;
 }
-function ke(e, t, n, r, i) {
+function Ae(e, t, n, r, i) {
 	if (!Array.isArray(e)) return i.push("markers.dungeons must be a list."), [];
 	let { sizeOk: a, structureOk: o, widthTiles: s, heightTiles: c, levelCount: l } = r, u = t, d = t.markers, f = (e) => Array.isArray(e) ? e : [], p = f(d.gates), m = /* @__PURE__ */ new Map(), h = [], g = [], _ = [], v = (e) => `${e.level},${e.x},${e.y}`, y = /* @__PURE__ */ new Set(), b = /* @__PURE__ */ new Set();
 	for (let [e, t] of [[f(d.stairs), y], [f(d.portals), b]]) for (let n of e) {
-		let e = Oe(n);
+		let e = ke(n);
 		e !== void 0 && t.add(v(e));
 	}
-	let S = new Set(b);
+	let x = new Set(b);
 	for (let e of f(d.things)) {
-		let t = Oe(e);
-		t !== void 0 && I(e) && e.openable === !1 && S.add(v(t));
+		let t = ke(e);
+		t !== void 0 && I(e) && e.openable === !1 && x.add(v(t));
 	}
 	let C = (e) => h.find((t) => P(t.box, e.x, e.y, e.level)), w = (e, t) => {
 		let r = `${t} at (${e.x}, ${e.y}) on level ${e.level}`, a = n.get(F(u, e.level, 0, e.x, e.y)), o = n.get(F(u, e.level, 1, e.x, e.y));
@@ -7299,7 +7308,7 @@ function ke(e, t, n, r, i) {
 			"exitTo"
 		], r, i);
 		let u = e.id;
-		ue(u) ? m.has(u) ? i.push(`${r} has the same id as dungeon ${m.get(u)}.`) : m.set(u, t) : i.push(`${r}: id must be made of the characters a to z, 0 to 9 and "-" only.`);
+		de(u) ? m.has(u) ? i.push(`${r} has the same id as dungeon ${m.get(u)}.`) : m.set(u, t) : i.push(`${r}: id must be made of the characters a to z, 0 to 9 and "-" only.`);
 		let d = e.name;
 		(typeof d != "string" || d.length < 2 || d.length > 32) && i.push(`${r}: name must be 2 to 32 characters.`);
 		let v = e.level;
@@ -7358,7 +7367,7 @@ function ke(e, t, n, r, i) {
 				else {
 					d.gateIn = b;
 					let n = f(t.to);
-					d.start !== void 0 && !(n.length === 1 && Oe(n[0]) !== void 0 && je(Oe(n[0]), d.start)) && i.push(`${e} must lead to the start of the section and nowhere else.`);
+					d.start !== void 0 && !(n.length === 1 && ke(n[0]) !== void 0 && Me(ke(n[0]), d.start)) && i.push(`${e} must lead to the start of the section and nowhere else.`);
 				}
 			}
 		});
@@ -7367,7 +7376,7 @@ function ke(e, t, n, r, i) {
 			let t = n[e - 1]?.start, i = n[e]?.start;
 			t !== void 0 && i !== void 0 && _.push({
 				problem: `${r} section ${e} start at (${i.x}, ${i.y}) on level ${i.level} cannot be reached on foot from the start of section ${e - 1}.`,
-				closed: S,
+				closed: x,
 				from: t,
 				to: i,
 				boxes: b
@@ -7389,8 +7398,8 @@ function ke(e, t, n, r, i) {
 	});
 	let D = (e) => `inside the box of section ${e.section} of dungeon ${e.dungeon}`;
 	f(d.spawns).forEach((e, t) => {
-		let n = Oe(e), r = I(e) ? e.count : void 0;
-		if (!(n === void 0 || C(n) !== void 0 || !L(r) || r < 2 || r > 25)) for (let e of x(n, r)) {
+		let n = ke(e), r = I(e) ? e.count : void 0;
+		if (!(n === void 0 || C(n) !== void 0 || !L(r) || r < 2 || r > 25)) for (let e of S(n, r)) {
 			let r = C({
 				x: e.x,
 				y: e.y,
@@ -7402,29 +7411,29 @@ function ke(e, t, n, r, i) {
 			}
 		}
 	}), f(d.things).forEach((e, t) => {
-		let r = Oe(e), a = r === void 0 ? void 0 : C(r);
+		let r = ke(e), a = r === void 0 ? void 0 : C(r);
 		if (r === void 0 || a === void 0 || !I(e) || e.loot === void 0 || !o) return;
 		let s = n.get(F(u, r.level, 1, r.x, r.y));
 		s !== void 0 && s.quest !== !0 && i.push(`Thing marker ${t} at (${r.x}, ${r.y}) on level ${r.level} has loot but is not a quest chest, and it stands ${D(a)}.`);
 	});
 	let O = (e, t, n) => {
-		let r = Oe(e), a = r === void 0 ? void 0 : C(r);
+		let r = ke(e), a = r === void 0 ? void 0 : C(r);
 		if (r === void 0 || a === void 0) return;
 		let o = g[a.dungeon]?.[a.section]?.gateIn;
-		n !== void 0 && o !== void 0 && je(n, o) || i.push(`${t} at (${r.x}, ${r.y}) on level ${r.level} is ${D(a)}: only the gate in of that section may lead there.`);
+		n !== void 0 && o !== void 0 && Me(n, o) || i.push(`${t} at (${r.x}, ${r.y}) on level ${r.level} is ${D(a)}: only the gate in of that section may lead there.`);
 	};
 	return f(d.stairs).forEach((e, t) => O(I(e) ? e.to : void 0, `Stairs ${t} target`)), f(d.portals).forEach((e, n) => {
 		I(e) && e.toMap === t.name && O(e.to, `Portal ${n} target`);
 	}), p.forEach((e, t) => {
-		let n = Oe(e);
+		let n = ke(e);
 		f(I(e) ? e.to : void 0).forEach((e, r) => O(e, `Gate ${t} target ${r}`, n));
 	}), _;
 }
-function Ae(e, t) {
+function je(e, t) {
 	let n = (e) => t.boxes.some((t) => P(t, e.x, e.y, e.level)), r = (t) => (t.level * e.heightTiles + t.y) * e.widthTiles + t.x, i = /* @__PURE__ */ new Set([r(t.from)]), a = [t.from];
 	for (let o = 0; o < a.length; o += 1) {
 		let s = a[o];
-		if (je(s, t.to)) return !0;
+		if (Me(s, t.to)) return !0;
 		for (let [o, c] of [
 			[0, -1],
 			[1, 0],
@@ -7433,7 +7442,7 @@ function Ae(e, t) {
 		]) {
 			let l = s.x + o, u = s.y + c;
 			if (t.closed.has(`${s.level},${l},${u}`)) continue;
-			let d = (e.gates ?? []).find((e) => e.level === s.level && e.x === l && e.y === u), f = oe(e, s.level, l, u), p = le(e, s.level, l, u), m = d === void 0 ? f === 0 || f === 2 || f === 13 ? p?.to ?? {
+			let d = (e.gates ?? []).find((e) => e.level === s.level && e.x === l && e.y === u), f = se(e, s.level, l, u), p = ue(e, s.level, l, u), m = d === void 0 ? f === 0 || f === 2 || f === 13 ? p?.to ?? {
 				x: l,
 				y: u,
 				level: s.level
@@ -7443,45 +7452,45 @@ function Ae(e, t) {
 	}
 	return !1;
 }
-function je(e, t) {
+function Me(e, t) {
 	return e.x === t.x && e.y === t.y && e.level === t.level;
 }
 u.indexOf("amulet");
 // ../../packages/shared/src/boss.ts
-function Me(e) {
+function Ne(e) {
 	return typeof e == "object" && !!e && !Array.isArray(e);
 }
-function Ne(e) {
+function Pe(e) {
 	return typeof e == "number" && Number.isInteger(e);
 }
-function Pe(e, t, n, r) {
+function Fe(e, t, n, r) {
 	for (let i of Object.keys(e)) t.includes(i) || r.push(`${n}: the key "${i}" is not part of the format.`);
 }
-function Fe(e, t, n, r, i, a) {
+function Ie(e, t, n, r, i, a) {
 	let o = e[t];
-	(!Ne(o) || o < n || o > r) && a.push(`${i}: "${t}" must be a whole number from ${n} to ${r}.`);
+	(!Pe(o) || o < n || o > r) && a.push(`${i}: "${t}" must be a whole number from ${n} to ${r}.`);
 }
-function Ie(e, t, n) {
-	if (!Me(e)) {
+function Le(e, t, n) {
+	if (!Ne(e)) {
 		n.push(`${t}: must be an object.`);
 		return;
 	}
-	Pe(e, [
+	Fe(e, [
 		"rangeTiles",
 		"recoveryMs",
 		"attacks"
-	], t, n), Fe(e, "rangeTiles", 1, 30, t, n), Fe(e, "recoveryMs", 0, 6e5, t, n);
+	], t, n), Ie(e, "rangeTiles", 1, 30, t, n), Ie(e, "recoveryMs", 0, 6e5, t, n);
 	let r = e.attacks;
 	if (!Array.isArray(r) || r.length !== 1) {
 		n.push(`${t}: "attacks" must be a list of exactly one attack.`);
 		return;
 	}
 	let i = `${t} attack 0`, a = r[0];
-	if (!Me(a)) {
+	if (!Ne(a)) {
 		n.push(`${i}: must be an object.`);
 		return;
 	}
-	Pe(a, [
+	Fe(a, [
 		"id",
 		"shape",
 		"length",
@@ -7490,12 +7499,12 @@ function Ie(e, t, n) {
 		"damage"
 	], i, n);
 	let o = a.id;
-	typeof o == "string" && /^[a-z0-9-]+$/.test(o) || n.push(`${i}: the id must be a non-empty string of lower case letters, digits and hyphens.`), a.shape !== "line" && n.push(`${i}: "shape" must be "line".`), Fe(a, "length", 1, 30, i, n);
+	typeof o == "string" && /^[a-z0-9-]+$/.test(o) || n.push(`${i}: the id must be a non-empty string of lower case letters, digits and hyphens.`), a.shape !== "line" && n.push(`${i}: "shape" must be "line".`), Ie(a, "length", 1, 30, i, n);
 	let s = a.width;
-	(!Ne(s) || s < 1 || s > 15 || s % 2 == 0) && n.push(`${i}: "width" must be an odd whole number from 1 to 15.`), Fe(a, "delayMs", 200, 6e4, i, n), Fe(a, "damage", 1, 1e5, i, n);
+	(!Pe(s) || s < 1 || s > 15 || s % 2 == 0) && n.push(`${i}: "width" must be an odd whole number from 1 to 15.`), Ie(a, "delayMs", 200, 6e4, i, n), Ie(a, "damage", 1, 1e5, i, n);
 }
 // ../../packages/shared/src/step-time.ts
-var Le = 1e3;
+var Re = 1e3;
 // ../../packages/shared/src/monsters.ts
 function U(e) {
 	return typeof e == "object" && !!e && !Array.isArray(e);
@@ -7503,21 +7512,21 @@ function U(e) {
 function W(e) {
 	return typeof e == "number" && Number.isInteger(e);
 }
-function Re(e, t, n, r) {
+function ze(e, t, n, r) {
 	for (let i of Object.keys(e)) t.includes(i) || r.push(`${n}: the key "${i}" is not part of the format.`);
 }
 function G(e, t, n, r, i, a) {
 	let o = e[t];
 	(!W(o) || o < n || o > r) && a.push(`${i}: "${t}" must be a whole number from ${n} to ${r}.`);
 }
-function ze(e, t, n, r) {
+function Be(e, t, n, r) {
 	Array.isArray(e) ? e.forEach((e, i) => {
 		let a = `${n} loot line ${i}`;
 		if (!U(e)) {
 			r.push(`${a} is not an object.`);
 			return;
 		}
-		Re(e, [
+		ze(e, [
 			"item",
 			"chance",
 			"count",
@@ -7530,32 +7539,32 @@ function ze(e, t, n, r) {
 		}
 	}) : r.push(`${n}: "loot" must be a list.`);
 }
-function Be(e) {
+function Ve(e) {
 	let t = e.loot, n = [];
 	if (Array.isArray(t)) for (let e of t) U(e) && typeof e.item == "string" && n.push(e.item);
 	return n;
 }
-function Ve(e, t, n, r, i) {
+function He(e, t, n, r, i) {
 	let a = e.rare;
 	if (!U(a)) {
 		i.push(`${r}: "rare" must be an object with "item".`);
 		return;
 	}
 	let o = `${r} rare`;
-	Re(a, ["item"], o, i);
+	ze(a, ["item"], o, i);
 	let s = a.item;
 	if (typeof s != "string" || s === "") i.push(`${o}: "item" must be a non-empty string.`);
 	else {
-		n !== void 0 && !n.items.some((e) => e.id === s) && i.push(`${o}: the item "${s}" is not in the items file.`), Be(e).includes(s) || i.push(`${o}: the item "${s}" is not in its loot.`);
-		for (let n of t) U(n) && n !== e && Be(n).includes(s) && i.push(`${o}: the item "${s}" is also in the loot of monster "${String(n.id)}".`);
+		n !== void 0 && !n.items.some((e) => e.id === s) && i.push(`${o}: the item "${s}" is not in the items file.`), Ve(e).includes(s) || i.push(`${o}: the item "${s}" is not in its loot.`);
+		for (let n of t) U(n) && n !== e && Ve(n).includes(s) && i.push(`${o}: the item "${s}" is also in the loot of monster "${String(n.id)}".`);
 	}
 	let c = e.respawnMs, l = e.respawnMaxMs;
 	(!W(c) || !W(l) || l <= c) && i.push(`${r}: a rare monster needs "respawnMaxMs" above "respawnMs".`);
 }
-function He(e, t) {
+function Ue(e, t) {
 	let n = [];
 	if (!U(e)) return ["The monsters file is not an object."];
-	Re(e, ["format", "monsters"], "The monsters file", n), e.format !== 1 && n.push("The monsters file must have format 1.");
+	ze(e, ["format", "monsters"], "The monsters file", n), e.format !== 1 && n.push("The monsters file must have format 1.");
 	let r = e.monsters;
 	if (!Array.isArray(r)) return n.push("The monsters file must have a \"monsters\" list."), n;
 	let i = /* @__PURE__ */ new Set();
@@ -7565,11 +7574,11 @@ function He(e, t) {
 			return;
 		}
 		let o = e.id, s = typeof o == "string" ? `monster "${o}"` : `monster entry ${a}`;
-		"speedTilesPerSecond" in e && n.push(`${s}: the key "speedTilesPerSecond" is not part of the format; use "speed" in points, 100 = a new player.`), Re(Object.fromEntries(Object.entries(e).filter(([e]) => e !== "speedTilesPerSecond")), /* @__PURE__ */ "id.name.health.speed.body.damage.attackIntervalMs.passive.flees.leashTiles.respawnMs.respawnMaxMs.experience.loot.rare.boss.hide.nameColour.critChance.noticeTiles.single.poison.homeWait.pushesParcels.switchesTarget.slots".split("."), s, n), typeof o != "string" || !/^[a-z0-9-]+$/.test(o) ? n.push(`${s}: the id must be a non-empty string of lower case letters, digits and hyphens.`) : i.has(o) ? n.push(`${s}: the id is used more than once.`) : i.add(o), (typeof e.name != "string" || e.name === "") && n.push(`${s}: the name must be a non-empty string.`), G(e, "health", 1, 1e5, s, n), G(e, "speed", 1, Le, s, n);
+		"speedTilesPerSecond" in e && n.push(`${s}: the key "speedTilesPerSecond" is not part of the format; use "speed" in points, 100 = a new player.`), ze(Object.fromEntries(Object.entries(e).filter(([e]) => e !== "speedTilesPerSecond")), /* @__PURE__ */ "id.name.health.speed.body.damage.attackIntervalMs.passive.flees.leashTiles.respawnMs.respawnMaxMs.experience.loot.rare.boss.hide.nameColour.critChance.noticeTiles.single.poison.homeWait.pushesParcels.switchesTarget.slots".split("."), s, n), typeof o != "string" || !/^[a-z0-9-]+$/.test(o) ? n.push(`${s}: the id must be a non-empty string of lower case letters, digits and hyphens.`) : i.has(o) ? n.push(`${s}: the id is used more than once.`) : i.add(o), (typeof e.name != "string" || e.name === "") && n.push(`${s}: the name must be a non-empty string.`), G(e, "health", 1, 1e5, s, n), G(e, "speed", 1, Re, s, n);
 		let c = e.body;
 		(!W(c) || c < 2 || c > 256 || c % 2 != 0) && n.push(`${s}: "body" must be an even whole number from 2 to 256.`);
 		let l = e.damage;
-		if (U(l) ? (Re(l, ["min", "max"], `${s} damage`, n), G(l, "min", 0, 1e5, `${s} damage`, n), G(l, "max", 0, 1e5, `${s} damage`, n), W(l.min) && W(l.max) && l.min > l.max && n.push(`${s}: the damage "min" must not be above "max".`)) : n.push(`${s}: "damage" must be an object with "min" and "max".`), G(e, "attackIntervalMs", 50, 6e5, s, n), e.passive !== void 0 && e.passive !== !0 && n.push(`${s}: "passive" must be true when it is written.`), e.flees !== void 0 && e.flees !== "always" && e.flees !== "hurt" && n.push(`${s}: "flees" must be "always" or "hurt" when it is written.`), G(e, "leashTiles", 1, 100, s, n), G(e, "respawnMs", 0, 864e5, s, n), e.respawnMaxMs !== void 0) {
+		if (U(l) ? (ze(l, ["min", "max"], `${s} damage`, n), G(l, "min", 0, 1e5, `${s} damage`, n), G(l, "max", 0, 1e5, `${s} damage`, n), W(l.min) && W(l.max) && l.min > l.max && n.push(`${s}: the damage "min" must not be above "max".`)) : n.push(`${s}: "damage" must be an object with "min" and "max".`), G(e, "attackIntervalMs", 50, 6e5, s, n), e.passive !== void 0 && e.passive !== !0 && n.push(`${s}: "passive" must be true when it is written.`), e.flees !== void 0 && e.flees !== "always" && e.flees !== "hurt" && n.push(`${s}: "flees" must be "always" or "hurt" when it is written.`), G(e, "leashTiles", 1, 100, s, n), G(e, "respawnMs", 0, 864e5, s, n), e.respawnMaxMs !== void 0) {
 			let t = e.respawnMs;
 			G(e, "respawnMaxMs", W(t) && t >= 0 ? t : 0, 864e5, s, n);
 		}
@@ -7586,25 +7595,31 @@ function He(e, t) {
 			let t = e.poison;
 			if (!U(t)) n.push(`${s}: "poison" must be an object with "ms".`);
 			else {
-				Re(t, ["ms", "chance"], `${s} poison`, n);
+				ze(t, ["ms", "chance"], `${s} poison`, n);
 				let e = t.ms;
 				(!W(e) || e < 1e3 || e > 6e5 || e % 1e3 != 0) && n.push(`${s} poison: "ms" must be a whole number of seconds in milliseconds, from 1000 to 600000.`);
 			}
 		}
-		e.loot !== void 0 && ze(e.loot, t, s, n), e.rare !== void 0 && Ve(e, r, t, s, n), e.hide !== void 0 && Ue(e.hide, t, `${s} hide`, n), e.nameColour !== void 0 && e.nameColour !== "red" && e.nameColour !== "gold" && n.push(`${s}: "nameColour" must be "red" or "gold" when it is written.`), e.boss !== void 0 && Ie(e.boss, `${s} boss`, n);
+		e.loot !== void 0 && Be(e.loot, t, s, n), e.rare !== void 0 && He(e, r, t, s, n), t !== void 0 && We(e, t, s, n), e.hide !== void 0 && Ge(e.hide, t, `${s} hide`, n), e.nameColour !== void 0 && e.nameColour !== "red" && e.nameColour !== "gold" && n.push(`${s}: "nameColour" must be "red" or "gold" when it is written.`), e.boss !== void 0 && Le(e.boss, `${s} boss`, n);
 	}), n;
 }
-function Ue(e, t, n, r) {
+function We(e, t, n, r) {
+	let i = e.loot;
+	if (!Array.isArray(i) || e.slots === 0) return;
+	let a = (t.items.find((t) => t.id === `${String(e.id)}-corpse`) ?? t.items.find((e) => e.id === "chest"))?.slots;
+	a !== void 0 && i.length > a && r.push(`${n}: ${i.length} loot lines do not fit its corpse of ${a} slots.`);
+}
+function Ge(e, t, n, r) {
 	if (!U(e)) {
 		r.push(`${n} must be an object with "item" and "count".`);
 		return;
 	}
-	Re(e, ["item", "count"], n, r);
+	ze(e, ["item", "count"], n, r);
 	let i = e.item;
 	(typeof i != "string" || t !== void 0 && !t.items.some((e) => e.id === i)) && r.push(`${n}: "item" must be the id of an item in the items file.`), G(e, "count", 1, 3, n, r);
 }
 // ../../packages/shared/src/house-floors.ts
-var We = {
+var Ke = {
 	north: {
 		dx: 0,
 		dy: -1
@@ -7622,14 +7637,14 @@ var We = {
 		dy: 0
 	}
 };
-[...ee.map((e) => We[e])], u.indexOf("amulet"), p(12e4, 20), [...Object.values({
+[...te.map((e) => Ke[e])], u.indexOf("amulet"), p(12e4, 20), [...Object.values({
 	helmet: "straw-hat",
 	armour: "plain-shirt",
 	legs: "plain-trousers",
 	boots: "plain-boots"
 })];
 // ../../packages/shared/src/npc-effects.ts
-var Ge = [
+var qe = [
 	"quest",
 	"stageNext",
 	"arrival",
@@ -7644,7 +7659,7 @@ var Ge = [
 	first: !1,
 	textPrice: !1,
 	opens: "none"
-}, Ke = {
+}, Je = {
 	say: K,
 	end: K,
 	travel: {
@@ -7730,29 +7745,29 @@ var Ge = [
 		allowed: ["lesson", "price"],
 		textPrice: !0
 	}
-}, qe = [
+}, Ye = [
 	"shop",
 	"smith",
 	"houseAgent",
 	"houseMaker",
 	"houseHandyman",
 	"houseGuide"
-], Je = [
+], Xe = [
 	"house-floor-up",
 	"house-floor-down",
 	"house-give-up"
-], Ye = Object.keys(Ke);
-function Xe(e) {
-	return typeof e == "string" && Ye.includes(e) ? Ke[e] : void 0;
+], Ze = Object.keys(Je);
+function Qe(e) {
+	return typeof e == "string" && Ze.includes(e) ? Je[e] : void 0;
 }
-function Ze(e, t) {
+function $e(e, t) {
 	return e?.allowed.includes(t) === !0;
 }
-var Qe = Ye.filter((e) => Ke[e].textPrice && e !== "house-maker-visit");
-`${Qe.slice(0, -1).join(", ")}${Qe[Qe.length - 1]}`, qe.filter((e) => Je.some((t) => Ke[t].by.includes(e))), (() => {
+var et = Ze.filter((e) => Je[e].textPrice && e !== "house-maker-visit");
+`${et.slice(0, -1).join(", ")}${et[et.length - 1]}`, Ye.filter((e) => Xe.some((t) => Je[t].by.includes(e))), (() => {
 	let e = [];
-	for (let t of Ge) {
-		let n = Ye.filter((e) => Ze(Xe(e), t)), r = e.find((e) => e.effects.join() === n.join());
+	for (let t of qe) {
+		let n = Ze.filter((e) => $e(Qe(e), t)), r = e.find((e) => e.effects.join() === n.join());
 		r === void 0 ? e.push({
 			fields: [t],
 			effects: n
@@ -7774,7 +7789,7 @@ var Qe = Ye.filter((e) => Ke[e].textPrice && e !== "house-maker-visit");
 	[-1, -1]
 ].slice(0, 4);
 // ../../packages/shared/src/stall.ts
-var $e = 1e5, et = 2147483647, tt = 1048574, nt = 1023, rt = ["local", "global"], it = [
+var tt = 1e5, nt = 2147483647, rt = 1048574, it = 1023, at = ["local", "global"], ot = [
 	"too-large",
 	"not-json",
 	"too-deep",
@@ -7793,7 +7808,7 @@ var $e = 1e5, et = 2147483647, tt = 1048574, nt = 1023, rt = ["local", "global"]
 	"stale-seq",
 	"rate-limited",
 	"no-hello"
-], at = /^[A-Za-z0-9_-]+$/;
+], st = /^[A-Za-z0-9_-]+$/;
 function q(e, t) {
 	return {
 		ok: !1,
@@ -7801,242 +7816,242 @@ function q(e, t) {
 		path: t
 	};
 }
-function ot(e, t) {
+function ct(e, t) {
 	return e === "" ? String(t) : `${e}.${t}`;
 }
-function st(e) {
+function lt(e) {
 	return typeof e == "object" && !!e && !Array.isArray(e);
 }
-var ct = () => null;
+var ut = () => null;
 function J(e, t) {
 	return (n, r) => typeof n != "number" || !Number.isInteger(n) ? q("wrong-type", r) : n < e || n > t ? q("out-of-range", r) : null;
 }
-function lt(e) {
+function dt(e) {
 	for (let t = 0; t < e.length; t += 1) {
 		let n = e.charCodeAt(t);
 		if (n < 32 || n >= 127 && n <= 159) return !0;
 	}
 	return !1;
 }
-function ut(e, t) {
-	return (n, r) => typeof n == "string" ? n.length > e ? q("too-long", r) : n.length === 0 || lt(n) || t !== void 0 && !t.test(n) ? q("bad-text", r) : null : q("wrong-type", r);
+function ft(e, t) {
+	return (n, r) => typeof n == "string" ? n.length > e ? q("too-long", r) : n.length === 0 || dt(n) || t !== void 0 && !t.test(n) ? q("bad-text", r) : null : q("wrong-type", r);
 }
 function Y(e) {
 	return (t, n) => e.includes(t) ? null : e.some((e) => typeof e == typeof t) ? q("out-of-range", n) : q("wrong-type", n);
 }
-function dt(e) {
+function pt(e) {
 	return (t, n) => t === null ? null : e(t, n);
 }
-function ft(e) {
+function mt(e) {
 	return (t, n) => {
 		if (!Array.isArray(t)) return q("wrong-type", n);
 		for (let r = 0; r < t.length; r += 1) {
-			let i = e(t[r], ot(n, r));
+			let i = e(t[r], ct(n, r));
 			if (i !== null) return i;
 		}
 		return null;
 	};
 }
-var pt = (e, t) => st(e) ? null : q("wrong-type", t), mt = (e, t) => typeof e == "string" ? null : q("wrong-type", t), ht = (e, t) => typeof e == "boolean" ? null : q("wrong-type", t);
-function gt(e, t) {
+var ht = (e, t) => lt(e) ? null : q("wrong-type", t), gt = (e, t) => typeof e == "string" ? null : q("wrong-type", t), _t = (e, t) => typeof e == "boolean" ? null : q("wrong-type", t);
+function vt(e, t) {
 	return (n, r) => {
-		if (!st(n)) return q(r === "" ? "not-object" : "wrong-type", r);
-		for (let i of Object.keys(n)) if (!Object.hasOwn(e, i) && !Object.hasOwn(t, i)) return q("extra-field", ot(r, i));
+		if (!lt(n)) return q(r === "" ? "not-object" : "wrong-type", r);
+		for (let i of Object.keys(n)) if (!Object.hasOwn(e, i) && !Object.hasOwn(t, i)) return q("extra-field", ct(r, i));
 		for (let [t, i] of Object.entries(e)) {
-			if (!Object.hasOwn(n, t)) return q("missing-field", ot(r, t));
-			let e = i(n[t], ot(r, t));
+			if (!Object.hasOwn(n, t)) return q("missing-field", ct(r, t));
+			let e = i(n[t], ct(r, t));
 			if (e !== null) return e;
 		}
 		for (let [e, i] of Object.entries(t)) {
-			let t = Object.hasOwn(n, e) ? i(n[e], ot(r, e)) : null;
+			let t = Object.hasOwn(n, e) ? i(n[e], ct(r, e)) : null;
 			if (t !== null) return t;
 		}
 		return null;
 	};
 }
-function _t(e) {
+function yt(e) {
 	return Object.assign((t, n) => e(t, n), { optional: !0 });
 }
-function vt(e, t) {
-	return gt(e, t);
+function bt(e, t) {
+	return vt(e, t);
 }
 function X(e, t) {
 	let n = /* @__PURE__ */ new Map();
 	for (let [r, i] of Object.entries(t)) {
 		let t = Object.entries(i), a = ([, e]) => "optional" in e;
-		n.set(r, gt({
-			[e]: ct,
+		n.set(r, vt({
+			[e]: ut,
 			...Object.fromEntries(t.filter((e) => !a(e)))
 		}, Object.fromEntries(t.filter(a))));
 	}
 	return (t, r) => {
-		if (!st(t)) return q(r === "" ? "not-object" : "wrong-type", r);
+		if (!lt(t)) return q(r === "" ? "not-object" : "wrong-type", r);
 		let i = t[e], a = typeof i == "string" ? n.get(i) : void 0;
-		return a === void 0 ? q("unknown-type", ot(r, e)) : a(t, r);
+		return a === void 0 ? q("unknown-type", ct(r, e)) : a(t, r);
 	};
 }
-var yt = J(1, tt), Z = J(0, nt), bt = J(0, 24), xt = J(0, 24), Q = ut(64), St = ut(64, /^[a-z0-9-]+$/), Ct = ut(64, /^[a-z0-9-]+$/), wt = gt({
+var xt = J(1, rt), Z = J(0, it), St = J(0, 54), Ct = J(0, 49), Q = ft(64), wt = ft(64, /^[a-z0-9-]+$/), Tt = ft(64, /^[a-z0-9-]+$/), Et = vt({
 	x: Z,
 	y: Z
-}, {}), Tt = J(1, 100), Et = J(0, 16), Dt = X("type", {
+}, {}), Dt = J(1, 100), Ot = J(0, 16), kt = X("type", {
 	corpse: {
 		kind: Q,
 		x: Z,
 		y: Z,
-		level: Et,
-		born: J(0, et)
+		level: Ot,
+		born: J(0, nt)
 	},
 	chest: {
 		x: Z,
 		y: Z,
-		level: Et
+		level: Ot
 	},
 	quest: {
 		x: Z,
 		y: Z,
-		level: Et
+		level: Ot
 	},
 	item: {
 		kind: Q,
-		id: J(0, et),
+		id: J(0, nt),
 		x: Z,
 		y: Z,
-		level: Et
+		level: Ot
 	},
 	depot: {
 		x: Z,
 		y: Z,
-		level: Et,
-		page: J(0, m / 25 - 1),
-		town: Ct
+		level: Ot,
+		page: J(0, h - 1),
+		town: Tt
 	}
-}), Ot = _t(Dt), kt = X("side", {
-	backpack: { slot: bt },
-	container: { slot: xt },
+}), At = yt(kt), jt = X("side", {
+	backpack: { slot: St },
+	container: { slot: Ct },
 	worn: { slot: J(0, u.length - 1) },
 	ground: {
 		x: Z,
 		y: Z,
-		level: _t(Et)
+		level: yt(Ot)
 	}
-}), At = X("type", {
+}), Mt = X("type", {
 	move: {
-		from: bt,
-		to: bt
+		from: St,
+		to: St
 	},
 	active: { slot: J(0, 4) },
 	withdraw: {
-		from: xt,
-		to: bt,
-		ref: Ot
+		from: Ct,
+		to: St,
+		ref: At
 	},
 	deposit: {
-		from: bt,
-		to: xt,
-		ref: Ot
+		from: St,
+		to: Ct,
+		ref: At
 	},
 	arrange: {
-		from: xt,
-		to: xt,
-		ref: Ot
+		from: Ct,
+		to: Ct,
+		ref: At
 	},
-	quickLoot: { ref: Ot },
-	close: { ref: Ot },
+	quickLoot: { ref: At },
+	close: { ref: At },
 	page: {
-		page: J(0, m / 25 - 1),
-		ref: Ot
+		page: J(0, h - 1),
+		ref: At
 	},
 	put: {
-		from: kt,
-		to: kt,
-		ref: Ot
+		from: jt,
+		to: jt,
+		ref: At
 	},
 	transfer: {
-		from: xt,
-		to: xt,
-		ref: Dt,
-		toRef: Dt
+		from: Ct,
+		to: Ct,
+		ref: kt,
+		toRef: kt
 	},
-	enter: { place: kt },
+	enter: { place: jt },
 	leave: {}
-}), jt = X("type", {
+}), Nt = X("type", {
 	buy: {
-		npc: yt,
+		npc: xt,
 		item: Q,
-		count: Tt
+		count: Dt
 	},
 	sell: {
-		npc: yt,
+		npc: xt,
 		item: Q,
-		count: Tt
+		count: Dt
 	}
-}), Mt = X("op", {
+}), Pt = X("op", {
 	put: {
-		slot: bt,
-		count: Tt,
-		price: J(1, $e)
+		slot: St,
+		count: Dt,
+		price: J(1, tt)
 	},
 	price: {
 		line: J(0, 7),
-		price: J(1, $e)
+		price: J(1, tt)
 	},
 	take: { line: J(0, 7) },
 	close: {},
 	buy: {
 		line: J(0, 7),
 		kind: Q,
-		price: J(1, $e),
-		count: Tt
+		price: J(1, tt),
+		count: Dt
 	}
-}), Nt = X("kind", {
+}), Ft = X("kind", {
 	item: {
-		from: wt,
-		to: wt
+		from: Et,
+		to: Et
 	},
 	npc: {
-		npc: yt,
-		to: wt
+		npc: xt,
+		to: Et
 	},
 	thing: {
-		from: wt,
-		to: wt
+		from: Et,
+		to: Et
 	},
 	corpse: {
-		from: wt,
-		to: wt
+		from: Et,
+		to: Et
 	}
-}), Pt = vt({
-	seq: J(1, et),
+}), It = bt({
+	seq: J(1, nt),
 	dir: J(0, 16)
 }, {
 	face: J(0, 3),
 	action: Q,
 	choice: Q,
-	at: wt,
-	target: dt(yt),
+	at: Et,
+	target: pt(xt),
 	stance: Y(["sword", "shield"]),
 	sneak: Y([!0, !1]),
-	inventory: At,
-	label: vt({
+	inventory: Mt,
+	label: bt({
 		name: Q,
-		town: Ct
+		town: Tt
 	}, {}),
 	profession: Q,
-	talk: vt({
-		npc: yt,
+	talk: bt({
+		npc: xt,
 		choice: Q
-	}, { house: St }),
-	trade: jt,
-	merge: vt({
-		npc: yt,
+	}, { house: wt }),
+	trade: Nt,
+	merge: bt({
+		npc: xt,
 		kind: Q
 	}, {}),
-	houseList: vt({
+	houseList: bt({
 		op: Y(["add", "remove"]),
 		list: Y(d),
 		name: Q
 	}, {}),
-	houseEdit: vt({ kind: Y([
+	houseEdit: bt({ kind: Y([
 		"wall",
 		"door",
 		"window",
@@ -8044,12 +8059,12 @@ var yt = J(1, tt), Z = J(0, nt), bt = J(0, 24), xt = J(0, 24), Q = ut(64), St = 
 	]) }, {}),
 	homeMaker: X("service", {
 		stairs: { joint: J(0, 5) },
-		bed: { from: wt }
+		bed: { from: Et }
 	}),
-	stall: Mt,
-	shove: Nt,
+	stall: Pt,
+	shove: Ft,
 	respawn: Y([!0])
-}), Ft = X("type", {
+}), Lt = X("type", {
 	outfit: { id: Q },
 	companion: { kind: Q },
 	claimDaily: {},
@@ -8064,44 +8079,44 @@ var yt = J(1, tt), Z = J(0, nt), bt = J(0, 24), xt = J(0, 24), Q = ut(64), St = 
 });
 X("type", {
 	hello: {
-		token: ut(128, at),
-		protocol: J(1, et)
+		token: ft(128, st),
+		protocol: J(1, nt)
 	},
-	input: { input: Pt },
+	input: { input: It },
 	say: {
-		channel: Y(rt),
-		text: ut(200)
+		channel: Y(at),
+		text: ft(200)
 	},
 	ping: {},
-	command: { command: Ft }
+	command: { command: Lt }
 });
-var It = J(0, 2 ** 53 - 1);
+var Rt = J(0, 2 ** 53 - 1);
 X("type", {
 	welcome: {
-		protocol: It,
-		content: mt,
-		playerId: It,
-		tick: It,
-		tickHz: It
+		protocol: Rt,
+		content: gt,
+		playerId: Rt,
+		tick: Rt,
+		tickHz: Rt
 	},
 	snapshot: {
-		ack: It,
-		state: pt,
-		whole: ht,
-		creatures: ft(pt),
-		gone: ft(It)
+		ack: Rt,
+		state: ht,
+		whole: _t,
+		creatures: mt(ht),
+		gone: mt(Rt)
 	},
 	chat: {
-		from: mt,
-		channel: Y(rt),
-		text: mt
+		from: gt,
+		channel: Y(at),
+		text: gt
 	},
 	pong: {},
-	refused: { problem: Y(it) }
+	refused: { problem: Y(ot) }
 });
 // src/live/live-read.ts
-var Lt = 3;
-function Rt(e, t) {
+var zt = 3;
+function Bt(e, t) {
 	try {
 		return {
 			ok: !0,
@@ -8114,25 +8129,25 @@ function Rt(e, t) {
 		};
 	}
 }
-function zt(e, t) {
-	return `${e} cannot be used: ${t.slice(0, Lt).join(" ")}`;
+function Vt(e, t) {
+	return `${e} cannot be used: ${t.slice(0, zt).join(" ")}`;
 }
-function Bt(e, t) {
+function Ht(e, t) {
 	let r = {};
 	for (let t of n) {
-		let n = Rt(t, e[t]);
+		let n = Bt(t, e[t]);
 		if (!n.ok) return n;
 		r[t] = n.value;
 	}
-	let i = He(r["monsters.json"], t.items);
+	let i = Ue(r["monsters.json"], t.items);
 	if (i.length > 0) return {
 		ok: !1,
-		reason: zt("monsters.json", i)
+		reason: Vt("monsters.json", i)
 	};
-	let a = r["monsters.json"], o = xe(r["maps/test.json"], r["tiles.json"], a.monsters.map((e) => e.id), t.npcs.npcs.map((e) => e.id), t.items.items, a.monsters.filter((e) => e.homeWait === !0).map((e) => e.id));
+	let a = r["monsters.json"], o = Se(r["maps/test.json"], r["tiles.json"], a.monsters.map((e) => e.id), t.npcs.npcs.map((e) => e.id), t.items.items, a.monsters.filter((e) => e.homeWait === !0).map((e) => e.id));
 	return o.length > 0 ? {
 		ok: !1,
-		reason: zt("The live map", o)
+		reason: Vt("The live map", o)
 	} : {
 		ok: !0,
 		files: {
@@ -8143,7 +8158,7 @@ function Bt(e, t) {
 	};
 }
 // src/live/live-payload.ts
-var Vt = "test", Ht = "Live map save ", Ut = /^gravia-live-save 1 sha256=([0-9a-f]{64})$/, Wt = /^[A-Za-z0-9+/]+={0,2}$/, Gt = /^[0-9a-f]{16}$/, Kt = /^[0-9A-Za-z._-]{1,64}$/, qt = /[\p{C}\p{Zl}\p{Zp}]/u, Jt = [
+var Ut = "test", Wt = "Live map save ", Gt = /^gravia-live-save 1 sha256=([0-9a-f]{64})$/, Kt = /^[A-Za-z0-9+/]+={0,2}$/, qt = /^[0-9a-f]{16}$/, Jt = /^[0-9A-Za-z._-]{1,64}$/, Yt = /[\p{C}\p{Zl}\p{Zp}]/u, Xt = [
 	"format",
 	"expectedRev",
 	"build",
@@ -8151,8 +8166,8 @@ var Vt = "test", Ht = "Live map save ", Ut = /^gravia-live-save 1 sha256=([0-9a-
 	"nonce",
 	"note",
 	"files"
-], Yt = "the save is too big for one GitHub issue";
-function Xt(e) {
+], Zt = "the save is too big for one GitHub issue";
+function Qt(e) {
 	return Uint8Array.from(atob(e), (e) => e.charCodeAt(0));
 }
 function $(e) {
@@ -8162,44 +8177,44 @@ function $(e) {
 		reason: e
 	};
 }
-function Zt(e) {
-	if (e.length > 60200) return $(Yt);
+function $t(e) {
+	if (e.length > 60200) return $(Zt);
 	let t = e.split("\n");
 	if (t.length !== 2) return $("the body must be a header line and one data line");
-	let n = Ut.exec(t[0]);
+	let n = Gt.exec(t[0]);
 	if (n === null) return $("the header line is not \"gravia-live-save 1 sha256=<hex>\"");
 	let r = t[1];
-	return !Wt.test(r) || r.length % 4 != 0 ? $("the data line is not base64") : {
+	return !Kt.test(r) || r.length % 4 != 0 ? $("the data line is not base64") : {
 		ok: !0,
 		sha256: n[1],
 		base64: r
 	};
 }
-function Qt(e) {
+function en(e) {
 	return typeof e == "object" && !!e && !Array.isArray(e);
 }
-function $t(e) {
+function tn(e) {
 	let t;
 	try {
 		t = JSON.parse(e);
 	} catch {
 		return $("the payload is not valid JSON");
 	}
-	if (!Qt(t)) return $("the payload is not a JSON object");
-	for (let e of Object.keys(t)) if (!Jt.includes(e)) return $(`unknown key "${e}"`);
+	if (!en(t)) return $("the payload is not a JSON object");
+	for (let e of Object.keys(t)) if (!Xt.includes(e)) return $(`unknown key "${e}"`);
 	if (t.format !== 1) return $("format must be 1");
 	let { expectedRev: r, build: i, savedAt: o, nonce: s, files: c } = t;
 	if (typeof r != "number" || !Number.isInteger(r) || r < 1) return $("expectedRev must be a positive whole number");
-	if (typeof i != "string" || !Kt.test(i)) return $("build is not a build id");
+	if (typeof i != "string" || !Jt.test(i)) return $("build is not a build id");
 	if (typeof o != "string" || !a.test(o) || Number.isNaN(Date.parse(o))) return $("savedAt must be an ISO 8601 UTC time");
-	if (typeof s != "string" || !Gt.test(s)) return $("nonce must be 16 hex characters");
+	if (typeof s != "string" || !qt.test(s)) return $("nonce must be 16 hex characters");
 	if (Object.hasOwn(t, "note")) {
 		let e = t.note;
 		if (typeof e != "string") return $("note must be a string");
 		if (Array.from(e).length > 200) return $("note is over 200 characters");
-		if (qt.test(e)) return $("note has a character that cannot be shown");
+		if (Yt.test(e)) return $("note has a character that cannot be shown");
 	}
-	if (!Qt(c)) return $("files must be an object");
+	if (!en(c)) return $("files must be an object");
 	for (let e of Object.keys(c)) if (!n.includes(e)) return $(`unknown file "${e}"`);
 	let l = {};
 	for (let e of n) {
@@ -8220,12 +8235,12 @@ function $t(e) {
 		payload: u
 	};
 }
-async function en(e, t, n = c) {
-	let r = Zt(e);
+async function nn(e, t, n = c) {
+	let r = $t(e);
 	if (!r.ok) return r;
 	let i;
 	try {
-		let e = await t(Xt(r.base64));
+		let e = await t(Qt(r.base64));
 		i = new TextDecoder("utf-8", {
 			fatal: !0,
 			ignoreBOM: !0
@@ -8233,9 +8248,9 @@ async function en(e, t, n = c) {
 	} catch {
 		return $("the data is not valid compressed text");
 	}
-	return await n(i) === r.sha256 ? $t(i) : $("the sha-256 of the payload differs from the header");
+	return await n(i) === r.sha256 ? tn(i) : $("the sha-256 of the payload differs from the header");
 }
-function tn(e, t) {
+function rn(e, t) {
 	let n = t.getTime() - Date.parse(e);
 	return Number.isNaN(n) || n > 18e5 ? {
 		ok: !1,
@@ -8243,22 +8258,22 @@ function tn(e, t) {
 		reason: "the save waited too long for the checker and is not applied"
 	} : { ok: !0 };
 }
-function nn(e, t) {
-	let n = Bt(e.files, t);
+function an(e, t) {
+	let n = Ht(e.files, t);
 	return n.ok ? n.files.map.name === "test" ? {
 		ok: !0,
 		...n.files
 	} : {
 		ok: !1,
 		verdict: "invalid",
-		reason: `The live map is named "${Vt}" and cannot be renamed.`
+		reason: `The live map is named "${Ut}" and cannot be renamed.`
 	} : {
 		ok: !1,
 		verdict: "invalid",
 		reason: n.reason
 	};
 }
-async function rn(e, t, r, i = c) {
+async function on(e, t, r, i = c) {
 	let a = {};
 	for (let t of n) a[t] = await i(e.files[t]);
 	if (n.every((e) => a[e] === t.files[e])) return {
@@ -8286,8 +8301,8 @@ async function rn(e, t, r, i = c) {
 	};
 }
 // src/live/live-check-entry.ts
-var an = {
+var sn = {
 	items: e,
 	npcs: t
 };
-export { Ht as LIVE_TITLE_PREFIX, nn as checkLivePayload, tn as checkLivePayloadAge, en as decodeLivePayload, an as known, rn as nextManifest, s as parseLiveManifest, Zt as splitLiveBody };
+export { Wt as LIVE_TITLE_PREFIX, an as checkLivePayload, rn as checkLivePayloadAge, nn as decodeLivePayload, sn as known, on as nextManifest, s as parseLiveManifest, $t as splitLiveBody };
