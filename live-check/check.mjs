@@ -8158,16 +8158,17 @@ function Ht(e, t) {
 	};
 }
 // src/live/live-payload.ts
-var Ut = "test", Wt = "Live map save ", Gt = /^gravia-live-save 1 sha256=([0-9a-f]{64})$/, Kt = /^[A-Za-z0-9+/]+={0,2}$/, qt = /^[0-9a-f]{16}$/, Jt = /^[0-9A-Za-z._-]{1,64}$/, Yt = /[\p{C}\p{Zl}\p{Zp}]/u, Xt = [
+var Ut = "test", Wt = "Live map save ", Gt = /^gravia-live-save 1 sha256=([0-9a-f]{64})$/, Kt = /^[A-Za-z0-9+/]+={0,2}$/, qt = /^[0-9a-f]{16}$/, Jt = /^[0-9A-Za-z._-]{1,64}$/, Yt = /[\p{C}\p{Zl}\p{Zp}]/u, Xt = /^[0-9a-f]{64}$/, Zt = [
 	"format",
 	"expectedRev",
 	"build",
 	"savedAt",
 	"nonce",
 	"note",
+	"base",
 	"files"
-], Zt = "the save is too big for one GitHub issue";
-function Qt(e) {
+], Qt = "the save is too big for one GitHub issue";
+function $t(e) {
 	return Uint8Array.from(atob(e), (e) => e.charCodeAt(0));
 }
 function $(e) {
@@ -8177,8 +8178,8 @@ function $(e) {
 		reason: e
 	};
 }
-function $t(e) {
-	if (e.length > 60200) return $(Zt);
+function en(e) {
+	if (e.length > 60200) return $(Qt);
 	let t = e.split("\n");
 	if (t.length !== 2) return $("the body must be a header line and one data line");
 	let n = Gt.exec(t[0]);
@@ -8190,19 +8191,20 @@ function $t(e) {
 		base64: r
 	};
 }
-function en(e) {
+function tn(e) {
 	return typeof e == "object" && !!e && !Array.isArray(e);
 }
-function tn(e) {
+function nn(e) {
 	let t;
 	try {
 		t = JSON.parse(e);
 	} catch {
 		return $("the payload is not valid JSON");
 	}
-	if (!en(t)) return $("the payload is not a JSON object");
-	for (let e of Object.keys(t)) if (!Xt.includes(e)) return $(`unknown key "${e}"`);
-	if (t.format !== 1) return $("format must be 1");
+	if (!tn(t)) return $("the payload is not a JSON object");
+	for (let e of Object.keys(t)) if (!Zt.includes(e)) return $(`unknown key "${e}"`);
+	if (t.format !== 1 && t.format !== 2) return $("format must be 1 or 2");
+	if (t.format === 1 && Object.hasOwn(t, "base")) return $("unknown key \"base\"");
 	let { expectedRev: r, build: i, savedAt: o, nonce: s, files: c } = t;
 	if (typeof r != "number" || !Number.isInteger(r) || r < 1) return $("expectedRev must be a positive whole number");
 	if (typeof i != "string" || !Jt.test(i)) return $("build is not a build id");
@@ -8214,15 +8216,18 @@ function tn(e) {
 		if (Array.from(e).length > 200) return $("note is over 200 characters");
 		if (Yt.test(e)) return $("note has a character that cannot be shown");
 	}
-	if (!en(c)) return $("files must be an object");
+	if (!tn(c)) return $("files must be an object");
 	for (let e of Object.keys(c)) if (!n.includes(e)) return $(`unknown file "${e}"`);
 	let l = {};
 	for (let e of n) {
-		let t = c[e];
-		if (typeof t != "string") return $(`file "${e}" must be a text`);
-		l[e] = t;
+		let n = c[e];
+		if (n !== void 0 || t.format !== 2) {
+			if (typeof n != "string") return $(`file "${e}" must be a text`);
+			l[e] = n;
+		}
 	}
-	let u = {
+	let u;
+	if (t.format === 1) u = {
 		format: 1,
 		expectedRev: r,
 		build: i,
@@ -8230,17 +8235,38 @@ function tn(e) {
 		nonce: s,
 		files: l
 	};
+	else {
+		if (Object.keys(l).length === 0) return $("files must hold at least one file");
+		let e = t.base;
+		if (!tn(e)) return $("base must be an object");
+		let a = {};
+		for (let t of Object.keys(e)) if (!n.includes(t)) return $(`unknown base file "${t}"`);
+		for (let t of n) {
+			let n = e[t];
+			if (typeof n != "string" || !Xt.test(n)) return $(`base of "${t}" must be a sha-256`);
+			a[t] = n;
+		}
+		u = {
+			format: 2,
+			expectedRev: r,
+			build: i,
+			savedAt: o,
+			nonce: s,
+			base: a,
+			files: l
+		};
+	}
 	return typeof t.note == "string" && (u.note = t.note), {
 		ok: !0,
 		payload: u
 	};
 }
-async function nn(e, t, n = c) {
-	let r = $t(e);
+async function rn(e, t, n = c) {
+	let r = en(e);
 	if (!r.ok) return r;
 	let i;
 	try {
-		let e = await t(Qt(r.base64));
+		let e = await t($t(r.base64));
 		i = new TextDecoder("utf-8", {
 			fatal: !0,
 			ignoreBOM: !0
@@ -8248,9 +8274,9 @@ async function nn(e, t, n = c) {
 	} catch {
 		return $("the data is not valid compressed text");
 	}
-	return await n(i) === r.sha256 ? tn(i) : $("the sha-256 of the payload differs from the header");
+	return await n(i) === r.sha256 ? nn(i) : $("the sha-256 of the payload differs from the header");
 }
-function rn(e, t) {
+function an(e, t) {
 	let n = t.getTime() - Date.parse(e);
 	return Number.isNaN(n) || n > 18e5 ? {
 		ok: !1,
@@ -8258,7 +8284,32 @@ function rn(e, t) {
 		reason: "the save waited too long for the checker and is not applied"
 	} : { ok: !0 };
 }
-function an(e, t) {
+async function on(e, t, r = c) {
+	if (e.format === 1) return {
+		ok: !0,
+		files: e.files
+	};
+	let i = {};
+	for (let a of n) {
+		let n = e.files[a];
+		if (n !== void 0) {
+			i[a] = n;
+			continue;
+		}
+		let o = t[a];
+		if (o === void 0 || await r(o) !== e.base[a]) return {
+			ok: !1,
+			verdict: "stale",
+			reason: `the live copy of "${a}" is not the file the editor opened`
+		};
+		i[a] = o;
+	}
+	return {
+		ok: !0,
+		files: i
+	};
+}
+function sn(e, t) {
 	let n = Ht(e.files, t);
 	return n.ok ? n.files.map.name === "test" ? {
 		ok: !0,
@@ -8273,7 +8324,7 @@ function an(e, t) {
 		reason: n.reason
 	};
 }
-async function on(e, t, r, i = c) {
+async function cn(e, t, r, i = c) {
 	let a = {};
 	for (let t of n) a[t] = await i(e.files[t]);
 	if (n.every((e) => a[e] === t.files[e])) return {
@@ -8301,8 +8352,8 @@ async function on(e, t, r, i = c) {
 	};
 }
 // src/live/live-check-entry.ts
-var sn = {
+var ln = {
 	items: e,
 	npcs: t
 };
-export { Wt as LIVE_TITLE_PREFIX, an as checkLivePayload, rn as checkLivePayloadAge, nn as decodeLivePayload, sn as known, on as nextManifest, s as parseLiveManifest, $t as splitLiveBody };
+export { n as LIVE_FILES, Wt as LIVE_TITLE_PREFIX, sn as checkLivePayload, an as checkLivePayloadAge, on as completeLivePayload, rn as decodeLivePayload, ln as known, cn as nextManifest, s as parseLiveManifest, en as splitLiveBody };
