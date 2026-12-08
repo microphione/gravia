@@ -1,12 +1,14 @@
 {
-  "format": 2,
-  "rev": 35,
-  "savedAt": "2026-12-08T17:18:34.573Z",
+  "format": 3,
+  "rev": 36,
+  "savedAt": "2026-12-08T20:39:38.983Z",
   "by": "script",
-  "note": "T-227: island bites by the owner's reference proportions (2.196)",
+  "note": "T-250 card B: the live bundle becomes format 3 with npcs.json and quests.json",
   "files": {
     "maps/test.json": "a425ebc0ea42f02132927058dc70999a2197676f34d56fb6b0a30ebc8b0820fe",
     "tiles.json": "a9f2d355260d7780b9e171011ddcd3bef4af6432e14fd3c4e393a194685197a9",
-    "monsters.json": "fdf6246e66143ec97518e8c689814cc199c6790e9f4cde393e80b9726cafe6f4"
+    "monsters.json": "fdf6246e66143ec97518e8c689814cc199c6790e9f4cde393e80b9726cafe6f4",
+    "npcs.json": "0ca6fbad3bfce6c921507dec79ad23077eea1b79751178b5b1874e9c2e0969e8",
+    "quests.json": "f7b21cbdee08ea70ff26162e33eedea3b72289f38f39736248a14350781bcc6a"
   }
 }
