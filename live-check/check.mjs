@@ -2724,7 +2724,7 @@ function We(e, t) {
 				(!ze(e) || e < 1e3 || e > 6e5 || e % 1e3 != 0) && n.push(`${s} poison: "ms" must be a whole number of seconds in milliseconds, from 1000 to 600000.`);
 			}
 		}
-		e.loot !== void 0 && Ve(e.loot, t, s, n), e.rare !== void 0 && Ue(e, r, t, s, n), t !== void 0 && Ge(e, t, s, n), e.hide !== void 0 && Ke(e.hide, t, `${s} hide`, n), e.nameColour !== void 0 && e.nameColour !== "red" && e.nameColour !== "gold" && n.push(`${s}: "nameColour" must be "red" or "gold" when it is written.`), e.boss !== void 0 && Le(e.boss, `${s} boss`, n);
+		e.loot !== void 0 && Ve(e.loot, t, s, n), e.rare !== void 0 && Ue(e, r, t, s, n), t !== void 0 && Ge(e, t, s, n), e.hide !== void 0 && Ke(e.hide, t, `${s} hide`, n), e.nameColour !== void 0 && e.nameColour !== "red" && e.nameColour !== "gold" && e.nameColour !== "amber" && n.push(`${s}: "nameColour" must be "red", "gold" or "amber" when it is written.`), e.boss !== void 0 && Le(e.boss, `${s} boss`, n);
 	}), n;
 }
 function Ge(e, t, n, r) {
