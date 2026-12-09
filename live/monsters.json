@@ -422,6 +422,74 @@
       "homeWait": true,
       "experience": 3,
       "hide": { "item": "fox-pelt", "count": 1 }
+    },
+    {
+      "id": "dungeon-gully-goblin",
+      "name": "Gully goblin",
+      "health": 105,
+      "speed": 71,
+      "body": 192,
+      "damage": { "min": 6, "max": 13 },
+      "attackIntervalMs": 2000,
+      "critChance": 10,
+      "pushesParcels": true,
+      "switchesTarget": true,
+      "leashTiles": 7,
+      "respawnMs": 600000,
+      "homeWait": true,
+      "experience": 168,
+      "nameColour": "amber",
+      "loot": [
+        { "item": "goblin-ear", "chance": 80, "count": 1 },
+        { "item": "gold-coin", "chance": 100, "count": 4, "countMax": 12 },
+        { "item": "leather-cap-1", "chance": 3, "count": 1 }
+      ]
+    },
+    {
+      "id": "dungeon-wolf",
+      "name": "Wolf",
+      "health": 105,
+      "speed": 109,
+      "body": 144,
+      "damage": { "min": 5, "max": 10 },
+      "attackIntervalMs": 2000,
+      "critChance": 10,
+      "pushesParcels": false,
+      "switchesTarget": true,
+      "leashTiles": 8,
+      "respawnMs": 600000,
+      "homeWait": true,
+      "experience": 128,
+      "nameColour": "amber",
+      "hide": { "item": "wolf-pelt", "count": 1 },
+      "loot": [
+        { "item": "wolf-fang", "chance": 100, "count": 1 },
+        { "item": "leather-cap-1", "chance": 2, "count": 1 }
+      ]
+    },
+    {
+      "id": "gully-chief",
+      "name": "Gully chief",
+      "health": 220,
+      "speed": 64,
+      "body": 224,
+      "damage": { "min": 7, "max": 13 },
+      "attackIntervalMs": 2000,
+      "critChance": 10,
+      "pushesParcels": true,
+      "switchesTarget": true,
+      "leashTiles": 8,
+      "respawnMs": 1200000,
+      "experience": 450,
+      "loot": [
+        { "item": "gold-coin", "chance": 100, "count": 20, "countMax": 40 },
+        { "item": "health-potion", "chance": 100, "count": 1 }
+      ],
+      "boss": {
+        "rangeTiles": 2,
+        "recoveryMs": 3000,
+        "attacks": [{ "id": "cleaver-sweep", "shape": "line", "length": 3, "width": 3, "delayMs": 2000, "damage": 22 }]
+      }
     }
   ]
 }

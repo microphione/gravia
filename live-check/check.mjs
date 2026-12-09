@@ -930,6 +930,27 @@ var e = {
 			weight: 4e3,
 			value: 0,
 			thing: 286
+		},
+		{
+			id: "masons-maul",
+			name: "Mason's maul",
+			stackLimit: 1,
+			kind: "weapon",
+			weight: 3200,
+			value: 600,
+			attack: {
+				min: 5,
+				max: 7
+			},
+			skill: "blunt"
+		},
+		{
+			id: "foremans-tally",
+			name: "Foreman's tally",
+			stackLimit: 1,
+			kind: "other",
+			weight: 400,
+			value: 0
 		}
 	]
 }, t = [
@@ -2453,43 +2474,46 @@ function Ae(e, t, n, r, i) {
 			z(e, [
 				"box",
 				"start",
-				"gateIn"
+				"gateIn",
+				"note"
 			], m, i);
-			let g = `${m} box`, _ = e.box;
-			if (F(_) && z(_, [
+			let g = e.note;
+			g !== void 0 && (typeof g != "string" || g.length < 1 || g.length > 60) && i.push(`${m}: note must be 1 to 60 characters.`);
+			let _ = `${m} box`, v = e.box;
+			if (F(v) && z(v, [
 				"x0",
 				"y0",
 				"x1",
 				"y1",
 				"level"
-			], g, i), !F(_) || !I(_.x0) || !I(_.y0) || !I(_.x1) || !I(_.y1) || !I(_.level)) i.push(`${g} must have whole numbers x0, y0, x1, y1 and level.`);
-			else if (_.x0 > _.x1 || _.y0 > _.y1) i.push(`${g} must have x0 not above x1 and y0 not above y1.`);
-			else if (a && (_.level < 0 || _.level >= l || _.x0 < 0 || _.y0 < 0 || _.x1 >= s || _.y1 >= c)) i.push(`${g} is outside the map.`);
+			], _, i), !F(v) || !I(v.x0) || !I(v.y0) || !I(v.x1) || !I(v.y1) || !I(v.level)) i.push(`${_} must have whole numbers x0, y0, x1, y1 and level.`);
+			else if (v.x0 > v.x1 || v.y0 > v.y1) i.push(`${_} must have x0 not above x1 and y0 not above y1.`);
+			else if (a && (v.level < 0 || v.level >= l || v.x0 < 0 || v.y0 < 0 || v.x1 >= s || v.y1 >= c)) i.push(`${_} is outside the map.`);
 			else {
 				let e = {
-					x0: _.x0,
-					y0: _.y0,
-					x1: _.x1,
-					y1: _.y1,
-					level: _.level
+					x0: v.x0,
+					y0: v.y0,
+					x1: v.x1,
+					y1: v.y1,
+					level: v.level
 				}, n = h.find((t) => t.box.level === e.level && e.x0 <= t.box.x1 && t.box.x0 <= e.x1 && e.y0 <= t.box.y1 && t.box.y0 <= e.y1);
-				n !== void 0 && i.push(`${g} overlaps section ${n.section} of dungeon ${n.dungeon}.`), h.push({
+				n !== void 0 && i.push(`${_} overlaps section ${n.section} of dungeon ${n.dungeon}.`), h.push({
 					dungeon: t,
 					section: u,
 					box: e
 				}), d.box = e;
 			}
-			let v = `${m} start`, y = e.start;
-			if (B(y, v, i)) {
-				let e = T(y, v);
-				d.box !== void 0 && !N(d.box, y.x, y.y, y.level) ? i.push(`${v} must be inside its box.`) : e && d.box !== void 0 && (d.start = y), e && o && w(y, v);
+			let y = `${m} start`, b = e.start;
+			if (B(b, y, i)) {
+				let e = T(b, y);
+				d.box !== void 0 && !N(d.box, b.x, b.y, b.level) ? i.push(`${y} must be inside its box.`) : e && d.box !== void 0 && (d.start = b), e && o && w(b, y);
 			}
-			let b = e.gateIn;
-			if (b !== void 0 && B(b, `${m} gateIn`, i)) {
-				let e = `${m} gateIn at (${b.x}, ${b.y}) on level ${b.level}`, t = p.find((e) => F(e) && e.x === b.x && e.y === b.y && e.level === b.level);
+			let x = e.gateIn;
+			if (x !== void 0 && B(x, `${m} gateIn`, i)) {
+				let e = `${m} gateIn at (${x.x}, ${x.y}) on level ${x.level}`, t = p.find((e) => F(e) && e.x === x.x && e.y === x.y && e.level === x.level);
 				if (!F(t)) i.push(`${e} is not the tile of a gate.`);
 				else {
-					d.gateIn = b;
+					d.gateIn = x;
 					let n = f(t.to);
 					d.start !== void 0 && !(n.length === 1 && ke(n[0]) !== void 0 && Me(ke(n[0]), d.start)) && i.push(`${e} must lead to the start of the section and nowhere else.`);
 				}

@@ -89,6 +89,8 @@
     { "id": "barrel", "name": "Barrel", "stackLimit": 1, "kind": "other", "weight": 10000, "value": 0, "thing": 119 },
     { "id": "crate", "name": "Crate", "stackLimit": 1, "kind": "other", "weight": 8000, "value": 0, "thing": 120 },
     { "id": "stool", "name": "Stool", "stackLimit": 1, "kind": "other", "weight": 3000, "value": 0, "thing": 122 },
-    { "id": "chair", "name": "Chair", "stackLimit": 1, "kind": "other", "weight": 4000, "value": 0, "thing": 286 }
+    { "id": "chair", "name": "Chair", "stackLimit": 1, "kind": "other", "weight": 4000, "value": 0, "thing": 286 },
+    { "id": "masons-maul", "name": "Mason's maul", "stackLimit": 1, "kind": "weapon", "weight": 3200, "value": 600, "attack": { "min": 5, "max": 7 }, "skill": "blunt" },
+    { "id": "foremans-tally", "name": "Foreman's tally", "stackLimit": 1, "kind": "other", "weight": 400, "value": 0 }
   ]
 }

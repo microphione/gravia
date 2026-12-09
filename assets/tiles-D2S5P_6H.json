@@ -286,6 +286,12 @@
     { "id": 296, "name": "table-top", "image": "table-top", "layer": 1, "blocks": true, "movable": true, "joined": "south", "turnsTo": 111, "raises": 1 },
     { "id": 297, "name": "table-bottom", "image": "table-bottom", "layer": 1, "blocks": true, "movable": true, "joined": "north", "turnsTo": 112, "raises": 1 },
     { "id": 298, "name": "cart-left", "image": "cart-left", "layer": 1, "blocks": true },
-    { "id": 299, "name": "cart-right", "image": "cart-right", "layer": 1, "blocks": true }
+    { "id": 299, "name": "cart-right", "image": "cart-right", "layer": 1, "blocks": true },
+    { "id": 300, "name": "shaft-gate", "image": "shaft-gate", "layer": 1, "blocks": true, "gate": true },
+    { "id": 301, "name": "shaft-floor", "image": "shaft-floor", "layer": 0, "blocks": false, "walkCost": 85 },
+    { "id": 302, "name": "sump-floor", "image": "sump-floor", "layer": 0, "blocks": false, "walkCost": 140 },
+    { "id": 303, "name": "candle-hook", "image": "candle-hook", "layer": 1, "blocks": false },
+    { "id": 304, "name": "tally-board", "image": "tally-board", "layer": 1, "blocks": true },
+    { "id": 305, "name": "shaft-ladder", "image": "shaft-ladder", "layer": 1, "blocks": false }
   ]
 }

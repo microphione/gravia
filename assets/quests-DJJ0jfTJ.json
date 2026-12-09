@@ -394,6 +394,29 @@
       }
     },
     {
+      "id": "the-last-count",
+      "name": "The last count",
+      "giver": "anselm",
+      "want": {
+        "item": "foremans-tally",
+        "count": 1
+      },
+      "minLevel": 7,
+      "reward": {
+        "items": [
+          {
+            "item": "health-potion",
+            "count": 2
+          },
+          {
+            "item": "gold-coin",
+            "count": 120
+          }
+        ],
+        "standing": []
+      }
+    },
+    {
       "id": "goblin-bounty",
       "name": "Goblin bounty",
       "giver": "nicholas",
@@ -688,6 +711,7 @@
         "cellar-rats",
         "reeve-ledger",
         "silk-for-the-loom",
+        "the-last-count",
         "goblin-bounty",
         "bones-under-the-hill",
         "claws-for-simon",
