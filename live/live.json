@@ -1,14 +1,14 @@
 {
   "format": 3,
-  "rev": 41,
-  "savedAt": "2026-12-10T10:55:19.604Z",
+  "rev": 42,
+  "savedAt": "2026-12-10T14:58:33.061Z",
   "by": "script",
-  "note": "T-280: mountain rock walls on the south and east rims; ring boulders",
+  "note": "T-283 every talk in the four-tone wheel; T-273 chairs are sittable",
   "files": {
     "maps/test.json": "60613dc12a713cd764b26efbab068904a0c8ab73a0f03ad365d08026f1963733",
-    "tiles.json": "e58b8da4373666c5e4871dc342b3ec11b2bcec9ad3a3c12662d294ddebf43149",
+    "tiles.json": "8b6410408459faaff7b34d19ec81323f05281ff43dfe13eaac65b3e520f7b936",
     "monsters.json": "66cb5108d16304996959de5f5452ec22c4af20dce5877dae71a3dcce2b7b4297",
-    "npcs.json": "6721010045e41943087ff073db7153ed2ac15835a6b1f3738f2b1d097777ea2c",
+    "npcs.json": "ec87e34c367844b2336ff4b90320529fd895c1ce5c39e46b9398c426ebffdb0a",
     "quests.json": "2ffebb83eeef93f0d63de9b6eb1ad67bb28465e819d95674d5146b7a78144d34"
   }
 }

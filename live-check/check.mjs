@@ -1487,7 +1487,7 @@ function me(e, t) {
 			return;
 		}
 		let a = e.id, o = I(a) ? `tile type ${a}` : `tile type entry ${r}`;
-		B(e, /* @__PURE__ */ "id.name.image.layer.blocks.opens.openImage.swing.container.bed.herb.pickedImage.workplace.node.depot.gate.stall.mailbox.walkCost.movable.item.joined.turnsTo.quest.shutImage.torch.outImage.passable.raises".split("."), o, t);
+		B(e, /* @__PURE__ */ "id.name.image.layer.blocks.opens.openImage.swing.container.bed.herb.pickedImage.workplace.node.depot.gate.stall.mailbox.walkCost.movable.item.joined.turnsTo.quest.shutImage.torch.outImage.passable.raises.sittable".split("."), o, t);
 		let s = !0;
 		!I(a) || a < 1 ? (t.push(`${o}: the id must be a whole number of 1 or more.`), s = !1) : i.has(a) ? (t.push(`${o}: the id is used more than once.`), s = !1) : i.add(a);
 		let c = e.layer;
@@ -1607,8 +1607,10 @@ function me(e, t) {
 			C,
 			k
 		].some((e) => e !== void 0) && (t.push(`${o}: a joined thing, container, door, window, bed, stall, letter box, quest chest or torch cannot be passable.`), s = !1) : (t.push(`${o}: "passable" is only for a movable tile type.`), s = !1) : (t.push(`${o}: "passable" must be true when present.`), s = !1));
-		let te = e.raises;
-		te !== void 0 && (te !== 1 && te !== 2 && te !== 3 ? (t.push(`${o}: "raises" must be 1, 2 or 3.`), s = !1) : c !== 1 && (t.push(`${o}: a tile type that raises must be on layer 1.`), s = !1)), s && I(a) && n.set(a, e);
+		let N = e.sittable;
+		N !== void 0 && (te.some((e) => e === N) ? j !== !0 && (t.push(`${o}: "sittable" is only for a passable tile type.`), s = !1) : (t.push(`${o}: "sittable" must be "south", "west", "north" or "east".`), s = !1));
+		let ne = e.raises;
+		ne !== void 0 && (ne !== 1 && ne !== 2 && ne !== 3 ? (t.push(`${o}: "raises" must be 1, 2 or 3.`), s = !1) : c !== 1 && (t.push(`${o}: a tile type that raises must be on layer 1.`), s = !1)), s && I(a) && n.set(a, e);
 	}), _e(r, t), n;
 }
 var he = [
