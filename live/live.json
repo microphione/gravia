@@ -1,11 +1,11 @@
 {
   "format": 3,
-  "rev": 42,
-  "savedAt": "2026-12-10T14:58:33.061Z",
+  "rev": 43,
+  "savedAt": "2026-12-10T20:56:34.920Z",
   "by": "script",
-  "note": "T-283 every talk in the four-tone wheel; T-273 chairs are sittable",
+  "note": "T-279: Candle Shaft's key door at the top of a stair up from the boss hall",
   "files": {
-    "maps/test.json": "60613dc12a713cd764b26efbab068904a0c8ab73a0f03ad365d08026f1963733",
+    "maps/test.json": "dcbcbf7480e68c5cb07aa44264dfa724bec156cc9742e8a19b7bc6334a46e481",
     "tiles.json": "8b6410408459faaff7b34d19ec81323f05281ff43dfe13eaac65b3e520f7b936",
     "monsters.json": "66cb5108d16304996959de5f5452ec22c4af20dce5877dae71a3dcce2b7b4297",
     "npcs.json": "ec87e34c367844b2336ff4b90320529fd895c1ce5c39e46b9398c426ebffdb0a",

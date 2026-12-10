@@ -3865,7 +3865,13 @@ var Nn = J(1, hn), Z = J(0, gn), Pn = J(0, 54), Fn = J(0, 49), Q = wn(64), In = 
 			gathering: !0
 		})),
 		hours: J(1, 72)
-	}
+	},
+	setLookShown: {
+		id: Q,
+		shown: Y([!0, !1])
+	},
+	trackQuest: { id: Tn(Q) },
+	buyOutfit: { offer: Q }
 });
 X("type", {
 	hello: {
@@ -3894,7 +3900,9 @@ X("type", {
 		state: Dn,
 		whole: kn,
 		creatures: En(Dn),
-		gone: En(Xn)
+		gone: En(Xn),
+		view: jn(Dn),
+		mapParts: jn(Dn)
 	},
 	chat: {
 		from: On,
@@ -3981,7 +3989,7 @@ function $(e) {
 	};
 }
 function fr(e) {
-	if (e.length > 60200) return $(ur);
+	if (e.length > 65200) return $(ur);
 	let t = e.split("\n");
 	if (t.length !== 2) return $("the body must be a header line and one data line");
 	let n = rr.exec(t[0]);
