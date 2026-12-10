@@ -91,6 +91,7 @@
     { "id": "stool", "name": "Stool", "stackLimit": 1, "kind": "other", "weight": 3000, "value": 0, "thing": 122 },
     { "id": "chair", "name": "Chair", "stackLimit": 1, "kind": "other", "weight": 4000, "value": 0, "thing": 286 },
     { "id": "masons-maul", "name": "Mason's maul", "stackLimit": 1, "kind": "weapon", "weight": 3200, "value": 600, "attack": { "min": 5, "max": 7 }, "skill": "blunt" },
-    { "id": "foremans-tally", "name": "Foreman's tally", "stackLimit": 1, "kind": "other", "weight": 400, "value": 0 }
+    { "id": "foremans-tally", "name": "Foreman's tally", "stackLimit": 1, "kind": "other", "weight": 400, "value": 0 },
+    { "id": "iron-key", "name": "Iron key", "stackLimit": 1, "kind": "other", "weight": 100, "value": 0, "opens": "iron-lock" }
   ]
 }

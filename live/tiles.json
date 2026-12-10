@@ -292,6 +292,10 @@
     { "id": 302, "name": "sump-floor", "image": "sump-floor", "layer": 0, "blocks": false, "walkCost": 140 },
     { "id": 303, "name": "candle-hook", "image": "candle-hook", "layer": 1, "blocks": false },
     { "id": 304, "name": "tally-board", "image": "tally-board", "layer": 1, "blocks": true },
-    { "id": 305, "name": "shaft-ladder", "image": "shaft-ladder", "layer": 1, "blocks": false }
+    { "id": 305, "name": "shaft-ladder", "image": "shaft-ladder", "layer": 1, "blocks": false },
+    { "id": 306, "name": "door-locked-h", "image": "locked-door-h-closed", "layer": 1, "blocks": true, "opens": "door", "openImage": "cave-door-h-open", "swing": "north" },
+    { "id": 307, "name": "door-locked-v", "image": "locked-door-v-closed", "layer": 1, "blocks": true, "opens": "door", "openImage": "cave-door-v-open", "swing": "west" },
+    { "id": 308, "name": "door-locked-h-south", "image": "locked-door-h-closed", "layer": 1, "blocks": true, "opens": "door", "openImage": "cave-door-h-open", "swing": "south" },
+    { "id": 309, "name": "door-locked-v-east", "image": "locked-door-v-closed", "layer": 1, "blocks": true, "opens": "door", "openImage": "cave-door-v-open", "swing": "east" }
   ]
 }
