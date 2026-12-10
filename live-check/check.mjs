@@ -960,6 +960,15 @@ var e = {
 			weight: 100,
 			value: 0,
 			opens: "iron-lock"
+		},
+		{
+			id: "shaft-key",
+			name: "Shaft key",
+			stackLimit: 1,
+			kind: "other",
+			weight: 100,
+			value: 0,
+			opens: "shaft-lock"
 		}
 	]
 }, t = [
