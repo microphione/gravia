@@ -1,13 +1,14 @@
 {
   "format": 3,
-  "rev": 37,
-  "savedAt": "2026-12-09T19:54:32.558Z",
+  "rev": 38,
+  "savedAt": "2026-12-10T01:07:24.601Z",
   "by": "script",
+  "note": "T-278: talk answers carry tones; offer screens of the sample quests",
   "files": {
     "maps/test.json": "662b289e23f33448cffe13a31fb4e95f8c517f1fc7ce2f02ba6930f068389c20",
     "tiles.json": "31236e5d98707de14537bfb7e8189e67707af7d88cb639612caadd9634ef4f9d",
     "monsters.json": "66cb5108d16304996959de5f5452ec22c4af20dce5877dae71a3dcce2b7b4297",
-    "npcs.json": "a27710311feed16e64a4e5a9de27fe8a11144ad2a867700bd1e556c1421dabba",
+    "npcs.json": "6721010045e41943087ff073db7153ed2ac15835a6b1f3738f2b1d097777ea2c",
     "quests.json": "2ffebb83eeef93f0d63de9b6eb1ad67bb28465e819d95674d5146b7a78144d34"
   }
 }

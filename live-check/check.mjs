@@ -3109,12 +3109,17 @@ var ut = "home-maker", dt = [
 		valid: (e) => typeof e == "string" && gt.includes(e),
 		choices: gt
 	}
-}, yt = "extend", bt = 1e3;
-function xt(e, t) {
+}, yt = [
+	"ask",
+	"cheeky",
+	"yes",
+	"no"
+], bt = "extend", xt = 1e3;
+function St(e, t) {
 	return typeof e != "number" || !Number.isInteger(e) || e < 1 ? `"${t}" must be a whole number of 1 or more.` : e > 1e6 ? `"${t}" must be at most ${_t}.` : null;
 }
-var St = "a little while", Ct = "1000000";
-function wt(e) {
+var Ct = "a little while", wt = "1000000";
+function Tt(e) {
 	let t = [], n = 0;
 	for (let r = 0; r < e.length; r += 1) {
 		let i = e.charAt(r);
@@ -3128,50 +3133,50 @@ function G(e) {
 function K(e, t, n, r) {
 	for (let i of Object.keys(e)) t.includes(i) || r.push(`${n}: the key "${i}" is not part of the format.`);
 }
-function Tt(e, t, n, r) {
+function Et(e, t, n, r) {
 	typeof e != "string" || !/^[a-z0-9-]+$/.test(e) ? r.push(`${t}: the id must be a non-empty string of lower case letters, digits and hyphens.`) : n.has(e) ? r.push(`${t}: the id is used more than once.`) : n.add(e);
 }
-function Et(e) {
-	return Math.max(0, ...wt(e.split("{departure}").join(St).split("{price}").join(Ct)).map((e) => e.length));
-}
 function Dt(e) {
-	return e.replace("{price}", Ct).length;
+	return Math.max(0, ...Tt(e.split("{departure}").join(Ct).split("{price}").join(wt)).map((e) => e.length));
 }
-function Ot(e, t, n) {
+function Ot(e) {
+	return e.replace("{price}", wt).length;
+}
+function kt(e, t, n) {
 	let r = e.line;
-	typeof r == "string" && Et(r) > 140 && n.push(`${t}: a sentence of "line" is longer than 140 characters.`);
+	typeof r == "string" && Dt(r) > 140 && n.push(`${t}: a sentence of "line" is longer than 140 characters.`);
 }
-function kt(e, t, n, r) {
+function At(e, t, n, r) {
 	let i = e[t];
 	(typeof i != "string" || i.trim() === "") && r.push(`${n}: "${t}" must be a non-empty text.`);
 }
-var At = [
+var jt = [
 	"house-floor-up",
 	"house-floor-down",
 	"house-give-up"
-], jt = ["house-floor-drop-up", "house-floor-drop-down"], Mt = gt, Nt = Object.keys(mt);
-function Pt(e) {
-	return typeof e == "string" && Nt.includes(e) ? mt[e] : void 0;
-}
-function Ft(e, t) {
-	return e?.allowed.includes(t) === !0;
+], Mt = ["house-floor-drop-up", "house-floor-drop-down"], Nt = gt, Pt = Object.keys(mt);
+function Ft(e) {
+	return typeof e == "string" && Pt.includes(e) ? mt[e] : void 0;
 }
 function It(e, t) {
+	return e?.allowed.includes(t) === !0;
+}
+function Lt(e, t) {
 	return e.by.length === 0 || e.by.some((e) => t.roles.includes(e));
 }
-function Lt(e, t, n) {
-	return It(e, t) && (!e.first || n === void 0);
+function Rt(e, t, n) {
+	return Lt(e, t) && (!e.first || n === void 0);
 }
-var Rt = (e) => e.map((e) => `"${e}"`).join(" or "), zt = {
+var zt = (e) => e.map((e) => `"${e}"`).join(" or "), Bt = {
 	quest: () => "a quest choice must name its \"quest\".",
 	lesson: (e) => `a ${e} choice needs a "lesson" that is one of ${ct.join(", ")}.`,
 	price: (e) => `a ${e} choice needs a "price" that is a whole number of 1 or more.`,
 	arrival: (e) => `a ${e} choice needs an "arrival" that is a lower-case slug (letters, digits, hyphens).`,
-	service: (e) => `a ${e} choice needs a "service" that is one of ${Mt.join(", ")}.`
-}, Bt = Nt.filter((e) => mt[e].textPrice && e !== "house-maker-visit"), Vt = `"{price}" is only for a ${Bt.slice(0, -1).join(", ")} or ${Bt[Bt.length - 1]} choice, or the call of the worker (house-maker-visit).`, Ht = ht.filter((e) => At.some((t) => mt[t].by.includes(e))), Ut = (() => {
+	service: (e) => `a ${e} choice needs a "service" that is one of ${Nt.join(", ")}.`
+}, Vt = Pt.filter((e) => mt[e].textPrice && e !== "house-maker-visit"), Ht = `"{price}" is only for a ${Vt.slice(0, -1).join(", ")} or ${Vt[Vt.length - 1]} choice, or the call of the worker (house-maker-visit).`, Ut = ht.filter((e) => jt.some((t) => mt[t].by.includes(e))), Wt = (() => {
 	let e = [];
 	for (let t of pt) {
-		let n = Nt.filter((e) => Ft(Pt(e), t)), r = e.find((e) => e.effects.join() === n.join());
+		let n = Pt.filter((e) => It(Ft(e), t)), r = e.find((e) => e.effects.join() === n.join());
 		r === void 0 ? e.push({
 			fields: [t],
 			effects: n
@@ -3182,12 +3187,12 @@ var Rt = (e) => e.map((e) => `"${e}"`).join(" or "), zt = {
 		effects: t,
 		refusal: `${e.map((e) => `"${e}"`).join(" and ")} ${e.length === 1 ? "is" : "are"} only for a ${t.join(" or ")} choice.`
 	}));
-})(), Wt = [
+})(), Gt = [
 	"none",
 	"active",
 	"done"
-], Gt = 40;
-function Kt(e, t, n, r) {
+], Kt = 40;
+function qt(e, t, n, r) {
 	Array.isArray(e) ? e.forEach((e, i) => {
 		let a = `${t} condition ${i}`;
 		if (!G(e)) r.push(`${a} is not an object.`);
@@ -3198,7 +3203,7 @@ function Kt(e, t, n, r) {
 				"state"
 			], a, r);
 			let t = e.quest;
-			(typeof t != "string" || n !== void 0 && !n.quests.some((e) => e.id === t)) && r.push(`${a}: "quest" must be the id of a quest of the quests file.`), typeof e.state == "string" && Wt.includes(e.state) || r.push(`${a}: "state" must be "none", "active" or "done".`);
+			(typeof t != "string" || n !== void 0 && !n.quests.some((e) => e.id === t)) && r.push(`${a}: "quest" must be the id of a quest of the quests file.`), typeof e.state == "string" && Gt.includes(e.state) || r.push(`${a}: "state" must be "none", "active" or "done".`);
 		} else if (e.type === "standing") {
 			K(e, [
 				"type",
@@ -3214,16 +3219,16 @@ function Kt(e, t, n, r) {
 		} else e.type === "lesson" ? (K(e, ["type", "lesson"], a, r), lt(e.lesson) || r.push(`${a}: "lesson" must be one of ${ct.join(", ")}.`)) : r.push(`${a}: "type" must be "quest", "standing", "level" or "lesson".`);
 	}) : r.push(`${t}: "requires" must be a list of conditions.`);
 }
-function qt(e, t) {
+function Jt(e, t) {
 	return Array.isArray(e) && e.some((e) => G(e) && e.type === "level" && typeof e.min == "number" && e.min >= t);
 }
-function Jt(e, t, n, r) {
+function Yt(e, t, n, r) {
 	let i = e.comeBack;
-	i !== void 0 && (Ft(Pt(t), "comeBack") && !qt(e.requires, 2) && r.push(`${n}: "comeBack" needs a level condition of 2 or more.`), typeof i != "string" || i.trim() === "" ? r.push(`${n}: "comeBack" must be a non-empty text.`) : i.includes("{level}") || r.push(`${n}: "comeBack" must contain {level}.`));
+	i !== void 0 && (It(Ft(t), "comeBack") && !Jt(e.requires, 2) && r.push(`${n}: "comeBack" needs a level condition of 2 or more.`), typeof i != "string" || i.trim() === "" ? r.push(`${n}: "comeBack" must be a non-empty text.`) : i.includes("{level}") || r.push(`${n}: "comeBack" must contain {level}.`));
 }
-function Yt(e, t, n, r, i, a) {
+function Xt(e, t, n, r, i, a) {
 	let o = e.stageNext, s = typeof e.quest == "string" ? i.quests?.quests.find((t) => t.id === e.quest) : void 0, c = s === void 0 || s.giver !== i.npc ? void 0 : s.stages?.length ?? 0;
-	t === "quest-done" && c !== void 0 && c > 0 && o === void 0 ? a.push(Xt(n, s?.id ?? "", c)) : o !== void 0 && Ft(Pt(t), "stageNext") && (!Array.isArray(o) || o.length === 0 || o.some((e) => typeof e != "string") ? a.push(`${n}: "stageNext" must be a non-empty list of node ids.`) : (c === 0 ? a.push(`${n}: "stageNext" is only for a quest with stages; the quest "${s?.id ?? ""}" has none.`) : c !== void 0 && o.length !== c && a.push(Xt(n, s?.id ?? "", c)), o.forEach((e, t) => {
+	t === "quest-done" && c !== void 0 && c > 0 && o === void 0 ? a.push(Zt(n, s?.id ?? "", c)) : o !== void 0 && It(Ft(t), "stageNext") && (!Array.isArray(o) || o.length === 0 || o.some((e) => typeof e != "string") ? a.push(`${n}: "stageNext" must be a non-empty list of node ids.`) : (c === 0 ? a.push(`${n}: "stageNext" is only for a quest with stages; the quest "${s?.id ?? ""}" has none.`) : c !== void 0 && o.length !== c && a.push(Zt(n, s?.id ?? "", c)), o.forEach((e, t) => {
 		i.nexts.push({
 			target: e,
 			where: `${n} stageNext ${t}`,
@@ -3231,20 +3236,24 @@ function Yt(e, t, n, r, i, a) {
 		});
 	})));
 }
-function Xt(e, t, n) {
+function Zt(e, t, n) {
 	return `${e}: the quest "${t}" has ${n} ${n === 1 ? "stage" : "stages"} before its hand-in, so "stageNext" must be a list of exactly ${n} node ${n === 1 ? "id" : "ids"}.`;
 }
-function Zt(e, t, n, r, i) {
-	let a = Pt(t);
-	if (a !== void 0 && It(a, n)) {
+function Qt(e, t, n, r, i) {
+	let a = Ft(t);
+	if (a !== void 0 && Lt(a, n)) {
 		for (let n of a.required) if (!vt[n].valid(e[n])) {
 			let a = n === "price" && typeof e[n] == "number" && Number.isInteger(e[n]) && e[n] > 1e6;
-			i.push(`${r}: ${a ? `a ${t} choice needs a "price" of at most ${_t}.` : zt[n](t)}`);
+			i.push(`${r}: ${a ? `a ${t} choice needs a "price" of at most ${_t}.` : Bt[n](t)}`);
 		}
 	}
-	for (let { fields: n, effects: a, refusal: o } of Ut) !(typeof t == "string" && a.includes(t)) && n.some((t) => e[t] !== void 0) && i.push(`${r}: ${o}`);
+	for (let { fields: n, effects: a, refusal: o } of Wt) !(typeof t == "string" && a.includes(t)) && n.some((t) => e[t] !== void 0) && i.push(`${r}: ${o}`);
 }
-function Qt(e, t, n, r, i) {
+function $t(e, t, n, r) {
+	let i = e.tone;
+	i !== void 0 && (typeof i != "string" || !yt.includes(i) ? r.push(`${n}: "tone" must be one of ${yt.join(", ")}.`) : (t === "end" && i !== "no" && r.push(`${n}: an end choice may only have the tone "no".`), (t === "trade" || t === "merge") && i !== "yes" && r.push(`${n}: a trade or merge choice may only have the tone "yes".`)));
+}
+function en(e, t, n, r, i) {
 	let a = e.choices;
 	if (!Array.isArray(a) || a.length < 1 || a.length > 4) {
 		i.push(`${t}: "choices" must be a list of 1 to 4 choices.`);
@@ -3260,38 +3269,39 @@ function Qt(e, t, n, r, i) {
 			"id",
 			"text",
 			"effect",
+			"tone",
 			"next",
 			"requires",
 			...pt
-		], s, i), Tt(o, s, r.choiceIds, i), kt(e, "text", s, i);
+		], s, i), Et(o, s, r.choiceIds, i), At(e, "text", s, i);
 		let c = e.text;
-		typeof c == "string" && Dt(c) > 48 && i.push(`${s}: "text" is longer than 48 characters once {price} is filled in.`);
-		let l = e.effect, u = Pt(l);
-		if (u === void 0 && i.push(`${s}: "effect" must be one of ${Nt.join(", ")}.`), l === "trade" && (r.hasTrade = !0), l === "merge" && (r.hasMerge = !0), u !== void 0 && l === "house-maker-visit" && (It(u, r) ? (r.houseVisits += 1, r.houseVisits > 1 && i.push(`${s}: the effect "house-maker-visit" is used by another choice of this NPC.`)) : i.push(`${s}: "house-maker-visit" is only for an NPC with ${Rt(u.by)}.`)), u !== void 0 && typeof l == "string" && At.includes(l) && (Lt(u, r, n) ? r.houseEffects.has(l) ? i.push(`${s}: the effect "${l}" is used by another choice of this NPC.`) : r.houseEffects.add(l) : i.push(r.isHouseMaker && l === "house-give-up" ? `${s}: a home maker has no choice with the effect "house-give-up".` : r.isHouseAgent && l !== "house-give-up" ? `${s}: a house agent has no choice with the effect "${l}".` : `${s}: a house effect must be among the first choices of an NPC with ${Rt(Ht)}.`)), u !== void 0 && typeof l == "string" && jt.includes(l) && (It(u, r) ? r.houseEffects.has(l) ? i.push(`${s}: the effect "${l}" is used by another choice of this NPC.`) : r.houseEffects.add(l) : i.push(`${s}: the effect "${l}" is only for an NPC with ${Rt(u.by)}.`)), u !== void 0 && l === "house-move") {
+		typeof c == "string" && Ot(c) > 48 && i.push(`${s}: "text" is longer than 48 characters once {price} is filled in.`);
+		let l = e.effect, u = Ft(l);
+		if (u === void 0 && i.push(`${s}: "effect" must be one of ${Pt.join(", ")}.`), $t(e, l, s, i), l === "trade" && (r.hasTrade = !0), l === "merge" && (r.hasMerge = !0), u !== void 0 && l === "house-maker-visit" && (Lt(u, r) ? (r.houseVisits += 1, r.houseVisits > 1 && i.push(`${s}: the effect "house-maker-visit" is used by another choice of this NPC.`)) : i.push(`${s}: "house-maker-visit" is only for an NPC with ${zt(u.by)}.`)), u !== void 0 && typeof l == "string" && jt.includes(l) && (Rt(u, r, n) ? r.houseEffects.has(l) ? i.push(`${s}: the effect "${l}" is used by another choice of this NPC.`) : r.houseEffects.add(l) : i.push(r.isHouseMaker && l === "house-give-up" ? `${s}: a home maker has no choice with the effect "house-give-up".` : r.isHouseAgent && l !== "house-give-up" ? `${s}: a house agent has no choice with the effect "${l}".` : `${s}: a house effect must be among the first choices of an NPC with ${zt(Ut)}.`)), u !== void 0 && typeof l == "string" && Mt.includes(l) && (Lt(u, r) ? r.houseEffects.has(l) ? i.push(`${s}: the effect "${l}" is used by another choice of this NPC.`) : r.houseEffects.add(l) : i.push(`${s}: the effect "${l}" is only for an NPC with ${zt(u.by)}.`)), u !== void 0 && l === "house-move") {
 			let t = e.service;
-			It(u, r) ? typeof t == "string" && Mt.includes(t) && (r.moves.has(t) ? i.push(`${s}: the service "${t}" is used by another choice of this NPC.`) : r.moves.add(t)) : i.push(`${s}: "house-move" is only for an NPC with ${Rt(u.by)}.`);
+			Lt(u, r) ? typeof t == "string" && Nt.includes(t) && (r.moves.has(t) ? i.push(`${s}: the service "${t}" is used by another choice of this NPC.`) : r.moves.add(t)) : i.push(`${s}: "house-move" is only for an NPC with ${zt(u.by)}.`);
 		}
-		Zt(e, l, r, s, i);
+		Qt(e, l, r, s, i);
 		let d = e.text;
-		u !== void 0 && l === "house-buy" && (Lt(u, r, n) ? (r.houseBuys += 1, r.houseBuys > 1 && i.push(`${s}: the effect "house-buy" is used by another choice of this NPC.`)) : i.push(`${s}: a house-buy choice must be among the first choices of an NPC with ${Rt(u.by)}.`)), typeof d == "string" && d.includes("{price}") && u?.textPrice !== !0 && i.push(`${s}: ${Vt}`), u?.first === !0 && u.by.length === 0 && n !== void 0 && i.push(`${s}: a "${l}" choice must be among the first choices of the NPC, not in a node.`), l === "depart" && !qt(e.requires, 8) && i.push(`${s}: a depart choice needs a level condition of at least 8.`), l === "quest-start" && typeof e.quest == "string" && r.startedQuests.add(e.quest);
+		u !== void 0 && l === "house-buy" && (Rt(u, r, n) ? (r.houseBuys += 1, r.houseBuys > 1 && i.push(`${s}: the effect "house-buy" is used by another choice of this NPC.`)) : i.push(`${s}: a house-buy choice must be among the first choices of an NPC with ${zt(u.by)}.`)), typeof d == "string" && d.includes("{price}") && u?.textPrice !== !0 && i.push(`${s}: ${Ht}`), u?.first === !0 && u.by.length === 0 && n !== void 0 && i.push(`${s}: a "${l}" choice must be among the first choices of the NPC, not in a node.`), l === "depart" && !Jt(e.requires, 8) && i.push(`${s}: a depart choice needs a level condition of at least 8.`), l === "quest-start" && typeof e.quest == "string" && r.startedQuests.add(e.quest);
 		let f = e.quest;
-		if (Ft(u, "quest") && typeof f == "string" && r.quests !== void 0) {
+		if (It(u, "quest") && typeof f == "string" && r.quests !== void 0) {
 			let t = r.quests.quests.find((e) => e.id === f);
 			(t === void 0 || t.giver !== r.npc) && i.push(`${s}: "quest" must be a quest given by this NPC.`);
 			let n = l === "quest-start" ? Xe(r.quests, f) : void 0;
-			n !== void 0 && !qt(e.requires, n.opensAtLevel) && i.push(`${s}: a choice that starts the story quest "${f}" needs a level condition of at least ${n.opensAtLevel}.`);
+			n !== void 0 && !Jt(e.requires, n.opensAtLevel) && i.push(`${s}: a choice that starts the story quest "${f}" needs a level condition of at least ${n.opensAtLevel}.`);
 		}
 		let p = e.next;
 		p !== void 0 && (typeof p == "string" ? r.nexts.push({
 			target: p,
 			where: s,
 			from: n
-		}) : i.push(`${s}: "next" must be a node id.`)), Yt(e, l, s, n, r, i), Jt(e, l, s, i), e.requires !== void 0 && Kt(e.requires, s, r.quests, i);
+		}) : i.push(`${s}: "next" must be a node id.`)), Xt(e, l, s, n, r, i), Yt(e, l, s, i), e.requires !== void 0 && qt(e.requires, s, r.quests, i);
 	});
 	let o = a.map((e) => G(e) ? e.effect : void 0);
 	o.filter((e) => e === "end").length > 1 && i.push(`${t}: at most one choice may have the effect "end".`), o.filter((e) => e === "trade" || e === "merge").length > 1 && i.push(`${t}: at most one choice may have the effect "trade" or "merge".`);
 }
-function $t(e, t, n, r) {
+function tn(e, t, n, r) {
 	let i = e.nodes;
 	if (!Array.isArray(i)) {
 		r.push(`${t}: "nodes" must be a list.`);
@@ -3308,18 +3318,18 @@ function $t(e, t, n, r) {
 			"id",
 			"line",
 			"choices"
-		], s, r), Tt(o, s, a, r), kt(e, "line", s, r), Ot(e, s, r), Qt(e, s, typeof o == "string" ? o : void 0, n, r);
+		], s, r), Et(o, s, a, r), At(e, "line", s, r), kt(e, s, r), en(e, s, typeof o == "string" ? o : void 0, n, r);
 	});
 	for (let { target: e, where: t } of n.nexts) a.has(e) || r.push(`${t}: "next" names "${e}", which is not a node of this NPC.`);
 	let o = /* @__PURE__ */ new Set(), s = [void 0];
-	for (n.isHouseAgent && a.has("extend") && (o.add(yt), s.push(yt)); s.length > 0;) {
+	for (n.isHouseAgent && a.has("extend") && (o.add(bt), s.push(bt)); s.length > 0;) {
 		let e = n.nexts.filter((e) => s.includes(e.from) && a.has(e.target) && !o.has(e.target));
 		s = [];
 		for (let t of e) o.has(t.target) || (o.add(t.target), s.push(t.target));
 	}
 	for (let e of a) o.has(e) || r.push(`${t} node "${e}": no choice leads to it from the first choices.`);
 }
-function en(e, t, n, r) {
+function nn(e, t, n, r) {
 	let i = e.houseAgent, a = `${t} houseAgent`;
 	if (!G(i)) {
 		r.push(`${a} must be an object.`);
@@ -3331,7 +3341,7 @@ function en(e, t, n, r) {
 		if (!G(o)) r.push(`${a}: "rent" must be an object.`);
 		else {
 			K(o, ["gold", "reminderDays"], `${a} rent`, r);
-			let e = xt(o.gold, "gold");
+			let e = St(o.gold, "gold");
 			e !== null && r.push(`${a} rent: ${e}`);
 			let t = o.reminderDays;
 			(typeof t != "number" || !Number.isSafeInteger(t) || t < 1) && r.push(`${a} rent: "reminderDays" must be a whole number of 1 or more.`);
@@ -3339,14 +3349,14 @@ function en(e, t, n, r) {
 	}
 	n.houseEffects.has("house-give-up") || r.push(`${a}: an NPC with a house agent needs a choice with the effect "house-give-up".`);
 }
-var tn = [
+var rn = [
 	"visit",
 	"stairs",
 	"bed",
 	"dropUp",
 	"dropDown"
 ];
-function nn(e, t, n, r) {
+function an(e, t, n, r) {
 	let i = e.houseMaker, a = `${t} houseMaker`;
 	if (!G(i)) {
 		r.push(`${a} must be an object.`);
@@ -3359,14 +3369,14 @@ function nn(e, t, n, r) {
 		K(o, [
 			"floorUp",
 			"floorDown",
-			...tn
+			...rn
 		], `${a} prices`, r);
 		for (let e of [
 			"floorUp",
 			"floorDown",
-			...tn
+			...rn
 		]) {
-			let t = o[e], n = t === void 0 && tn.includes(e) ? null : xt(t, e);
+			let t = o[e], n = t === void 0 && rn.includes(e) ? null : St(t, e);
 			n !== null && r.push(`${a} prices: ${n}`);
 		}
 	}
@@ -3374,10 +3384,10 @@ function nn(e, t, n, r) {
 	for (let e of n.moves) G(o) && o[e] !== void 0 || r.push(`${a}: the choice that moves the ${e} needs a "${e}" price.`);
 	for (let e of ["house-floor-up", "house-floor-down"]) n.houseEffects.has(e) || r.push(`${a}: an NPC with a home maker needs a choice with the effect "${e}".`);
 }
-function rn(e, t, n, r) {
+function on(e, t, n, r) {
 	e.houseHandyman !== !0 && r.push(`${t}: "houseHandyman" must be true.`), (n.isHouseAgent || n.isHouseMaker || n.isHouseGuide) && r.push(`${t}: an NPC with "houseHandyman" is no house agent, home maker or house guide.`), n.houseVisits === 0 && r.push(`${t}: an NPC with "houseHandyman" needs a choice with the effect "house-maker-visit".`);
 }
-function an(e, t, n) {
+function sn(e, t, n) {
 	let r = `${t} smith`;
 	if (!G(e)) {
 		n.push(`${r} must be an object.`);
@@ -3385,11 +3395,11 @@ function an(e, t, n) {
 	}
 	K(e, ["feePercent"], r, n);
 	let i = e.feePercent;
-	(typeof i != "number" || !Number.isInteger(i) || i < 1 || i > 1e3) && n.push(`${r}: "feePercent" must be a whole number from 1 to ${bt}.`);
+	(typeof i != "number" || !Number.isInteger(i) || i < 1 || i > 1e3) && n.push(`${r}: "feePercent" must be a whole number from 1 to ${xt}.`);
 }
-function on(e, t, n, r, i) {
+function cn(e, t, n, r, i) {
 	let a = /* @__PURE__ */ new Map(), o = e[t];
-	if (!Array.isArray(o) || o.length > Gt) return i.push(`${n}: "${t}" must be a list of at most ${Gt} lines.`), a;
+	if (!Array.isArray(o) || o.length > Kt) return i.push(`${n}: "${t}" must be a list of at most ${Kt} lines.`), a;
 	let s = /* @__PURE__ */ new Set();
 	return o.forEach((e, o) => {
 		let c = `${n} ${t} ${o}`;
@@ -3404,13 +3414,13 @@ function on(e, t, n, r, i) {
 		] : ["item", "price"], c, i);
 		let l = e.item, u = e.price;
 		typeof l != "string" || r !== void 0 && !r.items.some((e) => e.id === l) ? i.push(`${c}: "item" must be the id of an item of the items file.`) : l === "gold-coin" ? i.push(`${c}: the item "${l}" is the money itself, so a shop cannot buy or sell it.`) : s.has(l) ? i.push(`${c}: the item "${l}" is listed more than once.`) : (s.add(l), typeof u == "number" && a.set(l, u));
-		let d = xt(u, "price");
+		let d = St(u, "price");
 		d !== null && i.push(`${c}: ${d}`);
 		let f = e.freshOnly;
 		f === void 0 || f === !0 && typeof l == "string" && l.endsWith("-corpse") || i.push(`${c}: "freshOnly" is only true, and only for an item whose id ends in "-corpse".`);
 	}), a;
 }
-function sn(e, t, n, r) {
+function ln(e, t, n, r) {
 	if (!G(e)) {
 		r.push(`${t} must be an object.`);
 		return;
@@ -3431,7 +3441,7 @@ function sn(e, t, n, r) {
 	} else i("refillGold", 1, 1e5);
 	i("refillEveryMs", 50, 864e5);
 }
-function cn(e, t, n, r, i) {
+function un(e, t, n, r, i) {
 	let a = e.shop, o = `${t} shop`;
 	if (!G(a)) {
 		i.push(`${o} must be an object.`);
@@ -3442,14 +3452,14 @@ function cn(e, t, n, r, i) {
 		"buys",
 		"purse"
 	], o, i);
-	let s = on(a, "sells", o, r, i), c = on(a, "buys", o, r, i);
-	a.purse !== void 0 && sn(a.purse, `${o} purse`, c, i);
+	let s = cn(a, "sells", o, r, i), c = cn(a, "buys", o, r, i);
+	a.purse !== void 0 && ln(a.purse, `${o} purse`, c, i);
 	for (let [e, t] of s) {
 		let n = c.get(e);
 		n !== void 0 && t <= n && i.push(`${o}: the item "${e}" must sell to the player for more than the NPC pays for it.`);
 	}
 }
-function ln(e, t, n, r) {
+function dn(e, t, n, r) {
 	if (!G(e)) {
 		r.push(`${t}: the look must be an object.`);
 		return;
@@ -3483,7 +3493,7 @@ function ln(e, t, n, r) {
 		}
 	}
 }
-function un(e, t, n) {
+function fn(e, t, n) {
 	let r = [];
 	if (!G(e)) return ["The NPCs file is not an object."];
 	K(e, ["format", "npcs"], "The NPCs file", r), e.format !== 1 && r.push("The NPCs file must have format 1.");
@@ -3509,7 +3519,7 @@ function un(e, t, n) {
 			"houseGuide",
 			"smith",
 			"look"
-		], u, r), e.houseGuide !== void 0 && e.houseGuide !== !0 && r.push(`${u}: "houseGuide" must be true.`), Tt(l, u, a, r), kt(e, "name", u, r), kt(e, "line", u, r), Ot(e, u, r);
+		], u, r), e.houseGuide !== void 0 && e.houseGuide !== !0 && r.push(`${u}: "houseGuide" must be true.`), Et(l, u, a, r), At(e, "name", u, r), At(e, "line", u, r), kt(e, u, r);
 		let d = {
 			npc: typeof l == "string" ? l : "",
 			quests: t,
@@ -3528,9 +3538,9 @@ function un(e, t, n) {
 			houseBuys: 0,
 			startedQuests: /* @__PURE__ */ new Set()
 		};
-		if (Qt(e, u, void 0, d, r), e.nodes !== void 0) $t(e, u, d, r);
+		if (en(e, u, void 0, d, r), e.nodes !== void 0) tn(e, u, d, r);
 		else for (let { target: e, where: t } of d.nexts) r.push(`${t}: "next" names "${e}", which is not a node of this NPC.`);
-		e.shop === void 0 ? d.hasTrade && r.push(`${u}: a choice with the effect "trade" needs the NPC to have a "shop".`) : cn(e, u, d, n, r), e.smith === void 0 ? d.hasMerge && r.push(`${u}: a choice with the effect "merge" needs the NPC to have a "smith".`) : (an(e.smith, u, r), d.hasMerge || r.push(`${u}: an NPC with a smith needs a choice with the effect "merge".`)), e.look !== void 0 && ln(e.look, u, n, r), d.isHouseAgent && en(e, u, d, r), d.isHouseMaker && nn(e, u, d, r), d.isHandyman && rn(e, u, d, r), d.houseVisits > 0 && s.push(u), l === "home-maker" && G(e.houseMaker) && G(e.houseMaker.prices) && (c = e.houseMaker.prices.visit), d.isHouseGuide && d.houseBuys !== 1 && r.push(`${u}: an NPC with "houseGuide" needs exactly one choice with the effect "house-buy".`), o.set(d.npc, d.startedQuests);
+		e.shop === void 0 ? d.hasTrade && r.push(`${u}: a choice with the effect "trade" needs the NPC to have a "shop".`) : un(e, u, d, n, r), e.smith === void 0 ? d.hasMerge && r.push(`${u}: a choice with the effect "merge" needs the NPC to have a "smith".`) : (sn(e.smith, u, r), d.hasMerge || r.push(`${u}: an NPC with a smith needs a choice with the effect "merge".`)), e.look !== void 0 && dn(e.look, u, n, r), d.isHouseAgent && nn(e, u, d, r), d.isHouseMaker && an(e, u, d, r), d.isHandyman && on(e, u, d, r), d.houseVisits > 0 && s.push(u), l === "home-maker" && G(e.houseMaker) && G(e.houseMaker.prices) && (c = e.houseMaker.prices.visit), d.isHouseGuide && d.houseBuys !== 1 && r.push(`${u}: an NPC with "houseGuide" needs exactly one choice with the effect "house-buy".`), o.set(d.npc, d.startedQuests);
 	}), s.length > 0 && c === void 0 && r.push(`${s.join(", ")}: takes calls, so the NPC "${ut}" needs a "houseMaker" with a "visit" price.`), t !== void 0) for (let e of t.quests) {
 		let t = o.get(e.giver);
 		t === void 0 ? r.push(`quest "${e.id}": the giver "${e.giver}" is not an NPC of the NPCs file.`) : t.has(e.id) || r.push(`quest "${e.id}": the giver "${e.giver}" has no quest-start choice for it.`);
@@ -3548,7 +3558,7 @@ function un(e, t, n) {
 	[-1, -1]
 ].slice(0, 4);
 // ../../packages/shared/src/stall.ts
-var dn = 1e5, fn = 2147483647, pn = 1048574, mn = 1023, hn = ["local", "global"], gn = [
+var pn = 1e5, mn = 2147483647, hn = 1048574, gn = 1023, _n = ["local", "global"], vn = [
 	"too-large",
 	"not-json",
 	"too-deep",
@@ -3567,7 +3577,7 @@ var dn = 1e5, fn = 2147483647, pn = 1048574, mn = 1023, hn = ["local", "global"]
 	"stale-seq",
 	"rate-limited",
 	"no-hello"
-], _n = /^[A-Za-z0-9_-]+$/;
+], yn = /^[A-Za-z0-9_-]+$/;
 function q(e, t) {
 	return {
 		ok: !1,
@@ -3575,242 +3585,242 @@ function q(e, t) {
 		path: t
 	};
 }
-function vn(e, t) {
+function bn(e, t) {
 	return e === "" ? String(t) : `${e}.${t}`;
 }
-function yn(e) {
+function xn(e) {
 	return typeof e == "object" && !!e && !Array.isArray(e);
 }
-var bn = () => null;
+var Sn = () => null;
 function J(e, t) {
 	return (n, r) => typeof n != "number" || !Number.isInteger(n) ? q("wrong-type", r) : n < e || n > t ? q("out-of-range", r) : null;
 }
-function xn(e) {
+function Cn(e) {
 	for (let t = 0; t < e.length; t += 1) {
 		let n = e.charCodeAt(t);
 		if (n < 32 || n >= 127 && n <= 159) return !0;
 	}
 	return !1;
 }
-function Sn(e, t) {
-	return (n, r) => typeof n == "string" ? n.length > e ? q("too-long", r) : n.length === 0 || xn(n) || t !== void 0 && !t.test(n) ? q("bad-text", r) : null : q("wrong-type", r);
+function wn(e, t) {
+	return (n, r) => typeof n == "string" ? n.length > e ? q("too-long", r) : n.length === 0 || Cn(n) || t !== void 0 && !t.test(n) ? q("bad-text", r) : null : q("wrong-type", r);
 }
 function Y(e) {
 	return (t, n) => e.includes(t) ? null : e.some((e) => typeof e == typeof t) ? q("out-of-range", n) : q("wrong-type", n);
 }
-function Cn(e) {
+function Tn(e) {
 	return (t, n) => t === null ? null : e(t, n);
 }
-function wn(e) {
+function En(e) {
 	return (t, n) => {
 		if (!Array.isArray(t)) return q("wrong-type", n);
 		for (let r = 0; r < t.length; r += 1) {
-			let i = e(t[r], vn(n, r));
+			let i = e(t[r], bn(n, r));
 			if (i !== null) return i;
 		}
 		return null;
 	};
 }
-var Tn = (e, t) => yn(e) ? null : q("wrong-type", t), En = (e, t) => typeof e == "string" ? null : q("wrong-type", t), Dn = (e, t) => typeof e == "boolean" ? null : q("wrong-type", t);
-function On(e, t) {
+var Dn = (e, t) => xn(e) ? null : q("wrong-type", t), On = (e, t) => typeof e == "string" ? null : q("wrong-type", t), kn = (e, t) => typeof e == "boolean" ? null : q("wrong-type", t);
+function An(e, t) {
 	return (n, r) => {
-		if (!yn(n)) return q(r === "" ? "not-object" : "wrong-type", r);
-		for (let i of Object.keys(n)) if (!Object.hasOwn(e, i) && !Object.hasOwn(t, i)) return q("extra-field", vn(r, i));
+		if (!xn(n)) return q(r === "" ? "not-object" : "wrong-type", r);
+		for (let i of Object.keys(n)) if (!Object.hasOwn(e, i) && !Object.hasOwn(t, i)) return q("extra-field", bn(r, i));
 		for (let [t, i] of Object.entries(e)) {
-			if (!Object.hasOwn(n, t)) return q("missing-field", vn(r, t));
-			let e = i(n[t], vn(r, t));
+			if (!Object.hasOwn(n, t)) return q("missing-field", bn(r, t));
+			let e = i(n[t], bn(r, t));
 			if (e !== null) return e;
 		}
 		for (let [e, i] of Object.entries(t)) {
-			let t = Object.hasOwn(n, e) ? i(n[e], vn(r, e)) : null;
+			let t = Object.hasOwn(n, e) ? i(n[e], bn(r, e)) : null;
 			if (t !== null) return t;
 		}
 		return null;
 	};
 }
-function kn(e) {
+function jn(e) {
 	return Object.assign((t, n) => e(t, n), { optional: !0 });
 }
-function An(e, t) {
-	return On(e, t);
+function Mn(e, t) {
+	return An(e, t);
 }
 function X(e, t) {
 	let n = /* @__PURE__ */ new Map();
 	for (let [r, i] of Object.entries(t)) {
 		let t = Object.entries(i), a = ([, e]) => "optional" in e;
-		n.set(r, On({
-			[e]: bn,
+		n.set(r, An({
+			[e]: Sn,
 			...Object.fromEntries(t.filter((e) => !a(e)))
 		}, Object.fromEntries(t.filter(a))));
 	}
 	return (t, r) => {
-		if (!yn(t)) return q(r === "" ? "not-object" : "wrong-type", r);
+		if (!xn(t)) return q(r === "" ? "not-object" : "wrong-type", r);
 		let i = t[e], a = typeof i == "string" ? n.get(i) : void 0;
-		return a === void 0 ? q("unknown-type", vn(r, e)) : a(t, r);
+		return a === void 0 ? q("unknown-type", bn(r, e)) : a(t, r);
 	};
 }
-var jn = J(1, pn), Z = J(0, mn), Mn = J(0, 54), Nn = J(0, 49), Q = Sn(64), Pn = Sn(64, /^[a-z0-9-]+$/), Fn = Sn(64, /^[a-z0-9-]+$/), In = On({
+var Nn = J(1, hn), Z = J(0, gn), Pn = J(0, 54), Fn = J(0, 49), Q = wn(64), In = wn(64, /^[a-z0-9-]+$/), Ln = wn(64, /^[a-z0-9-]+$/), Rn = An({
 	x: Z,
 	y: Z
-}, {}), Ln = J(1, 100), Rn = J(0, 16), zn = X("type", {
+}, {}), zn = J(1, 100), Bn = J(0, 16), Vn = X("type", {
 	corpse: {
 		kind: Q,
 		x: Z,
 		y: Z,
-		level: Rn,
-		born: J(0, fn)
+		level: Bn,
+		born: J(0, mn)
 	},
 	chest: {
 		x: Z,
 		y: Z,
-		level: Rn
+		level: Bn
 	},
 	quest: {
 		x: Z,
 		y: Z,
-		level: Rn
+		level: Bn
 	},
 	item: {
 		kind: Q,
-		id: J(0, fn),
+		id: J(0, mn),
 		x: Z,
 		y: Z,
-		level: Rn
+		level: Bn
 	},
 	depot: {
 		x: Z,
 		y: Z,
-		level: Rn,
+		level: Bn,
 		page: J(0, m - 1),
-		town: Fn
+		town: Ln
 	}
-}), Bn = kn(zn), Vn = X("side", {
-	backpack: { slot: Mn },
-	container: { slot: Nn },
+}), Hn = jn(Vn), Un = X("side", {
+	backpack: { slot: Pn },
+	container: { slot: Fn },
 	worn: { slot: J(0, l.length - 1) },
 	ground: {
 		x: Z,
 		y: Z,
-		level: kn(Rn)
+		level: jn(Bn)
 	}
-}), Hn = X("type", {
+}), Wn = X("type", {
 	move: {
-		from: Mn,
-		to: Mn
+		from: Pn,
+		to: Pn
 	},
 	active: { slot: J(0, 4) },
 	withdraw: {
-		from: Nn,
-		to: Mn,
-		ref: Bn
+		from: Fn,
+		to: Pn,
+		ref: Hn
 	},
 	deposit: {
-		from: Mn,
-		to: Nn,
-		ref: Bn
+		from: Pn,
+		to: Fn,
+		ref: Hn
 	},
 	arrange: {
-		from: Nn,
-		to: Nn,
-		ref: Bn
+		from: Fn,
+		to: Fn,
+		ref: Hn
 	},
-	quickLoot: { ref: Bn },
-	close: { ref: Bn },
+	quickLoot: { ref: Hn },
+	close: { ref: Hn },
 	page: {
 		page: J(0, m - 1),
-		ref: Bn
+		ref: Hn
 	},
 	put: {
-		from: Vn,
-		to: Vn,
-		ref: Bn
+		from: Un,
+		to: Un,
+		ref: Hn
 	},
 	transfer: {
-		from: Nn,
-		to: Nn,
-		ref: zn,
-		toRef: zn
+		from: Fn,
+		to: Fn,
+		ref: Vn,
+		toRef: Vn
 	},
-	enter: { place: Vn },
+	enter: { place: Un },
 	leave: {}
-}), Un = X("type", {
+}), Gn = X("type", {
 	buy: {
-		npc: jn,
+		npc: Nn,
 		item: Q,
-		count: Ln
+		count: zn
 	},
 	sell: {
-		npc: jn,
+		npc: Nn,
 		item: Q,
-		count: Ln
+		count: zn
 	}
-}), Wn = X("op", {
+}), Kn = X("op", {
 	put: {
-		slot: Mn,
-		count: Ln,
-		price: J(1, dn)
+		slot: Pn,
+		count: zn,
+		price: J(1, pn)
 	},
 	price: {
 		line: J(0, 7),
-		price: J(1, dn)
+		price: J(1, pn)
 	},
 	take: { line: J(0, 7) },
 	close: {},
 	buy: {
 		line: J(0, 7),
 		kind: Q,
-		price: J(1, dn),
-		count: Ln
+		price: J(1, pn),
+		count: zn
 	}
-}), Gn = X("kind", {
+}), qn = X("kind", {
 	item: {
-		from: In,
-		to: In
+		from: Rn,
+		to: Rn
 	},
 	npc: {
-		npc: jn,
-		to: In
+		npc: Nn,
+		to: Rn
 	},
 	thing: {
-		from: In,
-		to: In
+		from: Rn,
+		to: Rn
 	},
 	corpse: {
-		from: In,
-		to: In
+		from: Rn,
+		to: Rn
 	}
-}), Kn = An({
-	seq: J(1, fn),
+}), Jn = Mn({
+	seq: J(1, mn),
 	dir: J(0, 16)
 }, {
 	face: J(0, 3),
 	action: Q,
 	choice: Q,
-	at: In,
-	target: Cn(jn),
+	at: Rn,
+	target: Tn(Nn),
 	stance: Y(["sword", "shield"]),
 	sneak: Y([!0, !1]),
-	inventory: Hn,
-	label: An({
+	inventory: Wn,
+	label: Mn({
 		name: Q,
-		town: Fn
+		town: Ln
 	}, {}),
 	profession: Q,
-	talk: An({
-		npc: jn,
+	talk: Mn({
+		npc: Nn,
 		choice: Q
-	}, { house: Pn }),
-	trade: Un,
-	merge: An({
-		npc: jn,
+	}, { house: In }),
+	trade: Gn,
+	merge: Mn({
+		npc: Nn,
 		kind: Q
 	}, {}),
-	houseList: An({
+	houseList: Mn({
 		op: Y(["add", "remove"]),
 		list: Y(u),
 		name: Q
 	}, {}),
-	houseEdit: An({ kind: Y([
+	houseEdit: Mn({ kind: Y([
 		"wall",
 		"door",
 		"window",
@@ -3818,12 +3828,12 @@ var jn = J(1, pn), Z = J(0, mn), Mn = J(0, 54), Nn = J(0, 49), Q = Sn(64), Pn = 
 	]) }, {}),
 	homeMaker: X("service", {
 		stairs: { joint: J(0, 5) },
-		bed: { from: In }
+		bed: { from: Rn }
 	}),
-	stall: Wn,
-	shove: Gn,
+	stall: Kn,
+	shove: qn,
 	respawn: Y([!0])
-}), qn = X("type", {
+}), Yn = X("type", {
 	outfit: { id: Q },
 	companion: { kind: Q },
 	claimDaily: {},
@@ -3838,44 +3848,44 @@ var jn = J(1, pn), Z = J(0, mn), Mn = J(0, 54), Nn = J(0, 49), Q = Sn(64), Pn = 
 });
 X("type", {
 	hello: {
-		token: Sn(128, _n),
-		protocol: J(1, fn)
+		token: wn(128, yn),
+		protocol: J(1, mn)
 	},
-	input: { input: Kn },
+	input: { input: Jn },
 	say: {
-		channel: Y(hn),
-		text: Sn(200)
+		channel: Y(_n),
+		text: wn(200)
 	},
 	ping: {},
-	command: { command: qn }
+	command: { command: Yn }
 });
-var Jn = J(0, 2 ** 53 - 1);
+var Xn = J(0, 2 ** 53 - 1);
 X("type", {
 	welcome: {
-		protocol: Jn,
-		content: En,
-		playerId: Jn,
-		tick: Jn,
-		tickHz: Jn
+		protocol: Xn,
+		content: On,
+		playerId: Xn,
+		tick: Xn,
+		tickHz: Xn
 	},
 	snapshot: {
-		ack: Jn,
-		state: Tn,
-		whole: Dn,
-		creatures: wn(Tn),
-		gone: wn(Jn)
+		ack: Xn,
+		state: Dn,
+		whole: kn,
+		creatures: En(Dn),
+		gone: En(Xn)
 	},
 	chat: {
-		from: En,
-		channel: Y(hn),
-		text: En
+		from: On,
+		channel: Y(_n),
+		text: On
 	},
 	pong: {},
-	refused: { problem: Y(gn) }
+	refused: { problem: Y(vn) }
 });
 // src/live/live-read.ts
-var Yn = 3;
-function Xn(e, t) {
+var Zn = 3;
+function Qn(e, t) {
 	try {
 		return {
 			ok: !0,
@@ -3888,35 +3898,35 @@ function Xn(e, t) {
 		};
 	}
 }
-function Zn(e, t) {
-	return `${e} cannot be used: ${t.slice(0, Yn).join(" ")}`;
+function $n(e, t) {
+	return `${e} cannot be used: ${t.slice(0, Zn).join(" ")}`;
 }
-function Qn(e, n) {
+function er(e, n) {
 	let r = {};
 	for (let n of t) {
-		let t = Xn(n, e[n]);
+		let t = Qn(n, e[n]);
 		if (!t.ok) return t;
 		r[n] = t.value;
 	}
 	let i = We(r["monsters.json"], n.items);
 	if (i.length > 0) return {
 		ok: !1,
-		reason: Zn("monsters.json", i)
+		reason: $n("monsters.json", i)
 	};
 	let a = r["monsters.json"], o = st(r["quests.json"], n.items);
 	if (o.length > 0) return {
 		ok: !1,
-		reason: Zn("quests.json", o)
+		reason: $n("quests.json", o)
 	};
-	let s = r["quests.json"], c = un(r["npcs.json"], s, n.items);
+	let s = r["quests.json"], c = fn(r["npcs.json"], s, n.items);
 	if (c.length > 0) return {
 		ok: !1,
-		reason: Zn("npcs.json", c)
+		reason: $n("npcs.json", c)
 	};
 	let l = r["npcs.json"], u = Se(r["maps/test.json"], r["tiles.json"], a.monsters.map((e) => e.id), l.npcs.map((e) => e.id), n.items.items, a.monsters.filter((e) => e.homeWait === !0).map((e) => e.id));
 	return u.length > 0 ? {
 		ok: !1,
-		reason: Zn("The live map", u)
+		reason: $n("The live map", u)
 	} : {
 		ok: !0,
 		files: {
@@ -3929,7 +3939,7 @@ function Qn(e, n) {
 	};
 }
 // src/live/live-payload.ts
-var $n = "test", er = "Live map save ", tr = /^gravia-live-save 1 sha256=([0-9a-f]{64})$/, nr = /^[A-Za-z0-9+/]+={0,2}$/, rr = /^[0-9a-f]{16}$/, ir = /^[0-9A-Za-z._-]{1,64}$/, ar = /[\p{C}\p{Zl}\p{Zp}]/u, or = /^[0-9a-f]{64}$/, sr = [
+var tr = "test", nr = "Live map save ", rr = /^gravia-live-save 1 sha256=([0-9a-f]{64})$/, ir = /^[A-Za-z0-9+/]+={0,2}$/, ar = /^[0-9a-f]{16}$/, or = /^[0-9A-Za-z._-]{1,64}$/, sr = /[\p{C}\p{Zl}\p{Zp}]/u, cr = /^[0-9a-f]{64}$/, lr = [
 	"format",
 	"expectedRev",
 	"build",
@@ -3938,8 +3948,8 @@ var $n = "test", er = "Live map save ", tr = /^gravia-live-save 1 sha256=([0-9a-
 	"note",
 	"base",
 	"files"
-], cr = "the save is too big for one GitHub issue";
-function lr(e) {
+], ur = "the save is too big for one GitHub issue";
+function dr(e) {
 	return Uint8Array.from(atob(e), (e) => e.charCodeAt(0));
 }
 function $(e) {
@@ -3949,45 +3959,45 @@ function $(e) {
 		reason: e
 	};
 }
-function ur(e) {
-	if (e.length > 60200) return $(cr);
+function fr(e) {
+	if (e.length > 60200) return $(ur);
 	let t = e.split("\n");
 	if (t.length !== 2) return $("the body must be a header line and one data line");
-	let n = tr.exec(t[0]);
+	let n = rr.exec(t[0]);
 	if (n === null) return $("the header line is not \"gravia-live-save 1 sha256=<hex>\"");
 	let r = t[1];
-	return !nr.test(r) || r.length % 4 != 0 ? $("the data line is not base64") : {
+	return !ir.test(r) || r.length % 4 != 0 ? $("the data line is not base64") : {
 		ok: !0,
 		sha256: n[1],
 		base64: r
 	};
 }
-function dr(e) {
+function pr(e) {
 	return typeof e == "object" && !!e && !Array.isArray(e);
 }
-function fr(e) {
+function mr(e) {
 	let n;
 	try {
 		n = JSON.parse(e);
 	} catch {
 		return $("the payload is not valid JSON");
 	}
-	if (!dr(n)) return $("the payload is not a JSON object");
-	for (let e of Object.keys(n)) if (!sr.includes(e)) return $(`unknown key "${e}"`);
+	if (!pr(n)) return $("the payload is not a JSON object");
+	for (let e of Object.keys(n)) if (!lr.includes(e)) return $(`unknown key "${e}"`);
 	if (n.format !== 1 && n.format !== 2) return $("format must be 1 or 2");
 	if (n.format === 1 && Object.hasOwn(n, "base")) return $("unknown key \"base\"");
 	let { expectedRev: r, build: a, savedAt: o, nonce: s, files: c } = n;
 	if (typeof r != "number" || !Number.isInteger(r) || r < 1) return $("expectedRev must be a positive whole number");
-	if (typeof a != "string" || !ir.test(a)) return $("build is not a build id");
+	if (typeof a != "string" || !or.test(a)) return $("build is not a build id");
 	if (typeof o != "string" || !i.test(o) || Number.isNaN(Date.parse(o))) return $("savedAt must be an ISO 8601 UTC time");
-	if (typeof s != "string" || !rr.test(s)) return $("nonce must be 16 hex characters");
+	if (typeof s != "string" || !ar.test(s)) return $("nonce must be 16 hex characters");
 	if (Object.hasOwn(n, "note")) {
 		let e = n.note;
 		if (typeof e != "string") return $("note must be a string");
 		if (Array.from(e).length > 200) return $("note is over 200 characters");
-		if (ar.test(e)) return $("note has a character that cannot be shown");
+		if (sr.test(e)) return $("note has a character that cannot be shown");
 	}
-	if (!dr(c)) return $("files must be an object");
+	if (!pr(c)) return $("files must be an object");
 	for (let e of Object.keys(c)) if (!t.includes(e)) return $(`unknown file "${e}"`);
 	let l = {};
 	for (let e of t) {
@@ -4009,12 +4019,12 @@ function fr(e) {
 	else {
 		if (Object.keys(l).length === 0) return $("files must hold at least one file");
 		let e = n.base;
-		if (!dr(e)) return $("base must be an object");
+		if (!pr(e)) return $("base must be an object");
 		let i = {};
 		for (let n of Object.keys(e)) if (!t.includes(n)) return $(`unknown base file "${n}"`);
 		for (let n of t) {
 			let t = e[n];
-			if (typeof t != "string" || !or.test(t)) return $(`base of "${n}" must be a sha-256`);
+			if (typeof t != "string" || !cr.test(t)) return $(`base of "${n}" must be a sha-256`);
 			i[n] = t;
 		}
 		u = {
@@ -4032,12 +4042,12 @@ function fr(e) {
 		payload: u
 	};
 }
-async function pr(e, t, n = s) {
-	let r = ur(e);
+async function hr(e, t, n = s) {
+	let r = fr(e);
 	if (!r.ok) return r;
 	let i;
 	try {
-		let e = await t(lr(r.base64));
+		let e = await t(dr(r.base64));
 		i = new TextDecoder("utf-8", {
 			fatal: !0,
 			ignoreBOM: !0
@@ -4045,9 +4055,9 @@ async function pr(e, t, n = s) {
 	} catch {
 		return $("the data is not valid compressed text");
 	}
-	return await n(i) === r.sha256 ? fr(i) : $("the sha-256 of the payload differs from the header");
+	return await n(i) === r.sha256 ? mr(i) : $("the sha-256 of the payload differs from the header");
 }
-function mr(e, t) {
+function gr(e, t) {
 	let n = t.getTime() - Date.parse(e);
 	return Number.isNaN(n) || n > 18e5 ? {
 		ok: !1,
@@ -4055,7 +4065,7 @@ function mr(e, t) {
 		reason: "the save waited too long for the checker and is not applied"
 	} : { ok: !0 };
 }
-async function hr(e, n, r = s) {
+async function _r(e, n, r = s) {
 	if (e.format === 1) return {
 		ok: !0,
 		files: e.files
@@ -4080,22 +4090,22 @@ async function hr(e, n, r = s) {
 		files: i
 	};
 }
-function gr(e, t) {
-	let n = Qn(e.files, t);
+function vr(e, t) {
+	let n = er(e.files, t);
 	return n.ok ? n.files.map.name === "test" ? {
 		ok: !0,
 		...n.files
 	} : {
 		ok: !1,
 		verdict: "invalid",
-		reason: `The live map is named "${$n}" and cannot be renamed.`
+		reason: `The live map is named "${tr}" and cannot be renamed.`
 	} : {
 		ok: !1,
 		verdict: "invalid",
 		reason: n.reason
 	};
 }
-async function _r(e, n, r, i = s) {
+async function yr(e, n, r, i = s) {
 	let a = {};
 	for (let n of t) a[n] = await i(e.files[n]);
 	if (t.every((e) => a[e] === n.files[e])) return {
@@ -4123,5 +4133,5 @@ async function _r(e, n, r, i = s) {
 	};
 }
 // src/live/live-check-entry.ts
-var vr = { items: e };
-export { t as LIVE_FILES, er as LIVE_TITLE_PREFIX, gr as checkLivePayload, mr as checkLivePayloadAge, hr as completeLivePayload, pr as decodeLivePayload, vr as known, _r as nextManifest, o as parseLiveManifest, ur as splitLiveBody };
+var br = { items: e };
+export { t as LIVE_FILES, nr as LIVE_TITLE_PREFIX, vr as checkLivePayload, gr as checkLivePayloadAge, _r as completeLivePayload, hr as decodeLivePayload, br as known, yr as nextManifest, o as parseLiveManifest, fr as splitLiveBody };

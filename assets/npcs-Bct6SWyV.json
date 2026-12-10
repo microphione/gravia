@@ -8,7 +8,7 @@
       "line": "The crossing is short. Shall I take you over to the other island?",
       "choices": [
         { "id": "travel", "text": "Yes, take me across.", "effect": "travel" },
-        { "id": "bye", "text": "Not now.", "effect": "end" }
+        { "id": "bye", "text": "Not now.", "effect": "end", "tone": "no" }
       ]
     },
     {
@@ -17,38 +17,38 @@
       "look": { "body": "man", "colours": { "shirt": ["z","y","Y","H"], "legs": ["v","w","W","x"] } },
       "line": "Good day. Mind the mud, it clings to boots.",
       "choices": [
-        { "id": "chat", "text": "What's new with you?", "effect": "say", "next": "news" },
-        { "id": "work", "text": "Do you need help?", "effect": "say", "next": "work" },
-        { "id": "bye", "text": "Goodbye.", "effect": "end" }
+        { "id": "chat", "text": "What's new with you?", "effect": "say", "tone": "ask", "next": "news" },
+        { "id": "work", "text": "Do you need help?", "effect": "say", "tone": "ask", "next": "work" },
+        { "id": "bye", "text": "Goodbye.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
           "id": "work",
           "line": "There is always work on a farm.",
           "choices": [
-            { "id": "ask", "text": "What can I do?", "effect": "quest-start", "quest": "rat-tails", "next": "ask-yes", "requires": [{ "type": "level", "min": 1 }, { "type": "quest", "quest": "rat-tails", "state": "none" }] },
-            { "id": "hand-in", "text": "I have your rat tails.", "effect": "quest-done", "quest": "rat-tails", "next": "hand-in-thanks", "requires": [{ "type": "quest", "quest": "rat-tails", "state": "active" }] },
-            { "id": "more-work", "text": "Any more work for me?", "effect": "say", "next": "more", "requires": [{ "type": "quest", "quest": "rat-tails", "state": "done" }] },
-            { "id": "work-back", "text": "Never mind.", "effect": "say" }
+            { "id": "work-offer", "text": "What can I do?", "effect": "say", "tone": "ask", "next": "offer", "requires": [{ "type": "quest", "quest": "rat-tails", "state": "none" }] },
+            { "id": "hand-in", "text": "I have your rat tails.", "effect": "quest-done", "tone": "yes", "quest": "rat-tails", "next": "hand-in-thanks", "requires": [{ "type": "quest", "quest": "rat-tails", "state": "active" }] },
+            { "id": "more-work", "text": "Any more work for me?", "effect": "say", "tone": "ask", "next": "more", "requires": [{ "type": "quest", "quest": "rat-tails", "state": "done" }] },
+            { "id": "work-back", "text": "Never mind.", "effect": "say", "tone": "no" }
           ]
         },
         {
           "id": "more",
           "line": "Now that you mention it, aye.",
           "choices": [
-            { "id": "ask-herbs", "text": "What do you need?", "effect": "quest-start", "quest": "herb-bundle", "next": "ask-herbs-yes", "requires": [{ "type": "level", "min": 2 }, { "type": "quest", "quest": "herb-bundle", "state": "none" }] },
-            { "id": "hand-in-herbs", "text": "I have the healing herbs.", "effect": "quest-done", "quest": "herb-bundle", "next": "hand-in-herbs-thanks", "requires": [{ "type": "quest", "quest": "herb-bundle", "state": "active" }] },
-            { "id": "further-work", "text": "And after that?", "effect": "say", "next": "further", "requires": [{ "type": "quest", "quest": "herb-bundle", "state": "done" }] },
-            { "id": "more-back", "text": "Never mind.", "effect": "say" }
+            { "id": "ask-herbs", "text": "What do you need?", "effect": "quest-start", "tone": "yes", "quest": "herb-bundle", "next": "ask-herbs-yes", "requires": [{ "type": "level", "min": 2 }, { "type": "quest", "quest": "herb-bundle", "state": "none" }] },
+            { "id": "hand-in-herbs", "text": "I have the healing herbs.", "effect": "quest-done", "tone": "yes", "quest": "herb-bundle", "next": "hand-in-herbs-thanks", "requires": [{ "type": "quest", "quest": "herb-bundle", "state": "active" }] },
+            { "id": "further-work", "text": "And after that?", "effect": "say", "tone": "ask", "next": "further", "requires": [{ "type": "quest", "quest": "herb-bundle", "state": "done" }] },
+            { "id": "more-back", "text": "Never mind.", "effect": "say", "tone": "no" }
           ]
         },
         {
           "id": "further",
           "line": "You are a fine hand, I will say that.",
           "choices": [
-            { "id": "ask-potions", "text": "What is it this time?", "effect": "quest-start", "quest": "farmer-potions", "next": "ask-potions-yes", "requires": [{ "type": "level", "min": 3 }, { "type": "quest", "quest": "farmer-potions", "state": "none" }] },
-            { "id": "hand-in-potions", "text": "I have the health potions.", "effect": "quest-done", "quest": "farmer-potions", "next": "hand-in-potions-thanks", "requires": [{ "type": "quest", "quest": "farmer-potions", "state": "active" }] },
-            { "id": "further-back", "text": "Never mind.", "effect": "say" }
+            { "id": "ask-potions", "text": "What is it this time?", "effect": "quest-start", "tone": "yes", "quest": "farmer-potions", "next": "ask-potions-yes", "requires": [{ "type": "level", "min": 3 }, { "type": "quest", "quest": "farmer-potions", "state": "none" }] },
+            { "id": "hand-in-potions", "text": "I have the health potions.", "effect": "quest-done", "tone": "yes", "quest": "farmer-potions", "next": "hand-in-potions-thanks", "requires": [{ "type": "quest", "quest": "farmer-potions", "state": "active" }] },
+            { "id": "further-back", "text": "Never mind.", "effect": "say", "tone": "no" }
           ]
         },
         {
@@ -80,6 +80,30 @@
           ]
         },
         {
+          "id": "offer",
+          "line": "The rats have moved into my barn, and somebody has to deal with them.",
+          "choices": [
+            { "id": "offer-more", "text": "What exactly do you need?", "effect": "say", "tone": "ask", "next": "offer-more" },
+            { "id": "ask-cheeky", "text": "Rats? And you call this a farm?", "effect": "quest-start", "tone": "cheeky", "next": "cheeky-yes", "quest": "rat-tails", "requires": [{ "type": "level", "min": 1 }, { "type": "quest", "quest": "rat-tails", "state": "none" }] },
+            { "id": "ask", "text": "I will deal with them.", "effect": "quest-start", "tone": "yes", "next": "ask-yes", "quest": "rat-tails", "requires": [{ "type": "level", "min": 1 }, { "type": "quest", "quest": "rat-tails", "state": "none" }] },
+            { "id": "offer-no", "text": "Not now.", "effect": "say", "tone": "no" }
+          ]
+        },
+        {
+          "id": "offer-more",
+          "line": "Thin them out and bring me the tails. I count tails, not stories.",
+          "choices": [
+            { "id": "offer-more-back", "text": "I see.", "effect": "say", "next": "offer" }
+          ]
+        },
+        {
+          "id": "cheeky-yes",
+          "line": "Cheek is free here. The rats are not. Go and thin them out.",
+          "choices": [
+            { "id": "cheeky-yes-back", "text": "I will see to it.", "effect": "say" }
+          ]
+        },
+        {
           "id": "ask-yes",
           "line": "Aye, the rats are eating me out of house and home.",
           "choices": [
@@ -97,9 +121,9 @@
           "id": "news",
           "line": "The barley is up, but the rats are fat this year.",
           "choices": [
-            { "id": "rats", "text": "Fat rats?", "effect": "say", "next": "rats" },
-            { "id": "weather", "text": "How is the weather?", "effect": "say", "next": "weather" },
-            { "id": "news-back", "text": "Let me ask something else.", "effect": "say" }
+            { "id": "rats", "text": "Fat rats?", "effect": "say", "tone": "ask", "next": "rats" },
+            { "id": "weather", "text": "How is the weather?", "effect": "say", "tone": "ask", "next": "weather" },
+            { "id": "news-back", "text": "Let me ask something else.", "effect": "say", "tone": "no" }
           ]
         },
         {
@@ -126,17 +150,17 @@
       "look": { "body": "man", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["h","g","G","F"], "belt": ["z","y","Y","H"], "hair": ["V","v","w","W"] } },
       "line": "Welcome, friend. Bread, cheese, and fair prices.",
       "choices": [
-        { "id": "chat", "text": "What's new with you?", "effect": "say", "next": "news" },
-        { "id": "trade", "text": "Let's trade.", "effect": "trade" },
-        { "id": "bye", "text": "Goodbye.", "effect": "end" }
+        { "id": "chat", "text": "What's new with you?", "effect": "say", "tone": "ask", "next": "news" },
+        { "id": "trade", "text": "Let's trade.", "effect": "trade", "tone": "yes" },
+        { "id": "bye", "text": "Goodbye.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
           "id": "news",
           "line": "Slow days. The road is quiet and my cart is full.",
           "choices": [
-            { "id": "road", "text": "Why is the road quiet?", "effect": "say", "next": "road" },
-            { "id": "news-back", "text": "Let me ask something else.", "effect": "say" }
+            { "id": "road", "text": "Why is the road quiet?", "effect": "say", "tone": "ask", "next": "road" },
+            { "id": "news-back", "text": "Let me ask something else.", "effect": "say", "tone": "no" }
           ]
         },
         {
@@ -171,14 +195,14 @@
       "line": "Welcome home. Rent is taken from the gold in your depot each month; after a few days of reminders an unpaid house is lost. What shall I see to?",
       "choices": [
         { "id": "give-up", "text": "I give this house up.", "effect": "house-give-up", "next": "gave-up" },
-        { "id": "bye", "text": "Not now.", "effect": "end" }
+        { "id": "bye", "text": "Not now.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
           "id": "gave-up",
           "line": "The house is no longer yours. Farewell.",
           "choices": [
-            { "id": "gave-up-back", "text": "Farewell.", "effect": "say" }
+            { "id": "gave-up-back", "text": "Farewell.", "effect": "say", "tone": "no" }
           ]
         },
         {
@@ -186,21 +210,21 @@
           "line": "It is yours now. Shall I send for the worker to extend the house now? He charges {price} gold for coming, and each job is paid on top.",
           "choices": [
             { "id": "extend-yes", "text": "Yes, send for him ({price} gold).", "effect": "house-maker-visit", "next": "extend-sent" },
-            { "id": "extend-no", "text": "Not now.", "effect": "say", "next": "extend-later" }
+            { "id": "extend-no", "text": "Not now.", "effect": "say", "tone": "no", "next": "extend-later" }
           ]
         },
         {
           "id": "extend-sent",
           "line": "He will be here shortly.",
           "choices": [
-            { "id": "extend-sent-back", "text": "Thank you.", "effect": "end" }
+            { "id": "extend-sent-back", "text": "Thank you.", "effect": "end", "tone": "no" }
           ]
         },
         {
           "id": "extend-later",
           "line": "The handyman sits in the reeve's office, across High Street from the green. Find him and he sends the worker when you order.",
           "choices": [
-            { "id": "extend-later-back", "text": "Thank you.", "effect": "end" }
+            { "id": "extend-later-back", "text": "Thank you.", "effect": "end", "tone": "no" }
           ]
         }
       ],
@@ -213,7 +237,7 @@
       "line": "Welcome, look around as you like, but please touch nothing. This house is for sale for {price} gold.",
       "choices": [
         { "id": "buy", "text": "I will buy it ({price} gold).", "effect": "house-buy", "next": "sold" },
-        { "id": "bye", "text": "Just looking.", "effect": "end" }
+        { "id": "bye", "text": "Just looking.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
@@ -234,7 +258,7 @@
       "choices": [
         { "id": "move", "text": "Move something.", "effect": "say", "next": "move" },
         { "id": "floors", "text": "About the floors.", "effect": "say", "next": "floors" },
-        { "id": "bye", "text": "Not now.", "effect": "end" }
+        { "id": "bye", "text": "Not now.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
@@ -243,7 +267,7 @@
           "choices": [
             { "id": "move-stairs", "text": "The stairs ({price} gold).", "effect": "house-move", "service": "stairs" },
             { "id": "move-bed", "text": "The bed ({price} gold).", "effect": "house-move", "service": "bed" },
-            { "id": "move-back", "text": "Never mind.", "effect": "say" }
+            { "id": "move-back", "text": "Never mind.", "effect": "say", "tone": "no" }
           ]
         },
         {
@@ -252,7 +276,7 @@
           "choices": [
             { "id": "floors-add", "text": "Add a floor.", "effect": "say", "next": "add" },
             { "id": "floors-remove", "text": "Remove a floor.", "effect": "say", "next": "remove" },
-            { "id": "floors-back", "text": "Never mind.", "effect": "say" }
+            { "id": "floors-back", "text": "Never mind.", "effect": "say", "tone": "no" }
           ]
         },
         {
@@ -261,7 +285,7 @@
           "choices": [
             { "id": "floor-up", "text": "Build one above ({price} gold).", "effect": "house-floor-up", "next": "built" },
             { "id": "floor-down", "text": "Dig one below ({price} gold).", "effect": "house-floor-down", "next": "built" },
-            { "id": "add-back", "text": "Never mind.", "effect": "say" }
+            { "id": "add-back", "text": "Never mind.", "effect": "say", "tone": "no" }
           ]
         },
         {
@@ -270,7 +294,7 @@
           "choices": [
             { "id": "drop-up", "text": "The top one ({price} gold).", "effect": "house-floor-drop-up", "next": "built" },
             { "id": "drop-down", "text": "The lowest one ({price} gold).", "effect": "house-floor-drop-down", "next": "built" },
-            { "id": "remove-back", "text": "Never mind.", "effect": "say" }
+            { "id": "remove-back", "text": "Never mind.", "effect": "say", "tone": "no" }
           ]
         },
         {
@@ -290,8 +314,8 @@
       "line": "I look after the houses of Linden. Want work done on yours? I send a worker.",
       "choices": [
         { "id": "send", "text": "Send the worker to my house ({price} gold).", "effect": "house-maker-visit", "next": "sent" },
-        { "id": "does", "text": "What does he do?", "effect": "say", "next": "does" },
-        { "id": "bye", "text": "Not now.", "effect": "end" }
+        { "id": "does", "text": "What does he do?", "effect": "say", "tone": "ask", "next": "does" },
+        { "id": "bye", "text": "Not now.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
@@ -305,7 +329,7 @@
           "id": "does",
           "line": "Beds moved, stairs moved, floors above and below, a floor taken away. He names his price before each job. I also sell chairs.",
           "choices": [
-            { "id": "does-trade", "text": "Let's trade.", "effect": "trade" },
+            { "id": "does-trade", "text": "Let's trade.", "effect": "trade", "tone": "yes" },
             { "id": "does-back", "text": "Thank you.", "effect": "say" }
           ]
         }
@@ -325,8 +349,8 @@
       "line": "The boat leaves in {departure}.",
       "choices": [
         { "id": "board", "text": "I want to sail.", "effect": "board", "next": "board-ok" },
-        { "id": "when", "text": "When does it leave?", "effect": "say", "next": "when" },
-        { "id": "bye", "text": "Not now.", "effect": "end" }
+        { "id": "when", "text": "When does it leave?", "effect": "say", "tone": "ask", "next": "when" },
+        { "id": "bye", "text": "Not now.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
@@ -351,8 +375,8 @@
       "look": { "body": "man", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["S","m","M","k"], "legs": ["S","m","M","k"], "belt": ["v","w","W","x"], "hair": ["M","k","k","k"] } },
       "line": "Bring me two of a kind and some coins, and I will make one better piece of them. My blades and maces hang by the forge.",
       "choices": [
-        { "id": "merge", "text": "Let's merge two pieces.", "effect": "merge" },
-        { "id": "bye", "text": "Goodbye.", "effect": "end" }
+        { "id": "merge", "text": "Let's merge two pieces.", "effect": "merge", "tone": "yes" },
+        { "id": "bye", "text": "Goodbye.", "effect": "end", "tone": "no" }
       ],
       "smith": { "feePercent": 50 }
     },
@@ -362,20 +386,20 @@
       "look": { "body": "man", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["v","w","W","x"], "hair": ["x","x","k","k"] } },
       "line": "Good to see you, my child. Mind the mud, it clings to boots.",
       "choices": [
-        { "id": "fight", "text": "How do I fight a beast?", "effect": "say", "next": "fight" },
-        { "id": "work", "text": "Is there work to do?", "effect": "say", "next": "work" },
-        { "id": "cellar", "text": "What of the old root cellar?", "effect": "say", "next": "cellar", "requires": [{ "type": "quest", "quest": "granary-rats", "state": "done" }] },
-        { "id": "bye", "text": "Goodbye.", "effect": "end" }
+        { "id": "fight", "text": "How do I fight a beast?", "effect": "say", "tone": "ask", "next": "fight" },
+        { "id": "work", "text": "Is there work to do?", "effect": "say", "tone": "ask", "next": "work" },
+        { "id": "cellar", "text": "What of the old root cellar?", "effect": "say", "tone": "ask", "next": "cellar", "requires": [{ "type": "quest", "quest": "granary-rats", "state": "done" }] },
+        { "id": "bye", "text": "Goodbye.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
           "id": "cellar",
           "line": "The old root cellar in the south-west is overrun with burrow rats, and it is dark down there. Someone must thin them.",
           "choices": [
-            { "id": "ask-cellar", "text": "I will go down.", "effect": "quest-start", "quest": "cellar-rats", "next": "cellar-yes", "requires": [{ "type": "level", "min": 2 }, { "type": "quest", "quest": "granary-rats", "state": "done" }, { "type": "quest", "quest": "cellar-rats", "state": "none" }] },
-            { "id": "hand-in-cellar", "text": "I have the six burrow tails.", "effect": "quest-done", "quest": "cellar-rats", "next": "cellar-thanks", "requires": [{ "type": "quest", "quest": "cellar-rats", "state": "active" }] },
+            { "id": "ask-cellar", "text": "I will go down.", "effect": "quest-start", "tone": "yes", "quest": "cellar-rats", "next": "cellar-yes", "requires": [{ "type": "level", "min": 2 }, { "type": "quest", "quest": "granary-rats", "state": "done" }, { "type": "quest", "quest": "cellar-rats", "state": "none" }] },
+            { "id": "hand-in-cellar", "text": "I have the six burrow tails.", "effect": "quest-done", "tone": "yes", "quest": "cellar-rats", "next": "cellar-thanks", "requires": [{ "type": "quest", "quest": "cellar-rats", "state": "active" }] },
             { "id": "after-cellar", "text": "About the cellar...", "effect": "say", "next": "cellar-after", "requires": [{ "type": "quest", "quest": "cellar-rats", "state": "done" }] },
-            { "id": "cellar-back", "text": "Never mind.", "effect": "say" }
+            { "id": "cellar-back", "text": "Never mind.", "effect": "say", "tone": "no" }
           ]
         },
         {
@@ -403,7 +427,7 @@
           "id": "fight",
           "line": "Walk up to the beast and strike until it falls. Back away and eat or drink when it bites hard.",
           "choices": [
-            { "id": "loot", "text": "And what it leaves behind?", "effect": "say", "next": "loot" },
+            { "id": "loot", "text": "And what it leaves behind?", "effect": "say", "tone": "ask", "next": "loot" },
             { "id": "fight-back", "text": "I understand.", "effect": "say" }
           ]
         },
@@ -418,10 +442,34 @@
           "id": "work",
           "line": "Work? There is always some on a farm.",
           "choices": [
-            { "id": "ask", "text": "What can I do?", "effect": "quest-start", "quest": "granary-rats", "next": "ask-yes", "requires": [{ "type": "level", "min": 1 }, { "type": "quest", "quest": "granary-rats", "state": "none" }] },
-            { "id": "hand-in", "text": "I have the five rat tails.", "effect": "quest-done", "quest": "granary-rats", "next": "hand-in-thanks", "requires": [{ "type": "quest", "quest": "granary-rats", "state": "active" }] },
+            { "id": "work-offer", "text": "What can I do?", "effect": "say", "tone": "ask", "next": "offer", "requires": [{ "type": "quest", "quest": "granary-rats", "state": "none" }] },
+            { "id": "hand-in", "text": "I have the five rat tails.", "effect": "quest-done", "tone": "yes", "quest": "granary-rats", "next": "hand-in-thanks", "requires": [{ "type": "quest", "quest": "granary-rats", "state": "active" }] },
             { "id": "after", "text": "About the rats in the granary...", "effect": "say", "next": "after", "requires": [{ "type": "quest", "quest": "granary-rats", "state": "done" }] },
-            { "id": "work-back", "text": "Never mind.", "effect": "say" }
+            { "id": "work-back", "text": "Never mind.", "effect": "say", "tone": "no" }
+          ]
+        },
+        {
+          "id": "offer",
+          "line": "The granary, my child. The rats there grow bolder every week.",
+          "choices": [
+            { "id": "offer-more", "text": "What do you want done, exactly?", "effect": "say", "tone": "ask", "next": "offer-more" },
+            { "id": "ask-cheeky", "text": "Let me guess: rats. Again.", "effect": "quest-start", "tone": "cheeky", "next": "cheeky-yes", "quest": "granary-rats", "requires": [{ "type": "level", "min": 1 }, { "type": "quest", "quest": "granary-rats", "state": "none" }] },
+            { "id": "ask", "text": "I will clear the granary.", "effect": "quest-start", "tone": "yes", "next": "ask-yes", "quest": "granary-rats", "requires": [{ "type": "level", "min": 1 }, { "type": "quest", "quest": "granary-rats", "state": "none" }] },
+            { "id": "offer-no", "text": "Not now.", "effect": "say", "tone": "no" }
+          ]
+        },
+        {
+          "id": "offer-more",
+          "line": "Keep them from the grain, my child. A tail for every rat, and I will do the counting.",
+          "choices": [
+            { "id": "offer-more-back", "text": "I see.", "effect": "say", "next": "offer" }
+          ]
+        },
+        {
+          "id": "cheeky-yes",
+          "line": "A sharp mind, child. Put it to use in the granary, and bring me the tails.",
+          "choices": [
+            { "id": "cheeky-yes-back", "text": "I will see to it.", "effect": "say" }
           ]
         },
         {
@@ -442,7 +490,7 @@
           "id": "after",
           "line": "They keep coming down from the north. Something is wrong up there.",
           "choices": [
-            { "id": "after-ruth", "text": "Who else needs a hand?", "effect": "say", "next": "ruth", "requires": [{ "type": "quest", "quest": "granary-rats", "state": "done" }] },
+            { "id": "after-ruth", "text": "Who else needs a hand?", "effect": "say", "tone": "ask", "next": "ruth", "requires": [{ "type": "quest", "quest": "granary-rats", "state": "done" }] },
             { "id": "after-back", "text": "I see.", "effect": "say" }
           ]
         },
@@ -461,17 +509,17 @@
       "look": { "body": "woman", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["K","J","r","R"], "hair": ["V","v","w","W"] } },
       "line": "Come in, my dear, the kettle is on.",
       "choices": [
-        { "id": "herbs", "text": "Where do I find herbs?", "effect": "say", "next": "herbs" },
-        { "id": "work", "text": "Do you need anything?", "effect": "say", "next": "work" },
-        { "id": "mend", "text": "Is there more to healing?", "effect": "say", "next": "mend", "requires": [{ "type": "level", "min": 7 }, { "type": "quest", "quest": "mothers-remedy", "state": "done" }] },
-        { "id": "bye", "text": "Goodbye.", "effect": "end" }
+        { "id": "herbs", "text": "Where do I find herbs?", "effect": "say", "tone": "ask", "next": "herbs" },
+        { "id": "work", "text": "Do you need anything?", "effect": "say", "tone": "ask", "next": "work" },
+        { "id": "mend", "text": "Is there more to healing?", "effect": "say", "tone": "ask", "next": "mend", "requires": [{ "type": "level", "min": 7 }, { "type": "quest", "quest": "mothers-remedy", "state": "done" }] },
+        { "id": "bye", "text": "Goodbye.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
           "id": "herbs",
           "line": "Healing herbs grow in the meadow to the east, and they grow back. Pick only what you need.",
           "choices": [
-            { "id": "brew", "text": "And how do I brew them?", "effect": "say", "next": "brew" },
+            { "id": "brew", "text": "And how do I brew them?", "effect": "say", "tone": "ask", "next": "brew" },
             { "id": "teach-herbs", "text": "Teach me, please. ({price} zloty)", "effect": "teach", "lesson": "herbalism", "price": 10, "next": "taught-herbs", "requires": [{ "type": "level", "min": 2 }, { "type": "quest", "quest": "granary-rats", "state": "done" }, { "type": "quest", "quest": "mothers-remedy", "state": "none" }] },
             { "id": "herbs-back", "text": "Thank you, mother.", "effect": "say" }
           ]
@@ -502,10 +550,34 @@
           "id": "work",
           "line": "I may need a hand when the time is right.",
           "choices": [
-            { "id": "ask", "text": "What do you need?", "effect": "quest-start", "quest": "mothers-remedy", "next": "ask-yes", "requires": [{ "type": "level", "min": 2 }, { "type": "quest", "quest": "granary-rats", "state": "done" }, { "type": "quest", "quest": "mothers-remedy", "state": "none" }] },
-            { "id": "hand-in", "text": "I have something for the remedy.", "effect": "quest-done", "quest": "mothers-remedy", "next": "hand-in-thanks", "stageNext": ["herbs-seen"], "requires": [{ "type": "quest", "quest": "mothers-remedy", "state": "active" }] },
+            { "id": "work-offer", "text": "What do you need?", "effect": "say", "tone": "ask", "next": "offer", "requires": [{ "type": "quest", "quest": "granary-rats", "state": "done" }, { "type": "quest", "quest": "mothers-remedy", "state": "none" }] },
+            { "id": "hand-in", "text": "I have something for the remedy.", "effect": "quest-done", "tone": "yes", "quest": "mothers-remedy", "next": "hand-in-thanks", "stageNext": ["herbs-seen"], "requires": [{ "type": "quest", "quest": "mothers-remedy", "state": "active" }] },
             { "id": "after", "text": "About the remedy...", "effect": "say", "next": "after", "requires": [{ "type": "quest", "quest": "mothers-remedy", "state": "done" }] },
-            { "id": "work-back", "text": "Never mind.", "effect": "say" }
+            { "id": "work-back", "text": "Never mind.", "effect": "say", "tone": "no" }
+          ]
+        },
+        {
+          "id": "offer",
+          "line": "Frightened folk fall ill, dear, and my shelves are bare of remedies.",
+          "choices": [
+            { "id": "offer-more", "text": "Which herbs, exactly?", "effect": "say", "tone": "ask", "next": "offer-more" },
+            { "id": "ask-cheeky", "text": "Herbs? Is your garden on strike?", "effect": "quest-start", "tone": "cheeky", "next": "cheeky-yes", "quest": "mothers-remedy", "requires": [{ "type": "level", "min": 2 }, { "type": "quest", "quest": "granary-rats", "state": "done" }, { "type": "quest", "quest": "mothers-remedy", "state": "none" }] },
+            { "id": "ask", "text": "I will gather them.", "effect": "quest-start", "tone": "yes", "next": "ask-yes", "quest": "mothers-remedy", "requires": [{ "type": "level", "min": 2 }, { "type": "quest", "quest": "granary-rats", "state": "done" }, { "type": "quest", "quest": "mothers-remedy", "state": "none" }] },
+            { "id": "offer-no", "text": "Not now.", "effect": "say", "tone": "no" }
+          ]
+        },
+        {
+          "id": "offer-more",
+          "line": "Healing herbs from the meadow. Any weed will not do, so look closely.",
+          "choices": [
+            { "id": "offer-more-back", "text": "I see.", "effect": "say", "next": "offer" }
+          ]
+        },
+        {
+          "id": "cheeky-yes",
+          "line": "Near enough, dear. The weeds won. Pick me some proper herbs from the meadow.",
+          "choices": [
+            { "id": "cheeky-yes-back", "text": "I will see to it.", "effect": "say" }
           ]
         },
         {
@@ -540,10 +612,10 @@
           "id": "mend",
           "line": "A potion heals slowly, my dear, and some hurts cannot wait. There is an older way, with the hands.",
           "choices": [
-            { "id": "ask-mend", "text": "Will you show me?", "effect": "quest-start", "quest": "hands-that-mend", "next": "mend-yes", "requires": [{ "type": "level", "min": 7 }, { "type": "quest", "quest": "mothers-remedy", "state": "done" }, { "type": "quest", "quest": "hands-that-mend", "state": "none" }] },
-            { "id": "hand-in-mend", "text": "I have the herbs for the charm.", "effect": "quest-done", "quest": "hands-that-mend", "next": "mend-thanks", "requires": [{ "type": "quest", "quest": "hands-that-mend", "state": "active" }] },
-            { "id": "mend-trade", "text": "I have lost my charm.", "effect": "trade", "requires": [{ "type": "quest", "quest": "hands-that-mend", "state": "done" }] },
-            { "id": "mend-back", "text": "Never mind.", "effect": "say" }
+            { "id": "ask-mend", "text": "Will you show me?", "effect": "quest-start", "tone": "yes", "quest": "hands-that-mend", "next": "mend-yes", "requires": [{ "type": "level", "min": 7 }, { "type": "quest", "quest": "mothers-remedy", "state": "done" }, { "type": "quest", "quest": "hands-that-mend", "state": "none" }] },
+            { "id": "hand-in-mend", "text": "I have the herbs for the charm.", "effect": "quest-done", "tone": "yes", "quest": "hands-that-mend", "next": "mend-thanks", "requires": [{ "type": "quest", "quest": "hands-that-mend", "state": "active" }] },
+            { "id": "mend-trade", "text": "I have lost my charm.", "effect": "trade", "tone": "yes", "requires": [{ "type": "quest", "quest": "hands-that-mend", "state": "done" }] },
+            { "id": "mend-back", "text": "Never mind.", "effect": "say", "tone": "no" }
           ]
         },
         {
@@ -574,8 +646,8 @@
       "look": { "body": "woman", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["h","g","G","F"], "hair": ["z","y","Y","H"] } },
       "line": "Hello! I know where everybody is.",
       "choices": [
-        { "id": "where", "text": "Where is everyone?", "effect": "say", "next": "places" },
-        { "id": "bye", "text": "Goodbye.", "effect": "end" }
+        { "id": "where", "text": "Where is everyone?", "effect": "say", "tone": "ask", "next": "places" },
+        { "id": "bye", "text": "Goodbye.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
@@ -585,7 +657,7 @@
             { "id": "home", "text": "At home.", "effect": "say", "next": "home" },
             { "id": "town", "text": "In the town.", "effect": "say", "next": "town" },
             { "id": "outside", "text": "Outside the town.", "effect": "say", "next": "outside" },
-            { "id": "places-back", "text": "Never mind.", "effect": "say" }
+            { "id": "places-back", "text": "Never mind.", "effect": "say", "tone": "no" }
           ]
         },
         {
@@ -599,7 +671,7 @@
           "id": "town",
           "line": "Brother Anselm lives in the chapel, north of the green. The reeve is across the High Street from the green, east of the chapel. The storehouse is west of the green.",
           "choices": [
-            { "id": "market", "text": "And the shops?", "effect": "say", "next": "market" },
+            { "id": "market", "text": "And the shops?", "effect": "say", "tone": "ask", "next": "market" },
             { "id": "town-back", "text": "Thank you.", "effect": "say" }
           ]
         },
@@ -614,9 +686,9 @@
           "id": "outside",
           "line": "Simon has a hut by Fir Wood in the north-west. The quarry is in the north-east, and the herb meadow to the east.",
           "choices": [
-            { "id": "maze", "text": "Is there a maze anywhere?", "effect": "say", "next": "maze" },
-            { "id": "lookout", "text": "Where is grandfather's lookout?", "effect": "say", "next": "lookout" },
-            { "id": "glade", "text": "Is there any secret place?", "effect": "say", "next": "glade" },
+            { "id": "maze", "text": "Is there a maze anywhere?", "effect": "say", "tone": "ask", "next": "maze" },
+            { "id": "lookout", "text": "Where is grandfather's lookout?", "effect": "say", "tone": "ask", "next": "lookout" },
+            { "id": "glade", "text": "Is there any secret place?", "effect": "say", "tone": "ask", "next": "glade" },
             { "id": "outside-back", "text": "Thank you.", "effect": "say" }
           ]
         },
@@ -649,17 +721,17 @@
       "look": { "body": "man", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["N","A","D","m"], "legs": ["N","A","D","m"], "hair": ["X","T","t","s"] } },
       "line": "There you are, child. The old boat still floats, and so do I.",
       "choices": [
-        { "id": "sea", "text": "Can I sail with you?", "effect": "say", "next": "sea" },
+        { "id": "sea", "text": "Can I sail with you?", "effect": "say", "tone": "ask", "next": "sea" },
         { "id": "ready", "text": "I am ready to leave the island.", "effect": "say", "next": "mend", "requires": [{ "type": "level", "min": 8 }] },
         { "id": "tale", "text": "Tell me a tale.", "effect": "say", "next": "tale" },
-        { "id": "bye", "text": "Goodbye.", "effect": "end" }
+        { "id": "bye", "text": "Goodbye.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
           "id": "sea",
           "line": "The sea is wide and I row it only once. My boat needs mending first; come back when you are level 8 and we shall see.",
           "choices": [
-            { "id": "chart", "text": "Is there anything you need first?", "effect": "say", "next": "chart", "requires": [{ "type": "quest", "quest": "grain-thieves", "state": "done" }] },
+            { "id": "chart", "text": "Is there anything you need first?", "effect": "say", "tone": "ask", "next": "chart", "requires": [{ "type": "quest", "quest": "grain-thieves", "state": "done" }] },
             { "id": "sea-back", "text": "I will wait.", "effect": "say" }
           ]
         },
@@ -667,10 +739,10 @@
           "id": "chart",
           "line": "A boat is no use without a chart, and mine was my father's. It lies torn in pieces.",
           "choices": [
-            { "id": "ask-chart", "text": "I will look for the pieces.", "effect": "quest-start", "quest": "torn-chart", "next": "chart-yes", "requires": [{ "type": "level", "min": 5 }, { "type": "quest", "quest": "grain-thieves", "state": "done" }, { "type": "quest", "quest": "torn-chart", "state": "none" }] },
-            { "id": "hand-in-chart", "text": "I have the three chart scraps.", "effect": "quest-done", "quest": "torn-chart", "next": "chart-thanks", "requires": [{ "type": "quest", "quest": "torn-chart", "state": "active" }] },
+            { "id": "ask-chart", "text": "I will look for the pieces.", "effect": "quest-start", "tone": "yes", "quest": "torn-chart", "next": "chart-yes", "requires": [{ "type": "level", "min": 5 }, { "type": "quest", "quest": "grain-thieves", "state": "done" }, { "type": "quest", "quest": "torn-chart", "state": "none" }] },
+            { "id": "hand-in-chart", "text": "I have the three chart scraps.", "effect": "quest-done", "tone": "yes", "quest": "torn-chart", "next": "chart-thanks", "requires": [{ "type": "quest", "quest": "torn-chart", "state": "active" }] },
             { "id": "after-chart", "text": "About the chart...", "effect": "say", "next": "chart-after", "requires": [{ "type": "quest", "quest": "torn-chart", "state": "done" }] },
-            { "id": "chart-back", "text": "Never mind.", "effect": "say" }
+            { "id": "chart-back", "text": "Never mind.", "effect": "say", "tone": "no" }
           ]
         },
         {
@@ -725,20 +797,20 @@
       "look": { "body": "woman", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["c","b","B","C"], "sleeve": ["X","i","N","A"], "hair": ["M","k","k","k"] } },
       "line": "Welcome, child. Mind the loom, the thread tangles.",
       "choices": [
-        { "id": "skin", "text": "How do I skin a corpse?", "effect": "say", "next": "skin" },
-        { "id": "work", "text": "Can I help?", "effect": "say", "next": "work" },
-        { "id": "silk", "text": "Do you need silk?", "effect": "say", "next": "silk", "requires": [{ "type": "quest", "quest": "winter-jerkin", "state": "done" }] },
-        { "id": "bye", "text": "Goodbye.", "effect": "end" }
+        { "id": "skin", "text": "How do I skin a corpse?", "effect": "say", "tone": "ask", "next": "skin" },
+        { "id": "work", "text": "Can I help?", "effect": "say", "tone": "ask", "next": "work" },
+        { "id": "silk", "text": "Do you need silk?", "effect": "say", "tone": "ask", "next": "silk", "requires": [{ "type": "quest", "quest": "winter-jerkin", "state": "done" }] },
+        { "id": "bye", "text": "Goodbye.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
           "id": "silk",
           "line": "My loom is hungry for silk. The cave spiders in the Old Mine spin the finest there is.",
           "choices": [
-            { "id": "ask-silk", "text": "I will fetch some.", "effect": "quest-start", "quest": "silk-for-the-loom", "next": "silk-yes", "requires": [{ "type": "level", "min": 5 }, { "type": "quest", "quest": "winter-jerkin", "state": "done" }, { "type": "quest", "quest": "silk-for-the-loom", "state": "none" }] },
-            { "id": "hand-in-silk", "text": "I have the spider silk.", "effect": "quest-done", "quest": "silk-for-the-loom", "next": "silk-thanks", "requires": [{ "type": "quest", "quest": "silk-for-the-loom", "state": "active" }] },
+            { "id": "ask-silk", "text": "I will fetch some.", "effect": "quest-start", "tone": "yes", "quest": "silk-for-the-loom", "next": "silk-yes", "requires": [{ "type": "level", "min": 5 }, { "type": "quest", "quest": "winter-jerkin", "state": "done" }, { "type": "quest", "quest": "silk-for-the-loom", "state": "none" }] },
+            { "id": "hand-in-silk", "text": "I have the spider silk.", "effect": "quest-done", "tone": "yes", "quest": "silk-for-the-loom", "next": "silk-thanks", "requires": [{ "type": "quest", "quest": "silk-for-the-loom", "state": "active" }] },
             { "id": "after-silk", "text": "About the silk...", "effect": "say", "next": "silk-after", "requires": [{ "type": "quest", "quest": "silk-for-the-loom", "state": "done" }] },
-            { "id": "silk-back", "text": "Never mind.", "effect": "say" }
+            { "id": "silk-back", "text": "Never mind.", "effect": "say", "tone": "no" }
           ]
         },
         {
@@ -766,8 +838,8 @@
           "id": "skin",
           "line": "Use a fresh corpse and you take its hide, but only while it is fresh. A rat hide is small, yet four make a jerkin.",
           "choices": [
-            { "id": "loom", "text": "And the loom?", "effect": "say", "next": "loom" },
-            { "id": "skin-sell", "text": "Will you buy hides and pelts?", "effect": "trade" },
+            { "id": "loom", "text": "And the loom?", "effect": "say", "tone": "ask", "next": "loom" },
+            { "id": "skin-sell", "text": "Will you buy hides and pelts?", "effect": "trade", "tone": "yes" },
             { "id": "teach-skin", "text": "Teach me to skin. ({price} zloty)", "effect": "teach", "lesson": "skinning", "price": 15, "next": "taught-skin", "requires": [{ "type": "level", "min": 3 }, { "type": "quest", "quest": "granary-rats", "state": "done" }, { "type": "quest", "quest": "winter-jerkin", "state": "none" }] },
             { "id": "skin-back", "text": "Thank you.", "effect": "say" }
           ]
@@ -798,10 +870,10 @@
           "id": "work",
           "line": "There is always cloth to mend.",
           "choices": [
-            { "id": "ask", "text": "What do you need?", "effect": "quest-start", "quest": "winter-jerkin", "next": "ask-yes", "requires": [{ "type": "level", "min": 3 }, { "type": "quest", "quest": "mothers-remedy", "state": "done" }, { "type": "quest", "quest": "winter-jerkin", "state": "none" }] },
-            { "id": "hand-in", "text": "I have something for the jerkin.", "effect": "quest-done", "quest": "winter-jerkin", "next": "hand-in-thanks", "stageNext": ["hides-seen"], "requires": [{ "type": "quest", "quest": "winter-jerkin", "state": "active" }] },
+            { "id": "ask", "text": "What do you need?", "effect": "quest-start", "tone": "yes", "quest": "winter-jerkin", "next": "ask-yes", "requires": [{ "type": "level", "min": 3 }, { "type": "quest", "quest": "mothers-remedy", "state": "done" }, { "type": "quest", "quest": "winter-jerkin", "state": "none" }] },
+            { "id": "hand-in", "text": "I have something for the jerkin.", "effect": "quest-done", "tone": "yes", "quest": "winter-jerkin", "next": "hand-in-thanks", "stageNext": ["hides-seen"], "requires": [{ "type": "quest", "quest": "winter-jerkin", "state": "active" }] },
             { "id": "after", "text": "About the jerkin...", "effect": "say", "next": "after", "requires": [{ "type": "quest", "quest": "winter-jerkin", "state": "done" }] },
-            { "id": "work-back", "text": "Never mind.", "effect": "say" }
+            { "id": "work-back", "text": "Never mind.", "effect": "say", "tone": "no" }
           ]
         },
         {
@@ -850,9 +922,9 @@
       "look": { "body": "woman", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["E","r","R","I"], "hair": ["y","Q","I","k"] } },
       "line": "Welcome, child. Bread, cheese, and fair prices.",
       "choices": [
-        { "id": "buying", "text": "What do you buy?", "effect": "say", "next": "buying" },
-        { "id": "trade", "text": "Let's trade.", "effect": "trade" },
-        { "id": "bye", "text": "Goodbye.", "effect": "end" }
+        { "id": "buying", "text": "What do you buy?", "effect": "say", "tone": "ask", "next": "buying" },
+        { "id": "trade", "text": "Let's trade.", "effect": "trade", "tone": "yes" },
+        { "id": "bye", "text": "Goodbye.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
@@ -895,20 +967,20 @@
       "look": { "body": "man", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["V","o","u","U"], "sleeve": ["v","w","W","x"], "hair": ["y","Q","I","k"] } },
       "line": "Hail, child. Fir Wood is quiet today, mostly.",
       "choices": [
-        { "id": "firs", "text": "How do I cut firs?", "effect": "say", "next": "firs" },
-        { "id": "work", "text": "Do you need help?", "effect": "say", "next": "work" },
-        { "id": "claws", "text": "What of the bears?", "effect": "say", "next": "claws", "requires": [{ "type": "quest", "quest": "boars-in-the-wood", "state": "done" }] },
-        { "id": "bye", "text": "Goodbye.", "effect": "end" }
+        { "id": "firs", "text": "How do I cut firs?", "effect": "say", "tone": "ask", "next": "firs" },
+        { "id": "work", "text": "Do you need help?", "effect": "say", "tone": "ask", "next": "work" },
+        { "id": "claws", "text": "What of the bears?", "effect": "say", "tone": "ask", "next": "claws", "requires": [{ "type": "quest", "quest": "boars-in-the-wood", "state": "done" }] },
+        { "id": "bye", "text": "Goodbye.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
           "id": "claws",
           "line": "Bears have denned in a hollow under the north-west edge of the wood, and they grow bold. I split my logs with wedges made of their claws.",
           "choices": [
-            { "id": "ask-claws", "text": "I will hunt them.", "effect": "quest-start", "quest": "claws-for-simon", "next": "claws-yes", "requires": [{ "type": "level", "min": 12 }, { "type": "quest", "quest": "boars-in-the-wood", "state": "done" }, { "type": "quest", "quest": "claws-for-simon", "state": "none" }] },
-            { "id": "hand-in-claws", "text": "I have the bear claws.", "effect": "quest-done", "quest": "claws-for-simon", "next": "claws-thanks", "requires": [{ "type": "quest", "quest": "claws-for-simon", "state": "active" }] },
+            { "id": "ask-claws", "text": "I will hunt them.", "effect": "quest-start", "tone": "yes", "quest": "claws-for-simon", "next": "claws-yes", "requires": [{ "type": "level", "min": 12 }, { "type": "quest", "quest": "boars-in-the-wood", "state": "done" }, { "type": "quest", "quest": "claws-for-simon", "state": "none" }] },
+            { "id": "hand-in-claws", "text": "I have the bear claws.", "effect": "quest-done", "tone": "yes", "quest": "claws-for-simon", "next": "claws-thanks", "requires": [{ "type": "quest", "quest": "claws-for-simon", "state": "active" }] },
             { "id": "after-claws", "text": "About the bears...", "effect": "say", "next": "claws-after", "requires": [{ "type": "quest", "quest": "claws-for-simon", "state": "done" }] },
-            { "id": "claws-back", "text": "Never mind.", "effect": "say" }
+            { "id": "claws-back", "text": "Never mind.", "effect": "say", "tone": "no" }
           ]
         },
         {
@@ -936,8 +1008,8 @@
           "id": "firs",
           "line": "Use a fir tree and you take a log; the tree grows back in time. The more you cut, the better you cut.",
           "choices": [
-            { "id": "logs", "text": "What are logs for?", "effect": "say", "next": "logs" },
-            { "id": "hearths-ask", "text": "Can I cut some for you?", "effect": "say", "next": "hearths", "requires": [{ "type": "quest", "quest": "winter-jerkin", "state": "done" }] },
+            { "id": "logs", "text": "What are logs for?", "effect": "say", "tone": "ask", "next": "logs" },
+            { "id": "hearths-ask", "text": "Can I cut some for you?", "effect": "say", "tone": "ask", "next": "hearths", "requires": [{ "type": "quest", "quest": "winter-jerkin", "state": "done" }] },
             { "id": "teach-cutting", "text": "Teach me to cut. ({price} zloty)", "effect": "teach", "lesson": "woodcutting", "price": 25, "next": "taught-cutting", "requires": [{ "type": "level", "min": 4 }, { "type": "quest", "quest": "winter-jerkin", "state": "done" }, { "type": "quest", "quest": "logs-for-the-hearths", "state": "none" }] },
             { "id": "firs-back", "text": "Thank you.", "effect": "say" }
           ]
@@ -946,10 +1018,10 @@
           "id": "hearths",
           "line": "The hearths of the town are always hungry.",
           "choices": [
-            { "id": "ask-hearths", "text": "I will cut them.", "effect": "quest-start", "quest": "logs-for-the-hearths", "next": "hearths-yes", "requires": [{ "type": "level", "min": 4 }, { "type": "quest", "quest": "winter-jerkin", "state": "done" }, { "type": "quest", "quest": "logs-for-the-hearths", "state": "none" }] },
-            { "id": "hand-in-hearths", "text": "I have the three logs.", "effect": "quest-done", "quest": "logs-for-the-hearths", "next": "hearths-thanks", "requires": [{ "type": "quest", "quest": "logs-for-the-hearths", "state": "active" }] },
+            { "id": "ask-hearths", "text": "I will cut them.", "effect": "quest-start", "tone": "yes", "quest": "logs-for-the-hearths", "next": "hearths-yes", "requires": [{ "type": "level", "min": 4 }, { "type": "quest", "quest": "winter-jerkin", "state": "done" }, { "type": "quest", "quest": "logs-for-the-hearths", "state": "none" }] },
+            { "id": "hand-in-hearths", "text": "I have the three logs.", "effect": "quest-done", "tone": "yes", "quest": "logs-for-the-hearths", "next": "hearths-thanks", "requires": [{ "type": "quest", "quest": "logs-for-the-hearths", "state": "active" }] },
             { "id": "after-hearths", "text": "About the hearths...", "effect": "say", "next": "hearths-after", "requires": [{ "type": "quest", "quest": "logs-for-the-hearths", "state": "done" }] },
-            { "id": "hearths-back", "text": "Never mind.", "effect": "say" }
+            { "id": "hearths-back", "text": "Never mind.", "effect": "say", "tone": "no" }
           ]
         },
         {
@@ -991,10 +1063,10 @@
           "id": "work",
           "line": "The wood is never done.",
           "choices": [
-            { "id": "ask", "text": "What is the trouble?", "effect": "quest-start", "quest": "boars-in-the-wood", "next": "ask-yes", "requires": [{ "type": "level", "min": 4 }, { "type": "quest", "quest": "winter-jerkin", "state": "done" }, { "type": "quest", "quest": "boars-in-the-wood", "state": "none" }] },
-            { "id": "hand-in", "text": "I have the four boar tusks.", "effect": "quest-done", "quest": "boars-in-the-wood", "next": "hand-in-thanks", "requires": [{ "type": "quest", "quest": "boars-in-the-wood", "state": "active" }] },
+            { "id": "ask", "text": "What is the trouble?", "effect": "quest-start", "tone": "yes", "quest": "boars-in-the-wood", "next": "ask-yes", "requires": [{ "type": "level", "min": 4 }, { "type": "quest", "quest": "winter-jerkin", "state": "done" }, { "type": "quest", "quest": "boars-in-the-wood", "state": "none" }] },
+            { "id": "hand-in", "text": "I have the four boar tusks.", "effect": "quest-done", "tone": "yes", "quest": "boars-in-the-wood", "next": "hand-in-thanks", "requires": [{ "type": "quest", "quest": "boars-in-the-wood", "state": "active" }] },
             { "id": "after", "text": "About the boars...", "effect": "say", "next": "after", "requires": [{ "type": "quest", "quest": "boars-in-the-wood", "state": "done" }] },
-            { "id": "work-back", "text": "Never mind.", "effect": "say" }
+            { "id": "work-back", "text": "Never mind.", "effect": "say", "tone": "no" }
           ]
         },
         {
@@ -1026,17 +1098,17 @@
       "look": { "body": "man", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["v","w","W","x"], "belt": ["S","m","M","k"], "hair": ["M","k","k","k"] } },
       "line": "Come in, child. Bring me two of a kind and some coins, and I will make one better piece of them.",
       "choices": [
-        { "id": "ore", "text": "How do I mine ore?", "effect": "say", "next": "ore" },
-        { "id": "work", "text": "Do you need iron?", "effect": "say", "next": "work" },
-        { "id": "merge", "text": "Let's merge two pieces.", "effect": "merge", "requires": [{ "type": "lesson", "lesson": "merging" }] },
-        { "id": "bye", "text": "Goodbye.", "effect": "end" }
+        { "id": "ore", "text": "How do I mine ore?", "effect": "say", "tone": "ask", "next": "ore" },
+        { "id": "work", "text": "Do you need iron?", "effect": "say", "tone": "ask", "next": "work" },
+        { "id": "merge", "text": "Let's merge two pieces.", "effect": "merge", "tone": "yes", "requires": [{ "type": "lesson", "lesson": "merging" }] },
+        { "id": "bye", "text": "Goodbye.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
           "id": "ore",
           "line": "Use an iron ore rock in the quarry and you take ore; the rock grows back in time. Wolves roam there, so go ready.",
           "choices": [
-            { "id": "forge", "text": "And the forge?", "effect": "say", "next": "forge" },
+            { "id": "forge", "text": "And the forge?", "effect": "say", "tone": "ask", "next": "forge" },
             { "id": "teach-mining", "text": "Teach me to mine. ({price} zloty)", "effect": "teach", "lesson": "mining", "price": 30, "next": "taught-mining", "requires": [{ "type": "level", "min": 5 }, { "type": "quest", "quest": "winter-jerkin", "state": "done" }, { "type": "quest", "quest": "iron-for-the-gate", "state": "none" }] },
             { "id": "ore-back", "text": "Thank you.", "effect": "say" }
           ]
@@ -1052,7 +1124,7 @@
           "id": "forge",
           "line": "Use my forge with three iron ore and two logs in your backpack and an iron shield comes of them. Two equal pieces and coins, and I merge them into one better. I sell blades and maces too, and buy what the hunt leaves.",
           "choices": [
-            { "id": "forge-sell", "text": "What do you sell and buy?", "effect": "trade" },
+            { "id": "forge-sell", "text": "What do you sell and buy?", "effect": "trade", "tone": "yes" },
             { "id": "teach-smithing", "text": "Teach me to forge. ({price} zloty)", "effect": "teach", "lesson": "smithing", "price": 40, "next": "taught-smithing", "requires": [{ "type": "level", "min": 5 }, { "type": "quest", "quest": "boars-in-the-wood", "state": "done" }, { "type": "quest", "quest": "iron-for-the-gate", "state": "none" }] },
             { "id": "teach-merging", "text": "Show me how two become one. ({price} zloty)", "effect": "teach", "lesson": "merging", "price": 50, "next": "taught-merging", "requires": [{ "type": "level", "min": 5 }, { "type": "quest", "quest": "boars-in-the-wood", "state": "done" }, { "type": "quest", "quest": "iron-for-the-gate", "state": "none" }] },
             { "id": "forge-back", "text": "I see.", "effect": "say" }
@@ -1076,10 +1148,10 @@
           "id": "work",
           "line": "The forge is never idle.",
           "choices": [
-            { "id": "ask", "text": "What do you need?", "effect": "quest-start", "quest": "iron-for-the-gate", "next": "ask-yes", "requires": [{ "type": "level", "min": 5 }, { "type": "quest", "quest": "boars-in-the-wood", "state": "done" }, { "type": "quest", "quest": "iron-for-the-gate", "state": "none" }] },
-            { "id": "hand-in", "text": "I have something for the gate.", "effect": "quest-done", "quest": "iron-for-the-gate", "next": "hand-in-thanks", "stageNext": ["ore-seen"], "requires": [{ "type": "quest", "quest": "iron-for-the-gate", "state": "active" }] },
+            { "id": "ask", "text": "What do you need?", "effect": "quest-start", "tone": "yes", "quest": "iron-for-the-gate", "next": "ask-yes", "requires": [{ "type": "level", "min": 5 }, { "type": "quest", "quest": "boars-in-the-wood", "state": "done" }, { "type": "quest", "quest": "iron-for-the-gate", "state": "none" }] },
+            { "id": "hand-in", "text": "I have something for the gate.", "effect": "quest-done", "tone": "yes", "quest": "iron-for-the-gate", "next": "hand-in-thanks", "stageNext": ["ore-seen"], "requires": [{ "type": "quest", "quest": "iron-for-the-gate", "state": "active" }] },
             { "id": "after", "text": "About the gate...", "effect": "say", "next": "after", "requires": [{ "type": "quest", "quest": "iron-for-the-gate", "state": "done" }] },
-            { "id": "work-back", "text": "Never mind.", "effect": "say" }
+            { "id": "work-back", "text": "Never mind.", "effect": "say", "tone": "no" }
           ]
         },
         {
@@ -1134,20 +1206,20 @@
       "look": { "body": "man", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["L","n","a","l"], "belt": ["z","y","Y","H"], "legs": ["v","w","W","x"], "hair": ["z","y","Y","H"] } },
       "line": "Good day, child. I keep the book of the houses and the rent.",
       "choices": [
-        { "id": "house", "text": "How do I buy a house?", "effect": "say", "next": "house" },
-        { "id": "store", "text": "What of the storehouse?", "effect": "say", "next": "store" },
-        { "id": "ledger", "text": "Does the reeve need help?", "effect": "say", "next": "ledger" },
-        { "id": "bye", "text": "Goodbye.", "effect": "end" }
+        { "id": "house", "text": "How do I buy a house?", "effect": "say", "tone": "ask", "next": "house" },
+        { "id": "store", "text": "What of the storehouse?", "effect": "say", "tone": "ask", "next": "store" },
+        { "id": "ledger", "text": "Does the reeve need help?", "effect": "say", "tone": "ask", "next": "ledger" },
+        { "id": "bye", "text": "Goodbye.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
           "id": "ledger",
           "line": "My old rent ledger was lost in the Old Mine under the quarry, and the roll cannot be mended without it. It lies in a chest at the far end, they say.",
           "choices": [
-            { "id": "ask-ledger", "text": "I will look for it.", "effect": "quest-start", "quest": "reeve-ledger", "next": "ledger-yes", "requires": [{ "type": "level", "min": 4 }, { "type": "quest", "quest": "reeve-ledger", "state": "none" }] },
-            { "id": "hand-in-ledger", "text": "I have the ledger.", "effect": "quest-done", "quest": "reeve-ledger", "next": "ledger-thanks", "requires": [{ "type": "quest", "quest": "reeve-ledger", "state": "active" }] },
-            { "id": "more-ledger", "text": "Any more work for me?", "effect": "say", "next": "bounty", "requires": [{ "type": "quest", "quest": "reeve-ledger", "state": "done" }] },
-            { "id": "ledger-back", "text": "Never mind.", "effect": "say" }
+            { "id": "ask-ledger", "text": "I will look for it.", "effect": "quest-start", "tone": "yes", "quest": "reeve-ledger", "next": "ledger-yes", "requires": [{ "type": "level", "min": 4 }, { "type": "quest", "quest": "reeve-ledger", "state": "none" }] },
+            { "id": "hand-in-ledger", "text": "I have the ledger.", "effect": "quest-done", "tone": "yes", "quest": "reeve-ledger", "next": "ledger-thanks", "requires": [{ "type": "quest", "quest": "reeve-ledger", "state": "active" }] },
+            { "id": "more-ledger", "text": "Any more work for me?", "effect": "say", "tone": "ask", "next": "bounty", "requires": [{ "type": "quest", "quest": "reeve-ledger", "state": "done" }] },
+            { "id": "ledger-back", "text": "Never mind.", "effect": "say", "tone": "no" }
           ]
         },
         {
@@ -1168,10 +1240,10 @@
           "id": "bounty",
           "line": "Goblins have dug in beyond the mine, and they rob the carts. The reeve pays for their ears.",
           "choices": [
-            { "id": "ask-bounty", "text": "I will take the bounty.", "effect": "quest-start", "quest": "goblin-bounty", "next": "bounty-yes", "requires": [{ "type": "level", "min": 8 }, { "type": "quest", "quest": "reeve-ledger", "state": "done" }, { "type": "quest", "quest": "goblin-bounty", "state": "none" }] },
-            { "id": "hand-in-bounty", "text": "I have the goblin ears.", "effect": "quest-done", "quest": "goblin-bounty", "next": "bounty-thanks", "requires": [{ "type": "quest", "quest": "goblin-bounty", "state": "active" }] },
+            { "id": "ask-bounty", "text": "I will take the bounty.", "effect": "quest-start", "tone": "yes", "quest": "goblin-bounty", "next": "bounty-yes", "requires": [{ "type": "level", "min": 8 }, { "type": "quest", "quest": "reeve-ledger", "state": "done" }, { "type": "quest", "quest": "goblin-bounty", "state": "none" }] },
+            { "id": "hand-in-bounty", "text": "I have the goblin ears.", "effect": "quest-done", "tone": "yes", "quest": "goblin-bounty", "next": "bounty-thanks", "requires": [{ "type": "quest", "quest": "goblin-bounty", "state": "active" }] },
             { "id": "after-bounty", "text": "About the goblins...", "effect": "say", "next": "bounty-after", "requires": [{ "type": "quest", "quest": "goblin-bounty", "state": "done" }] },
-            { "id": "bounty-back", "text": "Never mind.", "effect": "say" }
+            { "id": "bounty-back", "text": "Never mind.", "effect": "say", "tone": "no" }
           ]
         },
         {
@@ -1199,7 +1271,7 @@
           "id": "house",
           "line": "A house nobody owns keeps its door open: step inside and talk to the house guide, from 8:00 to 20:00. The price is taken from your backpack.",
           "choices": [
-            { "id": "inside", "text": "And inside?", "effect": "say", "next": "inside" },
+            { "id": "inside", "text": "And inside?", "effect": "say", "tone": "ask", "next": "inside" },
             { "id": "house-back", "text": "Thank you.", "effect": "say" }
           ]
         },
@@ -1225,20 +1297,20 @@
       "look": { "body": "man", "parts": ["hood","plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["v","w","W","x"], "sleeve": ["v","w","W","x"], "hair": ["t","s","S","m"] } },
       "line": "Peace, child. The chapel is open to all.",
       "choices": [
-        { "id": "chapel", "text": "What is the chapel for?", "effect": "say", "next": "chapel" },
-        { "id": "work", "text": "Can I be of service?", "effect": "say", "next": "work" },
-        { "id": "bones", "text": "What of the barrow?", "effect": "say", "next": "bones", "requires": [{ "type": "quest", "quest": "the-hill-wakes", "state": "done" }] },
-        { "id": "bye", "text": "Goodbye.", "effect": "end" }
+        { "id": "chapel", "text": "What is the chapel for?", "effect": "say", "tone": "ask", "next": "chapel" },
+        { "id": "work", "text": "Can I be of service?", "effect": "say", "tone": "ask", "next": "work" },
+        { "id": "bones", "text": "What of the barrow?", "effect": "say", "tone": "ask", "next": "bones", "requires": [{ "type": "quest", "quest": "the-hill-wakes", "state": "done" }] },
+        { "id": "bye", "text": "Goodbye.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
           "id": "bones",
           "line": "Beneath the ruin lies an old barrow, and its dead walk again. I would lay them to rest, but I need what they leave behind.",
           "choices": [
-            { "id": "ask-bones", "text": "I will go down.", "effect": "quest-start", "quest": "bones-under-the-hill", "next": "bones-yes", "requires": [{ "type": "level", "min": 10 }, { "type": "quest", "quest": "the-hill-wakes", "state": "done" }, { "type": "quest", "quest": "bones-under-the-hill", "state": "none" }] },
-            { "id": "hand-in-bones", "text": "I have the bone dust.", "effect": "quest-done", "quest": "bones-under-the-hill", "next": "bones-thanks", "requires": [{ "type": "quest", "quest": "bones-under-the-hill", "state": "active" }] },
+            { "id": "ask-bones", "text": "I will go down.", "effect": "quest-start", "tone": "yes", "quest": "bones-under-the-hill", "next": "bones-yes", "requires": [{ "type": "level", "min": 10 }, { "type": "quest", "quest": "the-hill-wakes", "state": "done" }, { "type": "quest", "quest": "bones-under-the-hill", "state": "none" }] },
+            { "id": "hand-in-bones", "text": "I have the bone dust.", "effect": "quest-done", "tone": "yes", "quest": "bones-under-the-hill", "next": "bones-thanks", "requires": [{ "type": "quest", "quest": "bones-under-the-hill", "state": "active" }] },
             { "id": "after-bones", "text": "About the barrow...", "effect": "say", "next": "bones-after", "requires": [{ "type": "quest", "quest": "bones-under-the-hill", "state": "done" }] },
-            { "id": "bones-back", "text": "Never mind.", "effect": "say" }
+            { "id": "bones-back", "text": "Never mind.", "effect": "say", "tone": "no" }
           ]
         },
         {
@@ -1266,9 +1338,9 @@
           "id": "chapel",
           "line": "Here you rest, and here you wake if you fall in the wild. A fall costs you, so be careful.",
           "choices": [
-            { "id": "chapel-sell", "text": "Do you take what the dead leave?", "effect": "trade" },
+            { "id": "chapel-sell", "text": "Do you take what the dead leave?", "effect": "trade", "tone": "yes" },
             { "id": "chapel-dim", "text": "It is dim in here, brother.", "effect": "say", "next": "light", "requires": [{ "type": "level", "min": 5 }] },
-            { "id": "chapel-abbey", "text": "Did the chapel ever lose a book?", "effect": "say", "next": "abbey", "requires": [{ "type": "quest", "quest": "wolves-on-the-ridge", "state": "done" }] },
+            { "id": "chapel-abbey", "text": "Did the chapel ever lose a book?", "effect": "say", "tone": "ask", "next": "abbey", "requires": [{ "type": "quest", "quest": "wolves-on-the-ridge", "state": "done" }] },
             { "id": "chapel-back", "text": "Thank you, brother.", "effect": "say" }
           ]
         },
@@ -1276,10 +1348,10 @@
           "id": "light",
           "line": "The lamps burn low, and the nights are long. A little light would make the chapel kinder.",
           "choices": [
-            { "id": "ask-light", "text": "I can bring you torches.", "effect": "quest-start", "quest": "a-light-for-the-chapel", "next": "light-yes", "requires": [{ "type": "level", "min": 5 }, { "type": "quest", "quest": "a-light-for-the-chapel", "state": "none" }] },
-            { "id": "hand-in-light", "text": "I have the torches.", "effect": "quest-done", "quest": "a-light-for-the-chapel", "next": "light-thanks", "requires": [{ "type": "quest", "quest": "a-light-for-the-chapel", "state": "active" }] },
+            { "id": "ask-light", "text": "I can bring you torches.", "effect": "quest-start", "tone": "yes", "quest": "a-light-for-the-chapel", "next": "light-yes", "requires": [{ "type": "level", "min": 5 }, { "type": "quest", "quest": "a-light-for-the-chapel", "state": "none" }] },
+            { "id": "hand-in-light", "text": "I have the torches.", "effect": "quest-done", "tone": "yes", "quest": "a-light-for-the-chapel", "next": "light-thanks", "requires": [{ "type": "quest", "quest": "a-light-for-the-chapel", "state": "active" }] },
             { "id": "after-light", "text": "About the light...", "effect": "say", "next": "light-after", "requires": [{ "type": "quest", "quest": "a-light-for-the-chapel", "state": "done" }] },
-            { "id": "light-back", "text": "Never mind.", "effect": "say" }
+            { "id": "light-back", "text": "Never mind.", "effect": "say", "tone": "no" }
           ]
         },
         {
@@ -1307,10 +1379,10 @@
           "id": "abbey",
           "line": "The first book of our chapel was left behind when the old abbey fell. I have longed to read it again.",
           "choices": [
-            { "id": "ask-abbey", "text": "I will search for it.", "effect": "quest-start", "quest": "abbey-book", "next": "abbey-yes", "requires": [{ "type": "level", "min": 7 }, { "type": "quest", "quest": "wolves-on-the-ridge", "state": "done" }, { "type": "quest", "quest": "abbey-book", "state": "none" }] },
-            { "id": "hand-in-abbey", "text": "I have the abbey psalter.", "effect": "quest-done", "quest": "abbey-book", "next": "abbey-thanks", "requires": [{ "type": "quest", "quest": "abbey-book", "state": "active" }] },
+            { "id": "ask-abbey", "text": "I will search for it.", "effect": "quest-start", "tone": "yes", "quest": "abbey-book", "next": "abbey-yes", "requires": [{ "type": "level", "min": 7 }, { "type": "quest", "quest": "wolves-on-the-ridge", "state": "done" }, { "type": "quest", "quest": "abbey-book", "state": "none" }] },
+            { "id": "hand-in-abbey", "text": "I have the abbey psalter.", "effect": "quest-done", "tone": "yes", "quest": "abbey-book", "next": "abbey-thanks", "requires": [{ "type": "quest", "quest": "abbey-book", "state": "active" }] },
             { "id": "after-abbey", "text": "About the old book...", "effect": "say", "next": "abbey-after", "requires": [{ "type": "quest", "quest": "abbey-book", "state": "done" }] },
-            { "id": "abbey-back", "text": "Never mind.", "effect": "say" }
+            { "id": "abbey-back", "text": "Never mind.", "effect": "say", "tone": "no" }
           ]
         },
         {
@@ -1338,10 +1410,10 @@
           "id": "work",
           "line": "There may be a task for the ready.",
           "choices": [
-            { "id": "ask", "text": "What troubles you?", "effect": "quest-start", "quest": "the-hill-wakes", "next": "ask-yes", "requires": [{ "type": "level", "min": 7 }, { "type": "quest", "quest": "iron-for-the-gate", "state": "done" }, { "type": "quest", "quest": "the-hill-wakes", "state": "none" }] },
-            { "id": "hand-in", "text": "I have a shard of the warden.", "effect": "quest-done", "quest": "the-hill-wakes", "next": "hand-in-thanks", "requires": [{ "type": "quest", "quest": "the-hill-wakes", "state": "active" }] },
+            { "id": "ask", "text": "What troubles you?", "effect": "quest-start", "tone": "yes", "quest": "the-hill-wakes", "next": "ask-yes", "requires": [{ "type": "level", "min": 7 }, { "type": "quest", "quest": "iron-for-the-gate", "state": "done" }, { "type": "quest", "quest": "the-hill-wakes", "state": "none" }] },
+            { "id": "hand-in", "text": "I have a shard of the warden.", "effect": "quest-done", "tone": "yes", "quest": "the-hill-wakes", "next": "hand-in-thanks", "requires": [{ "type": "quest", "quest": "the-hill-wakes", "state": "active" }] },
             { "id": "after", "text": "About the hill...", "effect": "say", "next": "after", "requires": [{ "type": "quest", "quest": "the-hill-wakes", "state": "done" }] },
-            { "id": "work-back", "text": "Never mind.", "effect": "say" }
+            { "id": "work-back", "text": "Never mind.", "effect": "say", "tone": "no" }
           ]
         },
         {
@@ -1362,7 +1434,7 @@
           "id": "after",
           "line": "Old Victor waits at the pier, when you are ready to leave.",
           "choices": [
-            { "id": "after-shaft", "text": "What of the old quarry shaft?", "effect": "say", "next": "shaft" },
+            { "id": "after-shaft", "text": "What of the old quarry shaft?", "effect": "say", "tone": "ask", "next": "shaft" },
             { "id": "after-back", "text": "I see.", "effect": "say" }
           ]
         },
@@ -1370,9 +1442,9 @@
           "id": "shaft",
           "line": "The cutters drowned in the Candle Shaft under the Quarry's east rim, and goblins hold it now. The foreman's tally board keeps their names, and I have never said them aloud.",
           "choices": [
-            { "id": "ask-shaft", "text": "I will bring the tally.", "effect": "quest-start", "quest": "the-last-count", "next": "shaft-yes", "requires": [{ "type": "level", "min": 7 }, { "type": "quest", "quest": "the-hill-wakes", "state": "done" }, { "type": "quest", "quest": "the-last-count", "state": "none" }] },
-            { "id": "hand-in-shaft", "text": "I have the foreman's tally.", "effect": "quest-done", "quest": "the-last-count", "next": "shaft-thanks", "requires": [{ "type": "quest", "quest": "the-last-count", "state": "active" }] },
-            { "id": "shaft-back", "text": "Never mind.", "effect": "say" }
+            { "id": "ask-shaft", "text": "I will bring the tally.", "effect": "quest-start", "tone": "yes", "quest": "the-last-count", "next": "shaft-yes", "requires": [{ "type": "level", "min": 7 }, { "type": "quest", "quest": "the-hill-wakes", "state": "done" }, { "type": "quest", "quest": "the-last-count", "state": "none" }] },
+            { "id": "hand-in-shaft", "text": "I have the foreman's tally.", "effect": "quest-done", "tone": "yes", "quest": "the-last-count", "next": "shaft-thanks", "requires": [{ "type": "quest", "quest": "the-last-count", "state": "active" }] },
+            { "id": "shaft-back", "text": "Never mind.", "effect": "say", "tone": "no" }
           ]
         },
         {
@@ -1404,9 +1476,9 @@
       "look": { "body": "woman", "parts": ["hood","plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["N","A","D","m"], "sleeve": ["N","A","D","m"], "hair": ["t","s","S","m"] } },
       "line": "Few climb this far. The mountain keeps its own counsel, and so do I.",
       "choices": [
-        { "id": "mountain", "text": "What is this mountain?", "effect": "say", "next": "mountain" },
-        { "id": "work", "text": "Do you need help?", "effect": "say", "next": "work" },
-        { "id": "bye", "text": "Goodbye.", "effect": "end" }
+        { "id": "mountain", "text": "What is this mountain?", "effect": "say", "tone": "ask", "next": "mountain" },
+        { "id": "work", "text": "Do you need help?", "effect": "say", "tone": "ask", "next": "work" },
+        { "id": "bye", "text": "Goodbye.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
@@ -1420,10 +1492,10 @@
           "id": "work",
           "line": "I have little use for visitors, but I can use a strong arm.",
           "choices": [
-            { "id": "ask-warg", "text": "What do you need?", "effect": "quest-start", "quest": "warg-trail", "next": "warg-yes", "requires": [{ "type": "level", "min": 14 }, { "type": "quest", "quest": "warg-trail", "state": "none" }] },
-            { "id": "hand-in-warg", "text": "I have the warg fangs.", "effect": "quest-done", "quest": "warg-trail", "next": "warg-thanks", "requires": [{ "type": "quest", "quest": "warg-trail", "state": "active" }] },
-            { "id": "more-work", "text": "Is there more?", "effect": "say", "next": "more", "requires": [{ "type": "quest", "quest": "warg-trail", "state": "done" }] },
-            { "id": "work-back", "text": "Never mind.", "effect": "say" }
+            { "id": "ask-warg", "text": "What do you need?", "effect": "quest-start", "tone": "yes", "quest": "warg-trail", "next": "warg-yes", "requires": [{ "type": "level", "min": 14 }, { "type": "quest", "quest": "warg-trail", "state": "none" }] },
+            { "id": "hand-in-warg", "text": "I have the warg fangs.", "effect": "quest-done", "tone": "yes", "quest": "warg-trail", "next": "warg-thanks", "requires": [{ "type": "quest", "quest": "warg-trail", "state": "active" }] },
+            { "id": "more-work", "text": "Is there more?", "effect": "say", "tone": "ask", "next": "more", "requires": [{ "type": "quest", "quest": "warg-trail", "state": "done" }] },
+            { "id": "work-back", "text": "Never mind.", "effect": "say", "tone": "no" }
           ]
         },
         {
@@ -1444,10 +1516,10 @@
           "id": "more",
           "line": "The wargs were only the start. A stone maze lies beneath the isle, and horned guards walk it.",
           "choices": [
-            { "id": "ask-maze", "text": "What would you have me do?", "effect": "quest-start", "quest": "the-maze", "next": "maze-yes", "requires": [{ "type": "level", "min": 17 }, { "type": "quest", "quest": "warg-trail", "state": "done" }, { "type": "quest", "quest": "the-maze", "state": "none" }] },
-            { "id": "hand-in-maze", "text": "I have the horn fragments.", "effect": "quest-done", "quest": "the-maze", "next": "maze-thanks", "requires": [{ "type": "quest", "quest": "the-maze", "state": "active" }] },
-            { "id": "further-work", "text": "And after that?", "effect": "say", "next": "further", "requires": [{ "type": "quest", "quest": "the-maze", "state": "done" }] },
-            { "id": "more-back", "text": "Never mind.", "effect": "say" }
+            { "id": "ask-maze", "text": "What would you have me do?", "effect": "quest-start", "tone": "yes", "quest": "the-maze", "next": "maze-yes", "requires": [{ "type": "level", "min": 17 }, { "type": "quest", "quest": "warg-trail", "state": "done" }, { "type": "quest", "quest": "the-maze", "state": "none" }] },
+            { "id": "hand-in-maze", "text": "I have the horn fragments.", "effect": "quest-done", "tone": "yes", "quest": "the-maze", "next": "maze-thanks", "requires": [{ "type": "quest", "quest": "the-maze", "state": "active" }] },
+            { "id": "further-work", "text": "And after that?", "effect": "say", "tone": "ask", "next": "further", "requires": [{ "type": "quest", "quest": "the-maze", "state": "done" }] },
+            { "id": "more-back", "text": "Never mind.", "effect": "say", "tone": "no" }
           ]
         },
         {
@@ -1468,10 +1540,10 @@
           "id": "further",
           "line": "The guards serve something that sits at the top of the crag. It wears a cairn of stones for a crown.",
           "choices": [
-            { "id": "ask-cairn", "text": "I will face it.", "effect": "quest-start", "quest": "cairn-lord", "next": "cairn-yes", "requires": [{ "type": "level", "min": 19 }, { "type": "quest", "quest": "the-maze", "state": "done" }, { "type": "quest", "quest": "cairn-lord", "state": "none" }] },
-            { "id": "hand-in-cairn", "text": "I have the cairn seal.", "effect": "quest-done", "quest": "cairn-lord", "next": "cairn-thanks", "requires": [{ "type": "quest", "quest": "cairn-lord", "state": "active" }] },
+            { "id": "ask-cairn", "text": "I will face it.", "effect": "quest-start", "tone": "yes", "quest": "cairn-lord", "next": "cairn-yes", "requires": [{ "type": "level", "min": 19 }, { "type": "quest", "quest": "the-maze", "state": "done" }, { "type": "quest", "quest": "cairn-lord", "state": "none" }] },
+            { "id": "hand-in-cairn", "text": "I have the cairn seal.", "effect": "quest-done", "tone": "yes", "quest": "cairn-lord", "next": "cairn-thanks", "requires": [{ "type": "quest", "quest": "cairn-lord", "state": "active" }] },
             { "id": "after-cairn", "text": "About the cairn lord...", "effect": "say", "next": "cairn-after", "requires": [{ "type": "quest", "quest": "cairn-lord", "state": "done" }] },
-            { "id": "further-back", "text": "Never mind.", "effect": "say" }
+            { "id": "further-back", "text": "Never mind.", "effect": "say", "tone": "no" }
           ]
         },
         {
@@ -1503,8 +1575,8 @@
       "look": { "body": "woman", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["z","y","Y","H"], "hair": ["x","x","k","k"] } },
       "line": "Welcome in. Sit where you like; there is bread and cheese for anyone who is hungry.",
       "choices": [
-        { "id": "trade", "text": "Let's trade.", "effect": "trade" },
-        { "id": "bye", "text": "Goodbye.", "effect": "end" }
+        { "id": "trade", "text": "Let's trade.", "effect": "trade", "tone": "yes" },
+        { "id": "bye", "text": "Goodbye.", "effect": "end", "tone": "no" }
       ],
       "shop": {
         "sells": [
@@ -1520,18 +1592,19 @@
       "look": { "body": "man", "parts": ["hood","plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["h","g","G","F"], "sleeve": ["h","g","G","F"], "legs": ["v","w","W","x"], "hair": ["y","Q","I","k"] } },
       "line": "Quiet, friend. A deer hears a boot from a long way off.",
       "choices": [
-        { "id": "stalk", "text": "How do I stalk game?", "effect": "say", "next": "stalk" },
-        { "id": "work", "text": "Can I help you?", "effect": "say", "next": "work" },
+        { "id": "stalk", "text": "How do I stalk game?", "effect": "say", "tone": "ask", "next": "stalk" },
+        { "id": "work", "text": "Can I help you?", "effect": "say", "tone": "ask", "next": "work" },
         {
           "id": "trade",
           "text": "Do you sell a sling?",
           "effect": "trade",
+          "tone": "yes",
           "requires": [
             { "type": "level", "min": 6 },
             { "type": "quest", "quest": "venison-for-the-larder", "state": "done" }
           ]
         },
-        { "id": "bye", "text": "Goodbye.", "effect": "end" }
+        { "id": "bye", "text": "Goodbye.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
@@ -1567,6 +1640,7 @@
               "id": "ask",
               "text": "Can I fill it for you?",
               "effect": "quest-start",
+              "tone": "yes",
               "quest": "venison-for-the-larder",
               "next": "ask-yes",
               "requires": [
@@ -1579,6 +1653,7 @@
               "id": "hand-in",
               "text": "I have venison for you.",
               "effect": "quest-done",
+              "tone": "yes",
               "quest": "venison-for-the-larder",
               "next": "hand-in-thanks",
               "stageNext": ["venison-seen"],
@@ -1591,7 +1666,7 @@
               "next": "after",
               "requires": [{ "type": "quest", "quest": "venison-for-the-larder", "state": "done" }]
             },
-            { "id": "work-back", "text": "Never mind.", "effect": "say" }
+            { "id": "work-back", "text": "Never mind.", "effect": "say", "tone": "no" }
           ]
         },
         {
@@ -1629,10 +1704,10 @@
       "look": { "body": "woman", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["X","i","N","A"], "sleeve": ["v","w","W","x"], "belt": ["z","y","Y","H"], "hair": ["u","U","x","k"] } },
       "line": "Mind the flour, it gets into everything. Welcome to the old mill.",
       "choices": [
-        { "id": "mill", "text": "What is this mill?", "effect": "say", "next": "mill" },
-        { "id": "grain", "text": "Do you need a hand?", "effect": "say", "next": "grain" },
-        { "id": "ridge", "text": "What of the Ridge Way?", "effect": "say", "next": "ridge", "requires": [{ "type": "quest", "quest": "grain-thieves", "state": "done" }] },
-        { "id": "bye", "text": "Goodbye.", "effect": "end" }
+        { "id": "mill", "text": "What is this mill?", "effect": "say", "tone": "ask", "next": "mill" },
+        { "id": "grain", "text": "Do you need a hand?", "effect": "say", "tone": "ask", "next": "grain" },
+        { "id": "ridge", "text": "What of the Ridge Way?", "effect": "say", "tone": "ask", "next": "ridge", "requires": [{ "type": "quest", "quest": "grain-thieves", "state": "done" }] },
+        { "id": "bye", "text": "Goodbye.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
@@ -1646,10 +1721,10 @@
           "id": "grain",
           "line": "Flour does not keep when the rats find the sacks.",
           "choices": [
-            { "id": "ask-grain", "text": "I can chase them out.", "effect": "quest-start", "quest": "grain-thieves", "next": "grain-yes", "requires": [{ "type": "level", "min": 3 }, { "type": "quest", "quest": "granary-rats", "state": "done" }, { "type": "quest", "quest": "grain-thieves", "state": "none" }] },
-            { "id": "hand-in-grain", "text": "I have the six rat tails.", "effect": "quest-done", "quest": "grain-thieves", "next": "grain-thanks", "requires": [{ "type": "quest", "quest": "grain-thieves", "state": "active" }] },
+            { "id": "ask-grain", "text": "I can chase them out.", "effect": "quest-start", "tone": "yes", "quest": "grain-thieves", "next": "grain-yes", "requires": [{ "type": "level", "min": 3 }, { "type": "quest", "quest": "granary-rats", "state": "done" }, { "type": "quest", "quest": "grain-thieves", "state": "none" }] },
+            { "id": "hand-in-grain", "text": "I have the six rat tails.", "effect": "quest-done", "tone": "yes", "quest": "grain-thieves", "next": "grain-thanks", "requires": [{ "type": "quest", "quest": "grain-thieves", "state": "active" }] },
             { "id": "after-grain", "text": "About the grain thieves...", "effect": "say", "next": "grain-after", "requires": [{ "type": "quest", "quest": "grain-thieves", "state": "done" }] },
-            { "id": "grain-back", "text": "Never mind.", "effect": "say" }
+            { "id": "grain-back", "text": "Never mind.", "effect": "say", "tone": "no" }
           ]
         },
         {
@@ -1677,10 +1752,10 @@
           "id": "ridge",
           "line": "The Ridge Way runs north of the meadows, and my carts must use it.",
           "choices": [
-            { "id": "ask-ridge", "text": "I will deal with the wolves.", "effect": "quest-start", "quest": "wolves-on-the-ridge", "next": "ridge-yes", "requires": [{ "type": "level", "min": 6 }, { "type": "quest", "quest": "grain-thieves", "state": "done" }, { "type": "quest", "quest": "winter-jerkin", "state": "done" }, { "type": "quest", "quest": "wolves-on-the-ridge", "state": "none" }] },
-            { "id": "hand-in-ridge", "text": "I have the four wolf pelts.", "effect": "quest-done", "quest": "wolves-on-the-ridge", "next": "ridge-thanks", "requires": [{ "type": "quest", "quest": "wolves-on-the-ridge", "state": "active" }] },
+            { "id": "ask-ridge", "text": "I will deal with the wolves.", "effect": "quest-start", "tone": "yes", "quest": "wolves-on-the-ridge", "next": "ridge-yes", "requires": [{ "type": "level", "min": 6 }, { "type": "quest", "quest": "grain-thieves", "state": "done" }, { "type": "quest", "quest": "winter-jerkin", "state": "done" }, { "type": "quest", "quest": "wolves-on-the-ridge", "state": "none" }] },
+            { "id": "hand-in-ridge", "text": "I have the four wolf pelts.", "effect": "quest-done", "tone": "yes", "quest": "wolves-on-the-ridge", "next": "ridge-thanks", "requires": [{ "type": "quest", "quest": "wolves-on-the-ridge", "state": "active" }] },
             { "id": "after-ridge", "text": "About the wolves...", "effect": "say", "next": "ridge-after", "requires": [{ "type": "quest", "quest": "wolves-on-the-ridge", "state": "done" }] },
-            { "id": "ridge-back", "text": "Never mind.", "effect": "say" }
+            { "id": "ridge-back", "text": "Never mind.", "effect": "say", "tone": "no" }
           ]
         },
         {
@@ -1712,9 +1787,9 @@
       "look": { "body": "man", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["c","b","S","m"], "sleeve": ["c","b","S","m"], "legs": ["S","m","M","k"], "hair": ["t","s","S","m"] } },
       "line": "Mind the nets. They snag more boots than fish.",
       "choices": [
-        { "id": "who", "text": "Who are you?", "effect": "say", "next": "who" },
-        { "id": "hand", "text": "Do you need a hand?", "effect": "say", "next": "hand" },
-        { "id": "bye", "text": "Goodbye.", "effect": "end" }
+        { "id": "who", "text": "Who are you?", "effect": "say", "tone": "ask", "next": "who" },
+        { "id": "hand", "text": "Do you need a hand?", "effect": "say", "tone": "ask", "next": "hand" },
+        { "id": "bye", "text": "Goodbye.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
@@ -1728,10 +1803,10 @@
           "id": "hand",
           "line": "The fen creeps closer to my door every spring.",
           "choices": [
-            { "id": "ask-adders", "text": "I can thin out the adders.", "effect": "quest-start", "quest": "snakes-in-the-reeds", "next": "adders-yes", "requires": [{ "type": "level", "min": 4 }, { "type": "quest", "quest": "grain-thieves", "state": "done" }, { "type": "quest", "quest": "winter-jerkin", "state": "done" }, { "type": "quest", "quest": "snakes-in-the-reeds", "state": "none" }] },
-            { "id": "hand-in-adders", "text": "I have the five adder skins.", "effect": "quest-done", "quest": "snakes-in-the-reeds", "next": "adders-thanks", "requires": [{ "type": "quest", "quest": "snakes-in-the-reeds", "state": "active" }] },
+            { "id": "ask-adders", "text": "I can thin out the adders.", "effect": "quest-start", "tone": "yes", "quest": "snakes-in-the-reeds", "next": "adders-yes", "requires": [{ "type": "level", "min": 4 }, { "type": "quest", "quest": "grain-thieves", "state": "done" }, { "type": "quest", "quest": "winter-jerkin", "state": "done" }, { "type": "quest", "quest": "snakes-in-the-reeds", "state": "none" }] },
+            { "id": "hand-in-adders", "text": "I have the five adder skins.", "effect": "quest-done", "tone": "yes", "quest": "snakes-in-the-reeds", "next": "adders-thanks", "requires": [{ "type": "quest", "quest": "snakes-in-the-reeds", "state": "active" }] },
             { "id": "after-adders", "text": "About the adders...", "effect": "say", "next": "adders-after", "requires": [{ "type": "quest", "quest": "snakes-in-the-reeds", "state": "done" }] },
-            { "id": "hand-back", "text": "Never mind.", "effect": "say" }
+            { "id": "hand-back", "text": "Never mind.", "effect": "say", "tone": "no" }
           ]
         },
         {
@@ -1763,21 +1838,21 @@
       "look": { "body": "man", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["c","b","B","C"], "sleeve": ["c","b","B","C"], "legs": ["S","m","M","k"], "belt": ["z","y","Y","H"], "hair": ["w","W","x","k"] } },
       "line": "Letters and parcels, carried to any town that has a letter box. What can I do for you?",
       "choices": [
-        { "id": "send", "text": "How do I send a parcel?", "effect": "say", "next": "send" },
-        { "id": "rent", "text": "Can I pay my rent from here?", "effect": "say", "next": "rent" },
-        { "id": "trade", "text": "Let's trade.", "effect": "trade" },
-        { "id": "bye", "text": "Goodbye.", "effect": "end" }
+        { "id": "send", "text": "How do I send a parcel?", "effect": "say", "tone": "ask", "next": "send" },
+        { "id": "rent", "text": "Can I pay my rent from here?", "effect": "say", "tone": "ask", "next": "rent" },
+        { "id": "trade", "text": "Let's trade.", "effect": "trade", "tone": "yes" },
+        { "id": "bye", "text": "Goodbye.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
           "id": "send",
           "line": "Buy a parcel and open it. Write a name and a town on its label, pack your things inside, then drop it on the letter box. With a wrong address it stays lying on the box.",
-          "choices": [{ "id": "send-back", "text": "Let me ask something else.", "effect": "say" }]
+          "choices": [{ "id": "send-back", "text": "Let me ask something else.", "effect": "say", "tone": "no" }]
         },
         {
           "id": "rent",
           "line": "Send gold to your own name and the town of your house. It waits in your depot there, and the rent is taken from it, even from inside the parcel.",
-          "choices": [{ "id": "rent-back", "text": "Let me ask something else.", "effect": "say" }]
+          "choices": [{ "id": "rent-back", "text": "Let me ask something else.", "effect": "say", "tone": "no" }]
         }
       ],
       "shop": {
