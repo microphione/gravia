@@ -1,11 +1,11 @@
 {
   "format": 3,
-  "rev": 40,
-  "savedAt": "2026-12-10T09:49:46.593Z",
+  "rev": 41,
+  "savedAt": "2026-12-10T10:55:19.604Z",
   "by": "script",
-  "note": "T-279: Candle Shaft exit through a key door; the mouth of Quarry boulders",
+  "note": "T-280: mountain rock walls on the south and east rims; ring boulders",
   "files": {
-    "maps/test.json": "a59a1d4cbe0518ad8e178bc10adee0549f0e76a46e03ab919db8112e2d4a548f",
+    "maps/test.json": "60613dc12a713cd764b26efbab068904a0c8ab73a0f03ad365d08026f1963733",
     "tiles.json": "e58b8da4373666c5e4871dc342b3ec11b2bcec9ad3a3c12662d294ddebf43149",
     "monsters.json": "66cb5108d16304996959de5f5452ec22c4af20dce5877dae71a3dcce2b7b4297",
     "npcs.json": "6721010045e41943087ff073db7153ed2ac15835a6b1f3738f2b1d097777ea2c",
