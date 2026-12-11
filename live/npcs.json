@@ -8,7 +8,7 @@
       "line": "The crossing is short. Shall I take you over to the other island?",
       "choices": [
         { "id": "travel", "text": "Yes, take me across.", "effect": "travel", "tone": "yes" },
-        { "id": "bye", "text": "Not now.", "effect": "end", "tone": "no" }
+        { "id": "bye", "text": "Not yet. The water will keep.", "effect": "end", "tone": "no" }
       ]
     },
     {
@@ -341,36 +341,36 @@
       "line": "Welcome home. Rent is taken from the gold in your depot each month; after a few days of reminders an unpaid house is lost. What shall I see to?",
       "choices": [
         { "id": "give-up", "text": "I give this house up.", "effect": "house-give-up", "tone": "yes", "next": "gave-up" },
-        { "id": "bye", "text": "Not now.", "effect": "end", "tone": "no" }
+        { "id": "bye", "text": "Not today. The roof still holds.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
           "id": "gave-up",
           "line": "The house is no longer yours. Farewell.",
           "choices": [
-            { "id": "gave-up-back", "text": "Farewell.", "effect": "say", "tone": "yes" }
+            { "id": "gave-up-back", "text": "Walls, a door, a memory. Farewell.", "effect": "say", "tone": "yes" }
           ]
         },
         {
           "id": "extend",
           "line": "It is yours now. Shall I send for the worker to extend the house now? He charges {price} gold for coming, and each job is paid on top.",
           "choices": [
-            { "id": "extend-yes", "text": "Yes, send for him ({price} gold).", "effect": "house-maker-visit", "tone": "yes", "next": "extend-sent" },
-            { "id": "extend-no", "text": "Not now.", "effect": "say", "tone": "no", "next": "extend-later" }
+            { "id": "extend-yes", "text": "Send him. The house wants room ({price} gold).", "effect": "house-maker-visit", "tone": "yes", "next": "extend-sent" },
+            { "id": "extend-no", "text": "Not yet. Let me look around first.", "effect": "say", "tone": "no", "next": "extend-later" }
           ]
         },
         {
           "id": "extend-sent",
           "line": "He will be here shortly.",
           "choices": [
-            { "id": "extend-sent-back", "text": "Thank you.", "effect": "end", "tone": "no" }
+            { "id": "extend-sent-back", "text": "Good. I will wait on the doorstep.", "effect": "end", "tone": "no" }
           ]
         },
         {
           "id": "extend-later",
           "line": "The handyman sits in the reeve's office, across High Street from the green. Find him and he sends the worker when you order.",
           "choices": [
-            { "id": "extend-later-back", "text": "Thank you.", "effect": "end", "tone": "no" }
+            { "id": "extend-later-back", "text": "The reeve's office. I shall find it.", "effect": "end", "tone": "no" }
           ]
         }
       ],
@@ -382,15 +382,15 @@
       "look": { "body": "man", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["E","r","R","I"], "belt": ["z","y","Y","H"], "hair": ["y","Q","I","k"] } },
       "line": "Welcome, look around as you like, but please touch nothing. This house is for sale for {price} gold.",
       "choices": [
-        { "id": "buy", "text": "I will buy it ({price} gold).", "effect": "house-buy", "tone": "yes", "next": "sold" },
-        { "id": "bye", "text": "Just looking.", "effect": "end", "tone": "no" }
+        { "id": "buy", "text": "I take it, draughts and all ({price} gold).", "effect": "house-buy", "tone": "yes", "next": "sold" },
+        { "id": "bye", "text": "Just looking. Touching nothing.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
           "id": "sold",
           "line": "It is yours now. The house agent will look after it.",
           "choices": [
-            { "id": "sold-back", "text": "Thank you.", "effect": "say", "tone": "yes" }
+            { "id": "sold-back", "text": "Then I shall touch everything.", "effect": "say", "tone": "yes" }
           ]
         }
       ],
@@ -402,8 +402,8 @@
       "look": { "body": "man", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["Z","n","f","F"], "belt": ["z","y","Y","H"], "hair": ["z","y","Y","H"] } },
       "line": "Good day. I work here until my hours are up. What shall it be?",
       "choices": [
-        { "id": "move", "text": "Move something.", "effect": "say", "tone": "ask", "next": "move" },
-        { "id": "floors", "text": "About the floors.", "effect": "say", "tone": "ask", "next": "floors" },
+        { "id": "move", "text": "What can you move for me?", "effect": "say", "tone": "ask", "next": "move" },
+        { "id": "floors", "text": "What can be done with floors?", "effect": "say", "tone": "ask", "next": "floors" },
         { "id": "bye", "text": "Not now.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
@@ -411,8 +411,8 @@
           "id": "move",
           "line": "I move things inside your house. What shall it be?",
           "choices": [
-            { "id": "move-bed", "text": "The bed ({price} gold).", "effect": "house-move", "tone": "yes", "service": "bed" },
-            { "id": "move-stairs", "text": "The stairs ({price} gold).", "effect": "house-move", "tone": "yes", "service": "stairs" },
+            { "id": "move-bed", "text": "The bed. Mind your back ({price} gold).", "effect": "house-move", "tone": "yes", "service": "bed" },
+            { "id": "move-stairs", "text": "The stairs. Do not drop them ({price} gold).", "effect": "house-move", "tone": "yes", "service": "stairs" },
             { "id": "move-back", "text": "Never mind.", "effect": "say", "tone": "no" }
           ]
         },
@@ -420,17 +420,17 @@
           "id": "floors",
           "line": "Floors I can add, and take away when they stand empty.",
           "choices": [
-            { "id": "floors-add", "text": "Add a floor.", "effect": "say", "tone": "ask", "next": "add" },
-            { "id": "floors-remove", "text": "Remove a floor.", "effect": "say", "tone": "ask", "next": "remove" },
-            { "id": "floors-back", "text": "Never mind.", "effect": "say", "tone": "no" }
+            { "id": "floors-add", "text": "Can I have another floor?", "effect": "say", "tone": "ask", "next": "add" },
+            { "id": "floors-remove", "text": "Can a floor be taken away?", "effect": "say", "tone": "ask", "next": "remove" },
+            { "id": "floors-back", "text": "Enough floors for one day.", "effect": "say", "tone": "no" }
           ]
         },
         {
           "id": "add",
           "line": "Above or below?",
           "choices": [
-            { "id": "floor-down", "text": "Dig one below ({price} gold).", "effect": "house-floor-down", "tone": "yes", "next": "built" },
-            { "id": "floor-up", "text": "Build one above ({price} gold).", "effect": "house-floor-up", "tone": "yes", "next": "built" },
+            { "id": "floor-down", "text": "Dig below. Mind the roots ({price} gold).", "effect": "house-floor-down", "tone": "yes", "next": "built" },
+            { "id": "floor-up", "text": "Build up. The sky has room ({price} gold).", "effect": "house-floor-up", "tone": "yes", "next": "built" },
             { "id": "add-back", "text": "Never mind.", "effect": "say", "tone": "no" }
           ]
         },
@@ -438,8 +438,8 @@
           "id": "remove",
           "line": "The outermost one of its side. It must stand empty.",
           "choices": [
-            { "id": "drop-down", "text": "The lowest one ({price} gold).", "effect": "house-floor-drop-down", "tone": "yes", "next": "built" },
-            { "id": "drop-up", "text": "The top one ({price} gold).", "effect": "house-floor-drop-up", "tone": "yes", "next": "built" },
+            { "id": "drop-down", "text": "The lowest, and good riddance ({price} gold).", "effect": "house-floor-drop-down", "tone": "yes", "next": "built" },
+            { "id": "drop-up", "text": "The top one. Let the sky in ({price} gold).", "effect": "house-floor-drop-up", "tone": "yes", "next": "built" },
             { "id": "remove-back", "text": "Never mind.", "effect": "say", "tone": "no" }
           ]
         },
@@ -447,7 +447,7 @@
           "id": "built",
           "line": "It is done. Take a look.",
           "choices": [
-            { "id": "built-back", "text": "Thank you.", "effect": "say", "tone": "yes" }
+            { "id": "built-back", "text": "Sturdy. I will not lean on it.", "effect": "say", "tone": "yes" }
           ]
         }
       ],
@@ -459,8 +459,8 @@
       "look": { "body": "man", "colours": { "shirt": ["E","r","R","I"], "sleeve": ["h","g","G","F"], "hair": ["t","s","S","m"] } },
       "line": "I look after the houses of Linden. Want work done on yours? I send a worker.",
       "choices": [
-        { "id": "send", "text": "Send the worker to my house ({price} gold).", "effect": "house-maker-visit", "tone": "yes", "next": "sent" },
-        { "id": "does", "text": "What does he do?", "effect": "say", "tone": "ask", "next": "does" },
+        { "id": "send", "text": "Send a worker with a ladder ({price} gold).", "effect": "house-maker-visit", "tone": "yes", "next": "sent" },
+        { "id": "does", "text": "Which jobs does he do, exactly?", "effect": "say", "tone": "ask", "next": "does" },
         { "id": "bye", "text": "Not now.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
@@ -476,7 +476,15 @@
           "line": "Beds moved, stairs moved, floors above and below, a floor taken away. He names his price before each job. I also sell chairs.",
           "choices": [
             { "id": "does-trade", "text": "Let's trade.", "effect": "trade", "tone": "yes" },
+            { "id": "does-joke", "text": "A price before the job? How rare.", "effect": "say", "tone": "cheeky", "next": "does-joke-reply" },
             { "id": "does-back", "text": "Thank you.", "effect": "say", "tone": "no" }
+          ]
+        },
+        {
+          "id": "does-joke-reply",
+          "line": "Rare, and I mean to keep it so. A bill that follows the hammer ruins friendships.",
+          "choices": [
+            { "id": "does-joke-back", "text": "Then we shall stay friends.", "effect": "say", "tone": "yes", "next": "does" }
           ]
         }
       ],
