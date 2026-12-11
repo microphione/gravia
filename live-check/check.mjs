@@ -869,6 +869,16 @@ var e = {
 			value: 3
 		},
 		{
+			id: "mums-meal",
+			name: "Mum's meal",
+			stackLimit: 1,
+			kind: "food",
+			weight: 400,
+			heal: 30,
+			fullMs: 354e4,
+			value: 0
+		},
+		{
 			id: "chest",
 			name: "Chest",
 			stackLimit: 1,

@@ -83,6 +83,7 @@
     { "id": "hazel-wand", "name": "Hazel wand", "stackLimit": 1, "kind": "weapon", "weight": 400, "value": 60, "shot": { "range": 4, "min": 4, "max": 8, "intervalMs": 2800, "skill": "magic", "mana": 5 } },
     { "id": "mending-charm", "name": "Mending charm", "stackLimit": 1, "kind": "other", "weight": 100, "value": 60, "shot": { "range": 0, "min": 11, "max": 11, "intervalMs": 2000, "skill": "healing", "mana": 10, "target": "self" } },
     { "id": "apple", "name": "Apple", "stackLimit": 10, "kind": "food", "weight": 150, "heal": 5, "fedMs": 600000, "value": 3 },
+    { "id": "mums-meal", "name": "Mum's meal", "stackLimit": 1, "kind": "food", "weight": 400, "heal": 30, "fullMs": 3540000, "value": 0 },
     { "id": "chest", "name": "Chest", "stackLimit": 1, "kind": "other", "weight": 12000, "value": 0, "thing": 46, "slots": 25 },
     { "id": "bed", "name": "Bed", "stackLimit": 1, "kind": "other", "weight": 20000, "value": 0 },
     { "id": "stash", "name": "Chest", "stackLimit": 1, "kind": "other", "weight": 12000, "value": 0, "thing": 59 },
