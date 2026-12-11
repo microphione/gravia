@@ -1,11 +1,10 @@
 {
   "format": 3,
-  "rev": 45,
-  "savedAt": "2026-12-11T05:44:17.372Z",
+  "rev": 46,
+  "savedAt": "2026-12-11T09:11:46.629Z",
   "by": "script",
-  "note": "T-242: Bearward's Hold, the second dungeon (levels 11-15)",
   "files": {
-    "maps/test.json": "ce0463118f72f93999d556b7f125fac60d35291ade0972a20f7794ee6c4cd8d6",
+    "maps/test.json": "c9be5efd3b14082c1e86acaf197cb8b549609a1d19858dfe568a1dc693bd59f2",
     "tiles.json": "df4abd4e8e32675ab73c24c95f53c3ce1ff76b3655566cb630fe63142ea5de1c",
     "monsters.json": "226f6039fa90be1994611d4c7a8b4e634e7120c5f1450f6fed264b30b7531592",
     "npcs.json": "a53b0103eca1d5deca0aeb1b7cdef713535ef7429663b6c6c2d6e384eaf44287",
