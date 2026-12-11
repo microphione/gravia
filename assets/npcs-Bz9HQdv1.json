@@ -208,7 +208,7 @@
                 { "type": "quest", "quest": "rat-tails", "state": "none" }
               ]
             },
-            { "id": "offer-no", "text": "Not today, farmer.", "effect": "say", "tone": "no" }
+            { "id": "offer-no", "text": "Maybe later, farmer.", "effect": "say", "tone": "no" }
           ]
         },
         {
@@ -280,24 +280,40 @@
       "look": { "body": "man", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["h","g","G","F"], "belt": ["z","y","Y","H"], "hair": ["V","v","w","W"] } },
       "line": "Welcome, friend. Bread, cheese, and fair prices.",
       "choices": [
-        { "id": "chat", "text": "What's new with you?", "effect": "say", "tone": "ask", "next": "news" },
+        { "id": "chat", "text": "What news from the road, trader?", "effect": "say", "tone": "ask", "next": "news" },
+        { "id": "prices-cheeky", "text": "Fair prices, you say? I will count.", "effect": "say", "tone": "cheeky", "next": "prices-cheeky-reply" },
         { "id": "trade", "text": "Let's trade.", "effect": "trade", "tone": "yes" },
-        { "id": "bye", "text": "Goodbye.", "effect": "end", "tone": "no" }
+        { "id": "bye", "text": "Good day, trader.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
+        {
+          "id": "prices-cheeky-reply",
+          "line": "Count every coin, friend. I count them twice myself. Bread keeps better than a bad bargain.",
+          "choices": [
+            { "id": "prices-cheeky-reply-back", "text": "I shall count, then buy.", "effect": "say", "tone": "yes" }
+          ]
+        },
         {
           "id": "news",
           "line": "Slow days. The road is quiet and my cart is full.",
           "choices": [
-            { "id": "road", "text": "Why is the road quiet?", "effect": "say", "tone": "ask", "next": "road" },
-            { "id": "news-back", "text": "Let me ask something else.", "effect": "say", "tone": "no" }
+            { "id": "road", "text": "A quiet road. What emptied it?", "effect": "say", "tone": "ask", "next": "road" },
+            { "id": "cart-cheeky", "text": "Full cart, empty road. A sad pairing.", "effect": "say", "tone": "cheeky", "next": "cart-cheeky-reply" },
+            { "id": "news-back", "text": "Something else, then.", "effect": "say", "tone": "no" }
+          ]
+        },
+        {
+          "id": "cart-cheeky-reply",
+          "line": "Sad, aye, and heavy besides. Cheese does not carry itself uphill.",
+          "choices": [
+            { "id": "cart-cheeky-reply-back", "text": "Pity the cheese.", "effect": "say", "tone": "yes", "next": "news" }
           ]
         },
         {
           "id": "road",
           "line": "Folk stay home when the wolves howl at night.",
           "choices": [
-            { "id": "road-back", "text": "I will be careful.", "effect": "say", "tone": "yes" }
+            { "id": "road-back", "text": "Then I will be home by dusk.", "effect": "say", "tone": "yes" }
           ]
         }
       ],
@@ -479,7 +495,7 @@
       "line": "The boat leaves in {departure}.",
       "choices": [
         { "id": "board", "text": "I want to sail.", "effect": "board", "tone": "yes", "next": "board-ok" },
-        { "id": "when", "text": "When does it leave?", "effect": "say", "tone": "ask", "next": "when" },
+        { "id": "when", "text": "How long until it leaves?", "effect": "say", "tone": "ask", "next": "when" },
         { "id": "bye", "text": "Not now.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
@@ -494,7 +510,7 @@
           "id": "when",
           "line": "Next departure in {departure}. Do not be late.",
           "choices": [
-            { "id": "when-back", "text": "I see.", "effect": "say", "tone": "yes" }
+            { "id": "when-back", "text": "I will be early. Mostly.", "effect": "say", "tone": "yes" }
           ]
         }
       ]
@@ -505,8 +521,18 @@
       "look": { "body": "man", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["S","m","M","k"], "legs": ["S","m","M","k"], "belt": ["v","w","W","x"], "hair": ["M","k","k","k"] } },
       "line": "Bring me two of a kind and some coins, and I will make one better piece of them. My blades and maces hang by the forge.",
       "choices": [
-        { "id": "merge", "text": "Let's merge two pieces.", "effect": "merge", "tone": "yes" },
-        { "id": "bye", "text": "Goodbye.", "effect": "end", "tone": "no" }
+        { "id": "merge", "text": "Forge two pieces into one.", "effect": "merge", "tone": "yes" },
+        { "id": "sum-cheeky", "text": "Two become one. A smith's kind of sum.", "effect": "say", "tone": "cheeky", "next": "sum-cheeky-reply" },
+        { "id": "bye", "text": "Keep the forge hot.", "effect": "end", "tone": "no" }
+      ],
+      "nodes": [
+        {
+          "id": "sum-cheeky-reply",
+          "line": "The only sum I trust, friend. Iron adds up, and the fire does the carrying.",
+          "choices": [
+            { "id": "sum-cheeky-reply-back", "text": "Then I shall bring two.", "effect": "say", "tone": "yes" }
+          ]
+        }
       ],
       "smith": { "feePercent": 50 }
     },
@@ -539,7 +565,7 @@
             { "id": "offer-more-2", "text": "How many rats, and where exactly?", "effect": "say", "tone": "ask", "next": "offer-more-2" },
             { "id": "ask-cheeky-2", "text": "Dark, damp, and rats. Truly restful.", "effect": "quest-start", "tone": "cheeky", "next": "cheeky-yes-2", "quest": "cellar-rats", "requires": [{ "type": "level", "min": 2 }, { "type": "quest", "quest": "granary-rats", "state": "done" }, { "type": "quest", "quest": "cellar-rats", "state": "none" }] },
             { "id": "ask-cellar", "text": "Down I go, torch permitting.", "effect": "quest-start", "tone": "yes", "next": "cellar-yes", "quest": "cellar-rats", "requires": [{ "type": "level", "min": 2 }, { "type": "quest", "quest": "granary-rats", "state": "done" }, { "type": "quest", "quest": "cellar-rats", "state": "none" }] },
-            { "id": "offer-no-2", "text": "Not today, I think.", "effect": "say", "tone": "no" }
+            { "id": "offer-no-2", "text": "Maybe another time.", "effect": "say", "tone": "no" }
           ]
         },
         {
@@ -721,7 +747,7 @@
           "id": "herbs-reply",
           "line": "Show-offs, aye, and generous ones. Leave the root and they forgive you everything.",
           "choices": [
-            { "id": "herbs-reply-back", "text": "Leaf yes, root no. Remembered.", "effect": "say", "tone": "yes", "next": "herbs" }
+            { "id": "herbs-reply-back", "text": "Leaf yes, root no. Good to know.", "effect": "say", "tone": "yes", "next": "herbs" }
           ]
         },
         {
@@ -751,7 +777,7 @@
                 { "type": "lesson", "lesson": "herbalism" }
               ]
             },
-            { "id": "brew-back", "text": "Low fire. Remembered.", "effect": "say", "tone": "no" }
+            { "id": "brew-back", "text": "Low fire. Noted.", "effect": "say", "tone": "no" }
           ]
         },
         {
@@ -899,7 +925,7 @@
                 { "type": "quest", "quest": "hands-that-mend", "state": "done" }
               ]
             },
-            { "id": "mend-back", "text": "Not today, mother.", "effect": "say", "tone": "no" }
+            { "id": "mend-back", "text": "The mending can wait, mother.", "effect": "say", "tone": "no" }
           ]
         },
         {
@@ -978,71 +1004,87 @@
       "look": { "body": "woman", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["h","g","G","F"], "hair": ["z","y","Y","H"] } },
       "line": "Hello! I know where everybody is.",
       "choices": [
-        { "id": "where", "text": "Where is everyone?", "effect": "say", "tone": "ask", "next": "places" },
-        { "id": "bye", "text": "Goodbye.", "effect": "end", "tone": "no" }
+        { "id": "where", "text": "Then tell me: where is everyone?", "effect": "say", "tone": "ask", "next": "places" },
+        { "id": "know-cheeky", "text": "Everybody, you say. Even those hiding.", "effect": "say", "tone": "cheeky", "next": "know-cheeky-reply" },
+        { "id": "bye", "text": "I must be going, Hanna.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
+        {
+          "id": "know-cheeky-reply",
+          "line": "Especially those! Father hides in the barn whenever mother cleans, and grandfather hides at the pier.",
+          "choices": [
+            { "id": "know-cheeky-reply-back", "text": "Then I shall ask the expert.", "effect": "say", "tone": "yes" }
+          ]
+        },
         {
           "id": "places",
           "line": "Do you mean home, the town, or the places outside it?",
           "choices": [
-            { "id": "home", "text": "At home.", "effect": "say", "tone": "ask", "next": "home" },
-            { "id": "town", "text": "In the town.", "effect": "say", "tone": "ask", "next": "town" },
-            { "id": "outside", "text": "Outside the town.", "effect": "say", "tone": "ask", "next": "outside" },
-            { "id": "places-back", "text": "Never mind.", "effect": "say", "tone": "no" }
+            { "id": "home", "text": "Who is at home?", "effect": "say", "tone": "ask", "next": "home" },
+            { "id": "town", "text": "Who is in town?", "effect": "say", "tone": "ask", "next": "town" },
+            { "id": "outside", "text": "And out beyond the town?", "effect": "say", "tone": "ask", "next": "outside" },
+            { "id": "places-back", "text": "Let me think a moment.", "effect": "say", "tone": "no" }
           ]
         },
         {
           "id": "home",
           "line": "Mother is in the kitchen, and father is in the barn or the fields. Grandfather is at the pier by day.",
           "choices": [
-            { "id": "home-back", "text": "Thank you.", "effect": "say", "tone": "yes" }
+            { "id": "home-back", "text": "Kitchen, barn, pier. Remembered.", "effect": "say", "tone": "yes" }
           ]
         },
         {
           "id": "town",
           "line": "Brother Anselm lives in the chapel, north of the green. The reeve is across the High Street from the green, east of the chapel. The storehouse is west of the green.",
           "choices": [
-            { "id": "market", "text": "And the shops?", "effect": "say", "tone": "ask", "next": "market" },
-            { "id": "town-back", "text": "Thank you.", "effect": "say", "tone": "no" }
+            { "id": "market", "text": "And where do folk shop?", "effect": "say", "tone": "ask", "next": "market" },
+            { "id": "green-cheeky", "text": "Chapel, reeve, storehouse. All within shouting.", "effect": "say", "tone": "cheeky", "next": "green-cheeky-reply" },
+            { "id": "town-back", "text": "Enough directions, thanks.", "effect": "say", "tone": "no" }
+          ]
+        },
+        {
+          "id": "green-cheeky-reply",
+          "line": "The busiest place in the world, I think. Except the kitchen at supper.",
+          "choices": [
+            { "id": "green-cheeky-reply-back", "text": "Then I shall avoid the kitchen.", "effect": "say", "tone": "yes", "next": "town" }
           ]
         },
         {
           "id": "market",
           "line": "Helen sells at her stall on the green and lives by Pier Street. Agnes weaves in her house across the square; Jacob works at the smithy and lives beside it.",
           "choices": [
-            { "id": "market-back", "text": "Thank you.", "effect": "say", "tone": "yes" }
+            { "id": "market-back", "text": "Stalls and looms. I will find them.", "effect": "say", "tone": "yes" }
           ]
         },
         {
           "id": "outside",
           "line": "Simon has a hut by Fir Wood in the north-west. The quarry is in the north-east, and the herb meadow to the east.",
           "choices": [
-            { "id": "maze", "text": "Is there a maze anywhere?", "effect": "say", "tone": "ask", "next": "maze" },
-            { "id": "lookout", "text": "Where is grandfather's lookout?", "effect": "say", "tone": "ask", "next": "lookout" },
-            { "id": "glade", "text": "Is there any secret place?", "effect": "say", "tone": "ask", "next": "glade" },
-            { "id": "outside-back", "text": "Thank you.", "effect": "say", "tone": "no" }
+            { "id": "maze", "text": "Is there a maze to get lost in?", "effect": "say", "tone": "ask", "next": "maze" },
+            { "id": "lookout", "text": "Where is your grandfather's lookout?", "effect": "say", "tone": "ask", "next": "lookout" },
+            { "id": "glade", "text": "Is there a hidden glade, perhaps?", "effect": "say", "tone": "ask", "next": "glade" },
+            { "id": "outside-back", "text": "That is enough wandering.", "effect": "say", "tone": "no" }
           ]
         },
         {
           "id": "maze",
           "line": "Past the Crag, beside the old manor's walls, grows a hedge maze. Nobody I know has found the middle of it.",
           "choices": [
-            { "id": "maze-back", "text": "Thank you.", "effect": "say", "tone": "yes" }
+            { "id": "maze-back", "text": "The middle, unfound. Tempting.", "effect": "say", "tone": "yes" }
           ]
         },
         {
           "id": "lookout",
           "line": "Grandfather talks of a lookout hill, far in the north-east beyond the Crag. He says you can see the whole coast from its top.",
           "choices": [
-            { "id": "lookout-back", "text": "Thank you.", "effect": "say", "tone": "yes" }
+            { "id": "lookout-back", "text": "A hill with a view. Worth a climb.", "effect": "say", "tone": "yes" }
           ]
         },
         {
           "id": "glade",
           "line": "They say there is a glade in the east wood that has no path to it. If you ever find it, keep it to yourself.",
           "choices": [
-            { "id": "glade-back", "text": "I will.", "effect": "say", "tone": "yes" }
+            { "id": "glade-back", "text": "Not a word to anyone.", "effect": "say", "tone": "yes" }
           ]
         }
       ]
@@ -1053,17 +1095,17 @@
       "look": { "body": "man", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["N","A","D","m"], "legs": ["N","A","D","m"], "hair": ["X","T","t","s"] } },
       "line": "There you are, child. The old boat still floats, and so do I.",
       "choices": [
-        { "id": "sea", "text": "Can I sail with you?", "effect": "say", "tone": "ask", "next": "sea" },
+        { "id": "sea", "text": "Would your boat carry a passenger?", "effect": "say", "tone": "ask", "next": "sea" },
         { "id": "ready", "text": "I am ready to leave the island.", "effect": "say", "tone": "ask", "next": "mend", "requires": [{ "type": "level", "min": 8 }] },
-        { "id": "tale", "text": "Tell me a tale.", "effect": "say", "tone": "ask", "next": "tale" },
-        { "id": "bye", "text": "Goodbye.", "effect": "end", "tone": "no" }
+        { "id": "tale", "text": "Tell me your best sea tale.", "effect": "say", "tone": "ask", "next": "tale" },
+        { "id": "bye", "text": "Fair winds, Victor.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
           "id": "sea",
           "line": "The sea is wide and I row it only once. My boat needs mending first; come back when you are level 8 and we shall see.",
           "choices": [
-            { "id": "chart", "text": "Is there anything you need first?", "effect": "say", "tone": "ask", "next": "chart", "requires": [{ "type": "quest", "quest": "grain-thieves", "state": "done" }] },
+            { "id": "chart", "text": "What does the boat need first?", "effect": "say", "tone": "ask", "next": "chart", "requires": [{ "type": "quest", "quest": "grain-thieves", "state": "done" }] },
             { "id": "sea-back", "text": "I will wait.", "effect": "say", "tone": "no" }
           ]
         },
@@ -1071,62 +1113,62 @@
           "id": "chart",
           "line": "A boat is no use without a chart, and mine was my father's. It lies torn in pieces.",
           "choices": [
-            { "id": "work-offer", "text": "Can I find the chart for you?", "effect": "say", "tone": "ask", "next": "offer", "requires": [{ "type": "quest", "quest": "grain-thieves", "state": "done" }, { "type": "quest", "quest": "torn-chart", "state": "none" }] },
-            { "id": "hand-in-chart", "text": "I have the three chart scraps.", "effect": "quest-done", "tone": "yes", "quest": "torn-chart", "next": "chart-thanks", "requires": [{ "type": "quest", "quest": "torn-chart", "state": "active" }] },
-            { "id": "after-chart", "text": "About the chart...", "effect": "say", "tone": "ask", "next": "chart-after", "requires": [{ "type": "quest", "quest": "torn-chart", "state": "done" }] },
-            { "id": "chart-back", "text": "Never mind.", "effect": "say", "tone": "no" }
+            { "id": "work-offer", "text": "Could I find the pieces for you?", "effect": "say", "tone": "ask", "next": "offer", "requires": [{ "type": "quest", "quest": "grain-thieves", "state": "done" }, { "type": "quest", "quest": "torn-chart", "state": "none" }] },
+            { "id": "hand-in-chart", "text": "Three scraps, torn but all here.", "effect": "quest-done", "tone": "yes", "quest": "torn-chart", "next": "chart-thanks", "requires": [{ "type": "quest", "quest": "torn-chart", "state": "active" }] },
+            { "id": "after-chart", "text": "And the chart, how does it read?", "effect": "say", "tone": "ask", "next": "chart-after", "requires": [{ "type": "quest", "quest": "torn-chart", "state": "done" }] },
+            { "id": "chart-back", "text": "Another time, Victor.", "effect": "say", "tone": "no" }
           ]
         },
         {
           "id": "offer",
           "line": "The pieces went far and wide, child, and I need younger legs than mine.",
           "choices": [
-            { "id": "offer-more", "text": "Where are the pieces?", "effect": "say", "tone": "ask", "next": "offer-more" },
-            { "id": "ask-cheeky", "text": "A torn chart? Delightful.", "effect": "quest-start", "tone": "cheeky", "next": "cheeky-yes", "quest": "torn-chart", "requires": [{ "type": "level", "min": 5 }, { "type": "quest", "quest": "grain-thieves", "state": "done" }, { "type": "quest", "quest": "torn-chart", "state": "none" }] },
-            { "id": "ask-chart", "text": "I will look for the pieces.", "effect": "quest-start", "tone": "yes", "next": "chart-yes", "quest": "torn-chart", "requires": [{ "type": "level", "min": 5 }, { "type": "quest", "quest": "grain-thieves", "state": "done" }, { "type": "quest", "quest": "torn-chart", "state": "none" }] },
-            { "id": "offer-no", "text": "Not now.", "effect": "say", "tone": "no" }
+            { "id": "offer-more", "text": "Where did the pieces fly to?", "effect": "say", "tone": "ask", "next": "offer-more" },
+            { "id": "ask-cheeky", "text": "A torn chart. Treasure at the end, surely?", "effect": "quest-start", "tone": "cheeky", "next": "cheeky-yes", "quest": "torn-chart", "requires": [{ "type": "level", "min": 5 }, { "type": "quest", "quest": "grain-thieves", "state": "done" }, { "type": "quest", "quest": "torn-chart", "state": "none" }] },
+            { "id": "ask-chart", "text": "I will fetch your father's chart.", "effect": "quest-start", "tone": "yes", "next": "chart-yes", "quest": "torn-chart", "requires": [{ "type": "level", "min": 5 }, { "type": "quest", "quest": "grain-thieves", "state": "done" }, { "type": "quest", "quest": "torn-chart", "state": "none" }] },
+            { "id": "offer-no", "text": "Not just yet, Victor.", "effect": "say", "tone": "no" }
           ]
         },
         {
           "id": "offer-more",
           "line": "Three scraps, child: on the lookout, on the lake's islet and in the old manor's maze. Bring them to me.",
           "choices": [
-            { "id": "offer-more-back", "text": "I see.", "effect": "say", "tone": "yes", "next": "offer" }
+            { "id": "offer-more-back", "text": "Lookout, islet, maze. Plain enough.", "effect": "say", "tone": "yes", "next": "offer" }
           ]
         },
         {
           "id": "cheeky-yes",
           "line": "No treasure, child, only a way out. Three scraps: on the lookout, on the lake's islet and in the manor's maze.",
           "choices": [
-            { "id": "cheeky-yes-back", "text": "I will see to it.", "effect": "say", "tone": "yes" }
+            { "id": "cheeky-yes-back", "text": "Treasure or not, I will fetch them.", "effect": "say", "tone": "yes" }
           ]
         },
         {
           "id": "chart-yes",
           "line": "My father's sea chart was torn in three and hidden past the Crag: on the lookout, on the lake's islet and in the old manor's maze. Bring me the pieces, and I will know the way out once my boat is mended.",
           "choices": [
-            { "id": "chart-yes-back", "text": "I will bring them.", "effect": "say", "tone": "yes" }
+            { "id": "chart-yes-back", "text": "The pieces will come home to you.", "effect": "say", "tone": "yes" }
           ]
         },
         {
           "id": "chart-thanks",
           "line": "The three pieces fit. No fog will turn me round now; take my old cap and a few coins.",
           "choices": [
-            { "id": "chart-thanks-back", "text": "Glad to help.", "effect": "say", "tone": "yes" }
+            { "id": "chart-thanks-back", "text": "Fair winds on that chart, Victor.", "effect": "say", "tone": "yes" }
           ]
         },
         {
           "id": "chart-after",
           "line": "The chart lies flat on my knee, and I read it every evening.",
           "choices": [
-            { "id": "chart-after-back", "text": "I see.", "effect": "say", "tone": "yes" }
+            { "id": "chart-after-back", "text": "Read it well, then.", "effect": "say", "tone": "yes" }
           ]
         },
         {
           "id": "tale",
           "line": "I rowed the north shore when I was young. The hill was quiet then.",
           "choices": [
-            { "id": "tale-back", "text": "Thank you, grandfather.", "effect": "say", "tone": "yes" }
+            { "id": "tale-back", "text": "A quiet hill. I wish I had seen it.", "effect": "say", "tone": "yes" }
           ]
         },
         {
@@ -1142,7 +1184,7 @@
           "line": "I am too old to row back, mind. Whoever crosses cannot return, for the island is closed behind you.",
           "choices": [
             { "id": "depart", "text": "Take me across.", "effect": "depart", "tone": "yes", "arrival": "gdonsk", "requires": [{ "type": "level", "min": 100 }] },
-            { "id": "stay", "text": "I will stay a while longer.", "effect": "say", "tone": "no" }
+            { "id": "stay", "text": "Not yet. One more day.", "effect": "say", "tone": "no" }
           ]
         }
       ]
@@ -1153,159 +1195,167 @@
       "look": { "body": "woman", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["c","b","B","C"], "sleeve": ["X","i","N","A"], "hair": ["M","k","k","k"] } },
       "line": "Welcome, child. Mind the loom, the thread tangles.",
       "choices": [
-        { "id": "skin", "text": "How do I skin a corpse?", "effect": "say", "tone": "ask", "next": "skin" },
-        { "id": "work", "text": "Can I help?", "effect": "say", "tone": "ask", "next": "work" },
-        { "id": "silk", "text": "Do you need silk?", "effect": "say", "tone": "ask", "next": "silk", "requires": [{ "type": "quest", "quest": "winter-jerkin", "state": "done" }] },
-        { "id": "bye", "text": "Goodbye.", "effect": "end", "tone": "no" }
+        { "id": "skin", "text": "How is a hide taken, properly?", "effect": "say", "tone": "ask", "next": "skin" },
+        { "id": "work", "text": "Can I help with the cloth?", "effect": "say", "tone": "ask", "next": "work" },
+        { "id": "silk", "text": "Is your loom short of anything?", "effect": "say", "tone": "ask", "next": "silk", "requires": [{ "type": "quest", "quest": "winter-jerkin", "state": "done" }] },
+        { "id": "bye", "text": "Mind the loom. Farewell.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
           "id": "silk",
           "line": "My loom is hungry for silk. The cave spiders in the Old Mine spin the finest there is.",
           "choices": [
-            { "id": "work-offer-2", "text": "Can I help with the loom?", "effect": "say", "tone": "ask", "next": "offer-2", "requires": [{ "type": "quest", "quest": "winter-jerkin", "state": "done" }, { "type": "quest", "quest": "silk-for-the-loom", "state": "none" }] },
-            { "id": "hand-in-silk", "text": "I have the spider silk.", "effect": "quest-done", "tone": "yes", "quest": "silk-for-the-loom", "next": "silk-thanks", "requires": [{ "type": "quest", "quest": "silk-for-the-loom", "state": "active" }] },
-            { "id": "after-silk", "text": "About the silk...", "effect": "say", "tone": "ask", "next": "silk-after", "requires": [{ "type": "quest", "quest": "silk-for-the-loom", "state": "done" }] },
-            { "id": "silk-back", "text": "Never mind.", "effect": "say", "tone": "no" }
+            { "id": "work-offer-2", "text": "Shall I fetch some silk for you?", "effect": "say", "tone": "ask", "next": "offer-2", "requires": [{ "type": "quest", "quest": "winter-jerkin", "state": "done" }, { "type": "quest", "quest": "silk-for-the-loom", "state": "none" }] },
+            { "id": "hand-in-silk", "text": "Four skeins of silk, as promised.", "effect": "quest-done", "tone": "yes", "quest": "silk-for-the-loom", "next": "silk-thanks", "requires": [{ "type": "quest", "quest": "silk-for-the-loom", "state": "active" }] },
+            { "id": "after-silk", "text": "How is the new cloth coming?", "effect": "say", "tone": "ask", "next": "silk-after", "requires": [{ "type": "quest", "quest": "silk-for-the-loom", "state": "done" }] },
+            { "id": "silk-back", "text": "Silk can wait, Agnes.", "effect": "say", "tone": "no" }
           ]
         },
         {
           "id": "offer-2",
           "line": "Few folk dare the dark for silk, child, and my loom sits idle.",
           "choices": [
-            { "id": "offer-more-2", "text": "How much silk, and where?", "effect": "say", "tone": "ask", "next": "offer-more-2" },
-            { "id": "ask-cheeky-2", "text": "Cave spiders. Splendid. I do love surprises.", "effect": "quest-start", "tone": "cheeky", "next": "cheeky-yes-2", "quest": "silk-for-the-loom", "requires": [{ "type": "level", "min": 5 }, { "type": "quest", "quest": "winter-jerkin", "state": "done" }, { "type": "quest", "quest": "silk-for-the-loom", "state": "none" }] },
-            { "id": "ask-silk", "text": "I will fetch some.", "effect": "quest-start", "tone": "yes", "next": "silk-yes", "quest": "silk-for-the-loom", "requires": [{ "type": "level", "min": 5 }, { "type": "quest", "quest": "winter-jerkin", "state": "done" }, { "type": "quest", "quest": "silk-for-the-loom", "state": "none" }] },
-            { "id": "offer-no-2", "text": "Not now.", "effect": "say", "tone": "no" }
+            { "id": "offer-more-2", "text": "How much silk, and how many spiders?", "effect": "say", "tone": "ask", "next": "offer-more-2" },
+            { "id": "ask-cheeky-2", "text": "Spiders in the dark? I simply adore them.", "effect": "quest-start", "tone": "cheeky", "next": "cheeky-yes-2", "quest": "silk-for-the-loom", "requires": [{ "type": "level", "min": 5 }, { "type": "quest", "quest": "winter-jerkin", "state": "done" }, { "type": "quest", "quest": "silk-for-the-loom", "state": "none" }] },
+            { "id": "ask-silk", "text": "Your loom shall have its silk.", "effect": "quest-start", "tone": "yes", "next": "silk-yes", "quest": "silk-for-the-loom", "requires": [{ "type": "level", "min": 5 }, { "type": "quest", "quest": "winter-jerkin", "state": "done" }, { "type": "quest", "quest": "silk-for-the-loom", "state": "none" }] },
+            { "id": "offer-no-2", "text": "Not today. The spiders keep.", "effect": "say", "tone": "no" }
           ]
         },
         {
           "id": "offer-more-2",
           "line": "Four skeins of spider silk from the Old Mine under the quarry. Go with a light, for they bite from the dark.",
           "choices": [
-            { "id": "offer-more-2-back", "text": "I see.", "effect": "say", "tone": "yes", "next": "offer-2" }
+            { "id": "offer-more-2-back", "text": "Four skeins and a light. Simple.", "effect": "say", "tone": "yes", "next": "offer-2" }
           ]
         },
         {
           "id": "cheeky-yes-2",
           "line": "Then you will adore the mine under the quarry. Four skeins of silk, and take a light with you.",
           "choices": [
-            { "id": "cheeky-yes-2-back", "text": "I will see to it.", "effect": "say", "tone": "yes" }
+            { "id": "cheeky-yes-2-back", "text": "Lantern first, adoration second.", "effect": "say", "tone": "yes" }
           ]
         },
         {
           "id": "silk-yes",
           "line": "Bring me four skeins of spider silk from the Old Mine under the quarry. Go with a light, for they bite from the dark.",
           "choices": [
-            { "id": "silk-yes-back", "text": "I will be careful.", "effect": "say", "tone": "yes" }
+            { "id": "silk-yes-back", "text": "I will keep clear of the bites.", "effect": "say", "tone": "yes" }
           ]
         },
         {
           "id": "silk-thanks",
           "line": "Soft and strong, just as I hoped. Here is a cap for your trouble.",
           "choices": [
-            { "id": "silk-thanks-back", "text": "Glad to help.", "effect": "say", "tone": "yes" }
+            { "id": "silk-thanks-back", "text": "A fine cap for a few bites.", "effect": "say", "tone": "yes" }
           ]
         },
         {
           "id": "silk-after",
           "line": "The new cloth is already on the loom.",
           "choices": [
-            { "id": "silk-after-back", "text": "I see.", "effect": "say", "tone": "yes" }
+            { "id": "silk-after-back", "text": "May it be a fine cloth.", "effect": "say", "tone": "yes" }
           ]
         },
         {
           "id": "skin",
           "line": "Use a fresh corpse and you take its hide, but only while it is fresh. A rat hide is small, yet four make a jerkin.",
           "choices": [
-            { "id": "loom", "text": "And the loom?", "effect": "say", "tone": "ask", "next": "loom" },
-            { "id": "skin-sell", "text": "Will you buy hides and pelts?", "effect": "trade", "tone": "yes" },
-            { "id": "teach-skin", "text": "Teach me to skin. ({price} zloty)", "effect": "teach", "tone": "yes", "lesson": "skinning", "price": 15, "next": "taught-skin", "requires": [{ "type": "level", "min": 3 }, { "type": "quest", "quest": "granary-rats", "state": "done" }, { "type": "quest", "quest": "winter-jerkin", "state": "none" }] },
-            { "id": "skin-back", "text": "Thank you.", "effect": "say", "tone": "no" }
+            { "id": "loom", "text": "And what of the loom?", "effect": "say", "tone": "ask", "next": "loom" },
+            { "id": "skin-sell", "text": "Let me sell you some hides.", "effect": "trade", "tone": "yes" },
+            { "id": "teach-skin", "text": "Show me the cut. ({price} zloty)", "effect": "teach", "tone": "yes", "lesson": "skinning", "price": 15, "next": "taught-skin", "requires": [{ "type": "level", "min": 3 }, { "type": "quest", "quest": "granary-rats", "state": "done" }, { "type": "quest", "quest": "winter-jerkin", "state": "none" }] },
+            { "id": "skin-back", "text": "A fresh hide. I will remember.", "effect": "say", "tone": "no" }
           ]
         },
         {
           "id": "taught-skin",
           "line": "Fresh only. A clean cut, the way I taught my own hands.",
           "choices": [
-            { "id": "taught-skin-back", "text": "Thank you.", "effect": "say", "tone": "yes" }
+            { "id": "taught-skin-back", "text": "A clean cut, then. Thank you.", "effect": "say", "tone": "yes" }
           ]
         },
         {
           "id": "loom",
           "line": "Use my loom with four rat hides in your backpack and a hide jerkin comes of them. Wear it, and bites hurt less.",
           "choices": [
-            { "id": "teach-loom", "text": "Teach me to sew. ({price} zloty)", "effect": "teach", "tone": "yes", "lesson": "tailoring", "price": 20, "next": "taught-loom", "requires": [{ "type": "level", "min": 3 }, { "type": "quest", "quest": "mothers-remedy", "state": "done" }, { "type": "quest", "quest": "winter-jerkin", "state": "none" }] },
-            { "id": "loom-back", "text": "I will try it.", "effect": "say", "tone": "no" }
+            { "id": "teach-loom", "text": "Teach me small stitches. ({price} zloty)", "effect": "teach", "tone": "yes", "lesson": "tailoring", "price": 20, "next": "taught-loom", "requires": [{ "type": "level", "min": 3 }, { "type": "quest", "quest": "mothers-remedy", "state": "done" }, { "type": "quest", "quest": "winter-jerkin", "state": "none" }] },
+            { "id": "dashing-cheeky", "text": "A rat jerkin. Very dashing, I am sure.", "effect": "say", "tone": "cheeky", "next": "dashing-cheeky-reply" },
+            { "id": "loom-back", "text": "Four rat hides. I will try.", "effect": "say", "tone": "no" }
+          ]
+        },
+        {
+          "id": "dashing-cheeky-reply",
+          "line": "Dashing enough when the wind turns, child. Four hides, small stitches, and no complaints.",
+          "choices": [
+            { "id": "dashing-cheeky-reply-back", "text": "Only compliments, then.", "effect": "say", "tone": "yes", "next": "loom" }
           ]
         },
         {
           "id": "taught-loom",
           "line": "Small stitches, even stitches. The loom does the rest.",
           "choices": [
-            { "id": "taught-loom-back", "text": "Thank you.", "effect": "say", "tone": "yes" }
+            { "id": "taught-loom-back", "text": "Small, even stitches. Thank you.", "effect": "say", "tone": "yes" }
           ]
         },
         {
           "id": "work",
           "line": "There is always cloth to mend.",
           "choices": [
-            { "id": "work-offer", "text": "What do you need?", "effect": "say", "tone": "ask", "next": "offer", "requires": [{ "type": "quest", "quest": "mothers-remedy", "state": "done" }, { "type": "quest", "quest": "winter-jerkin", "state": "none" }] },
-            { "id": "hand-in", "text": "I have something for the jerkin.", "effect": "quest-done", "tone": "yes", "quest": "winter-jerkin", "next": "hand-in-thanks", "stageNext": ["hides-seen"], "requires": [{ "type": "quest", "quest": "winter-jerkin", "state": "active" }] },
-            { "id": "after", "text": "About the jerkin...", "effect": "say", "tone": "ask", "next": "after", "requires": [{ "type": "quest", "quest": "winter-jerkin", "state": "done" }] },
-            { "id": "work-back", "text": "Never mind.", "effect": "say", "tone": "no" }
+            { "id": "work-offer", "text": "What needs mending, Agnes?", "effect": "say", "tone": "ask", "next": "offer", "requires": [{ "type": "quest", "quest": "mothers-remedy", "state": "done" }, { "type": "quest", "quest": "winter-jerkin", "state": "none" }] },
+            { "id": "hand-in", "text": "Here is your cloth, Agnes.", "effect": "quest-done", "tone": "yes", "quest": "winter-jerkin", "next": "hand-in-thanks", "stageNext": ["hides-seen"], "requires": [{ "type": "quest", "quest": "winter-jerkin", "state": "active" }] },
+            { "id": "after", "text": "How does the jerkin wear?", "effect": "say", "tone": "ask", "next": "after", "requires": [{ "type": "quest", "quest": "winter-jerkin", "state": "done" }] },
+            { "id": "work-back", "text": "No cloth for me today.", "effect": "say", "tone": "no" }
           ]
         },
         {
           "id": "offer",
           "line": "Winter will not wait for slow needles, child, and nobody in the village has a warm jerkin.",
           "choices": [
-            { "id": "offer-more", "text": "What would it take?", "effect": "say", "tone": "ask", "next": "offer-more" },
-            { "id": "ask-cheeky", "text": "Rat jerkins? Who needs sheep?", "effect": "quest-start", "tone": "cheeky", "next": "cheeky-yes", "quest": "winter-jerkin", "requires": [{ "type": "level", "min": 3 }, { "type": "quest", "quest": "mothers-remedy", "state": "done" }, { "type": "quest", "quest": "winter-jerkin", "state": "none" }] },
-            { "id": "ask", "text": "I will make you a jerkin.", "effect": "quest-start", "tone": "yes", "next": "ask-yes", "quest": "winter-jerkin", "requires": [{ "type": "level", "min": 3 }, { "type": "quest", "quest": "mothers-remedy", "state": "done" }, { "type": "quest", "quest": "winter-jerkin", "state": "none" }] },
-            { "id": "offer-no", "text": "Not now.", "effect": "say", "tone": "no" }
+            { "id": "offer-more", "text": "What does a jerkin cost in rats?", "effect": "say", "tone": "ask", "next": "offer-more" },
+            { "id": "ask-cheeky", "text": "Jerkins from rats? The sheep will sulk.", "effect": "quest-start", "tone": "cheeky", "next": "cheeky-yes", "quest": "winter-jerkin", "requires": [{ "type": "level", "min": 3 }, { "type": "quest", "quest": "mothers-remedy", "state": "done" }, { "type": "quest", "quest": "winter-jerkin", "state": "none" }] },
+            { "id": "ask", "text": "A warm jerkin, coming your way.", "effect": "quest-start", "tone": "yes", "next": "ask-yes", "quest": "winter-jerkin", "requires": [{ "type": "level", "min": 3 }, { "type": "quest", "quest": "mothers-remedy", "state": "done" }, { "type": "quest", "quest": "winter-jerkin", "state": "none" }] },
+            { "id": "offer-no", "text": "Not just now, Agnes.", "effect": "say", "tone": "no" }
           ]
         },
         {
           "id": "offer-more",
           "line": "Four rat hides to start, child: skin the rats and show me the hides. Then we sew them into a jerkin at my loom.",
           "choices": [
-            { "id": "offer-more-back", "text": "I see.", "effect": "say", "tone": "yes", "next": "offer" }
+            { "id": "offer-more-back", "text": "Four rat hides, then stitches.", "effect": "say", "tone": "yes", "next": "offer" }
           ]
         },
         {
           "id": "cheeky-yes",
           "line": "Sheep are slow, child, and rats are plentiful. Skin four rats and show me the hides; the loom does the rest.",
           "choices": [
-            { "id": "cheeky-yes-back", "text": "I will see to it.", "effect": "say", "tone": "yes" }
+            { "id": "cheeky-yes-back", "text": "Rats and stitches. I will see to it.", "effect": "say", "tone": "yes" }
           ]
         },
         {
           "id": "ask-yes",
           "line": "The wind off the hill came early and cold. Skin four rats and show me the hides.",
           "choices": [
-            { "id": "ask-yes-back", "text": "I will make it.", "effect": "say", "tone": "yes" }
+            { "id": "ask-yes-back", "text": "Rats first, then stitches.", "effect": "say", "tone": "yes" }
           ]
         },
         {
           "id": "hides-seen",
           "line": "Four good hides. Now sew them into a jerkin at my loom: small stitches, even stitches.",
           "choices": [
-            { "id": "hides-seen-back", "text": "I will sew it.", "effect": "say", "tone": "yes" }
+            { "id": "hides-seen-back", "text": "To the loom, then.", "effect": "say", "tone": "yes" }
           ]
         },
         {
           "id": "hand-in-thanks",
           "line": "A warm, sound jerkin. Simon says the boars are tearing up Fir Wood; they flee the hill, too.",
           "choices": [
-            { "id": "thanks-back", "text": "Glad to help.", "effect": "say", "tone": "yes" }
+            { "id": "thanks-back", "text": "Warm enough for any winter.", "effect": "say", "tone": "yes" }
           ]
         },
         {
           "id": "after",
           "line": "The wind off Watch Hill is cold and strange.",
           "choices": [
-            { "id": "after-back", "text": "I see.", "effect": "say", "tone": "yes" }
+            { "id": "after-back", "text": "A strange wind. I will bundle up.", "effect": "say", "tone": "yes" }
           ]
         }
       ],
@@ -1326,16 +1376,24 @@
       "look": { "body": "woman", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["E","r","R","I"], "hair": ["y","Q","I","k"] } },
       "line": "Welcome, child. Bread, cheese, and fair prices.",
       "choices": [
-        { "id": "buying", "text": "What do you buy?", "effect": "say", "tone": "ask", "next": "buying" },
+        { "id": "buying", "text": "What do you take in trade?", "effect": "say", "tone": "ask", "next": "buying" },
+        { "id": "bread-cheeky", "text": "Bread and cheese. A rare surprise.", "effect": "say", "tone": "cheeky", "next": "bread-cheeky-reply" },
         { "id": "trade", "text": "Let's trade.", "effect": "trade", "tone": "yes" },
         { "id": "bye", "text": "Goodbye.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
+          "id": "bread-cheeky-reply",
+          "line": "Rare because it sells well. Wait until you taste the cheese.",
+          "choices": [
+            { "id": "bread-cheeky-reply-back", "text": "I shall judge it myself.", "effect": "say", "tone": "yes" }
+          ]
+        },
+        {
           "id": "buying",
           "line": "Tails, tusks, hides and pelts, spider silk and goblin ears, and fresh rat corpses. My purse is thin, so come back when it has filled.",
           "choices": [
-            { "id": "buying-back", "text": "Thank you.", "effect": "say", "tone": "yes" }
+            { "id": "buying-back", "text": "Tails, tusks and ears. Understood.", "effect": "say", "tone": "yes" }
           ]
         }
       ],
@@ -2623,7 +2681,17 @@
       "line": "Welcome in. Sit where you like; there is bread and cheese for anyone who is hungry.",
       "choices": [
         { "id": "trade", "text": "Let's trade.", "effect": "trade", "tone": "yes" },
-        { "id": "bye", "text": "Goodbye.", "effect": "end", "tone": "no" }
+        { "id": "sit-cheeky", "text": "Sit anywhere, you say. Even on the cheese.", "effect": "say", "tone": "cheeky", "next": "sit-cheeky-reply" },
+        { "id": "bye", "text": "Thank you. Good day.", "effect": "end", "tone": "no" }
+      ],
+      "nodes": [
+        {
+          "id": "sit-cheeky-reply",
+          "line": "Not the cheese. It has been through enough already.",
+          "choices": [
+            { "id": "sit-cheeky-reply-back", "text": "I will spare the cheese.", "effect": "say", "tone": "yes" }
+          ]
+        }
       ],
       "shop": {
         "sells": [
@@ -2639,11 +2707,11 @@
       "look": { "body": "man", "parts": ["hood","plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["h","g","G","F"], "sleeve": ["h","g","G","F"], "legs": ["v","w","W","x"], "hair": ["y","Q","I","k"] } },
       "line": "Quiet, friend. A deer hears a boot from a long way off.",
       "choices": [
-        { "id": "stalk", "text": "How do I stalk game?", "effect": "say", "tone": "ask", "next": "stalk" },
-        { "id": "work", "text": "Can I help you?", "effect": "say", "tone": "ask", "next": "work" },
+        { "id": "stalk", "text": "How do I walk like a shadow?", "effect": "say", "tone": "ask", "next": "stalk" },
+        { "id": "work", "text": "Anything I can hunt for you?", "effect": "say", "tone": "ask", "next": "work" },
         {
           "id": "trade",
-          "text": "Do you sell a sling?",
+          "text": "Show me your slings.",
           "effect": "trade",
           "tone": "yes",
           "requires": [
@@ -2651,7 +2719,7 @@
             { "type": "quest", "quest": "venison-for-the-larder", "state": "done" }
           ]
         },
-        { "id": "bye", "text": "Goodbye.", "effect": "end", "tone": "no" }
+        { "id": "bye", "text": "Softly now. Farewell.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
@@ -2672,22 +2740,30 @@
                 { "type": "quest", "quest": "venison-for-the-larder", "state": "none" }
               ]
             },
-            { "id": "stalk-back", "text": "Thank you.", "effect": "say", "tone": "no" }
+            { "id": "bright-cheeky", "text": "Nothing bright? Then my red hat stays.", "effect": "say", "tone": "cheeky", "next": "bright-cheeky-reply" },
+            { "id": "stalk-back", "text": "Low and slow. Thank you.", "effect": "say", "tone": "no" }
+          ]
+        },
+        {
+          "id": "bright-cheeky-reply",
+          "line": "A red hat would turn the whole herd round, friend. Leave it at home.",
+          "choices": [
+            { "id": "bright-cheeky-reply-back", "text": "The hat stays home, then.", "effect": "say", "tone": "yes", "next": "stalk" }
           ]
         },
         {
           "id": "taught-sneaking",
           "line": "Slow and low. Dark things on your back, and the deer will never lift a head.",
-          "choices": [{ "id": "taught-sneaking-back", "text": "Thank you.", "effect": "say", "tone": "yes" }]
+          "choices": [{ "id": "taught-sneaking-back", "text": "Low, slow, dark. The deer beware.", "effect": "say", "tone": "yes" }]
         },
         {
           "id": "work",
           "line": "My larder is bare, and the deer keep out of reach.",
           "choices": [
-            { "id": "work-offer", "text": "Can I fill it for you?", "effect": "say", "tone": "ask", "next": "offer", "requires": [{ "type": "quest", "quest": "iron-for-the-gate", "state": "done" }, { "type": "quest", "quest": "venison-for-the-larder", "state": "none" }] },
+            { "id": "work-offer", "text": "Shall I stock your larder?", "effect": "say", "tone": "ask", "next": "offer", "requires": [{ "type": "quest", "quest": "iron-for-the-gate", "state": "done" }, { "type": "quest", "quest": "venison-for-the-larder", "state": "none" }] },
             {
               "id": "hand-in",
-              "text": "I have venison for you.",
+              "text": "Venison, fresh from the wood.",
               "effect": "quest-done",
               "tone": "yes",
               "quest": "venison-for-the-larder",
@@ -2697,58 +2773,58 @@
             },
             {
               "id": "after",
-              "text": "About the larder...",
+              "text": "How does the larder stand now?",
               "effect": "say",
               "tone": "ask",
               "next": "after",
               "requires": [{ "type": "quest", "quest": "venison-for-the-larder", "state": "done" }]
             },
-            { "id": "work-back", "text": "Never mind.", "effect": "say", "tone": "no" }
+            { "id": "work-back", "text": "Maybe tomorrow, Osric.", "effect": "say", "tone": "no" }
           ]
         },
         {
           "id": "offer",
           "line": "The deer keep their distance, friend. One loud step, and they are gone.",
           "choices": [
-            { "id": "offer-more", "text": "How much venison do you want?", "effect": "say", "tone": "ask", "next": "offer-more" },
-            { "id": "ask-cheeky", "text": "A quiet hunt. I was born for it.", "effect": "quest-start", "tone": "cheeky", "next": "cheeky-yes", "quest": "venison-for-the-larder", "requires": [{ "type": "level", "min": 6 }, { "type": "quest", "quest": "iron-for-the-gate", "state": "done" }, { "type": "quest", "quest": "venison-for-the-larder", "state": "none" }] },
-            { "id": "ask", "text": "I will hunt them.", "effect": "quest-start", "tone": "yes", "next": "ask-yes", "quest": "venison-for-the-larder", "requires": [{ "type": "level", "min": 6 }, { "type": "quest", "quest": "iron-for-the-gate", "state": "done" }, { "type": "quest", "quest": "venison-for-the-larder", "state": "none" }] },
-            { "id": "offer-no", "text": "Not now.", "effect": "say", "tone": "no" }
+            { "id": "offer-more", "text": "How many haunches do you want?", "effect": "say", "tone": "ask", "next": "offer-more" },
+            { "id": "ask-cheeky", "text": "A quiet hunt? I creep like a rumour.", "effect": "quest-start", "tone": "cheeky", "next": "cheeky-yes", "quest": "venison-for-the-larder", "requires": [{ "type": "level", "min": 6 }, { "type": "quest", "quest": "iron-for-the-gate", "state": "done" }, { "type": "quest", "quest": "venison-for-the-larder", "state": "none" }] },
+            { "id": "ask", "text": "Your larder will be full by dusk.", "effect": "quest-start", "tone": "yes", "next": "ask-yes", "quest": "venison-for-the-larder", "requires": [{ "type": "level", "min": 6 }, { "type": "quest", "quest": "iron-for-the-gate", "state": "done" }, { "type": "quest", "quest": "venison-for-the-larder", "state": "none" }] },
+            { "id": "offer-no", "text": "The deer can rest today.", "effect": "say", "tone": "no" }
           ]
         },
         {
           "id": "offer-more",
           "line": "Three venison in all. Creep up on a deer first and show me its venison; then bring the rest.",
           "choices": [
-            { "id": "offer-more-back", "text": "I see.", "effect": "say", "tone": "yes", "next": "offer" }
+            { "id": "offer-more-back", "text": "Creep, show, then fetch three. Plain.", "effect": "say", "tone": "yes", "next": "offer" }
           ]
         },
         {
           "id": "cheeky-yes",
           "line": "Prove it, friend. Creep up on a deer and show me its venison; then bring three in all.",
           "choices": [
-            { "id": "cheeky-yes-back", "text": "I will see to it.", "effect": "say", "tone": "yes" }
+            { "id": "cheeky-yes-back", "text": "Prove it? You will hear nothing.", "effect": "say", "tone": "yes" }
           ]
         },
         {
           "id": "ask-yes",
           "line": "Creep up on a deer and show me its venison. Then bring me three in all, and the larder is full.",
-          "choices": [{ "id": "ask-yes-back", "text": "I will hunt them.", "effect": "say", "tone": "yes" }]
+          "choices": [{ "id": "ask-yes-back", "text": "Three haunches, low and slow.", "effect": "say", "tone": "yes" }]
         },
         {
           "id": "venison-seen",
           "line": "Clean meat. Now bring me three venison in all.",
-          "choices": [{ "id": "venison-seen-back", "text": "I will bring them.", "effect": "say", "tone": "yes" }]
+          "choices": [{ "id": "venison-seen-back", "text": "The rest will follow, quietly.", "effect": "say", "tone": "yes" }]
         },
         {
           "id": "hand-in-thanks",
           "line": "Three fine haunches. Take these coins and this jerkin: dark and soft, a hunter's friend.",
-          "choices": [{ "id": "thanks-back", "text": "Glad to help.", "effect": "say", "tone": "yes" }]
+          "choices": [{ "id": "thanks-back", "text": "Dark and soft. Splendid, Osric.", "effect": "say", "tone": "yes" }]
         },
         {
           "id": "after",
           "line": "The larder is full. Stay low and the wood will hold few surprises for you.",
-          "choices": [{ "id": "after-back", "text": "I see.", "effect": "say", "tone": "yes" }]
+          "choices": [{ "id": "after-back", "text": "A full larder and a quiet wood.", "effect": "say", "tone": "yes" }]
         }
       ],
       "shop": {
@@ -2765,127 +2841,127 @@
       "look": { "body": "woman", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["X","i","N","A"], "sleeve": ["v","w","W","x"], "belt": ["z","y","Y","H"], "hair": ["u","U","x","k"] } },
       "line": "Mind the flour, it gets into everything. Welcome to the old mill.",
       "choices": [
-        { "id": "mill", "text": "What is this mill?", "effect": "say", "tone": "ask", "next": "mill" },
-        { "id": "grain", "text": "Do you need a hand?", "effect": "say", "tone": "ask", "next": "grain" },
-        { "id": "ridge", "text": "What of the Ridge Way?", "effect": "say", "tone": "ask", "next": "ridge", "requires": [{ "type": "quest", "quest": "grain-thieves", "state": "done" }] },
-        { "id": "bye", "text": "Goodbye.", "effect": "end", "tone": "no" }
+        { "id": "mill", "text": "What did this mill grind once?", "effect": "say", "tone": "ask", "next": "mill" },
+        { "id": "grain", "text": "Need a hand with the flour?", "effect": "say", "tone": "ask", "next": "grain" },
+        { "id": "ridge", "text": "What troubles the Ridge Way?", "effect": "say", "tone": "ask", "next": "ridge", "requires": [{ "type": "quest", "quest": "grain-thieves", "state": "done" }] },
+        { "id": "bye", "text": "Farewell. Floury as ever.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
           "id": "mill",
           "line": "This mill ground the grain of the whole east once. I keep what is left of it, and the granary beside it.",
           "choices": [
-            { "id": "mill-back", "text": "Thank you.", "effect": "say", "tone": "yes" }
+            { "id": "mill-back", "text": "Granary and mill. I will find them.", "effect": "say", "tone": "yes" }
           ]
         },
         {
           "id": "grain",
           "line": "Flour does not keep when the rats find the sacks.",
           "choices": [
-            { "id": "work-offer", "text": "Can I help with the sacks?", "effect": "say", "tone": "ask", "next": "offer", "requires": [{ "type": "quest", "quest": "granary-rats", "state": "done" }, { "type": "quest", "quest": "grain-thieves", "state": "none" }] },
-            { "id": "hand-in-grain", "text": "I have the six rat tails.", "effect": "quest-done", "tone": "yes", "quest": "grain-thieves", "next": "grain-thanks", "requires": [{ "type": "quest", "quest": "grain-thieves", "state": "active" }] },
-            { "id": "after-grain", "text": "About the grain thieves...", "effect": "say", "tone": "ask", "next": "grain-after", "requires": [{ "type": "quest", "quest": "grain-thieves", "state": "done" }] },
-            { "id": "grain-back", "text": "Never mind.", "effect": "say", "tone": "no" }
+            { "id": "work-offer", "text": "Shall I guard the sacks?", "effect": "say", "tone": "ask", "next": "offer", "requires": [{ "type": "quest", "quest": "granary-rats", "state": "done" }, { "type": "quest", "quest": "grain-thieves", "state": "none" }] },
+            { "id": "hand-in-grain", "text": "Six rat tails, as ordered.", "effect": "quest-done", "tone": "yes", "quest": "grain-thieves", "next": "grain-thanks", "requires": [{ "type": "quest", "quest": "grain-thieves", "state": "active" }] },
+            { "id": "after-grain", "text": "Any more thieves in the sacks?", "effect": "say", "tone": "ask", "next": "grain-after", "requires": [{ "type": "quest", "quest": "grain-thieves", "state": "done" }] },
+            { "id": "grain-back", "text": "Not now, Ruth.", "effect": "say", "tone": "no" }
           ]
         },
         {
           "id": "offer",
           "line": "My granary has more guests than sacks, and none of them pay rent.",
           "choices": [
-            { "id": "offer-more", "text": "How many tails do you want?", "effect": "say", "tone": "ask", "next": "offer-more" },
-            { "id": "ask-cheeky", "text": "Rats in the flour? Crunchy bread, then.", "effect": "quest-start", "tone": "cheeky", "next": "cheeky-yes", "quest": "grain-thieves", "requires": [{ "type": "level", "min": 3 }, { "type": "quest", "quest": "granary-rats", "state": "done" }, { "type": "quest", "quest": "grain-thieves", "state": "none" }] },
-            { "id": "ask-grain", "text": "I can chase them out.", "effect": "quest-start", "tone": "yes", "next": "grain-yes", "quest": "grain-thieves", "requires": [{ "type": "level", "min": 3 }, { "type": "quest", "quest": "granary-rats", "state": "done" }, { "type": "quest", "quest": "grain-thieves", "state": "none" }] },
-            { "id": "offer-no", "text": "Not now.", "effect": "say", "tone": "no" }
+            { "id": "offer-more", "text": "How many tails settle the rent?", "effect": "say", "tone": "ask", "next": "offer-more" },
+            { "id": "ask-cheeky", "text": "Rats in the flour? That explains the crust.", "effect": "quest-start", "tone": "cheeky", "next": "cheeky-yes", "quest": "grain-thieves", "requires": [{ "type": "level", "min": 3 }, { "type": "quest", "quest": "granary-rats", "state": "done" }, { "type": "quest", "quest": "grain-thieves", "state": "none" }] },
+            { "id": "ask-grain", "text": "The guests will be shown the door.", "effect": "quest-start", "tone": "yes", "next": "grain-yes", "quest": "grain-thieves", "requires": [{ "type": "level", "min": 3 }, { "type": "quest", "quest": "granary-rats", "state": "done" }, { "type": "quest", "quest": "grain-thieves", "state": "none" }] },
+            { "id": "offer-no", "text": "Rats keep, Ruth. Another time.", "effect": "say", "tone": "no" }
           ]
         },
         {
           "id": "offer-more",
           "line": "Six rat tails, and you shall have bread. The granary stands beside the mill.",
           "choices": [
-            { "id": "offer-more-back", "text": "I see.", "effect": "say", "tone": "yes", "next": "offer" }
+            { "id": "offer-more-back", "text": "Six tails, then bread. Fair.", "effect": "say", "tone": "yes", "next": "offer" }
           ]
         },
         {
           "id": "cheeky-yes",
           "line": "Not under my roof! Six rat tails, and I will bake you a loaf worth the trip.",
           "choices": [
-            { "id": "cheeky-yes-back", "text": "I will see to it.", "effect": "say", "tone": "yes" }
+            { "id": "cheeky-yes-back", "text": "Crust or no crust, six tails.", "effect": "say", "tone": "yes" }
           ]
         },
         {
           "id": "grain-yes",
           "line": "Rats have got into my granary, and they eat more than I grind. Bring me six of their tails and you shall have bread.",
           "choices": [
-            { "id": "grain-yes-back", "text": "I will see to it.", "effect": "say", "tone": "yes" }
+            { "id": "grain-yes-back", "text": "Six tails for a loaf. Agreed.", "effect": "say", "tone": "yes" }
           ]
         },
         {
           "id": "grain-thanks",
           "line": "Six tails, and the sacks are safe for a while. Here is bread from my own flour.",
           "choices": [
-            { "id": "grain-thanks-back", "text": "Glad to help.", "effect": "say", "tone": "yes" }
+            { "id": "grain-thanks-back", "text": "Honest bread, honestly earned.", "effect": "say", "tone": "yes" }
           ]
         },
         {
           "id": "grain-after",
           "line": "The sacks stay full since you came by. My thanks again.",
           "choices": [
-            { "id": "grain-after-back", "text": "I see.", "effect": "say", "tone": "yes" }
+            { "id": "grain-after-back", "text": "Full sacks and no guests. Good.", "effect": "say", "tone": "yes" }
           ]
         },
         {
           "id": "ridge",
           "line": "The Ridge Way runs north of the meadows, and my carts must use it.",
           "choices": [
-            { "id": "work-offer-2", "text": "What about the Ridge Way?", "effect": "say", "tone": "ask", "next": "offer-2", "requires": [{ "type": "quest", "quest": "grain-thieves", "state": "done" }, { "type": "quest", "quest": "winter-jerkin", "state": "done" }, { "type": "quest", "quest": "wolves-on-the-ridge", "state": "none" }] },
-            { "id": "hand-in-ridge", "text": "I have the four wolf pelts.", "effect": "quest-done", "tone": "yes", "quest": "wolves-on-the-ridge", "next": "ridge-thanks", "requires": [{ "type": "quest", "quest": "wolves-on-the-ridge", "state": "active" }] },
-            { "id": "after-ridge", "text": "About the wolves...", "effect": "say", "tone": "ask", "next": "ridge-after", "requires": [{ "type": "quest", "quest": "wolves-on-the-ridge", "state": "done" }] },
-            { "id": "ridge-back", "text": "Never mind.", "effect": "say", "tone": "no" }
+            { "id": "work-offer-2", "text": "What is wrong with the Ridge Way?", "effect": "say", "tone": "ask", "next": "offer-2", "requires": [{ "type": "quest", "quest": "grain-thieves", "state": "done" }, { "type": "quest", "quest": "winter-jerkin", "state": "done" }, { "type": "quest", "quest": "wolves-on-the-ridge", "state": "none" }] },
+            { "id": "hand-in-ridge", "text": "Four wolf pelts for the Ridge Way.", "effect": "quest-done", "tone": "yes", "quest": "wolves-on-the-ridge", "next": "ridge-thanks", "requires": [{ "type": "quest", "quest": "wolves-on-the-ridge", "state": "active" }] },
+            { "id": "after-ridge", "text": "How are the carts faring?", "effect": "say", "tone": "ask", "next": "ridge-after", "requires": [{ "type": "quest", "quest": "wolves-on-the-ridge", "state": "done" }] },
+            { "id": "ridge-back", "text": "The ridge can wait, Ruth.", "effect": "say", "tone": "no" }
           ]
         },
         {
           "id": "offer-2",
           "line": "The carters are nervous, and a nervous carter is a slow one.",
           "choices": [
-            { "id": "offer-more-2", "text": "How many wolves, and where?", "effect": "say", "tone": "ask", "next": "offer-more-2" },
-            { "id": "ask-cheeky-2", "text": "Wolves? I will bring a very stern look.", "effect": "quest-start", "tone": "cheeky", "next": "cheeky-yes-2", "quest": "wolves-on-the-ridge", "requires": [{ "type": "level", "min": 6 }, { "type": "quest", "quest": "grain-thieves", "state": "done" }, { "type": "quest", "quest": "winter-jerkin", "state": "done" }, { "type": "quest", "quest": "wolves-on-the-ridge", "state": "none" }] },
-            { "id": "ask-ridge", "text": "I will deal with the wolves.", "effect": "quest-start", "tone": "yes", "next": "ridge-yes", "quest": "wolves-on-the-ridge", "requires": [{ "type": "level", "min": 6 }, { "type": "quest", "quest": "grain-thieves", "state": "done" }, { "type": "quest", "quest": "winter-jerkin", "state": "done" }, { "type": "quest", "quest": "wolves-on-the-ridge", "state": "none" }] },
-            { "id": "offer-no-2", "text": "Not now.", "effect": "say", "tone": "no" }
+            { "id": "offer-more-2", "text": "How many wolves, and lurking where?", "effect": "say", "tone": "ask", "next": "offer-more-2" },
+            { "id": "ask-cheeky-2", "text": "Wolves. I will glare at them very sternly.", "effect": "quest-start", "tone": "cheeky", "next": "cheeky-yes-2", "quest": "wolves-on-the-ridge", "requires": [{ "type": "level", "min": 6 }, { "type": "quest", "quest": "grain-thieves", "state": "done" }, { "type": "quest", "quest": "winter-jerkin", "state": "done" }, { "type": "quest", "quest": "wolves-on-the-ridge", "state": "none" }] },
+            { "id": "ask-ridge", "text": "The carts will roll in peace.", "effect": "quest-start", "tone": "yes", "next": "ridge-yes", "quest": "wolves-on-the-ridge", "requires": [{ "type": "level", "min": 6 }, { "type": "quest", "quest": "grain-thieves", "state": "done" }, { "type": "quest", "quest": "winter-jerkin", "state": "done" }, { "type": "quest", "quest": "wolves-on-the-ridge", "state": "none" }] },
+            { "id": "offer-no-2", "text": "Later, Ruth. The carts will manage.", "effect": "say", "tone": "no" }
           ]
         },
         {
           "id": "offer-more-2",
           "line": "Four wolf pelts. The wolves come down from the lookout onto the Ridge Way, north of the meadows.",
           "choices": [
-            { "id": "offer-more-2-back", "text": "I see.", "effect": "say", "tone": "yes", "next": "offer-2" }
+            { "id": "offer-more-2-back", "text": "Four pelts from the Ridge Way.", "effect": "say", "tone": "yes", "next": "offer-2" }
           ]
         },
         {
           "id": "cheeky-yes-2",
           "line": "A stern look may do for carters, not wolves. Bring me four wolf pelts from the Ridge Way, and a sharper argument.",
           "choices": [
-            { "id": "cheeky-yes-2-back", "text": "I will see to it.", "effect": "say", "tone": "yes" }
+            { "id": "cheeky-yes-2-back", "text": "A sharper argument, then. Agreed.", "effect": "say", "tone": "yes" }
           ]
         },
         {
           "id": "ridge-yes",
           "line": "Wolves come down from the lookout and chase my cart on the Ridge Way. Bring me four of their pelts, and the carters will know the road is safe.",
           "choices": [
-            { "id": "ridge-yes-back", "text": "I will bring them.", "effect": "say", "tone": "yes" }
+            { "id": "ridge-yes-back", "text": "Four pelts, and a safe road.", "effect": "say", "tone": "yes" }
           ]
         },
         {
           "id": "ridge-thanks",
           "line": "Four pelts, and the carters will drink to you. Take these potions, the road is long.",
           "choices": [
-            { "id": "ridge-thanks-back", "text": "Glad to help.", "effect": "say", "tone": "yes" }
+            { "id": "ridge-thanks-back", "text": "A safe road, a fair reward.", "effect": "say", "tone": "yes" }
           ]
         },
         {
           "id": "ridge-after",
           "line": "The carts roll quietly on the Ridge Way now.",
           "choices": [
-            { "id": "ridge-after-back", "text": "I see.", "effect": "say", "tone": "yes" }
+            { "id": "ridge-after-back", "text": "Quiet carts. A fine sound.", "effect": "say", "tone": "yes" }
           ]
         }
       ]
@@ -2896,71 +2972,71 @@
       "look": { "body": "man", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["c","b","S","m"], "sleeve": ["c","b","S","m"], "legs": ["S","m","M","k"], "hair": ["t","s","S","m"] } },
       "line": "Mind the nets. They snag more boots than fish.",
       "choices": [
-        { "id": "who", "text": "Who are you?", "effect": "say", "tone": "ask", "next": "who" },
-        { "id": "hand", "text": "Do you need a hand?", "effect": "say", "tone": "ask", "next": "hand" },
-        { "id": "bye", "text": "Goodbye.", "effect": "end", "tone": "no" }
+        { "id": "who", "text": "Who minds the nets, then?", "effect": "say", "tone": "ask", "next": "who" },
+        { "id": "hand", "text": "Does anything here need a hand?", "effect": "say", "tone": "ask", "next": "hand" },
+        { "id": "bye", "text": "Mind the nets, Bram.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
           "id": "who",
           "line": "Bram, and I keep the jetty and mend the nets. The islet is a short walk on planks.",
           "choices": [
-            { "id": "who-back", "text": "Thank you.", "effect": "say", "tone": "yes" }
+            { "id": "who-back", "text": "Bram, jetty, nets. Understood.", "effect": "say", "tone": "yes" }
           ]
         },
         {
           "id": "hand",
           "line": "The fen creeps closer to my door every spring.",
           "choices": [
-            { "id": "work-offer", "text": "Can I help with the fen?", "effect": "say", "tone": "ask", "next": "offer", "requires": [{ "type": "quest", "quest": "grain-thieves", "state": "done" }, { "type": "quest", "quest": "winter-jerkin", "state": "done" }, { "type": "quest", "quest": "snakes-in-the-reeds", "state": "none" }] },
-            { "id": "hand-in-adders", "text": "I have the five adder skins.", "effect": "quest-done", "tone": "yes", "quest": "snakes-in-the-reeds", "next": "adders-thanks", "requires": [{ "type": "quest", "quest": "snakes-in-the-reeds", "state": "active" }] },
-            { "id": "after-adders", "text": "About the adders...", "effect": "say", "tone": "ask", "next": "adders-after", "requires": [{ "type": "quest", "quest": "snakes-in-the-reeds", "state": "done" }] },
-            { "id": "hand-back", "text": "Never mind.", "effect": "say", "tone": "no" }
+            { "id": "work-offer", "text": "Shall I deal with the fen?", "effect": "say", "tone": "ask", "next": "offer", "requires": [{ "type": "quest", "quest": "grain-thieves", "state": "done" }, { "type": "quest", "quest": "winter-jerkin", "state": "done" }, { "type": "quest", "quest": "snakes-in-the-reeds", "state": "none" }] },
+            { "id": "hand-in-adders", "text": "Five adder skins, fresh off the fen.", "effect": "quest-done", "tone": "yes", "quest": "snakes-in-the-reeds", "next": "adders-thanks", "requires": [{ "type": "quest", "quest": "snakes-in-the-reeds", "state": "active" }] },
+            { "id": "after-adders", "text": "How are the reeds behaving now?", "effect": "say", "tone": "ask", "next": "adders-after", "requires": [{ "type": "quest", "quest": "snakes-in-the-reeds", "state": "done" }] },
+            { "id": "hand-back", "text": "Mind your ankles, Bram.", "effect": "say", "tone": "no" }
           ]
         },
         {
           "id": "offer",
           "line": "Something rustles in the reeds every evening, and my boots are tired of guessing what.",
           "choices": [
-            { "id": "offer-more", "text": "How many adders?", "effect": "say", "tone": "ask", "next": "offer-more" },
-            { "id": "ask-cheeky", "text": "Snakes? Wonderful. I was bored.", "effect": "quest-start", "tone": "cheeky", "next": "cheeky-yes", "quest": "snakes-in-the-reeds", "requires": [{ "type": "level", "min": 4 }, { "type": "quest", "quest": "grain-thieves", "state": "done" }, { "type": "quest", "quest": "winter-jerkin", "state": "done" }, { "type": "quest", "quest": "snakes-in-the-reeds", "state": "none" }] },
-            { "id": "ask-adders", "text": "I can thin out the adders.", "effect": "quest-start", "tone": "yes", "next": "adders-yes", "quest": "snakes-in-the-reeds", "requires": [{ "type": "level", "min": 4 }, { "type": "quest", "quest": "grain-thieves", "state": "done" }, { "type": "quest", "quest": "winter-jerkin", "state": "done" }, { "type": "quest", "quest": "snakes-in-the-reeds", "state": "none" }] },
-            { "id": "offer-no", "text": "Not now.", "effect": "say", "tone": "no" }
+            { "id": "offer-more", "text": "How many adders are we discussing?", "effect": "say", "tone": "ask", "next": "offer-more" },
+            { "id": "ask-cheeky", "text": "Adders, at last. I was dreadfully bored.", "effect": "quest-start", "tone": "cheeky", "next": "cheeky-yes", "quest": "snakes-in-the-reeds", "requires": [{ "type": "level", "min": 4 }, { "type": "quest", "quest": "grain-thieves", "state": "done" }, { "type": "quest", "quest": "winter-jerkin", "state": "done" }, { "type": "quest", "quest": "snakes-in-the-reeds", "state": "none" }] },
+            { "id": "ask-adders", "text": "Five skins, and quiet reeds.", "effect": "quest-start", "tone": "yes", "next": "adders-yes", "quest": "snakes-in-the-reeds", "requires": [{ "type": "level", "min": 4 }, { "type": "quest", "quest": "grain-thieves", "state": "done" }, { "type": "quest", "quest": "winter-jerkin", "state": "done" }, { "type": "quest", "quest": "snakes-in-the-reeds", "state": "none" }] },
+            { "id": "offer-no", "text": "Not tonight, Bram.", "effect": "say", "tone": "no" }
           ]
         },
         {
           "id": "offer-more",
           "line": "Five adders, skinned. The fen by my door is full of them.",
           "choices": [
-            { "id": "offer-more-back", "text": "I see.", "effect": "say", "tone": "yes", "next": "offer" }
+            { "id": "offer-more-back", "text": "Five adders, skinned. Simple enough.", "effect": "say", "tone": "yes", "next": "offer" }
           ]
         },
         {
           "id": "cheeky-yes",
           "line": "Bored no longer. Mind your ankles, and bring me five adder skins from the fen.",
           "choices": [
-            { "id": "cheeky-yes-back", "text": "I will see to it.", "effect": "say", "tone": "yes" }
+            { "id": "cheeky-yes-back", "text": "My ankles and I will manage.", "effect": "say", "tone": "yes" }
           ]
         },
         {
           "id": "adders-yes",
           "line": "Adders nest in the fen and bite my legs while I mend the nets. Skin five of them and I will see you dressed for wet ground.",
           "choices": [
-            { "id": "adders-yes-back", "text": "I will bring them.", "effect": "say", "tone": "yes" }
+            { "id": "adders-yes-back", "text": "Five skins for dry trousers.", "effect": "say", "tone": "yes" }
           ]
         },
         {
           "id": "adders-thanks",
           "line": "Five good skins. These trousers have kept many a fisherman dry.",
           "choices": [
-            { "id": "adders-thanks-back", "text": "Glad to help.", "effect": "say", "tone": "yes" }
+            { "id": "adders-thanks-back", "text": "Dry trousers. A fair trade.", "effect": "say", "tone": "yes" }
           ]
         },
         {
           "id": "adders-after",
           "line": "The reeds are quieter now.",
           "choices": [
-            { "id": "adders-after-back", "text": "I see.", "effect": "say", "tone": "yes" }
+            { "id": "adders-after-back", "text": "Quiet reeds. Mind the next ones.", "effect": "say", "tone": "yes" }
           ]
         }
       ]
@@ -2971,21 +3047,21 @@
       "look": { "body": "man", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["c","b","B","C"], "sleeve": ["c","b","B","C"], "legs": ["S","m","M","k"], "belt": ["z","y","Y","H"], "hair": ["w","W","x","k"] } },
       "line": "Letters and parcels, carried to any town that has a letter box. What can I do for you?",
       "choices": [
-        { "id": "send", "text": "How do I send a parcel?", "effect": "say", "tone": "ask", "next": "send" },
-        { "id": "rent", "text": "Can I pay my rent from here?", "effect": "say", "tone": "ask", "next": "rent" },
+        { "id": "send", "text": "How do I post a parcel, exactly?", "effect": "say", "tone": "ask", "next": "send" },
+        { "id": "rent", "text": "Can rent travel by post?", "effect": "say", "tone": "ask", "next": "rent" },
         { "id": "trade", "text": "Let's trade.", "effect": "trade", "tone": "yes" },
-        { "id": "bye", "text": "Goodbye.", "effect": "end", "tone": "no" }
+        { "id": "bye", "text": "Safe roads, postman.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
           "id": "send",
           "line": "Buy a parcel and open it. Write a name and a town on its label, pack your things inside, then drop it on the letter box. With a wrong address it stays lying on the box.",
-          "choices": [{ "id": "send-back", "text": "Let me ask something else.", "effect": "say", "tone": "yes" }]
+          "choices": [{ "id": "send-back", "text": "Label, drop, done. One more question.", "effect": "say", "tone": "yes" }]
         },
         {
           "id": "rent",
           "line": "Send gold to your own name and the town of your house. It waits in your depot there, and the rent is taken from it, even from inside the parcel.",
-          "choices": [{ "id": "rent-back", "text": "Let me ask something else.", "effect": "say", "tone": "yes" }]
+          "choices": [{ "id": "rent-back", "text": "Rent by post. One more question.", "effect": "say", "tone": "yes" }]
         }
       ],
       "shop": {
