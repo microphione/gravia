@@ -3353,7 +3353,7 @@ function Zt(e, t, n) {
 function Qt(e, t, n, r, i) {
 	let a = Ft(t);
 	if (a !== void 0 && Lt(a, n)) {
-		for (let n of a.required) if (!vt[n].valid(e[n])) {
+		for (let n of a.required) if (!vt[n].valid(e[n]) && (t !== "teach" || n !== "price" || e[n] !== 0)) {
 			let a = n === "price" && typeof e[n] == "number" && Number.isInteger(e[n]) && e[n] > 1e6;
 			i.push(`${r}: ${a ? `a ${t} choice needs a "price" of at most ${_t}.` : Bt[n](t)}`);
 		}
@@ -4058,7 +4058,7 @@ function er(e, n) {
 	};
 }
 // src/live/live-payload.ts
-var tr = "test", nr = "Live map save ", rr = /^gravia-live-save 1 sha256=([0-9a-f]{64})$/, ir = /^[A-Za-z0-9+/]+={0,2}$/, ar = /^[0-9a-f]{16}$/, or = /^[0-9A-Za-z._-]{1,64}$/, sr = /[\p{C}\p{Zl}\p{Zp}]/u, cr = /^[0-9a-f]{64}$/, lr = [
+var tr = "test", nr = "Live map save ", rr = /^gravia-live-save 1 sha256=([0-9a-f]{64})$/, ir = /^gravia-live-save 2 part ([1-9]\d?)\/([1-9]\d?) sha256=([0-9a-f]{64})$/, ar = /^[A-Za-z0-9+/]+={0,2}$/, or = /^[0-9a-f]{16}$/, sr = /^[0-9A-Za-z._-]{1,64}$/, cr = /[\p{C}\p{Zl}\p{Zp}]/u, lr = /^[0-9a-f]{64}$/, ur = [
 	"format",
 	"expectedRev",
 	"build",
@@ -4067,8 +4067,8 @@ var tr = "test", nr = "Live map save ", rr = /^gravia-live-save 1 sha256=([0-9a-
 	"note",
 	"base",
 	"files"
-], ur = "the save is too big for one GitHub issue";
-function dr(e) {
+], dr = "the save is too big for one GitHub issue";
+function fr(e) {
 	return Uint8Array.from(atob(e), (e) => e.charCodeAt(0));
 }
 function $(e) {
@@ -4078,45 +4078,45 @@ function $(e) {
 		reason: e
 	};
 }
-function fr(e) {
-	if (e.length > 65200) return $(ur);
+function pr(e) {
+	if (e.length > 65200) return $(dr);
 	let t = e.split("\n");
 	if (t.length !== 2) return $("the body must be a header line and one data line");
 	let n = rr.exec(t[0]);
 	if (n === null) return $("the header line is not \"gravia-live-save 1 sha256=<hex>\"");
 	let r = t[1];
-	return !ir.test(r) || r.length % 4 != 0 ? $("the data line is not base64") : {
+	return !ar.test(r) || r.length % 4 != 0 ? $("the data line is not base64") : {
 		ok: !0,
 		sha256: n[1],
 		base64: r
 	};
 }
-function pr(e) {
+function mr(e) {
 	return typeof e == "object" && !!e && !Array.isArray(e);
 }
-function mr(e) {
+function hr(e) {
 	let n;
 	try {
 		n = JSON.parse(e);
 	} catch {
 		return $("the payload is not valid JSON");
 	}
-	if (!pr(n)) return $("the payload is not a JSON object");
-	for (let e of Object.keys(n)) if (!lr.includes(e)) return $(`unknown key "${e}"`);
+	if (!mr(n)) return $("the payload is not a JSON object");
+	for (let e of Object.keys(n)) if (!ur.includes(e)) return $(`unknown key "${e}"`);
 	if (n.format !== 1 && n.format !== 2) return $("format must be 1 or 2");
 	if (n.format === 1 && Object.hasOwn(n, "base")) return $("unknown key \"base\"");
 	let { expectedRev: r, build: a, savedAt: o, nonce: s, files: c } = n;
 	if (typeof r != "number" || !Number.isInteger(r) || r < 1) return $("expectedRev must be a positive whole number");
-	if (typeof a != "string" || !or.test(a)) return $("build is not a build id");
+	if (typeof a != "string" || !sr.test(a)) return $("build is not a build id");
 	if (typeof o != "string" || !i.test(o) || Number.isNaN(Date.parse(o))) return $("savedAt must be an ISO 8601 UTC time");
-	if (typeof s != "string" || !ar.test(s)) return $("nonce must be 16 hex characters");
+	if (typeof s != "string" || !or.test(s)) return $("nonce must be 16 hex characters");
 	if (Object.hasOwn(n, "note")) {
 		let e = n.note;
 		if (typeof e != "string") return $("note must be a string");
 		if (Array.from(e).length > 200) return $("note is over 200 characters");
-		if (sr.test(e)) return $("note has a character that cannot be shown");
+		if (cr.test(e)) return $("note has a character that cannot be shown");
 	}
-	if (!pr(c)) return $("files must be an object");
+	if (!mr(c)) return $("files must be an object");
 	for (let e of Object.keys(c)) if (!t.includes(e)) return $(`unknown file "${e}"`);
 	let l = {};
 	for (let e of t) {
@@ -4138,12 +4138,12 @@ function mr(e) {
 	else {
 		if (Object.keys(l).length === 0) return $("files must hold at least one file");
 		let e = n.base;
-		if (!pr(e)) return $("base must be an object");
+		if (!mr(e)) return $("base must be an object");
 		let i = {};
 		for (let n of Object.keys(e)) if (!t.includes(n)) return $(`unknown base file "${n}"`);
 		for (let n of t) {
 			let t = e[n];
-			if (typeof t != "string" || !cr.test(t)) return $(`base of "${n}" must be a sha-256`);
+			if (typeof t != "string" || !lr.test(t)) return $(`base of "${n}" must be a sha-256`);
 			i[n] = t;
 		}
 		u = {
@@ -4161,12 +4161,21 @@ function mr(e) {
 		payload: u
 	};
 }
-async function hr(e, t, n = s) {
-	let r = fr(e);
-	if (!r.ok) return r;
+function gr(e) {
+	if (e.length > 65200) return null;
+	let t = ir.exec(e.split("\n", 1)[0]);
+	if (t === null) return null;
+	let n = Number(t[1]), r = Number(t[2]);
+	return r < 2 || r > 20 || n > r ? null : {
+		index: n,
+		total: r,
+		sha256: t[3]
+	};
+}
+async function _r(e, t, n, r) {
 	let i;
 	try {
-		let e = await t(dr(r.base64));
+		let e = await n(fr(t));
 		i = new TextDecoder("utf-8", {
 			fatal: !0,
 			ignoreBOM: !0
@@ -4174,9 +4183,39 @@ async function hr(e, t, n = s) {
 	} catch {
 		return $("the data is not valid compressed text");
 	}
-	return await n(i) === r.sha256 ? mr(i) : $("the sha-256 of the payload differs from the header");
+	return await r(i) === e ? hr(i) : $("the sha-256 of the payload differs from the header");
 }
-function gr(e, t) {
+async function vr(e, t, n = s) {
+	let r = pr(e);
+	return r.ok ? _r(r.sha256, r.base64, t, n) : r;
+}
+async function yr(e, t, n = s) {
+	let r = gr(e[0] ?? "");
+	if (r === null) return $("the issue body is not the first part of a split save");
+	let i = [], a = "";
+	for (let [t, n] of e.entries()) {
+		let e = gr(n), o = n.split("\n");
+		if (e === null || o.length !== 2) return $(`part ${t + 1} is not a header line and one data line`);
+		if (e.total !== r.total || e.sha256 !== r.sha256) return $(`part ${t + 1} belongs to another save`);
+		let s = o[1];
+		if (!ar.test(s)) return $(`the data line of part ${e.index} is not base64`);
+		if (e.index < e.total && s.length !== 65e3) return $(`part ${e.index} is not full`);
+		i.push(e.index), a += s;
+	}
+	for (let e = 1; e <= r.total; e++) {
+		let t = i.filter((t) => t === e).length;
+		if (t === 0) return $(`part ${e} of ${r.total} is missing`);
+		if (t > 1) return $(`part ${e} was sent twice`);
+	}
+	if (i.some((e, t) => e !== t + 1)) return $("the parts are out of order");
+	if (!ar.test(a) || a.length % 4 != 0) return $("the joined data is not base64");
+	let o = await _r(r.sha256, a, t, n);
+	return o.ok ? {
+		...o,
+		sha256: r.sha256
+	} : o;
+}
+function br(e, t) {
 	let n = t.getTime() - Date.parse(e);
 	return Number.isNaN(n) || n > 18e5 ? {
 		ok: !1,
@@ -4184,7 +4223,7 @@ function gr(e, t) {
 		reason: "the save waited too long for the checker and is not applied"
 	} : { ok: !0 };
 }
-async function _r(e, n, r = s) {
+async function xr(e, n, r = s) {
 	if (e.format === 1) return {
 		ok: !0,
 		files: e.files
@@ -4209,7 +4248,7 @@ async function _r(e, n, r = s) {
 		files: i
 	};
 }
-function vr(e, t) {
+function Sr(e, t) {
 	let n = er(e.files, t);
 	return n.ok ? n.files.map.name === "test" ? {
 		ok: !0,
@@ -4224,7 +4263,7 @@ function vr(e, t) {
 		reason: n.reason
 	};
 }
-async function yr(e, n, r, i = s) {
+async function Cr(e, n, r, i = s) {
 	let a = {};
 	for (let n of t) a[n] = await i(e.files[n]);
 	if (t.every((e) => a[e] === n.files[e])) return {
@@ -4252,5 +4291,5 @@ async function yr(e, n, r, i = s) {
 	};
 }
 // src/live/live-check-entry.ts
-var br = { items: e };
-export { t as LIVE_FILES, nr as LIVE_TITLE_PREFIX, vr as checkLivePayload, gr as checkLivePayloadAge, _r as completeLivePayload, hr as decodeLivePayload, br as known, yr as nextManifest, o as parseLiveManifest, fr as splitLiveBody };
+var wr = { items: e };
+export { t as LIVE_FILES, nr as LIVE_TITLE_PREFIX, Sr as checkLivePayload, br as checkLivePayloadAge, xr as completeLivePayload, yr as decodeLiveParts, vr as decodeLivePayload, wr as known, gr as livePartOf, Cr as nextManifest, o as parseLiveManifest, pr as splitLiveBody };

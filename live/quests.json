@@ -691,6 +691,63 @@
         ],
         "standing": []
       }
+    },
+    {
+      "id": "mums-knife",
+      "name": "Mum's kitchen knife",
+      "giver": "mum",
+      "want": {
+        "item": "kitchen-knife",
+        "count": 1
+      },
+      "reward": {
+        "items": [
+          {
+            "item": "dads-loaf",
+            "count": 1
+          }
+        ],
+        "standing": []
+      },
+      "minLevel": 1
+    },
+    {
+      "id": "smith-knife",
+      "name": "The chipped knife",
+      "giver": "tutorial-smith",
+      "want": {
+        "item": "chipped-knife",
+        "count": 1
+      },
+      "reward": {
+        "items": [
+          {
+            "item": "kitchen-knife",
+            "count": 1
+          }
+        ],
+        "standing": []
+      },
+      "minLevel": 1
+    },
+    {
+      "id": "dads-loaf",
+      "name": "Bread for Dad",
+      "giver": "dad",
+      "want": {
+        "item": "dads-loaf",
+        "count": 1
+      },
+      "reward": {
+        "items": [
+          {
+            "item": "old-pitchfork",
+            "count": 1
+          }
+        ],
+        "standing": []
+      },
+      "minLevel": 1
     }
   ],
   "stories": [
@@ -756,6 +813,18 @@
         "torn-chart",
         "wolves-on-the-ridge",
         "abbey-book"
+      ]
+    },
+    {
+      "id": "a-day-at-home",
+      "name": "A day at home",
+      "zone": "mossford",
+      "opensAtLevel": 1,
+      "xpPercent": 0,
+      "quests": [
+        "mums-knife",
+        "smith-knife",
+        "dads-loaf"
       ]
     }
   ],
