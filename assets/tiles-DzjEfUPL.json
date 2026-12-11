@@ -296,6 +296,11 @@
     { "id": 306, "name": "door-locked-h", "image": "locked-door-h-closed", "layer": 1, "blocks": true, "opens": "door", "openImage": "cave-door-h-open", "swing": "north" },
     { "id": 307, "name": "door-locked-v", "image": "locked-door-v-closed", "layer": 1, "blocks": true, "opens": "door", "openImage": "cave-door-v-open", "swing": "west" },
     { "id": 308, "name": "door-locked-h-south", "image": "locked-door-h-closed", "layer": 1, "blocks": true, "opens": "door", "openImage": "cave-door-h-open", "swing": "south" },
-    { "id": 309, "name": "door-locked-v-east", "image": "locked-door-v-closed", "layer": 1, "blocks": true, "opens": "door", "openImage": "cave-door-v-open", "swing": "east" }
+    { "id": 309, "name": "door-locked-v-east", "image": "locked-door-v-closed", "layer": 1, "blocks": true, "opens": "door", "openImage": "cave-door-v-open", "swing": "east" },
+    { "id": 310, "name": "hold-gate", "image": "hold-gate", "layer": 1, "blocks": true, "gate": true },
+    { "id": 311, "name": "hold-flags", "image": "hold-flags", "layer": 0, "blocks": false, "walkCost": 85 },
+    { "id": 312, "name": "kennel-straw", "image": "kennel-straw", "layer": 0, "blocks": false, "walkCost": 85 },
+    { "id": 313, "name": "chain-post", "image": "chain-post", "layer": 1, "blocks": true },
+    { "id": 314, "name": "hook-board", "image": "hook-board", "layer": 1, "blocks": true }
   ]
 }

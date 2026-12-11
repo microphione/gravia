@@ -979,6 +979,45 @@ var e = {
 			weight: 100,
 			value: 0,
 			opens: "shaft-lock"
+		},
+		{
+			id: "bearwards-hook-pike",
+			name: "Bearward's hook-pike",
+			stackLimit: 1,
+			kind: "weapon",
+			weight: 2400,
+			value: 1200,
+			attack: {
+				min: 6,
+				max: 8
+			},
+			skill: "polearm"
+		},
+		{
+			id: "hall-key",
+			name: "Hall key",
+			stackLimit: 1,
+			kind: "other",
+			weight: 100,
+			value: 0,
+			opens: "hall-lock"
+		},
+		{
+			id: "hold-key",
+			name: "Hold key",
+			stackLimit: 1,
+			kind: "other",
+			weight: 100,
+			value: 0,
+			opens: "hold-lock"
+		},
+		{
+			id: "bearwards-horn",
+			name: "Bearward's horn",
+			stackLimit: 1,
+			kind: "other",
+			weight: 600,
+			value: 0
 		}
 	]
 }, t = [

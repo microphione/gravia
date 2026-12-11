@@ -463,6 +463,29 @@
       }
     },
     {
+      "id": "the-bearwards-horn",
+      "name": "The Bearward's horn",
+      "giver": "simon",
+      "want": {
+        "item": "bearwards-horn",
+        "count": 1
+      },
+      "minLevel": 11,
+      "reward": {
+        "items": [
+          {
+            "item": "health-potion",
+            "count": 2
+          },
+          {
+            "item": "gold-coin",
+            "count": 200
+          }
+        ],
+        "standing": []
+      }
+    },
+    {
       "id": "claws-for-simon",
       "name": "Claws for Simon",
       "giver": "simon",
@@ -714,6 +737,7 @@
         "the-last-count",
         "goblin-bounty",
         "bones-under-the-hill",
+        "the-bearwards-horn",
         "claws-for-simon",
         "warg-trail",
         "the-maze",

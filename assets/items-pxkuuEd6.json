@@ -94,6 +94,10 @@
     { "id": "masons-maul", "name": "Mason's maul", "stackLimit": 1, "kind": "weapon", "weight": 3200, "value": 600, "attack": { "min": 5, "max": 7 }, "skill": "blunt" },
     { "id": "foremans-tally", "name": "Foreman's tally", "stackLimit": 1, "kind": "other", "weight": 400, "value": 0 },
     { "id": "iron-key", "name": "Iron key", "stackLimit": 1, "kind": "other", "weight": 100, "value": 0, "opens": "iron-lock" },
-    { "id": "shaft-key", "name": "Shaft key", "stackLimit": 1, "kind": "other", "weight": 100, "value": 0, "opens": "shaft-lock" }
+    { "id": "shaft-key", "name": "Shaft key", "stackLimit": 1, "kind": "other", "weight": 100, "value": 0, "opens": "shaft-lock" },
+    { "id": "bearwards-hook-pike", "name": "Bearward's hook-pike", "stackLimit": 1, "kind": "weapon", "weight": 2400, "value": 1200, "attack": { "min": 6, "max": 8 }, "skill": "polearm" },
+    { "id": "hall-key", "name": "Hall key", "stackLimit": 1, "kind": "other", "weight": 100, "value": 0, "opens": "hall-lock" },
+    { "id": "hold-key", "name": "Hold key", "stackLimit": 1, "kind": "other", "weight": 100, "value": 0, "opens": "hold-lock" },
+    { "id": "bearwards-horn", "name": "Bearward's horn", "stackLimit": 1, "kind": "other", "weight": 600, "value": 0 }
   ]
 }

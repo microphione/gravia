@@ -506,6 +506,120 @@
         "recoveryMs": 3000,
         "attacks": [{ "id": "cleaver-sweep", "shape": "line", "length": 3, "width": 3, "delayMs": 2000, "damage": 22 }]
       }
+    },
+    {
+      "id": "hold-sentry",
+      "name": "Hold sentry",
+      "health": 135,
+      "speed": 71,
+      "body": 192,
+      "damage": { "min": 8, "max": 16 },
+      "attackIntervalMs": 2000,
+      "critChance": 10,
+      "pushesParcels": true,
+      "switchesTarget": true,
+      "leashTiles": 7,
+      "noticeTiles": 3,
+      "respawnMs": 600000,
+      "homeWait": true,
+      "experience": 440,
+      "loot": [
+        { "item": "bone-dust", "chance": 70, "count": 1 },
+        { "item": "gold-coin", "chance": 100, "count": 6, "countMax": 18 },
+        { "item": "linen-trousers-2", "chance": 2, "count": 1 }
+      ]
+    },
+    {
+      "id": "war-bear",
+      "name": "War bear",
+      "health": 150,
+      "speed": 79,
+      "body": 192,
+      "damage": { "min": 10, "max": 18 },
+      "attackIntervalMs": 2000,
+      "critChance": 10,
+      "pushesParcels": true,
+      "switchesTarget": true,
+      "leashTiles": 7,
+      "noticeTiles": 4,
+      "respawnMs": 600000,
+      "homeWait": true,
+      "experience": 560,
+      "hide": { "item": "bear-hide", "count": 1 },
+      "loot": [
+        { "item": "bear-claw", "chance": 60, "count": 1 },
+        { "item": "bread", "chance": 40, "count": 1 }
+      ]
+    },
+    {
+      "id": "dungeon-hold-sentry",
+      "name": "Hold sentry",
+      "health": 202,
+      "speed": 71,
+      "body": 192,
+      "damage": { "min": 10, "max": 20 },
+      "attackIntervalMs": 2000,
+      "critChance": 10,
+      "pushesParcels": true,
+      "switchesTarget": true,
+      "leashTiles": 7,
+      "noticeTiles": 3,
+      "respawnMs": 600000,
+      "homeWait": true,
+      "experience": 704,
+      "nameColour": "amber",
+      "loot": [
+        { "item": "bone-dust", "chance": 70, "count": 1 },
+        { "item": "gold-coin", "chance": 100, "count": 6, "countMax": 18 },
+        { "item": "linen-trousers-2", "chance": 2, "count": 1 }
+      ]
+    },
+    {
+      "id": "dungeon-war-bear",
+      "name": "War bear",
+      "health": 225,
+      "speed": 79,
+      "body": 192,
+      "damage": { "min": 13, "max": 23 },
+      "attackIntervalMs": 2000,
+      "critChance": 10,
+      "pushesParcels": true,
+      "switchesTarget": true,
+      "leashTiles": 7,
+      "noticeTiles": 4,
+      "respawnMs": 600000,
+      "homeWait": true,
+      "experience": 896,
+      "nameColour": "amber",
+      "hide": { "item": "bear-hide", "count": 1 },
+      "loot": [
+        { "item": "bear-claw", "chance": 60, "count": 1 },
+        { "item": "bread", "chance": 40, "count": 1 }
+      ]
+    },
+    {
+      "id": "bearward",
+      "name": "Bearward",
+      "health": 420,
+      "speed": 64,
+      "body": 224,
+      "damage": { "min": 12, "max": 22 },
+      "attackIntervalMs": 2000,
+      "critChance": 10,
+      "pushesParcels": true,
+      "switchesTarget": true,
+      "leashTiles": 8,
+      "respawnMs": 1200000,
+      "experience": 1500,
+      "loot": [
+        { "item": "gold-coin", "chance": 100, "count": 40, "countMax": 80 },
+        { "item": "health-potion", "chance": 100, "count": 2 }
+      ],
+      "boss": {
+        "rangeTiles": 3,
+        "recoveryMs": 3000,
+        "attacks": [{ "id": "chain-sweep", "shape": "line", "length": 4, "width": 3, "delayMs": 1800, "damage": 42 }]
+      }
     }
   ]
 }
