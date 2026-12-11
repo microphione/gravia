@@ -301,6 +301,8 @@
     { "id": 311, "name": "hold-flags", "image": "hold-flags", "layer": 0, "blocks": false, "walkCost": 85 },
     { "id": 312, "name": "kennel-straw", "image": "kennel-straw", "layer": 0, "blocks": false, "walkCost": 85 },
     { "id": 313, "name": "chain-post", "image": "chain-post", "layer": 1, "blocks": true },
-    { "id": 314, "name": "hook-board", "image": "hook-board", "layer": 1, "blocks": true }
+    { "id": 314, "name": "hook-board", "image": "hook-board", "layer": 1, "blocks": true },
+    { "id": 315, "name": "kitchen-counter", "image": "kitchen-counter", "layer": 1, "blocks": true, "container": true, "quest": true },
+    { "id": 316, "name": "soup-bowl-table", "image": "soup-bowl-table", "layer": 1, "blocks": true, "container": true, "quest": true }
   ]
 }

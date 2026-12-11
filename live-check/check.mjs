@@ -1018,6 +1018,41 @@ var e = {
 			kind: "other",
 			weight: 600,
 			value: 0
+		},
+		{
+			id: "linen-shirt",
+			name: "Linen shirt",
+			stackLimit: 1,
+			kind: "other",
+			weight: 500,
+			value: 8,
+			slot: "armour",
+			armour: 0,
+			visibility: 65
+		},
+		{
+			id: "chipped-knife",
+			name: "Chipped kitchen knife",
+			stackLimit: 1,
+			kind: "other",
+			weight: 300,
+			value: 0
+		},
+		{
+			id: "kitchen-knife",
+			name: "Kitchen knife",
+			stackLimit: 1,
+			kind: "other",
+			weight: 300,
+			value: 0
+		},
+		{
+			id: "dads-loaf",
+			name: "Dad's loaf",
+			stackLimit: 1,
+			kind: "other",
+			weight: 400,
+			value: 0
 		}
 	]
 }, t = [
@@ -3159,6 +3194,12 @@ var ut = "home-maker", dt = [
 		required: ["lesson", "price"],
 		allowed: ["lesson", "price"],
 		textPrice: !0
+	},
+	"tutorial-end": {
+		...W,
+		required: ["arrival"],
+		allowed: ["arrival"],
+		first: !0
 	}
 }, ht = [
 	"shop",
