@@ -1681,8 +1681,7 @@ function me(e, t) {
 			T
 		].some((e) => e !== void 0) && (t.push(`${o}: a torch tile type cannot also be a door, window, container, bed, herb, node, workplace, depot, gate, stall, quest chest or movable thing.`), s = !1)), L(A) || (t.push(`${o}: a torch tile type needs an "outImage" that is a non-empty string.`), s = !1));
 		let j = e.passable;
-		j !== void 0 && (j === !0 ? w === !0 ? [
-			T,
+		j !== void 0 && (j === !0 ? w !== !0 && T === void 0 ? (t.push(`${o}: "passable" is only for a movable or joined tile type.`), s = !1) : [
 			f,
 			u,
 			p,
@@ -1690,7 +1689,7 @@ function me(e, t) {
 			v,
 			C,
 			k
-		].some((e) => e !== void 0) && (t.push(`${o}: a joined thing, container, door, window, bed, stall, letter box, quest chest or torch cannot be passable.`), s = !1) : (t.push(`${o}: "passable" is only for a movable tile type.`), s = !1) : (t.push(`${o}: "passable" must be true when present.`), s = !1));
+		].some((e) => e !== void 0) && (t.push(`${o}: a container, door, window, bed, stall, letter box, quest chest or torch cannot be passable.`), s = !1) : (t.push(`${o}: "passable" must be true when present.`), s = !1));
 		let N = e.sittable;
 		N !== void 0 && (te.some((e) => e === N) ? j !== !0 && (t.push(`${o}: "sittable" is only for a passable tile type.`), s = !1) : (t.push(`${o}: "sittable" must be "south", "west", "north" or "east".`), s = !1));
 		let ne = e.raises;
