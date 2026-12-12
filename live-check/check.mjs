@@ -3327,7 +3327,7 @@ function qt(e, t, n, r) {
 			K(e, ["type", "min"], a, r);
 			let t = e.min;
 			(typeof t != "number" || !Number.isInteger(t) || t < 1) && r.push(`${a}: "min" must be a whole number of 1 or more.`);
-		} else e.type === "lesson" ? (K(e, ["type", "lesson"], a, r), lt(e.lesson) || r.push(`${a}: "lesson" must be one of ${ct.join(", ")}.`)) : r.push(`${a}: "type" must be "quest", "standing", "level" or "lesson".`);
+		} else e.type === "lesson" ? (K(e, ["type", "lesson"], a, r), lt(e.lesson) || r.push(`${a}: "lesson" must be one of ${ct.join(", ")}.`)) : e.type === "gender" ? (K(e, ["type", "gender"], a, r), e.gender !== "male" && e.gender !== "female" && r.push(`${a}: "gender" must be "male" or "female".`)) : r.push(`${a}: "type" must be "quest", "standing", "level", "lesson" or "gender".`);
 	}) : r.push(`${t}: "requires" must be a list of conditions.`);
 }
 function Jt(e, t) {
