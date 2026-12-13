@@ -306,6 +306,23 @@
     { "id": 316, "name": "soup-bowl-table", "image": "soup-bowl-table", "layer": 1, "blocks": true, "container": true, "quest": true },
     { "id": 317, "name": "stool-west", "image": "stool-west", "layer": 1, "blocks": true, "movable": true, "item": "stool", "turnsTo": 318, "passable": true, "raises": 1, "sittable": "west" },
     { "id": 318, "name": "stool-north", "image": "stool-north", "layer": 1, "blocks": true, "movable": true, "item": "stool", "turnsTo": 319, "passable": true, "raises": 1, "sittable": "north" },
-    { "id": 319, "name": "stool-east", "image": "stool-east", "layer": 1, "blocks": true, "movable": true, "item": "stool", "turnsTo": 122, "passable": true, "raises": 1, "sittable": "east" }
+    { "id": 319, "name": "stool-east", "image": "stool-east", "layer": 1, "blocks": true, "movable": true, "item": "stool", "turnsTo": 122, "passable": true, "raises": 1, "sittable": "east" },
+    { "id": 320, "name": "stove", "image": "stove", "layer": 1, "blocks": true, "turnsTo": 321 },
+    { "id": 321, "name": "stove-west", "image": "stove-west", "layer": 1, "blocks": true, "turnsTo": 322 },
+    { "id": 322, "name": "stove-north", "image": "stove-north", "layer": 1, "blocks": true, "turnsTo": 323 },
+    { "id": 323, "name": "stove-east", "image": "stove-east", "layer": 1, "blocks": true, "turnsTo": 320 },
+    { "id": 324, "name": "cupboard", "image": "cupboard", "layer": 1, "blocks": true, "turnsTo": 325 },
+    { "id": 325, "name": "cupboard-west", "image": "cupboard-west", "layer": 1, "blocks": true, "turnsTo": 326 },
+    { "id": 326, "name": "cupboard-north", "image": "cupboard-north", "layer": 1, "blocks": true, "turnsTo": 327 },
+    { "id": 327, "name": "cupboard-east", "image": "cupboard-east", "layer": 1, "blocks": true, "turnsTo": 324 },
+    { "id": 328, "name": "wardrobe", "image": "wardrobe", "layer": 1, "blocks": true, "container": true, "turnsTo": 329, "quest": true },
+    { "id": 329, "name": "wardrobe-west", "image": "wardrobe-west", "layer": 1, "blocks": true, "container": true, "turnsTo": 330, "quest": true },
+    { "id": 330, "name": "wardrobe-north", "image": "wardrobe-north", "layer": 1, "blocks": true, "container": true, "turnsTo": 331, "quest": true },
+    { "id": 331, "name": "wardrobe-east", "image": "wardrobe-east", "layer": 1, "blocks": true, "container": true, "turnsTo": 328, "quest": true },
+    { "id": 332, "name": "kitchen-shelf", "image": "kitchen-shelf", "layer": 1, "blocks": false, "turnsTo": 333 },
+    { "id": 333, "name": "kitchen-shelf-east", "image": "kitchen-shelf-east", "layer": 1, "blocks": false, "turnsTo": 332 },
+    { "id": 334, "name": "plain-table", "image": "plain-table", "layer": 1, "blocks": true },
+    { "id": 335, "name": "cooking-pot", "image": "cooking-pot", "layer": 1, "blocks": true },
+    { "id": 336, "name": "flower-pot", "image": "flower-pot", "layer": 1, "blocks": true }
   ]
 }

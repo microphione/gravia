@@ -3174,14 +3174,14 @@
           "id": "cheeky-yes",
           "line": "From soup, stale bread and life itself, dear. It is on the counter downstairs, so off to the smith with it.",
           "choices": [
-            { "id": "cheeky-yes-back", "text": "Smith it is.", "effect": "say", "tone": "yes" }
+            { "id": "cheeky-yes-back", "text": "Smith it is.", "effect": "end", "tone": "no" }
           ]
         },
         {
           "id": "ask-yes",
           "line": "Good child. It is on the counter downstairs. Bring it back whole, and I will give you bread for your father.",
           "choices": [
-            { "id": "ask-yes-back", "text": "Whole, I promise.", "effect": "say", "tone": "yes" }
+            { "id": "ask-yes-back", "text": "Whole, I promise.", "effect": "end", "tone": "no" }
           ]
         },
         {
