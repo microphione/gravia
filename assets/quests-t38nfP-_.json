@@ -509,6 +509,29 @@
       }
     },
     {
+      "id": "the-captains-signet",
+      "name": "The captain's signet",
+      "giver": "anselm",
+      "want": {
+        "item": "captains-signet",
+        "count": 1
+      },
+      "minLevel": 13,
+      "reward": {
+        "items": [
+          {
+            "item": "health-potion",
+            "count": 2
+          },
+          {
+            "item": "gold-coin",
+            "count": 250
+          }
+        ],
+        "standing": []
+      }
+    },
+    {
       "id": "warg-trail",
       "name": "The warg trail",
       "giver": "edda",
@@ -796,6 +819,7 @@
         "bones-under-the-hill",
         "the-bearwards-horn",
         "claws-for-simon",
+        "the-captains-signet",
         "warg-trail",
         "the-maze",
         "cairn-lord"

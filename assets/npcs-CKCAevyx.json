@@ -2166,7 +2166,63 @@
           "id": "bones-after",
           "line": "The barrow is quieter, and the dead rest easier.",
           "choices": [
-            { "id": "bones-after-back", "text": "May they rest easy.", "effect": "say", "tone": "yes" }
+            { "id": "crypt-ask", "text": "And below the barrow, brother?", "effect": "say", "tone": "ask", "next": "crypt" },
+            { "id": "bones-after-back", "text": "May they rest easy.", "effect": "say", "tone": "no" }
+          ]
+        },
+        {
+          "id": "crypt",
+          "line": "Under the ruin lies a crypt older than the barrow, child. The Watch was laid there with its captain, and he still wears the signet that sealed them.",
+          "choices": [
+            { "id": "work-offer-crypt", "text": "Can the Watch be laid to rest?", "effect": "say", "tone": "ask", "next": "offer-crypt", "requires": [{ "type": "quest", "quest": "the-captains-signet", "state": "none" }] },
+            { "id": "hand-in-crypt", "text": "The captain's signet, brother.", "effect": "quest-done", "tone": "yes", "quest": "the-captains-signet", "next": "crypt-thanks", "requires": [{ "type": "quest", "quest": "the-captains-signet", "state": "active" }] },
+            { "id": "after-crypt", "text": "Is the crypt quiet now?", "effect": "say", "tone": "ask", "next": "crypt-after", "requires": [{ "type": "quest", "quest": "the-captains-signet", "state": "done" }] },
+            { "id": "crypt-back", "text": "Not yet, brother.", "effect": "say", "tone": "no" }
+          ]
+        },
+        {
+          "id": "offer-crypt",
+          "line": "It is a deep and dark place, child, and its captain is no common foe.",
+          "choices": [
+            { "id": "offer-more-crypt", "text": "Where is the way down?", "effect": "say", "tone": "ask", "next": "offer-more-crypt" },
+            { "id": "ask-cheeky-crypt", "text": "A captain, a crypt, a signet. A quiet afternoon.", "effect": "quest-start", "tone": "cheeky", "next": "cheeky-yes-crypt", "quest": "the-captains-signet", "requires": [{ "type": "level", "min": 13 }, { "type": "quest", "quest": "bones-under-the-hill", "state": "done" }, { "type": "quest", "quest": "the-captains-signet", "state": "none" }] },
+            { "id": "ask-crypt", "text": "I will bring the signet.", "effect": "quest-start", "tone": "yes", "next": "crypt-yes", "quest": "the-captains-signet", "requires": [{ "type": "level", "min": 13 }, { "type": "quest", "quest": "bones-under-the-hill", "state": "done" }, { "type": "quest", "quest": "the-captains-signet", "state": "none" }] },
+            { "id": "offer-no-crypt", "text": "Let me ready myself first.", "effect": "say", "tone": "no" }
+          ]
+        },
+        {
+          "id": "offer-more-crypt",
+          "line": "An iron door in the east wall of the ruin on Watch Hill. Bring me the captain's signet, and take a torch to the hall of lamps.",
+          "choices": [
+            { "id": "offer-more-crypt-back", "text": "I see.", "effect": "say", "tone": "yes", "next": "offer-crypt" }
+          ]
+        },
+        {
+          "id": "cheeky-yes-crypt",
+          "line": "Quiet, child, but not empty. The iron door is in the east wall of the ruin; bring me the captain's signet.",
+          "choices": [
+            { "id": "cheeky-yes-crypt-back", "text": "I will see to it.", "effect": "say", "tone": "yes" }
+          ]
+        },
+        {
+          "id": "crypt-yes",
+          "line": "The iron door is in the east wall of the ruin on Watch Hill. Bring me the captain's signet, and the Watch shall have its names.",
+          "choices": [
+            { "id": "crypt-yes-back", "text": "I will go down.", "effect": "say", "tone": "yes" }
+          ]
+        },
+        {
+          "id": "crypt-thanks",
+          "line": "The Watch rests, and its names are in the book. Take these potions and coins, child, with my blessing.",
+          "choices": [
+            { "id": "crypt-thanks-back", "text": "Peace to them, and to you.", "effect": "say", "tone": "yes" }
+          ]
+        },
+        {
+          "id": "crypt-after",
+          "line": "The crypt is quiet, and the lamps may go out in their own time.",
+          "choices": [
+            { "id": "crypt-after-back", "text": "I see.", "effect": "say", "tone": "yes" }
           ]
         },
         {

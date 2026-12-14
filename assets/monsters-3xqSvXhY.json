@@ -620,6 +620,185 @@
         "recoveryMs": 3000,
         "attacks": [{ "id": "chain-sweep", "shape": "line", "length": 4, "width": 3, "delayMs": 1800, "damage": 42 }]
       }
+    },
+    {
+      "id": "cairn-walker",
+      "name": "Cairn walker",
+      "health": 150,
+      "speed": 71,
+      "body": 192,
+      "damage": { "min": 10, "max": 18 },
+      "attackIntervalMs": 2000,
+      "critChance": 10,
+      "pushesParcels": true,
+      "switchesTarget": true,
+      "leashTiles": 7,
+      "noticeTiles": 4,
+      "respawnMs": 600000,
+      "homeWait": true,
+      "experience": 600,
+      "loot": [
+        { "item": "bone-dust", "chance": 70, "count": 1 },
+        { "item": "gold-coin", "chance": 100, "count": 8, "countMax": 24 },
+        { "item": "leather-cap-2", "chance": 3, "count": 1 }
+      ]
+    },
+    {
+      "id": "grave-hound",
+      "name": "Grave hound",
+      "health": 95,
+      "speed": 114,
+      "body": 144,
+      "damage": { "min": 8, "max": 15 },
+      "attackIntervalMs": 2000,
+      "critChance": 10,
+      "pushesParcels": false,
+      "switchesTarget": true,
+      "leashTiles": 8,
+      "noticeTiles": 6,
+      "respawnMs": 600000,
+      "homeWait": true,
+      "experience": 380,
+      "loot": [
+        { "item": "gold-coin", "chance": 100, "count": 4, "countMax": 12 },
+        { "item": "bone-dust", "chance": 40, "count": 1 }
+      ]
+    },
+    {
+      "id": "tomb-brute",
+      "name": "Tomb brute",
+      "health": 170,
+      "speed": 57,
+      "body": 224,
+      "damage": { "min": 11, "max": 18 },
+      "attackIntervalMs": 2000,
+      "critChance": 10,
+      "pushesParcels": true,
+      "switchesTarget": true,
+      "leashTiles": 6,
+      "noticeTiles": 3,
+      "respawnMs": 600000,
+      "homeWait": true,
+      "experience": 720,
+      "loot": [
+        { "item": "gold-coin", "chance": 100, "count": 15, "countMax": 40 },
+        { "item": "bone-dust", "chance": 40, "count": 1 },
+        { "item": "plank-shield-2", "chance": 3, "count": 1 }
+      ]
+    },
+    {
+      "id": "dungeon-cairn-walker",
+      "name": "Cairn walker",
+      "health": 225,
+      "speed": 71,
+      "body": 192,
+      "damage": { "min": 13, "max": 23 },
+      "attackIntervalMs": 2000,
+      "critChance": 10,
+      "pushesParcels": true,
+      "switchesTarget": true,
+      "leashTiles": 7,
+      "noticeTiles": 4,
+      "respawnMs": 600000,
+      "homeWait": true,
+      "experience": 960,
+      "nameColour": "amber",
+      "loot": [
+        { "item": "bone-dust", "chance": 70, "count": 1 },
+        { "item": "gold-coin", "chance": 100, "count": 8, "countMax": 24 },
+        { "item": "leather-cap-2", "chance": 3, "count": 1 }
+      ]
+    },
+    {
+      "id": "dungeon-grave-hound",
+      "name": "Grave hound",
+      "health": 142,
+      "speed": 114,
+      "body": 144,
+      "damage": { "min": 10, "max": 19 },
+      "attackIntervalMs": 2000,
+      "critChance": 10,
+      "pushesParcels": false,
+      "switchesTarget": true,
+      "leashTiles": 8,
+      "noticeTiles": 6,
+      "respawnMs": 600000,
+      "homeWait": true,
+      "experience": 608,
+      "nameColour": "amber",
+      "loot": [
+        { "item": "gold-coin", "chance": 100, "count": 4, "countMax": 12 },
+        { "item": "bone-dust", "chance": 40, "count": 1 }
+      ]
+    },
+    {
+      "id": "dungeon-tomb-brute",
+      "name": "Tomb brute",
+      "health": 255,
+      "speed": 57,
+      "body": 224,
+      "damage": { "min": 14, "max": 23 },
+      "attackIntervalMs": 2000,
+      "critChance": 10,
+      "pushesParcels": true,
+      "switchesTarget": true,
+      "leashTiles": 6,
+      "noticeTiles": 3,
+      "respawnMs": 600000,
+      "homeWait": true,
+      "experience": 1152,
+      "nameColour": "amber",
+      "loot": [
+        { "item": "gold-coin", "chance": 100, "count": 15, "countMax": 40 },
+        { "item": "bone-dust", "chance": 40, "count": 1 },
+        { "item": "plank-shield-2", "chance": 3, "count": 1 }
+      ]
+    },
+    {
+      "id": "cairn-warden",
+      "name": "Cairn warden",
+      "health": 120,
+      "speed": 57,
+      "body": 256,
+      "damage": { "min": 0, "max": 0 },
+      "attackIntervalMs": 2000,
+      "critChance": 10,
+      "pushesParcels": true,
+      "switchesTarget": true,
+      "leashTiles": 3,
+      "noticeTiles": 6,
+      "respawnMs": 1200000,
+      "experience": 400,
+      "loot": [{ "item": "gold-coin", "chance": 100, "count": 10, "countMax": 30 }],
+      "boss": {
+        "rangeTiles": 6,
+        "recoveryMs": 4500,
+        "attacks": [{ "id": "lane-slam", "shape": "line", "length": 6, "width": 3, "delayMs": 1500, "damage": 30 }]
+      }
+    },
+    {
+      "id": "cairn-captain",
+      "name": "Cairn captain",
+      "health": 430,
+      "speed": 64,
+      "body": 224,
+      "damage": { "min": 14, "max": 24 },
+      "attackIntervalMs": 2000,
+      "critChance": 10,
+      "pushesParcels": true,
+      "switchesTarget": true,
+      "leashTiles": 8,
+      "respawnMs": 1200000,
+      "experience": 2400,
+      "loot": [
+        { "item": "gold-coin", "chance": 100, "count": 50, "countMax": 90 },
+        { "item": "health-potion", "chance": 100, "count": 3 }
+      ],
+      "boss": {
+        "rangeTiles": 3,
+        "recoveryMs": 3000,
+        "attacks": [{ "id": "halberd-sweep", "shape": "line", "length": 5, "width": 3, "delayMs": 1700, "damage": 46 }]
+      }
     }
   ]
 }

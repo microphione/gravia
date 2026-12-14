@@ -1053,6 +1053,36 @@ var e = {
 			kind: "other",
 			weight: 400,
 			value: 0
+		},
+		{
+			id: "captains-warhammer",
+			name: "Captain's warhammer",
+			stackLimit: 1,
+			kind: "weapon",
+			skill: "blunt",
+			attack: {
+				min: 6,
+				max: 8
+			},
+			weight: 3e3,
+			value: 1200
+		},
+		{
+			id: "crypt-key",
+			name: "Crypt key",
+			stackLimit: 1,
+			kind: "other",
+			weight: 100,
+			value: 0,
+			opens: "crypt-lock"
+		},
+		{
+			id: "captains-signet",
+			name: "Captain's signet",
+			stackLimit: 1,
+			kind: "other",
+			weight: 100,
+			value: 0
 		}
 	]
 }, t = [

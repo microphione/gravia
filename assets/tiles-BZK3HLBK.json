@@ -323,6 +323,9 @@
     { "id": 333, "name": "kitchen-shelf-east", "image": "kitchen-shelf-east", "layer": 1, "blocks": false, "turnsTo": 332 },
     { "id": 334, "name": "plain-table", "image": "plain-table", "layer": 1, "blocks": true },
     { "id": 335, "name": "cooking-pot", "image": "cooking-pot", "layer": 1, "blocks": true },
-    { "id": 336, "name": "flower-pot", "image": "flower-pot", "layer": 1, "blocks": true }
+    { "id": 336, "name": "flower-pot", "image": "flower-pot", "layer": 1, "blocks": true },
+    { "id": 337, "name": "crypt-gate", "image": "crypt-gate", "layer": 1, "blocks": true, "gate": true },
+    { "id": 338, "name": "crypt-flags", "image": "crypt-flags", "layer": 0, "blocks": false, "walkCost": 85 },
+    { "id": 339, "name": "ossuary-floor", "image": "ossuary-floor", "layer": 0, "blocks": false, "walkCost": 85 }
   ]
 }
