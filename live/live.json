@@ -1,12 +1,12 @@
 {
   "format": 3,
-  "rev": 55,
-  "savedAt": "2026-12-14T13:08:13.325Z",
+  "rev": 56,
+  "savedAt": "2026-12-14T15:49:28.234Z",
   "by": "script",
-  "note": "T-243: the third dungeon (the Crypt of the Cairn Watch, levels 13-15)",
+  "note": "T-325: Mum's meal lies on a plain table (the soup bowl chest 316 removed)",
   "files": {
-    "maps/test.json": "ca67a6f6ff74d14fd5a39dd2ad25140a8045b878d651a91571b22370edc0eb16",
-    "tiles.json": "ec2568c44be3fcdff319b097de6d7dd792fe7dfd9277184cde996efeef989b73",
+    "maps/test.json": "32c8388772c36fa8aec157e3be27018bab457e5d5bf5aef0e1ca01fe2ee2c15f",
+    "tiles.json": "d778b122fdf31163288ffd806db8ff488d1783aa271ed9761f075a73dfcd7b08",
     "monsters.json": "c463b63498c9902a976635c985f62c8d78692ea4ef3f7662c9a65f91e4f354f5",
     "npcs.json": "29d1833f148ef53d410ba3ea74a37a53717130121a054af9c40172fe01cdf38f",
     "quests.json": "be50729980f75298956281b8ca9ad514c141b8ddc7b6ee7e0cf5c7b4193d9fe2"
