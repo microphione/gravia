@@ -3973,7 +3973,8 @@ X("type", {
 		text: wn(200)
 	},
 	ping: {},
-	command: { command: Yn }
+	command: { command: Yn },
+	bye: {}
 });
 var Xn = J(0, 2 ** 53 - 1);
 X("type", {
