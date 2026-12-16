@@ -3938,6 +3938,7 @@ var Nn = J(1, hn), Z = J(0, gn), Pn = J(0, 54), Fn = J(0, 49), Q = wn(64), In = 
 	action: Q,
 	choice: Q,
 	at: Rn,
+	room: J(1, 8),
 	target: Tn(Nn),
 	stance: Y(["sword", "shield"]),
 	sneak: Y([!0, !1]),
