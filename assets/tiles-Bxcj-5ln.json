@@ -57,7 +57,7 @@
     { "id": 55, "name": "stone-door-h-south", "image": "stone-door-h-closed", "layer": 1, "blocks": true, "opens": "door", "openImage": "stone-door-h-open", "swing": "south" },
     { "id": 56, "name": "house-door-v-east", "image": "house-door-v-closed", "layer": 1, "blocks": true, "opens": "door", "openImage": "house-door-v-open", "swing": "east" },
     { "id": 57, "name": "stone-door-v-east", "image": "stone-door-v-closed", "layer": 1, "blocks": true, "opens": "door", "openImage": "stone-door-v-open", "swing": "east" },
-    { "id": 58, "name": "bed", "image": "bed", "layer": 1, "blocks": true, "bed": true },
+    { "id": 58, "name": "bed", "image": "bed", "layer": 1, "blocks": true, "bed": true, "turnsTo": 340 },
     { "id": 59, "name": "stash", "image": "stash", "layer": 1, "blocks": true, "container": true, "movable": true, "turnsTo": 283, "raises": 1 },
     { "id": 60, "name": "portal-pad", "image": "portal-pad", "layer": 0, "blocks": false },
     { "id": 61, "name": "for-sale-sign", "image": "house-sign", "layer": 1, "blocks": true },
@@ -325,6 +325,9 @@
     { "id": 336, "name": "flower-pot", "image": "flower-pot", "layer": 1, "blocks": true },
     { "id": 337, "name": "crypt-gate", "image": "crypt-gate", "layer": 1, "blocks": true, "gate": true },
     { "id": 338, "name": "crypt-flags", "image": "crypt-flags", "layer": 0, "blocks": false, "walkCost": 85 },
-    { "id": 339, "name": "ossuary-floor", "image": "ossuary-floor", "layer": 0, "blocks": false, "walkCost": 85 }
+    { "id": 339, "name": "ossuary-floor", "image": "ossuary-floor", "layer": 0, "blocks": false, "walkCost": 85 },
+    { "id": 340, "name": "bed-west", "image": "bed-west", "layer": 1, "blocks": true, "bed": true, "turnsTo": 341 },
+    { "id": 341, "name": "bed-north", "image": "bed-north", "layer": 1, "blocks": true, "bed": true, "turnsTo": 342 },
+    { "id": 342, "name": "bed-east", "image": "bed-east", "layer": 1, "blocks": true, "bed": true, "turnsTo": 58 }
   ]
 }

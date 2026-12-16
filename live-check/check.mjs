@@ -3849,6 +3849,7 @@ var Nn = J(1, hn), Z = J(0, gn), Pn = J(0, 54), Fn = J(0, 49), Q = wn(64), In = 
 		to: Pn
 	},
 	active: { slot: J(0, 4) },
+	eat: { slot: Pn },
 	withdraw: {
 		from: Fn,
 		to: Pn,
