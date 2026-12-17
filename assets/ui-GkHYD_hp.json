@@ -1,0 +1,2612 @@
+{
+  "format": 1,
+  "entries": {
+    "account.bad-code": {
+      "en": "That reset code is wrong or has run out. Ask the owner for a new one.",
+      "text": "Ten kod resetu jest błędny lub wygasł. Poproś właściciela o nowy."
+    },
+    "account.bad-token": {
+      "en": "Your login has run out. Log in again.",
+      "text": "Twoje logowanie wygasło. Zaloguj się ponownie."
+    },
+    "account.created": {
+      "en": "Your account is created. Log in.",
+      "text": "Twoje konto zostało założone. Zaloguj się."
+    },
+    "account.failed": {
+      "en": "Something went wrong. Try again.",
+      "text": "Coś poszło nie tak. Spróbuj ponownie."
+    },
+    "account.forbidden": {
+      "en": "The server does not accept this page.",
+      "text": "Serwer nie przyjmuje tej strony."
+    },
+    "account.forgot-sent": {
+      "en": "Now ask the game's owner for a reset code. Enter it here with a new password.",
+      "text": "Teraz poproś właściciela gry o kod resetu. Wpisz go tutaj razem z nowym hasłem."
+    },
+    "account.has-character": {
+      "en": "This account already has a character. Log in again.",
+      "text": "To konto ma już postać. Zaloguj się ponownie."
+    },
+    "account.invalid-email": {
+      "en": "That e-mail address does not look right.",
+      "text": "Ten adres e-mail wygląda niepoprawnie."
+    },
+    "account.invalid-login": {
+      "en": "The login is not allowed.",
+      "text": "Ten login jest niedozwolony."
+    },
+    "account.invalid-name": {
+      "en": "That name is not allowed.",
+      "text": "To imię jest niedozwolone."
+    },
+    "account.invalid-password": {
+      "en": "The password is not allowed.",
+      "text": "To hasło jest niedozwolone."
+    },
+    "account.login-failed": {
+      "en": "Wrong login or password.",
+      "text": "Błędny login lub hasło."
+    },
+    "account.login-problem": {
+      "en": "The login needs {min} to {max} letters, digits or _.",
+      "text": "Login musi mieć od {min} do {max} liter, cyfr lub _."
+    },
+    "account.login-taken": {
+      "en": "That login is already taken.",
+      "text": "Ten login jest już zajęty."
+    },
+    "account.name-taken": {
+      "en": "That name is taken. Choose another.",
+      "text": "To imię jest zajęte. Wybierz inne."
+    },
+    "account.need-code": {
+      "en": "Type the reset code.",
+      "text": "Wpisz kod resetu."
+    },
+    "account.need-login": {
+      "en": "Type your login.",
+      "text": "Wpisz swój login."
+    },
+    "account.need-password": {
+      "en": "Type your password.",
+      "text": "Wpisz swoje hasło."
+    },
+    "account.need-who": {
+      "en": "Type your login or e-mail.",
+      "text": "Wpisz login lub e-mail."
+    },
+    "account.password-problem": {
+      "en": "The password needs 1 to {max} characters.",
+      "text": "Hasło musi mieć od 1 do {max} znaków."
+    },
+    "account.rate-limited": {
+      "en": "Too many tries. Wait a minute and try again.",
+      "text": "Za wiele prób. Odczekaj minutę i spróbuj znowu."
+    },
+    "account.reset-done": {
+      "en": "Your password is changed. Log in with the new password.",
+      "text": "Twoje hasło zostało zmienione. Zaloguj się nowym hasłem."
+    },
+    "account.unavailable": {
+      "en": "The server is not available. Try again later.",
+      "text": "Serwer jest niedostępny. Spróbuj później."
+    },
+    "achievements.always": {
+      "en": "Always",
+      "text": "Zawsze"
+    },
+    "achievements.default-description": {
+      "en": "The look you start with.",
+      "text": "Wygląd, z którym zaczynasz."
+    },
+    "achievements.green-companion": {
+      "en": "Green companion",
+      "text": "Zielony towarzysz"
+    },
+    "achievements.reached": {
+      "en": "Reached",
+      "text": "Osiągnięte"
+    },
+    "boat.arrives": {
+      "en": "Arrives in {time}",
+      "text": "Przypływa za {time}"
+    },
+    "boat.departs": {
+      "en": "Departs in {time}",
+      "text": "Odpływa za {time}"
+    },
+    "build.door": {
+      "en": "Make door",
+      "text": "Zrób drzwi"
+    },
+    "build.face-bed": {
+      "en": "Face the bed",
+      "text": "Stań przodem do łóżka"
+    },
+    "build.face-stairs": {
+      "en": "Face the stairs",
+      "text": "Stań przodem do schodów"
+    },
+    "build.keep-bed": {
+      "en": "Keep the bed here",
+      "text": "Zostaw łóżko tutaj"
+    },
+    "build.keep-stairs": {
+      "en": "Keep the stairs here",
+      "text": "Zostaw schody tutaj"
+    },
+    "build.pick-bed": {
+      "en": "Pick up the bed",
+      "text": "Podnieś łóżko"
+    },
+    "build.pick-stairs": {
+      "en": "Pick up the stairs",
+      "text": "Podnieś schody"
+    },
+    "build.put-bed": {
+      "en": "Put the bed here",
+      "text": "Postaw łóżko tutaj"
+    },
+    "build.put-stairs": {
+      "en": "Put the stairs here",
+      "text": "Postaw schody tutaj"
+    },
+    "build.remove": {
+      "en": "Remove",
+      "text": "Usuń"
+    },
+    "build.wall": {
+      "en": "Build wall",
+      "text": "Zbuduj ścianę"
+    },
+    "build.window": {
+      "en": "Make window",
+      "text": "Zrób okno"
+    },
+    "button.attack": {
+      "en": "Attack",
+      "text": "Atakuj"
+    },
+    "button.use": {
+      "en": "Use",
+      "text": "Użyj"
+    },
+    "choice.board": {
+      "en": "Board",
+      "text": "Wsiądź"
+    },
+    "choice.brew": {
+      "en": "Brew",
+      "text": "Warz"
+    },
+    "choice.build": {
+      "en": "Build",
+      "text": "Buduj"
+    },
+    "choice.chop": {
+      "en": "Chop",
+      "text": "Zetnij"
+    },
+    "choice.climb": {
+      "en": "Climb",
+      "text": "Przejdź"
+    },
+    "choice.climb-up": {
+      "en": "Climb up",
+      "text": "Wejdź wyżej"
+    },
+    "choice.close": {
+      "en": "Close",
+      "text": "Zamknij"
+    },
+    "choice.eat": {
+      "en": "Eat",
+      "text": "Jedz"
+    },
+    "choice.enter": {
+      "en": "Enter",
+      "text": "Wejdź"
+    },
+    "choice.forge": {
+      "en": "Forge",
+      "text": "Kuj"
+    },
+    "choice.get-off": {
+      "en": "Get off",
+      "text": "Wysiądź"
+    },
+    "choice.jump-down": {
+      "en": "Jump down",
+      "text": "Zeskocz"
+    },
+    "choice.jump-down-loss": {
+      "en": "Jump down ({percent} %)",
+      "text": "Zeskocz ({percent} %)"
+    },
+    "choice.leave": {
+      "en": "Leave",
+      "text": "Wyjdź"
+    },
+    "choice.light": {
+      "en": "Light",
+      "text": "Zapal"
+    },
+    "choice.mine": {
+      "en": "Mine",
+      "text": "Kop"
+    },
+    "choice.open": {
+      "en": "Open",
+      "text": "Otwórz"
+    },
+    "choice.pick": {
+      "en": "Pick",
+      "text": "Zerwij"
+    },
+    "choice.put-out": {
+      "en": "Put out",
+      "text": "Zgaś"
+    },
+    "choice.rotate": {
+      "en": "Rotate",
+      "text": "Obróć"
+    },
+    "choice.sew": {
+      "en": "Sew",
+      "text": "Szyj"
+    },
+    "choice.shutter": {
+      "en": "Shutter",
+      "text": "Zasłoń"
+    },
+    "choice.sit": {
+      "en": "Sit",
+      "text": "Usiądź"
+    },
+    "choice.skin": {
+      "en": "Skin",
+      "text": "Oskóruj"
+    },
+    "choice.sleep": {
+      "en": "Sleep",
+      "text": "Śpij"
+    },
+    "choice.stall": {
+      "en": "Stall",
+      "text": "Stragan"
+    },
+    "choice.talk": {
+      "en": "Talk",
+      "text": "Mów"
+    },
+    "choice.unshutter": {
+      "en": "Unshutter",
+      "text": "Odsłoń"
+    },
+    "daily.claimed-today": {
+      "en": "Claimed today",
+      "text": "Odebrano dziś"
+    },
+    "daily.footer": {
+      "en": "A new task at 4:00",
+      "text": "Nowe zadanie o 4:00"
+    },
+    "daily.reward-item": {
+      "en": "{count} {name}",
+      "text": "{count} {name}"
+    },
+    "daily.reward-xp": {
+      "en": "{percent} % experience",
+      "text": "{percent} % doświadczenia"
+    },
+    "daily.title-bring": {
+      "en": "Bring {count} {what}",
+      "text": "Przynieś: {count} {what}"
+    },
+    "daily.title-kill": {
+      "en": "Kill {count} {what}",
+      "text": "Zabij: {count} {what}"
+    },
+    "death.died": {
+      "en": "You died.",
+      "text": "{g:Zginąłeś|Zginęłaś}."
+    },
+    "death.items": {
+      "en": "Your items are in your corpse where you fell.",
+      "text": "Twoje rzeczy leżą w zwłokach tam, gdzie {g:padłeś|padłaś}."
+    },
+    "death.items-named": {
+      "en": "Your items ({items}) are in your corpse where you fell.",
+      "text": "Twoje rzeczy ({items}) leżą w zwłokach tam, gdzie {g:padłeś|padłaś}."
+    },
+    "death.lost-experience": {
+      "en": "You lost {count} experience.",
+      "text": "{g:Straciłeś|Straciłaś} {count} doświadczenia."
+    },
+    "death.skull": {
+      "en": "Your skull cost you everything you carried.",
+      "text": "Czaszka kosztowała cię wszystko, co {g:niosłeś|niosłaś}."
+    },
+    "death.spared": {
+      "en": "Your warding charm kept all your items and is gone.",
+      "text": "Twój amulet ochronny zachował wszystkie twoje rzeczy i przepadł."
+    },
+    "dungeon.band": {
+      "en": "For levels {min} to {max}",
+      "text": "Dla poziomów od {min} do {max}"
+    },
+    "dungeon.cleared#few": {
+      "en": "Cleared, back in {count} days",
+      "text": "Oczyszczone, wróci za {count} dni"
+    },
+    "dungeon.cleared#many": {
+      "en": "Cleared, back in {count} days",
+      "text": "Oczyszczone, wróci za {count} dni"
+    },
+    "dungeon.cleared#one": {
+      "en": "Cleared, back in {count} day",
+      "text": "Oczyszczone, wróci za {count} dzień"
+    },
+    "dungeon.cleared#other": {
+      "en": "Cleared, back in {count} days",
+      "text": "Oczyszczone, wróci za {count} dnia"
+    },
+    "dungeon.section": {
+      "en": "Dungeon, section {section} of {count}",
+      "text": "Loch, część {section} z {count}"
+    },
+    "edit.page-achievements": {
+      "en": "Achievements",
+      "text": "Osiągnięcia"
+    },
+    "edit.page-chest": {
+      "en": "Chest",
+      "text": "Skrzynia"
+    },
+    "edit.page-conversation": {
+      "en": "Conversation",
+      "text": "Rozmowa"
+    },
+    "edit.page-daily": {
+      "en": "Daily task",
+      "text": "Zadanie dnia"
+    },
+    "edit.page-death": {
+      "en": "You are dead",
+      "text": "Nie żyjesz"
+    },
+    "edit.page-equipment": {
+      "en": "Equipment",
+      "text": "Ekwipunek"
+    },
+    "edit.page-guide": {
+      "en": "Guide",
+      "text": "Przewodnik"
+    },
+    "edit.page-houses": {
+      "en": "House list",
+      "text": "Lista domu"
+    },
+    "edit.page-hud": {
+      "en": "HUD",
+      "text": "HUD"
+    },
+    "edit.page-map": {
+      "en": "Map",
+      "text": "Mapa"
+    },
+    "edit.page-parcel-label": {
+      "en": "Parcel address",
+      "text": "Adres paczki"
+    },
+    "edit.page-quests": {
+      "en": "Quests",
+      "text": "Zadania"
+    },
+    "edit.page-rest": {
+      "en": "Rest",
+      "text": "Odpoczynek"
+    },
+    "edit.page-settings": {
+      "en": "Settings",
+      "text": "Ustawienia"
+    },
+    "edit.page-skills": {
+      "en": "Skills",
+      "text": "Postać"
+    },
+    "edit.page-stall": {
+      "en": "Stall",
+      "text": "Stragan"
+    },
+    "edit.page-store": {
+      "en": "Store",
+      "text": "Sklep"
+    },
+    "edit.page-trade": {
+      "en": "Trade",
+      "text": "Handel"
+    },
+    "edit.page-trainer": {
+      "en": "Trainer",
+      "text": "Trener"
+    },
+    "faction.village": {
+      "en": "village",
+      "text": "wioska"
+    },
+    "hint.attack": {
+      "en": "Attack",
+      "text": "Atakuj"
+    },
+    "hint.attack-name": {
+      "en": "Attack {name}",
+      "text": "Atakuj: {name}"
+    },
+    "hint.board": {
+      "en": "Board the {name}",
+      "text": "Wsiądź: {name}"
+    },
+    "hint.brew": {
+      "en": "Brew {name}",
+      "text": "Uwarz: {name}"
+    },
+    "hint.build": {
+      "en": "Build {name}",
+      "text": "Zbuduj: {name}"
+    },
+    "hint.cancel-building": {
+      "en": "Cancel building",
+      "text": "Anuluj budowę"
+    },
+    "hint.chop": {
+      "en": "Chop {name}",
+      "text": "Zetnij: {name}"
+    },
+    "hint.climb-through": {
+      "en": "Climb through the {name}",
+      "text": "Przejdź przez: {name}"
+    },
+    "hint.climb-up": {
+      "en": "Climb up {name}",
+      "text": "Wejdź po: {name}"
+    },
+    "hint.close": {
+      "en": "Close {name}",
+      "text": "Zamknij: {name}"
+    },
+    "hint.douse": {
+      "en": "Put out the {name}",
+      "text": "Zgaś: {name}"
+    },
+    "hint.drink": {
+      "en": "Drink {name}",
+      "text": "Wypij: {name}"
+    },
+    "hint.eat": {
+      "en": "Eat {name}",
+      "text": "Zjedz: {name}"
+    },
+    "hint.enter-arena": {
+      "en": "Enter arena",
+      "text": "Wejdź na arenę"
+    },
+    "hint.enter-dungeon": {
+      "en": "Enter dungeon",
+      "text": "Wejdź do lochu"
+    },
+    "hint.forge": {
+      "en": "Forge {name}",
+      "text": "Wykuj: {name}"
+    },
+    "hint.get-off": {
+      "en": "Get off the {name}",
+      "text": "Wysiądź: {name}"
+    },
+    "hint.go-through": {
+      "en": "Go through the {name}",
+      "text": "Przejdź przez: {name}"
+    },
+    "hint.jump-down": {
+      "en": "Jump down {name}",
+      "text": "Zeskocz: {name}"
+    },
+    "hint.key": {
+      "en": "{key}: {text}",
+      "text": "{key}: {text}"
+    },
+    "hint.learn-by-working": {
+      "en": "Learn {lesson} by working for {giver}",
+      "text": "Nauka: {lesson}, praca dla: {giver}"
+    },
+    "hint.learn-from": {
+      "en": "Learn {lesson} from {teacher}",
+      "text": "Nauka: {lesson}, nauczyciel: {teacher}"
+    },
+    "hint.leave-arena": {
+      "en": "Leave arena",
+      "text": "Opuść arenę"
+    },
+    "hint.leave-dungeon": {
+      "en": "Leave dungeon",
+      "text": "Wyjdź z lochu"
+    },
+    "hint.light": {
+      "en": "Light the {name}",
+      "text": "Zapal: {name}"
+    },
+    "hint.mine": {
+      "en": "Mine {name}",
+      "text": "Kop: {name}"
+    },
+    "hint.need-item": {
+      "en": "{count} {name}",
+      "text": "{count} {name}"
+    },
+    "hint.needs": {
+      "en": "Needs {list}",
+      "text": "Potrzeba: {list}"
+    },
+    "hint.no-room-for": {
+      "en": "No room for {name}",
+      "text": "Brak miejsca: {name}"
+    },
+    "hint.not-learned": {
+      "en": "Not learned yet",
+      "text": "Jeszcze nie umiesz"
+    },
+    "hint.open": {
+      "en": "Open {name}",
+      "text": "Otwórz: {name}"
+    },
+    "hint.open-list": {
+      "en": "Open list",
+      "text": "Otwórz listę"
+    },
+    "hint.pick": {
+      "en": "Pick {name}",
+      "text": "Zerwij: {name}"
+    },
+    "hint.rotate": {
+      "en": "Rotate {name}",
+      "text": "Obróć: {name}"
+    },
+    "hint.sew": {
+      "en": "Sew {name}",
+      "text": "Uszyj: {name}"
+    },
+    "hint.shutter": {
+      "en": "Shutter {name}",
+      "text": "Zasłoń: {name}"
+    },
+    "hint.sit": {
+      "en": "Sit {name}",
+      "text": "Usiądź: {name}"
+    },
+    "hint.skin": {
+      "en": "Skin {name}",
+      "text": "Oskóruj: {name}"
+    },
+    "hint.sleep-in": {
+      "en": "Sleep in {name}",
+      "text": "Prześpij się: {name}"
+    },
+    "hint.stop": {
+      "en": "Stop",
+      "text": "Stop"
+    },
+    "hint.talk-to": {
+      "en": "Talk to {name}",
+      "text": "Rozmowa: {name}"
+    },
+    "hint.tame": {
+      "en": "Tame",
+      "text": "Oswój"
+    },
+    "hint.tame-name": {
+      "en": "Tame {name}",
+      "text": "Oswój: {name}"
+    },
+    "hint.unshutter": {
+      "en": "Unshutter {name}",
+      "text": "Odsłoń: {name}"
+    },
+    "houses.pick-player": {
+      "en": "Pick a player to test.",
+      "text": "Wybierz osobę do testu."
+    },
+    "houses.tab-blocked": {
+      "en": "Blocked",
+      "text": "Zablokowani"
+    },
+    "houses.tab-co-owners": {
+      "en": "Co-owners",
+      "text": "Współwłaściciele"
+    },
+    "houses.tab-invited": {
+      "en": "Invited",
+      "text": "Zaproszeni"
+    },
+    "houses.verdict-blocked": {
+      "en": "Blocked",
+      "text": "Zablokowany"
+    },
+    "houses.verdict-enter": {
+      "en": "May enter",
+      "text": "Może wejść"
+    },
+    "houses.verdict-line": {
+      "en": "{name}: {verdict}",
+      "text": "{name}: {verdict}"
+    },
+    "houses.verdict-not-invited": {
+      "en": "Not invited",
+      "text": "Niezaproszony"
+    },
+    "learn.and": {
+      "en": "{list} and {last}",
+      "text": "{list} i {last}"
+    },
+    "learn.brewing": {
+      "en": "brew",
+      "text": "warzyć"
+    },
+    "learn.herbalism": {
+      "en": "pick herbs",
+      "text": "zbierać zioła"
+    },
+    "learn.merging": {
+      "en": "merge",
+      "text": "łączyć"
+    },
+    "learn.mining": {
+      "en": "mine",
+      "text": "kopać rudę"
+    },
+    "learn.skinning": {
+      "en": "skin",
+      "text": "skórować"
+    },
+    "learn.smithing": {
+      "en": "forge",
+      "text": "kuć"
+    },
+    "learn.sneaking": {
+      "en": "sneak",
+      "text": "skradać się"
+    },
+    "learn.tailoring": {
+      "en": "sew",
+      "text": "szyć"
+    },
+    "learn.woodcutting": {
+      "en": "cut wood",
+      "text": "ścinać drewno"
+    },
+    "learn.you-can": {
+      "en": "You can {abilities} now",
+      "text": "Potrafisz już: {abilities}"
+    },
+    "lesson.brewing": {
+      "en": "brewing",
+      "text": "warzenie"
+    },
+    "lesson.herbalism": {
+      "en": "herbalism",
+      "text": "zielarstwo"
+    },
+    "lesson.merging": {
+      "en": "merging",
+      "text": "łączenie"
+    },
+    "lesson.mining": {
+      "en": "mining",
+      "text": "górnictwo"
+    },
+    "lesson.skinning": {
+      "en": "skinning",
+      "text": "skórowanie"
+    },
+    "lesson.smithing": {
+      "en": "smithing",
+      "text": "kowalstwo"
+    },
+    "lesson.sneaking": {
+      "en": "sneaking",
+      "text": "skradanie się"
+    },
+    "lesson.tailoring": {
+      "en": "tailoring",
+      "text": "krawiectwo"
+    },
+    "lesson.woodcutting": {
+      "en": "woodcutting",
+      "text": "drwalstwo"
+    },
+    "level.arena": {
+      "en": "Arena",
+      "text": "Arena"
+    },
+    "level.cellar": {
+      "en": "Cellar {number}",
+      "text": "Piwnica {number}"
+    },
+    "level.floor": {
+      "en": "Floor {number}",
+      "text": "Piętro {number}"
+    },
+    "level.ground": {
+      "en": "Ground",
+      "text": "Parter"
+    },
+    "look.corpse": {
+      "en": "Corpse",
+      "text": "Zwłoki"
+    },
+    "look.health": {
+      "en": "Health: {percent} %",
+      "text": "Zdrowie: {percent} %"
+    },
+    "look.level": {
+      "en": "Level: {level}",
+      "text": "Poziom: {level}"
+    },
+    "look.player": {
+      "en": "Player",
+      "text": "Gracz"
+    },
+    "look.unknown": {
+      "en": "Unknown",
+      "text": "Nieznane"
+    },
+    "menu.attack": {
+      "en": "Attack",
+      "text": "Atakuj"
+    },
+    "menu.hide-look": {
+      "en": "Hide look",
+      "text": "Ukryj wygląd"
+    },
+    "menu.look": {
+      "en": "Look",
+      "text": "Obejrzyj"
+    },
+    "menu.open": {
+      "en": "Open",
+      "text": "Otwórz"
+    },
+    "menu.show-look": {
+      "en": "Show look",
+      "text": "Pokaż wygląd"
+    },
+    "menu.use": {
+      "en": "Use",
+      "text": "Użyj"
+    },
+    "name.backpack": {
+      "en": "Backpack",
+      "text": "Plecak"
+    },
+    "name.chest": {
+      "en": "Chest",
+      "text": "Skrzynia"
+    },
+    "name.depot": {
+      "en": "Depot",
+      "text": "Depozyt"
+    },
+    "note.art-failed": {
+      "en": "Some pictures did not load. Reload the page.",
+      "text": "Część obrazków się nie wczytała. Odśwież stronę."
+    },
+    "note.guide-gone": {
+      "en": "The guide has gone home. Come back after 8:00.",
+      "text": "Przewodnik poszedł do domu. Wróć po 8:00."
+    },
+    "note.locked": {
+      "en": "It is locked.",
+      "text": "Zamknięte na klucz."
+    },
+    "note.locked-chest": {
+      "en": "It will not open.",
+      "text": "Nie otwiera się."
+    },
+    "note.locked-key": {
+      "en": "This door must be opened with its key.",
+      "text": "Te drzwi trzeba otworzyć kluczem."
+    },
+    "note.map-new-unusable": {
+      "en": "A new map (version {rev}) could not be used.",
+      "text": "Nie można użyć nowej mapy (wersja {rev}).",
+      "draft": true
+    },
+    "note.map-updated": {
+      "en": "The map was updated. Reloading in 5 s.",
+      "text": "Mapa została zaktualizowana. Przeładowanie za 5 s.",
+      "draft": true
+    },
+    "note.outfit-worn": {
+      "en": "Wearing {name}.",
+      "text": "Nosisz strój: {name}.",
+      "draft": true
+    },
+    "note.respawn": {
+      "en": "You will wake up here.",
+      "text": "Obudzisz się tutaj."
+    },
+    "note.shove-ammo": {
+      "en": "Out of pebbles.",
+      "text": "Brak kamyków."
+    },
+    "note.shove-barred": {
+      "en": "Barred from protection zones: {time}.",
+      "text": "Wstęp do stref ochronnych wzbroniony: {time}."
+    },
+    "note.shove-budge": {
+      "en": "It will not budge.",
+      "text": "Ani drgnie."
+    },
+    "note.shove-far": {
+      "en": "Step next to it.",
+      "text": "Podejdź bliżej."
+    },
+    "note.shove-fed": {
+      "en": "You are full.",
+      "text": "{g:Jesteś syty|Jesteś syta}."
+    },
+    "note.shove-fit": {
+      "en": "It will not fit.",
+      "text": "To się nie zmieści."
+    },
+    "note.shove-full": {
+      "en": "No room.",
+      "text": "Brak miejsca."
+    },
+    "note.shove-heavy": {
+      "en": "Too heavy.",
+      "text": "Za ciężkie."
+    },
+    "note.shove-mana": {
+      "en": "Not enough mana.",
+      "text": "Za mało many."
+    },
+    "note.shove-push": {
+      "en": "Cannot push there.",
+      "text": "Nie można tam popchnąć."
+    },
+    "note.shove-put": {
+      "en": "Cannot put it there.",
+      "text": "Nie można tego tu położyć."
+    },
+    "note.shove-sale": {
+      "en": "Nothing can be left in a house for sale.",
+      "text": "W domu na sprzedaż nic nie można zostawić."
+    },
+    "note.shove-throw": {
+      "en": "Cannot throw there.",
+      "text": "Nie można tam rzucić."
+    },
+    "note.shove-wait": {
+      "en": "Not so fast.",
+      "text": "Nie tak szybko."
+    },
+    "note.shove-zone": {
+      "en": "No fighting in a protection zone.",
+      "text": "W strefie ochronnej nie wolno walczyć."
+    },
+    "note.stairs-shut": {
+      "en": "Wear all three pieces before you go down.",
+      "text": "Załóż wszystkie trzy części, zanim zejdziesz."
+    },
+    "note.stall-busy": {
+      "en": "Another player has this stand.",
+      "text": "Ten stragan zajmuje ktoś inny."
+    },
+    "note.stall-closed": {
+      "en": "The stall is closed.",
+      "text": "Stragan jest zamknięty."
+    },
+    "note.stall-coins": {
+      "en": "Not enough coins.",
+      "text": "Za mało monet."
+    },
+    "note.stall-count": {
+      "en": "Not that many.",
+      "text": "Nie ma tyle."
+    },
+    "note.stall-depot": {
+      "en": "No room in the depot.",
+      "text": "Brak miejsca w depozycie."
+    },
+    "note.stall-full": {
+      "en": "The stall has no room for another line.",
+      "text": "Stragan nie ma miejsca na kolejną pozycję."
+    },
+    "note.stall-kind": {
+      "en": "That cannot be sold at a stall.",
+      "text": "Tego nie można sprzedać na straganie."
+    },
+    "note.stall-line": {
+      "en": "Sold out.",
+      "text": "Wyprzedane."
+    },
+    "note.stall-name": {
+      "en": "Choose a name first.",
+      "text": "Najpierw wybierz nazwę."
+    },
+    "note.stall-own": {
+      "en": "You cannot buy from your own stall.",
+      "text": "Nie możesz kupować na własnym straganie."
+    },
+    "note.stall-owner": {
+      "en": "This is not your stall.",
+      "text": "To nie twój stragan."
+    },
+    "note.stall-price": {
+      "en": "The price changed.",
+      "text": "Cena się zmieniła."
+    },
+    "note.stall-room": {
+      "en": "No room.",
+      "text": "Brak miejsca."
+    },
+    "note.stall-second": {
+      "en": "You have a stall already. Close it to set out another.",
+      "text": "Masz już stragan. Zamknij go, by wystawić drugi."
+    },
+    "note.stall-settled-closed": {
+      "en": "Your stall has closed. What was left is in your depot.",
+      "text": "Twój stragan został zamknięty. Reszta jest w depozycie."
+    },
+    "note.stall-settled-full": {
+      "en": "Your stall waits for room in your depot. Until then you cannot set out a second stall.",
+      "text": "Twój stragan czeka na miejsce w depozycie. Do tego czasu nie możesz wystawić drugiego."
+    },
+    "note.stall-slot": {
+      "en": "There is nothing in that slot.",
+      "text": "W tym miejscu nic nie ma."
+    },
+    "note.stall-sold": {
+      "en": "Sold {count} {item} for {gold} {coin}.",
+      "text": "Sprzedano {count} {item} za {gold} {coin}."
+    },
+    "note.stall-stall": {
+      "en": "There is no stall here.",
+      "text": "Nie ma tu straganu."
+    },
+    "note.stall-stand": {
+      "en": "Face a stall stand.",
+      "text": "Stań przodem do straganu."
+    },
+    "note.stall-weight": {
+      "en": "Too heavy.",
+      "text": "Za ciężkie."
+    },
+    "note.work-full": {
+      "en": "No room.",
+      "text": "Brak miejsca."
+    },
+    "note.work-herb": {
+      "en": "The herb crumbled in your hands.",
+      "text": "Ziele rozsypało się w twoich rękach."
+    },
+    "note.work-ore": {
+      "en": "The ore was spoiled.",
+      "text": "Ruda się zepsuła."
+    },
+    "note.work-skin": {
+      "en": "The hide was ruined.",
+      "text": "Skóra została zniszczona."
+    },
+    "note.work-wood": {
+      "en": "The wood was rotten.",
+      "text": "Drewno było zgniłe."
+    },
+    "note.worker-away": {
+      "en": "The worker is not at your house.",
+      "text": "Robotnika nie ma w twoim domu."
+    },
+    "note.worker-comes": {
+      "en": "The worker comes in.",
+      "text": "Robotnik wchodzi."
+    },
+    "note.worker-gone": {
+      "en": "The worker has gone home.",
+      "text": "Robotnik poszedł do domu."
+    },
+    "note.world-refresh": {
+      "en": "The world refreshes in one minute.",
+      "text": "Świat odświeży się za minutę.",
+      "draft": true
+    },
+    "offline.dropped": {
+      "en": "Backpack full, lost: {lost}.",
+      "text": "Plecak pełny, utracono: {lost}."
+    },
+    "offline.experience": {
+      "en": "{count} experience",
+      "text": "{count} doświadczenia"
+    },
+    "offline.item": {
+      "en": "{count} x {name}",
+      "text": "{count} x {name}"
+    },
+    "offline.note": {
+      "en": "While you were away: {parts}.",
+      "text": "Podczas twojej nieobecności: {parts}."
+    },
+    "offline.tries": {
+      "en": "{count} {skill} tries",
+      "text": "{count} prób ({skill})"
+    },
+    "parcel.address": {
+      "en": "{name}, {town}",
+      "text": "{name}, {town}"
+    },
+    "parcel.contents": {
+      "en": "The parcel holds something that cannot be sent. It stays on the box. Pick it up, or it will be lost when the game reloads or the day turns.",
+      "text": "W paczce jest coś, czego nie można wysłać. Zostaje na pudle. Podnieś ją, bo przepadnie po przeładowaniu gry lub zmianie dnia."
+    },
+    "parcel.depot-full": {
+      "en": "That depot is full. The parcel stays on the box. Pick it up, or it will be lost when the game reloads or the day turns.",
+      "text": "Ten depozyt jest pełny. Paczka zostaje na pudle. Podnieś ją, bo przepadnie po przeładowaniu gry lub zmianie dnia."
+    },
+    "parcel.no-address-yet": {
+      "en": "No address yet",
+      "text": "Jeszcze bez adresu"
+    },
+    "parcel.no-label": {
+      "en": "The parcel has no address. It stays on the box. Pick it up, or it will be lost when the game reloads or the day turns.",
+      "text": "Paczka nie ma adresu. Zostaje na pudle. Podnieś ją, bo przepadnie po przeładowaniu gry lub zmianie dnia."
+    },
+    "parcel.no-town": {
+      "en": "There is no such town. The parcel stays on the box. Pick it up, or it will be lost when the game reloads or the day turns.",
+      "text": "Nie ma takiego miasta. Paczka zostaje na pudle. Podnieś ją, bo przepadnie po przeładowaniu gry lub zmianie dnia."
+    },
+    "parcel.nobody": {
+      "en": "Nobody of that name lives in {town}. The parcel stays on the box. Pick it up, or it will be lost when the game reloads or the day turns.",
+      "text": "Nikt o tym imieniu nie mieszka w mieście: {town}. Paczka zostaje na pudle. Podnieś ją, bo przepadnie po przeładowaniu gry lub zmianie dnia."
+    },
+    "parcel.sent": {
+      "en": "Sent",
+      "text": "Wysłano"
+    },
+    "parcel.sent-on": {
+      "en": "The parcel is on its way to {town}.",
+      "text": "Paczka jest w drodze do: {town}."
+    },
+    "parcel.sent-to": {
+      "en": "Sent to {address}",
+      "text": "Wysłano do: {address}"
+    },
+    "parcel.to": {
+      "en": "To: {address}",
+      "text": "Do: {address}"
+    },
+    "profession.mage": {
+      "en": "Mage",
+      "text": "Mag"
+    },
+    "profession.rogue": {
+      "en": "Rogue",
+      "text": "Łotrzyk"
+    },
+    "profession.villager": {
+      "en": "Peasant",
+      "text": "Chłop"
+    },
+    "profession.warrior": {
+      "en": "Warrior",
+      "text": "Wojownik"
+    },
+    "quests.empty-done": {
+      "en": "No quest done yet.",
+      "text": "Brak ukończonych zadań."
+    },
+    "quests.empty-progress": {
+      "en": "No quest in progress.",
+      "text": "Brak zadań w toku."
+    },
+    "quests.giver-level": {
+      "en": "{giver} · level {level}",
+      "text": "{giver} · poziom {level}"
+    },
+    "quests.step-bring": {
+      "en": "Bring {giver} {count} {item} ({held}/{count})",
+      "text": "{giver}: przynieś {count} {item} ({held}/{count})"
+    },
+    "quests.step-show": {
+      "en": "Show {giver} {count} {item} ({held}/{count})",
+      "text": "{giver}: pokaż {count} {item} ({held}/{count})"
+    },
+    "quests.tab-done": {
+      "en": "Done",
+      "text": "Ukończone"
+    },
+    "quests.tab-progress": {
+      "en": "In progress",
+      "text": "W toku"
+    },
+    "rest.gather": {
+      "en": "Gather",
+      "text": "Zbieranie"
+    },
+    "rest.hours#few": {
+      "en": "{count} hours",
+      "text": "{count} godziny"
+    },
+    "rest.hours#many": {
+      "en": "{count} hours",
+      "text": "{count} godzin"
+    },
+    "rest.hours#one": {
+      "en": "{count} hour",
+      "text": "{count} godzina"
+    },
+    "rest.hours#other": {
+      "en": "{count} hours",
+      "text": "{count} godziny"
+    },
+    "rest.hunt": {
+      "en": "Hunt",
+      "text": "Polowanie"
+    },
+    "rest.train": {
+      "en": "Train",
+      "text": "Trening"
+    },
+    "route.blocked": {
+      "en": "The way is blocked.",
+      "text": "Droga jest zablokowana."
+    },
+    "route.danger": {
+      "en": "Something noticed you.",
+      "text": "Coś cię zauważyło."
+    },
+    "route.door": {
+      "en": "A door is closed.",
+      "text": "Drzwi są zamknięte."
+    },
+    "route.unknown": {
+      "en": "You do not know the way.",
+      "text": "Nie znasz drogi."
+    },
+    "route.way": {
+      "en": "No way there.",
+      "text": "Nie ma tam drogi."
+    },
+    "shop.ask": {
+      "en": "{name}, please.",
+      "text": "{name}, poproszę."
+    },
+    "shop.detail-held": {
+      "en": "{after}, {count} held",
+      "text": "{after}, masz: {count}"
+    },
+    "shop.done": {
+      "en": "Done.",
+      "text": "Gotowe."
+    },
+    "shop.fee": {
+      "en": "{fee} {coin}",
+      "text": "{fee} {coin}"
+    },
+    "shop.leave-say": {
+      "en": "That is all.",
+      "text": "To wszystko."
+    },
+    "shop.nothing-to-mend": {
+      "en": "You have nothing I can mend.",
+      "text": "Nie masz nic, co mógłbym naprawić."
+    },
+    "shop.trader-has-only": {
+      "en": "The trader has only {left} left.",
+      "text": "Kupiec ma tylko {left}."
+    },
+    "skill.blade": {
+      "en": "Bladework",
+      "text": "Szermierka"
+    },
+    "skill.blunt": {
+      "en": "Maces",
+      "text": "Maczugi"
+    },
+    "skill.distance": {
+      "en": "Archery",
+      "text": "Łucznictwo"
+    },
+    "skill.fist": {
+      "en": "Brawling",
+      "text": "Bijatyka"
+    },
+    "skill.healing": {
+      "en": "Mending",
+      "text": "Leczenie"
+    },
+    "skill.magic": {
+      "en": "Arcana",
+      "text": "Arkana"
+    },
+    "skill.polearm": {
+      "en": "Polearms",
+      "text": "Drzewce"
+    },
+    "skill.shield": {
+      "en": "Shielding",
+      "text": "Tarcza"
+    },
+    "skills.days-hours": {
+      "en": "{days} d {hours} h",
+      "text": "{days} d {hours} h"
+    },
+    "skills.experience": {
+      "en": "{experience} / {next}",
+      "text": "{experience} / {next}"
+    },
+    "skills.experience-max": {
+      "en": "{experience} (max level)",
+      "text": "{experience} (maks. poziom)"
+    },
+    "skills.level": {
+      "en": "Level {level}",
+      "text": "Poziom {level}"
+    },
+    "skills.line": {
+      "en": "{label} {value}",
+      "text": "{label} {value}"
+    },
+    "skills.row-capacity": {
+      "en": "Capacity",
+      "text": "Udźwig"
+    },
+    "skills.row-deaths": {
+      "en": "Deaths",
+      "text": "Zgony"
+    },
+    "skills.row-experience": {
+      "en": "Experience",
+      "text": "Doświadczenie"
+    },
+    "skills.row-food-left": {
+      "en": "Food left",
+      "text": "Zapas jedzenia"
+    },
+    "skills.row-hardcore": {
+      "en": "Hardcore",
+      "text": "Hardcore"
+    },
+    "skills.row-level": {
+      "en": "Level",
+      "text": "Poziom"
+    },
+    "skills.row-month": {
+      "en": "this month",
+      "text": "w tym miesiącu"
+    },
+    "skills.row-profession": {
+      "en": "Profession",
+      "text": "Profesja"
+    },
+    "skills.row-skull": {
+      "en": "Skull",
+      "text": "Czaszka"
+    },
+    "skills.row-unjustified": {
+      "en": "Unjustified today",
+      "text": "Bezprawne dziś"
+    },
+    "skills.row-week": {
+      "en": "this week",
+      "text": "w tym tygodniu"
+    },
+    "skills.row-yes": {
+      "en": "yes",
+      "text": "tak"
+    },
+    "skills.section-extra": {
+      "en": "Extra skills",
+      "text": "Dodatkowe umiejętności"
+    },
+    "skills.section-profession": {
+      "en": "Profession",
+      "text": "Profesja"
+    },
+    "skills.section-skills": {
+      "en": "Skills",
+      "text": "Umiejętności"
+    },
+    "skills.section-skulls": {
+      "en": "Skulls",
+      "text": "Czaszki"
+    },
+    "skills.section-statuses": {
+      "en": "Statuses",
+      "text": "Stany"
+    },
+    "skills.skull-left": {
+      "en": "{skull}, {time} left",
+      "text": "{skull}, zostało {time}"
+    },
+    "skills.skull-none": {
+      "en": "none",
+      "text": "brak"
+    },
+    "skills.sneaking": {
+      "en": "Sneaking",
+      "text": "Skradanie"
+    },
+    "skills.time-left": {
+      "en": "{time} left",
+      "text": "zostało {time}"
+    },
+    "skills.until-eat": {
+      "en": "until you eat",
+      "text": "do posiłku"
+    },
+    "skills.value": {
+      "en": "{level} ({percent} %)",
+      "text": "{level} ({percent} %)"
+    },
+    "skills.value-max": {
+      "en": "{level} (max)",
+      "text": "{level} (maks.)"
+    },
+    "skills.visibility": {
+      "en": "Visibility {value}",
+      "text": "Widoczność {value}"
+    },
+    "skull.black": {
+      "en": "black",
+      "text": "czarna"
+    },
+    "skull.red": {
+      "en": "red",
+      "text": "czerwona"
+    },
+    "skull.white": {
+      "en": "white",
+      "text": "biała"
+    },
+    "smith.already-best": {
+      "en": "Already the best",
+      "text": "Już najlepsze"
+    },
+    "smith.held": {
+      "en": "{count} x {name}",
+      "text": "{count} x {name}"
+    },
+    "smith.need-two": {
+      "en": "Need two",
+      "text": "Potrzeba dwóch"
+    },
+    "smith.no-coins": {
+      "en": "Not enough coins",
+      "text": "Za mało monet"
+    },
+    "smith.no-room": {
+      "en": "No room",
+      "text": "Brak miejsca"
+    },
+    "smith.row-held": {
+      "en": "{name} x{count}",
+      "text": "{name} x{count}"
+    },
+    "stall.hint-choose": {
+      "en": "Choose a line to buy from.",
+      "text": "Wybierz pozycję do kupienia."
+    },
+    "stall.hint-closed": {
+      "en": "Closed. The gold waits for room in the depot.",
+      "text": "Zamknięty. Złoto czeka na miejsce w depozycie."
+    },
+    "stall.hint-empty": {
+      "en": "Nothing is on sale here.",
+      "text": "Nic tu nie jest na sprzedaż."
+    },
+    "stall.hint-full": {
+      "en": "Every line is taken. Take one back to set out another.",
+      "text": "Wszystkie pozycje są zajęte. Zabierz jedną, by wystawić inną."
+    },
+    "stall.hint-more": {
+      "en": "Tap or drag another stack to add a line.",
+      "text": "Stuknij lub przeciągnij kolejny stos, by dodać pozycję."
+    },
+    "stall.hint-set": {
+      "en": "Tap a stack in your backpack, or drag it here, to set it out.",
+      "text": "Stuknij stos w plecaku lub przeciągnij go tutaj, by go wystawić."
+    },
+    "stall.title-free": {
+      "en": "Free stand",
+      "text": "Wolne stanowisko"
+    },
+    "stall.title-of": {
+      "en": "{owner}'s stall",
+      "text": "Stragan: {owner}"
+    },
+    "stall.title-of-unknown": {
+      "en": "Stall's stall",
+      "text": "Stragan nieznajomego"
+    },
+    "stall.title-own": {
+      "en": "Your stall",
+      "text": "Twój stragan"
+    },
+    "status.battle-text": {
+      "en": "a monster is after you.",
+      "text": "ściga cię potwór."
+    },
+    "status.battle-title": {
+      "en": "In battle",
+      "text": "W bitwie"
+    },
+    "status.fed-text": {
+      "en": "you deal 10 % more damage.",
+      "text": "zadajesz o 10 % więcej obrażeń."
+    },
+    "status.fed-title": {
+      "en": "Fed",
+      "text": "Sytość"
+    },
+    "status.fight-text": {
+      "en": "protection zones are barred.",
+      "text": "strefy ochronne są zamknięte."
+    },
+    "status.fight-title": {
+      "en": "In a fight",
+      "text": "W walce"
+    },
+    "status.hungry-text": {
+      "en": "you deal 10 % less damage. Eat something.",
+      "text": "zadajesz o 10 % mniej obrażeń. Zjedz coś."
+    },
+    "status.hungry-title": {
+      "en": "Hungry",
+      "text": "Głód"
+    },
+    "status.poison-text": {
+      "en": "you lose 1 life every second, and it can kill you. Nothing cures it yet.",
+      "text": "tracisz 1 życie na sekundę i może cię to zabić. Na razie nic tego nie leczy."
+    },
+    "status.poison-title": {
+      "en": "Poisoned",
+      "text": "Zatrucie"
+    },
+    "status.protection-text": {
+      "en": "nobody can attack you here, and you cannot attack.",
+      "text": "nikt nie może cię tu zaatakować, a ty nie możesz atakować."
+    },
+    "status.protection-title": {
+      "en": "Protection zone",
+      "text": "Strefa ochronna"
+    },
+    "status.starving-text": {
+      "en": "you lose life every second, down to 1, and do not regain it. You deal 10 % less damage. Eat something.",
+      "text": "tracisz życie co sekundę, aż do 1, i nie odzyskujesz go. Zadajesz o 10 % mniej obrażeń. Zjedz coś."
+    },
+    "status.starving-title": {
+      "en": "Starving",
+      "text": "Wygłodzenie"
+    },
+    "status.tooltip": {
+      "en": "{title}: {text}",
+      "text": "{title}: {text}"
+    },
+    "store.bonus": {
+      "en": "+{percent} %",
+      "text": "+{percent} %"
+    },
+    "store.bought": {
+      "en": "Bought {name}.",
+      "text": "Kupiono: {name}."
+    },
+    "store.granted": {
+      "en": "{diamonds} diamonds added. {banner}.",
+      "text": "Dodano {diamonds} diamentów. {banner}."
+    },
+    "store.outfit-question": {
+      "en": "Buy {name} for {price} diamonds? You will have {left} left.",
+      "text": "Kupić {name} za {price} diamentów? Zostanie ci {left}."
+    },
+    "store.outfit-unknown": {
+      "en": "That outfit is not for sale.",
+      "text": "Tego stroju nie ma na sprzedaż."
+    },
+    "store.owned": {
+      "en": "You already own {name}.",
+      "text": "Już posiadasz: {name}."
+    },
+    "store.pack-question": {
+      "en": "Get {diamonds} diamonds (example price {price})? {banner}. You will have {total}.",
+      "text": "Zdobyć {diamonds} diamentów (przykładowa cena {price})? {banner}. Będziesz mieć {total}."
+    },
+    "store.pack-unknown": {
+      "en": "That pack is not for sale.",
+      "text": "Tego pakietu nie ma na sprzedaż."
+    },
+    "store.poor": {
+      "en": "Not enough diamonds. Tap Get diamonds.",
+      "text": "Za mało diamentów. Dotknij Zdobądź diamenty."
+    },
+    "store.test-banner": {
+      "en": "TEST MODE: nothing is charged",
+      "text": "TRYB TESTOWY: nic nie jest pobierane"
+    },
+    "store.wallet-full": {
+      "en": "A wallet holds at most {cap} diamonds.",
+      "text": "Portfel mieści najwyżej {cap} diamentów."
+    },
+    "talk.a-lesson": {
+      "en": "a lesson",
+      "text": "lekcja"
+    },
+    "talk.a-little-while": {
+      "en": "a little while",
+      "text": "chwilę"
+    },
+    "talk.and": {
+      "en": "{first} and {second}",
+      "text": "{first} i {second}"
+    },
+    "talk.does-board": {
+      "en": "You get a ticket for the boat that leaves in {departure}.",
+      "text": "Dostajesz bilet na łódź, która odpływa za {departure}."
+    },
+    "talk.does-buy": {
+      "en": "You buy this house; the house agent takes it over.",
+      "text": "Kupujesz ten dom; zajmuje się tym pośrednik."
+    },
+    "talk.does-depart": {
+      "en": "You leave the island for good and cannot come back.",
+      "text": "Opuszczasz wyspę na zawsze i nie możesz wrócić."
+    },
+    "talk.does-floor-down": {
+      "en": "Digs a floor below the house for {price} gold.",
+      "text": "Kopie piętro pod domem za {price} złota."
+    },
+    "talk.does-floor-drop-down": {
+      "en": "Fills the lowest floor in for {price} gold. It must be empty.",
+      "text": "Zasypuje najniższe piętro za {price} złota. Musi być puste."
+    },
+    "talk.does-floor-drop-up": {
+      "en": "Takes the top floor away for {price} gold. It must be empty.",
+      "text": "Zabiera najwyższe piętro za {price} złota. Musi być puste."
+    },
+    "talk.does-floor-up": {
+      "en": "Builds a floor above the house for {price} gold.",
+      "text": "Buduje piętro nad domem za {price} złota."
+    },
+    "talk.does-give-up": {
+      "en": "You give this house up; its things go to your depot and no gold comes back.",
+      "text": "Oddajesz ten dom; jego rzeczy trafiają do twojego depozytu, a złoto nie wraca."
+    },
+    "talk.does-maker-visit": {
+      "en": "The worker comes to your house.",
+      "text": "Robotnik przychodzi do twojego domu."
+    },
+    "talk.does-merge": {
+      "en": "Shows what can be merged.",
+      "text": "Pokazuje, co można połączyć."
+    },
+    "talk.does-move-bed": {
+      "en": "You pick up the bed and put it down: {price} gold.",
+      "text": "Podnosisz łóżko i stawiasz je: {price} złota."
+    },
+    "talk.does-move-it": {
+      "en": "You pick up it: {price} gold.",
+      "text": "Podnosisz to i stawiasz: {price} złota."
+    },
+    "talk.does-move-stairs": {
+      "en": "You pick up the stairs and put them down: {price} gold.",
+      "text": "Podnosisz schody i stawiasz je: {price} złota."
+    },
+    "talk.does-teach": {
+      "en": "Teaches you {lesson}.",
+      "text": "Uczy cię: {lesson}."
+    },
+    "talk.does-teach-price": {
+      "en": "Teaches you {lesson} for {price} zloty.",
+      "text": "Uczy cię: {lesson} za {price} złotych."
+    },
+    "talk.does-trade": {
+      "en": "Shows the goods.",
+      "text": "Pokazuje towary."
+    },
+    "talk.does-travel": {
+      "en": "Takes you across to the other island.",
+      "text": "Zabiera cię na drugą wyspę."
+    },
+    "talk.item-count": {
+      "en": "{count} x {name}",
+      "text": "{count} x {name}"
+    },
+    "talk.more-houses": {
+      "en": "More houses.",
+      "text": "Więcej domów."
+    },
+    "talk.quest-give": {
+      "en": "Give {want}. Reward: {reward}.",
+      "text": "Oddaj {want}. Nagroda: {reward}."
+    },
+    "talk.quest-need": {
+      "en": "You need {want}; you have {have}.",
+      "text": "Potrzebujesz: {want}; masz: {have}."
+    },
+    "talk.quest-next": {
+      "en": "Now bring me {want}. Reward: {reward}.",
+      "text": "Teraz przynieś mi {want}. Nagroda: {reward}."
+    },
+    "talk.quest-reward": {
+      "en": "Reward: {reward}.",
+      "text": "Nagroda: {reward}."
+    },
+    "talk.quest-show": {
+      "en": "Show {want}; you keep them.",
+      "text": "Pokaż {want}; zatrzymasz to."
+    },
+    "talk.quest-start": {
+      "en": "Bring me {want}. Reward: {reward}.",
+      "text": "Przynieś mi {want}. Nagroda: {reward}."
+    },
+    "talk.quest-start-staged": {
+      "en": "First show me {first}. Then bring me {want}. Reward: {reward}.",
+      "text": "Najpierw pokaż mi {first}. Potem przynieś mi {want}. Nagroda: {reward}."
+    },
+    "talk.reward-learn": {
+      "en": "you learn {lessons}",
+      "text": "nauczysz się: {lessons}"
+    },
+    "talk.reward-standing": {
+      "en": "{faction} standing {amount}",
+      "text": "pozycja ({faction}) {amount}"
+    },
+    "trade.bought": {
+      "en": "Bought {count} {name}.",
+      "text": "Kupiono {count} {name}."
+    },
+    "trade.carried": {
+      "en": "{count} {coin}",
+      "text": "{count} {coin}"
+    },
+    "trade.failed": {
+      "en": "That did not go through.",
+      "text": "To się nie udało."
+    },
+    "trade.mining": {
+      "en": "Mining",
+      "text": "Górnictwo"
+    },
+    "trade.money": {
+      "en": "{carried} · {purse}",
+      "text": "{carried} · {purse}"
+    },
+    "trade.order-name": {
+      "en": "Name",
+      "text": "Nazwa"
+    },
+    "trade.order-price": {
+      "en": "Price",
+      "text": "Cena"
+    },
+    "trade.order-weight": {
+      "en": "Weight",
+      "text": "Waga"
+    },
+    "trade.pays-up-to": {
+      "en": "trader pays up to {amount}",
+      "text": "kupiec płaci do {amount}"
+    },
+    "trade.skinning": {
+      "en": "Skinning",
+      "text": "Skórowanie"
+    },
+    "trade.smithing": {
+      "en": "Smithing",
+      "text": "Kowalstwo"
+    },
+    "trade.sold": {
+      "en": "Sold {count} {name} for {total} {coin}.",
+      "text": "Sprzedano {count} {name} za {total} {coin}."
+    },
+    "trade.tailoring": {
+      "en": "Tailoring",
+      "text": "Krawiectwo"
+    },
+    "trade.totals": {
+      "en": "{amount} x {price} = {total} {coin} · {weight} kg",
+      "text": "{amount} x {price} = {total} {coin} · {weight} kg"
+    },
+    "trade.woodcutting": {
+      "en": "Woodcutting",
+      "text": "Drwalstwo"
+    },
+    "trainer.come-back": {
+      "en": "Come back at level {level} to change your profession.",
+      "text": "Wróć na poziomie {level}, by zmienić profesję."
+    },
+    "trainer.come-closer": {
+      "en": "Come closer to the trainer.",
+      "text": "Podejdź bliżej do trenera."
+    },
+    "trainer.name": {
+      "en": "Trainer",
+      "text": "Trener"
+    },
+    "trainer.time-passed": {
+      "en": "The time to change your profession has passed.",
+      "text": "Czas na zmianę profesji minął."
+    },
+    "ui.achievements.close": {
+      "en": "Close achievements",
+      "text": "Zamknij osiągnięcia"
+    },
+    "ui.achievements.companions": {
+      "en": "Companions",
+      "text": "Towarzysze"
+    },
+    "ui.achievements.follow": {
+      "en": "Follow",
+      "text": "Podążaj"
+    },
+    "ui.achievements.follows": {
+      "en": "Follows",
+      "text": "Podąża"
+    },
+    "ui.achievements.locked": {
+      "en": "Locked: {name}",
+      "text": "Zablokowane: {name}"
+    },
+    "ui.achievements.title": {
+      "en": "Achievements",
+      "text": "Osiągnięcia"
+    },
+    "ui.achievements.wear": {
+      "en": "Wear: {name}",
+      "text": "Załóż: {name}"
+    },
+    "ui.achievements.worn": {
+      "en": "Worn: {name}",
+      "text": "Założono: {name}"
+    },
+    "ui.boot.failed": {
+      "en": "The game could not start: {reason}",
+      "text": "Nie udało się uruchomić gry: {reason}",
+      "draft": true
+    },
+    "ui.boot.items-unusable": {
+      "en": "The items file cannot be used:",
+      "text": "Nie można użyć pliku przedmiotów:",
+      "draft": true
+    },
+    "ui.boot.loading": {
+      "en": "Loading",
+      "text": "Wczytywanie",
+      "draft": true
+    },
+    "ui.boot.map-unusable": {
+      "en": "The map from the map maker cannot be played:",
+      "text": "Nie można grać na mapie z edytora map:",
+      "draft": true
+    },
+    "ui.boot.monsters-unusable": {
+      "en": "The monsters from the map maker cannot be used:",
+      "text": "Nie można użyć potworów z edytora map:",
+      "draft": true
+    },
+    "ui.boot.preview-late": {
+      "en": "No map came from the map maker. Open this page with the \"Open in the game\" button of the map maker, or reload the map maker tab and press it again.",
+      "text": "Z edytora map nie przyszła żadna mapa. Otwórz tę stronę przyciskiem \"Open in the game\" w edytorze map albo odśwież kartę edytora map i naciśnij go jeszcze raz.",
+      "draft": true
+    },
+    "ui.boot.preview-no-opener": {
+      "en": "This page shows a map from the map maker: open it with \"Open in the game\" there.",
+      "text": "Ta strona pokazuje mapę z edytora map: otwórz ją przyciskiem \"Open in the game\" w edytorze.",
+      "draft": true
+    },
+    "ui.boot.preview-waiting": {
+      "en": "Waiting for the map from the map maker…",
+      "text": "Czekam na mapę z edytora map…",
+      "draft": true
+    },
+    "ui.boot.rotate": {
+      "en": "Rotate your phone",
+      "text": "Obróć telefon",
+      "draft": true
+    },
+    "ui.boot.skulls-unusable": {
+      "en": "The skulls file cannot be used:",
+      "text": "Nie można użyć pliku czaszek:",
+      "draft": true
+    },
+    "ui.container.back": {
+      "en": "Back",
+      "text": "Wstecz"
+    },
+    "ui.container.close": {
+      "en": "Close container",
+      "text": "Zamknij pojemnik"
+    },
+    "ui.container.next-page": {
+      "en": "Next page",
+      "text": "Następna strona"
+    },
+    "ui.container.previous-page": {
+      "en": "Previous page",
+      "text": "Poprzednia strona"
+    },
+    "ui.container.quick-loot": {
+      "en": "Quick Loot",
+      "text": "Szybki łup"
+    },
+    "ui.container.take-only": {
+      "en": "Take only.",
+      "text": "Tylko do wzięcia."
+    },
+    "ui.control.label": {
+      "en": "Control: hold to turn",
+      "text": "Sterowanie: przytrzymaj, by obrócić"
+    },
+    "ui.daily.claim": {
+      "en": "Claim",
+      "text": "Odbierz"
+    },
+    "ui.daily.claimed": {
+      "en": "Claimed, come back tomorrow",
+      "text": "Odebrano, wróć jutro"
+    },
+    "ui.daily.close": {
+      "en": "Close daily task",
+      "text": "Zamknij zadanie dnia"
+    },
+    "ui.daily.reward": {
+      "en": "Reward: {reward}",
+      "text": "Nagroda: {reward}"
+    },
+    "ui.daily.title": {
+      "en": "Daily task",
+      "text": "Zadanie dnia"
+    },
+    "ui.death.back": {
+      "en": "Back",
+      "text": "Wstecz"
+    },
+    "ui.death.respawn": {
+      "en": "Respawn",
+      "text": "Odrodź"
+    },
+    "ui.death.respawn-text": {
+      "en": "You lose your Hardcore status for good. You are reborn and play on.",
+      "text": "Tracisz status Hardcore na zawsze. Odradzasz się i grasz dalej."
+    },
+    "ui.death.save-problem": {
+      "en": "This device could not save the game.",
+      "text": "To urządzenie nie mogło zapisać gry."
+    },
+    "ui.death.start-again": {
+      "en": "Start again",
+      "text": "Od nowa"
+    },
+    "ui.death.start-again-text": {
+      "en": "A new character starts. This character, its things and its house are lost; the world stays as it is.",
+      "text": "Zaczyna się nowa postać. Ta postać, jej rzeczy i jej dom przepadają; świat zostaje taki, jaki jest."
+    },
+    "ui.death.title": {
+      "en": "You are dead",
+      "text": "Nie żyjesz"
+    },
+    "ui.editor.done": {
+      "en": "Done",
+      "text": "Gotowe"
+    },
+    "ui.editor.select": {
+      "en": "Select",
+      "text": "Wybierz"
+    },
+    "ui.equipment.close": {
+      "en": "Close equipment",
+      "text": "Zamknij ekwipunek"
+    },
+    "ui.equipment.eye": {
+      "en": "Eye",
+      "text": "Oko"
+    },
+    "ui.equipment.eye-mode": {
+      "en": "Show or hide looks",
+      "text": "Pokaż lub ukryj wygląd"
+    },
+    "ui.equipment.visibility-caption": {
+      "en": "Vis {value}",
+      "text": "Wid {value}"
+    },
+    "ui.equipment.visibility-short": {
+      "en": "Vis",
+      "text": "Wid"
+    },
+    "ui.house.add": {
+      "en": "Add",
+      "text": "Dodaj"
+    },
+    "ui.house.building": {
+      "en": "Building",
+      "text": "Budowanie"
+    },
+    "ui.house.close": {
+      "en": "Close house list",
+      "text": "Zamknij listę domu"
+    },
+    "ui.house.listed": {
+      "en": "Listed",
+      "text": "Na liście"
+    },
+    "ui.house.nobody": {
+      "en": "Nobody listed.",
+      "text": "Nikogo na liście."
+    },
+    "ui.house.remove": {
+      "en": "Remove {name}",
+      "text": "Usuń: {name}"
+    },
+    "ui.house.tab": {
+      "en": "{label} ({count})",
+      "text": "{label} ({count})"
+    },
+    "ui.house.test-visitor": {
+      "en": "Test visitor",
+      "text": "Gość testowy"
+    },
+    "ui.house.title": {
+      "en": "House list",
+      "text": "Lista domu"
+    },
+    "ui.hud.backpack": {
+      "en": "Backpack",
+      "text": "Plecak"
+    },
+    "ui.hud.building": {
+      "en": "Building",
+      "text": "Budowanie"
+    },
+    "ui.hud.moving": {
+      "en": "Moving",
+      "text": "Przenosisz"
+    },
+    "ui.hud.moving-thing": {
+      "en": "Moving {name}",
+      "text": "Przenosisz: {name}"
+    },
+    "ui.hud.quests": {
+      "en": "Quests",
+      "text": "Zadania"
+    },
+    "ui.hud.settings": {
+      "en": "Settings",
+      "text": "Ustawienia"
+    },
+    "ui.hud.skills": {
+      "en": "Skills",
+      "text": "Postać"
+    },
+    "ui.item.arm": {
+      "en": "arm {armour}",
+      "text": "pancerz {armour}"
+    },
+    "ui.item.count": {
+      "en": "Count: {count}",
+      "text": "Liczba: {count}"
+    },
+    "ui.item.def": {
+      "en": "def {armour}",
+      "text": "obr {armour}"
+    },
+    "ui.item.value": {
+      "en": "Value: {value} gold",
+      "text": "Wartość: {value} złota"
+    },
+    "ui.item.weight": {
+      "en": "Weight: {weight}",
+      "text": "Waga: {weight}"
+    },
+    "ui.joystick.left": {
+      "en": "Joystick: left",
+      "text": "Joystick: lewo"
+    },
+    "ui.joystick.right": {
+      "en": "Joystick: right",
+      "text": "Joystick: prawo"
+    },
+    "ui.login.back": {
+      "en": "Back",
+      "text": "Wstecz"
+    },
+    "ui.login.continue": {
+      "en": "Continue",
+      "text": "Dalej"
+    },
+    "ui.login.create-account": {
+      "en": "Create an account",
+      "text": "Załóż konto"
+    },
+    "ui.login.create-account-submit": {
+      "en": "Create account",
+      "text": "Załóż konto"
+    },
+    "ui.login.field-code": {
+      "en": "Reset code",
+      "text": "Kod resetu"
+    },
+    "ui.login.field-email": {
+      "en": "E-mail",
+      "text": "E-mail"
+    },
+    "ui.login.field-login": {
+      "en": "Login",
+      "text": "Login"
+    },
+    "ui.login.field-new-password": {
+      "en": "New password",
+      "text": "Nowe hasło"
+    },
+    "ui.login.field-password": {
+      "en": "Password",
+      "text": "Hasło"
+    },
+    "ui.login.field-who": {
+      "en": "Login or e-mail",
+      "text": "Login lub e-mail"
+    },
+    "ui.login.forgot": {
+      "en": "Forgot password",
+      "text": "Nie pamiętam hasła"
+    },
+    "ui.login.forgot-intro": {
+      "en": "Type your login or e-mail, then ask the game's owner for a reset code.",
+      "text": "Wpisz login lub e-mail, potem poproś właściciela gry o kod resetu."
+    },
+    "ui.login.have-code": {
+      "en": "I have a code",
+      "text": "Mam kod"
+    },
+    "ui.login.log-in": {
+      "en": "Log in",
+      "text": "Zaloguj"
+    },
+    "ui.login.log-out": {
+      "en": "Log out",
+      "text": "Wyloguj"
+    },
+    "ui.login.logged-in": {
+      "en": "You are logged in.",
+      "text": "Jesteś {g:zalogowany|zalogowana}."
+    },
+    "ui.login.logged-in-as": {
+      "en": "Logged in as {name}.",
+      "text": "Zalogowano jako {name}."
+    },
+    "ui.login.logged-in-title": {
+      "en": "Logged in",
+      "text": "Zalogowano"
+    },
+    "ui.login.play": {
+      "en": "Play",
+      "text": "Graj"
+    },
+    "ui.login.reset-title": {
+      "en": "Enter reset code",
+      "text": "Wpisz kod resetu"
+    },
+    "ui.login.set-password": {
+      "en": "Set new password",
+      "text": "Ustaw nowe hasło"
+    },
+    "ui.minimap.centre": {
+      "en": "Centre",
+      "text": "Środek"
+    },
+    "ui.minimap.close": {
+      "en": "Close map",
+      "text": "Zamknij mapę"
+    },
+    "ui.minimap.open": {
+      "en": "Open the map",
+      "text": "Otwórz mapę"
+    },
+    "ui.minimap.title": {
+      "en": "Map",
+      "text": "Mapa"
+    },
+    "ui.name.field": {
+      "en": "Name",
+      "text": "Imię"
+    },
+    "ui.name.gender": {
+      "en": "Gender",
+      "text": "Płeć"
+    },
+    "ui.name.gender-hint": {
+      "en": "Choose Man or Woman.",
+      "text": "Wybierz: mężczyzna lub kobieta."
+    },
+    "ui.name.man": {
+      "en": "Man",
+      "text": "Mężczyzna"
+    },
+    "ui.name.problem-chars": {
+      "en": "Only letters, spaces, ' and -.",
+      "text": "Tylko litery, spacje, ' i -."
+    },
+    "ui.name.problem-double-space": {
+      "en": "No two spaces in a row.",
+      "text": "Bez dwóch spacji z rzędu."
+    },
+    "ui.name.problem-long": {
+      "en": "At most 16 characters.",
+      "text": "Najwyżej 16 znaków."
+    },
+    "ui.name.problem-short": {
+      "en": "At least 2 characters.",
+      "text": "Co najmniej 2 znaki."
+    },
+    "ui.name.rule": {
+      "en": "2 to 16 letters; spaces, ' and - are allowed.",
+      "text": "Od 2 do 16 liter; dozwolone są spacje, ' oraz -."
+    },
+    "ui.name.start": {
+      "en": "Start",
+      "text": "Start"
+    },
+    "ui.name.title": {
+      "en": "Name your character",
+      "text": "Nazwij swoją postać"
+    },
+    "ui.name.title-gender": {
+      "en": "Choose your character",
+      "text": "Wybierz swoją postać"
+    },
+    "ui.name.woman": {
+      "en": "Woman",
+      "text": "Kobieta"
+    },
+    "ui.parcel.cancel": {
+      "en": "Cancel",
+      "text": "Anuluj"
+    },
+    "ui.parcel.close": {
+      "en": "Close address dialog",
+      "text": "Zamknij okno adresu"
+    },
+    "ui.parcel.name": {
+      "en": "Name",
+      "text": "Imię"
+    },
+    "ui.parcel.title": {
+      "en": "Address the parcel",
+      "text": "Zaadresuj paczkę"
+    },
+    "ui.parcel.write": {
+      "en": "Write",
+      "text": "Napisz"
+    },
+    "ui.profession.close": {
+      "en": "Close trainer",
+      "text": "Zamknij trenera"
+    },
+    "ui.profession.current": {
+      "en": "{label} (current)",
+      "text": "{label} (obecna)"
+    },
+    "ui.profession.now": {
+      "en": "Now: {profession}",
+      "text": "Teraz: {profession}"
+    },
+    "ui.pvp.off": {
+      "en": "PvP: off",
+      "text": "PvP: wył."
+    },
+    "ui.pvp.on": {
+      "en": "PvP: on",
+      "text": "PvP: wł."
+    },
+    "ui.quests.close": {
+      "en": "Close quests",
+      "text": "Zamknij zadania"
+    },
+    "ui.quests.stop-tracking": {
+      "en": "Stop tracking",
+      "text": "Przestań śledzić"
+    },
+    "ui.quests.stop-tracking-quest": {
+      "en": "Stop tracking {name}",
+      "text": "Przestań śledzić: {name}"
+    },
+    "ui.quests.tab": {
+      "en": "{label} ({count})",
+      "text": "{label} ({count})"
+    },
+    "ui.quests.title": {
+      "en": "Quests",
+      "text": "Zadania"
+    },
+    "ui.quests.track": {
+      "en": "Track",
+      "text": "Śledź"
+    },
+    "ui.quests.track-quest": {
+      "en": "Track {name}",
+      "text": "Śledź: {name}"
+    },
+    "ui.quests.tracked": {
+      "en": "Tracked",
+      "text": "Śledzone"
+    },
+    "ui.remote.connecting": {
+      "en": "Connecting...",
+      "text": "Łączenie..."
+    },
+    "ui.remote.elsewhere": {
+      "en": "You are playing in another window.",
+      "text": "Grasz w innym oknie."
+    },
+    "ui.remote.refused": {
+      "en": "Your character could not enter the world. Try again later.",
+      "text": "Twoja postać nie mogła wejść do świata. Spróbuj później."
+    },
+    "ui.remote.retrying": {
+      "en": "The server is not available. Trying again...",
+      "text": "Serwer jest niedostępny. Próbuję ponownie..."
+    },
+    "ui.remote.updated": {
+      "en": "The game was updated. Reload the page.",
+      "text": "Gra została zaktualizowana. Odśwież stronę."
+    },
+    "ui.rest.close": {
+      "en": "Close rest",
+      "text": "Zamknij odpoczynek"
+    },
+    "ui.rest.title": {
+      "en": "Rest",
+      "text": "Odpoczynek"
+    },
+    "ui.settings.achievements": {
+      "en": "Achievements",
+      "text": "Osiągnięcia"
+    },
+    "ui.settings.close": {
+      "en": "Close settings",
+      "text": "Zamknij ustawienia"
+    },
+    "ui.settings.controls-hint": {
+      "en": "Turn: hold Shift and press a direction. Sneak: C. Actions: right click.",
+      "text": "Obrót: przytrzymaj Shift i wciśnij kierunek. Skradanie: C. Akcje: prawy przycisk myszy."
+    },
+    "ui.settings.daily": {
+      "en": "Daily task",
+      "text": "Zadanie dnia"
+    },
+    "ui.settings.edit-layout": {
+      "en": "Edit layout",
+      "text": "Edytuj układ"
+    },
+    "ui.settings.language": {
+      "en": "Language: {name}",
+      "text": "Język: {name}",
+      "draft": true
+    },
+    "ui.settings.reset-character": {
+      "en": "Reset character",
+      "text": "Reset postaci"
+    },
+    "ui.settings.reset-layout": {
+      "en": "Reset layout",
+      "text": "Reset układu"
+    },
+    "ui.settings.size": {
+      "en": "Size",
+      "text": "Rozmiar"
+    },
+    "ui.settings.store": {
+      "en": "Store",
+      "text": "Sklep"
+    },
+    "ui.settings.test-features-off": {
+      "en": "Test features: off",
+      "text": "Funkcje testowe: wył."
+    },
+    "ui.settings.test-features-on": {
+      "en": "Test features: on",
+      "text": "Funkcje testowe: wł."
+    },
+    "ui.settings.title": {
+      "en": "Settings",
+      "text": "Ustawienia"
+    },
+    "ui.skills.close": {
+      "en": "Close skills",
+      "text": "Zamknij okno postaci"
+    },
+    "ui.skills.title": {
+      "en": "Character",
+      "text": "Postać"
+    },
+    "ui.slot": {
+      "en": "Slot {number}",
+      "text": "Miejsce {number}"
+    },
+    "ui.sneak.to-sneak": {
+      "en": "Walking, tap to sneak",
+      "text": "Idziesz, dotknij, by się skradać"
+    },
+    "ui.sneak.to-walk": {
+      "en": "Sneaking, tap to walk",
+      "text": "Skradasz się, dotknij, by iść"
+    },
+    "ui.sound.effects-off": {
+      "en": "Effects: off",
+      "text": "Efekty: wył."
+    },
+    "ui.sound.effects-on": {
+      "en": "Effects: on",
+      "text": "Efekty: wł."
+    },
+    "ui.sound.music-off": {
+      "en": "Music: off",
+      "text": "Muzyka: wył."
+    },
+    "ui.sound.music-on": {
+      "en": "Music: on",
+      "text": "Muzyka: wł."
+    },
+    "ui.stall.buy": {
+      "en": "Buy",
+      "text": "Kup"
+    },
+    "ui.stall.close": {
+      "en": "Close window",
+      "text": "Zamknij okno"
+    },
+    "ui.stall.close-stall": {
+      "en": "Close stall",
+      "text": "Zamknij stragan"
+    },
+    "ui.stall.count": {
+      "en": "Count",
+      "text": "Ilość"
+    },
+    "ui.stall.item-count": {
+      "en": "{name} x{count}",
+      "text": "{name} x{count}"
+    },
+    "ui.stall.line-price": {
+      "en": "{price} {coin} each, worth {value}",
+      "text": "{price} {coin} za szt., warte {value}"
+    },
+    "ui.stall.not-enough": {
+      "en": "{total} {coin}: not enough",
+      "text": "{total} {coin}: za mało"
+    },
+    "ui.stall.ok": {
+      "en": "OK",
+      "text": "OK"
+    },
+    "ui.stall.paid": {
+      "en": "Paid today: {paid} {coin}",
+      "text": "Zapłacono dziś: {paid} {coin}"
+    },
+    "ui.stall.price": {
+      "en": "Price",
+      "text": "Cena"
+    },
+    "ui.stall.take": {
+      "en": "Take",
+      "text": "Weź"
+    },
+    "ui.stall.till": {
+      "en": "In the till: {till} {coin}",
+      "text": "W kasie: {till} {coin}"
+    },
+    "ui.stall.total": {
+      "en": "{total} {coin}",
+      "text": "{total} {coin}"
+    },
+    "ui.stall.value": {
+      "en": "Value {value} {coin} each",
+      "text": "Wartość {value} {coin} za szt."
+    },
+    "ui.stance.to-shield": {
+      "en": "Stance: sword, tap for shield",
+      "text": "Postawa: miecz, dotknij po tarczę"
+    },
+    "ui.stance.to-sword": {
+      "en": "Stance: shield, tap for sword",
+      "text": "Postawa: tarcza, dotknij po miecz"
+    },
+    "ui.store.back": {
+      "en": "Back",
+      "text": "Wstecz"
+    },
+    "ui.store.back-to-outfits": {
+      "en": "Back to outfits",
+      "text": "Wróć do strojów"
+    },
+    "ui.store.balance": {
+      "en": "Diamonds: {count}",
+      "text": "Diamenty: {count}"
+    },
+    "ui.store.buy": {
+      "en": "Buy",
+      "text": "Kup"
+    },
+    "ui.store.buy-for": {
+      "en": "Buy for {price}",
+      "text": "Kup za {price}"
+    },
+    "ui.store.close": {
+      "en": "Close store",
+      "text": "Zamknij sklep"
+    },
+    "ui.store.get": {
+      "en": "Get",
+      "text": "Weź"
+    },
+    "ui.store.get-diamonds": {
+      "en": "Get diamonds",
+      "text": "Zdobądź diamenty"
+    },
+    "ui.store.need-more": {
+      "en": "Need {count} more: tap Get diamonds.",
+      "text": "Brakuje jeszcze {count}: dotknij Zdobądź diamenty."
+    },
+    "ui.store.outfits": {
+      "en": "Outfits",
+      "text": "Stroje"
+    },
+    "ui.store.owned": {
+      "en": "Owned",
+      "text": "Posiadany"
+    },
+    "ui.store.pack-diamonds#few": {
+      "en": "{count} diamonds",
+      "text": "{count} diamenty"
+    },
+    "ui.store.pack-diamonds#many": {
+      "en": "{count} diamonds",
+      "text": "{count} diamentów"
+    },
+    "ui.store.pack-diamonds#one": {
+      "en": "{count} diamond",
+      "text": "{count} diament"
+    },
+    "ui.store.pack-diamonds#other": {
+      "en": "{count} diamonds",
+      "text": "{count} diamentu"
+    },
+    "ui.store.pack-diamonds-bonus#few": {
+      "en": "{count} diamonds {bonus}",
+      "text": "{count} diamenty {bonus}"
+    },
+    "ui.store.pack-diamonds-bonus#many": {
+      "en": "{count} diamonds {bonus}",
+      "text": "{count} diamentów {bonus}"
+    },
+    "ui.store.pack-diamonds-bonus#one": {
+      "en": "{count} diamond {bonus}",
+      "text": "{count} diament {bonus}"
+    },
+    "ui.store.pack-diamonds-bonus#other": {
+      "en": "{count} diamonds {bonus}",
+      "text": "{count} diamentu {bonus}"
+    },
+    "ui.store.pack-line": {
+      "en": "{name}, {price}",
+      "text": "{name}, {price}"
+    },
+    "ui.store.price#few": {
+      "en": "{count} diamonds",
+      "text": "{count} diamenty"
+    },
+    "ui.store.price#many": {
+      "en": "{count} diamonds",
+      "text": "{count} diamentów"
+    },
+    "ui.store.price#one": {
+      "en": "{count} diamond",
+      "text": "{count} diament"
+    },
+    "ui.store.price#other": {
+      "en": "{count} diamonds",
+      "text": "{count} diamentu"
+    },
+    "ui.store.title": {
+      "en": "Store",
+      "text": "Sklep"
+    },
+    "ui.store.wear": {
+      "en": "Wear",
+      "text": "Załóż"
+    },
+    "ui.store.worn": {
+      "en": "Worn",
+      "text": "Noszony"
+    },
+    "ui.talk.confirm": {
+      "en": "Again to confirm",
+      "text": "Jeszcze raz, by potwierdzić"
+    },
+    "ui.talk.good-refused": {
+      "en": "{name}. {reason}",
+      "text": "{name}. {reason}"
+    },
+    "ui.talk.level": {
+      "en": "(lvl {level})",
+      "text": "(poz. {level})"
+    },
+    "ui.talk.purse": {
+      "en": "You have {coins} {coin}",
+      "text": "Masz {coins} {coin}"
+    },
+    "ui.talk.you": {
+      "en": "You",
+      "text": "Ty"
+    },
+    "ui.trade.amount": {
+      "en": "Amount",
+      "text": "Ilość"
+    },
+    "ui.trade.buy": {
+      "en": "Buy",
+      "text": "Kup"
+    },
+    "ui.trade.close": {
+      "en": "Close trade",
+      "text": "Zamknij handel"
+    },
+    "ui.trade.held#few": {
+      "en": "{count} held",
+      "text": "masz {count}"
+    },
+    "ui.trade.held#many": {
+      "en": "{count} held",
+      "text": "masz {count}"
+    },
+    "ui.trade.held#one": {
+      "en": "{count} held",
+      "text": "masz {count}"
+    },
+    "ui.trade.held#other": {
+      "en": "{count} held",
+      "text": "masz {count}"
+    },
+    "ui.trade.nothing-chosen": {
+      "en": "Choose something from the list.",
+      "text": "Wybierz coś z listy."
+    },
+    "ui.trade.nothing-matches": {
+      "en": "Nothing matches.",
+      "text": "Nic nie pasuje."
+    },
+    "ui.trade.ok": {
+      "en": "Ok",
+      "text": "Ok"
+    },
+    "ui.trade.row-detail": {
+      "en": "{price} {coin} · {weight} kg",
+      "text": "{price} {coin} · {weight} kg"
+    },
+    "ui.trade.row-detail-held": {
+      "en": "{price} {coin} · {weight} kg · {held} held",
+      "text": "{price} {coin} · {weight} kg · masz {held}"
+    },
+    "ui.trade.row-label": {
+      "en": "{name}, {detail}",
+      "text": "{name}, {detail}"
+    },
+    "ui.trade.search": {
+      "en": "Search",
+      "text": "Szukaj"
+    },
+    "ui.trade.sell": {
+      "en": "Sell",
+      "text": "Sprzedaj"
+    }
+  }
+}

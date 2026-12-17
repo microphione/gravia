@@ -1,0 +1,195 @@
+{
+  "format": 1,
+  "entries": {
+    "quest.a-light-for-the-chapel.name": {
+      "en": "A light for the chapel",
+      "text": "Światło dla kaplicy",
+      "draft": true
+    },
+    "quest.abbey-book.name": {
+      "en": "The abbey's book",
+      "text": "Księga opactwa",
+      "draft": true
+    },
+    "quest.boars-in-the-wood.name": {
+      "en": "Boars in the wood",
+      "text": "Dziki w lesie",
+      "draft": true
+    },
+    "quest.bones-under-the-hill.name": {
+      "en": "Bones under the hill",
+      "text": "Kości pod wzgórzem",
+      "draft": true
+    },
+    "quest.cairn-lord.name": {
+      "en": "The cairn lord",
+      "text": "Pan kopca",
+      "draft": true
+    },
+    "quest.cellar-rats.name": {
+      "en": "The cellar",
+      "text": "Piwnica",
+      "draft": true
+    },
+    "quest.claws-for-simon.name": {
+      "en": "Claws for Simon",
+      "text": "Pazury dla Simona",
+      "draft": true
+    },
+    "quest.dads-loaf.name": {
+      "en": "Bread for Dad",
+      "text": "Chleb dla taty",
+      "draft": true
+    },
+    "quest.farmer-potions.name": {
+      "en": "Potions for the farm",
+      "text": "Mikstury dla gospodarstwa",
+      "draft": true
+    },
+    "quest.goblin-bounty.name": {
+      "en": "Goblin bounty",
+      "text": "Nagroda za gobliny",
+      "draft": true
+    },
+    "quest.grain-thieves.name": {
+      "en": "Grain thieves",
+      "text": "Złodzieje ziarna",
+      "draft": true
+    },
+    "quest.granary-rats.name": {
+      "en": "Rats in the granary",
+      "text": "Szczury w spichlerzu",
+      "draft": true
+    },
+    "quest.hands-that-mend.name": {
+      "en": "Hands that mend",
+      "text": "Ręce, które leczą",
+      "draft": true
+    },
+    "quest.herb-bundle.name": {
+      "en": "Herbs for the sick",
+      "text": "Zioła dla chorych",
+      "draft": true
+    },
+    "quest.iron-for-the-gate.name": {
+      "en": "Iron for the gate",
+      "text": "Żelazo na bramę",
+      "draft": true
+    },
+    "quest.logs-for-the-hearths.name": {
+      "en": "Logs for the hearths",
+      "text": "Kłody dla palenisk",
+      "draft": true
+    },
+    "quest.mothers-remedy.name": {
+      "en": "Mother's remedy",
+      "text": "Lekarstwo dla matki",
+      "draft": true
+    },
+    "quest.mums-knife.name": {
+      "en": "Mum's kitchen knife",
+      "text": "Nóż kuchenny mamy",
+      "draft": true
+    },
+    "quest.rat-tails.name": {
+      "en": "Rat tails",
+      "text": "Szczurze ogony",
+      "draft": true
+    },
+    "quest.reeve-ledger.name": {
+      "en": "The reeve ledger",
+      "text": "Księga wójta",
+      "draft": true
+    },
+    "quest.silk-for-the-loom.name": {
+      "en": "Silk for the loom",
+      "text": "Jedwab dla krosna",
+      "draft": true
+    },
+    "quest.smith-knife.name": {
+      "en": "The chipped knife",
+      "text": "Wyszczerbiony nóż",
+      "draft": true
+    },
+    "quest.snakes-in-the-reeds.name": {
+      "en": "Snakes in the reeds",
+      "text": "Węże w trzcinach",
+      "draft": true
+    },
+    "quest.the-bearwards-horn.name": {
+      "en": "The Bearward's horn",
+      "text": "Róg niedźwiednika",
+      "draft": true
+    },
+    "quest.the-captains-signet.name": {
+      "en": "The captain's signet",
+      "text": "Sygnet kapitana",
+      "draft": true
+    },
+    "quest.the-hill-wakes.name": {
+      "en": "The hill wakes",
+      "text": "Wzgórze się budzi",
+      "draft": true
+    },
+    "quest.the-last-count.name": {
+      "en": "The last count",
+      "text": "Ostatni rachunek",
+      "draft": true
+    },
+    "quest.the-maze.name": {
+      "en": "The maze",
+      "text": "Labirynt",
+      "draft": true
+    },
+    "quest.torn-chart.name": {
+      "en": "The torn chart",
+      "text": "Podarta mapa",
+      "draft": true
+    },
+    "quest.venison-for-the-larder.name": {
+      "en": "Venison for the larder",
+      "text": "Udziec do spiżarni",
+      "draft": true
+    },
+    "quest.warg-trail.name": {
+      "en": "The warg trail",
+      "text": "Ślad wargów",
+      "draft": true
+    },
+    "quest.winter-jerkin.name": {
+      "en": "A jerkin before winter",
+      "text": "Kaftan przed zimą",
+      "draft": true
+    },
+    "quest.wolves-on-the-ridge.name": {
+      "en": "Wolves on the ridge",
+      "text": "Wilki na grzbiecie",
+      "draft": true
+    },
+    "story.a-day-at-home.name": {
+      "en": "A day at home",
+      "text": "Dzień w domu",
+      "draft": true
+    },
+    "story.east-of-the-crag.name": {
+      "en": "East of the Crag",
+      "text": "Na wschód od Turni",
+      "draft": true
+    },
+    "story.farmers-trouble.name": {
+      "en": "The farmer's troubles",
+      "text": "Kłopoty rolnika",
+      "draft": true
+    },
+    "story.linden-depths.name": {
+      "en": "Beneath the Linden",
+      "text": "Pod Linden",
+      "draft": true
+    },
+    "story.the-hill-wakes.name": {
+      "en": "The hill wakes",
+      "text": "Wzgórze się budzi",
+      "draft": true
+    }
+  }
+}

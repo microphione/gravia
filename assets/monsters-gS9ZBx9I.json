@@ -1,0 +1,190 @@
+{
+  "format": 1,
+  "entries": {
+    "monster.arena-rat.name": {
+      "en": "Arena rat",
+      "text": "Szczur z areny",
+      "draft": true
+    },
+    "monster.barrow-skeleton.name": {
+      "en": "Barrow skeleton",
+      "text": "Szkielet z kurhanu",
+      "draft": true
+    },
+    "monster.bearward.name": {
+      "en": "Bearward",
+      "text": "Niedźwiednik",
+      "draft": true
+    },
+    "monster.boar.name": {
+      "en": "Boar",
+      "text": "Dzik",
+      "draft": true
+    },
+    "monster.burrow-rat.name": {
+      "en": "Burrow rat",
+      "text": "Szczur z nor",
+      "draft": true
+    },
+    "monster.cairn-captain.name": {
+      "en": "Cairn captain",
+      "text": "Kapitan kopca",
+      "draft": true
+    },
+    "monster.cairn-lord.name": {
+      "en": "Cairn lord",
+      "text": "Pan kopca",
+      "draft": true
+    },
+    "monster.cairn-walker.name": {
+      "en": "Cairn walker",
+      "text": "Wędrowiec kopca",
+      "draft": true
+    },
+    "monster.cairn-warden.name": {
+      "en": "Cairn warden",
+      "text": "Strażnik kopca",
+      "draft": true
+    },
+    "monster.cave-spider.name": {
+      "en": "Cave spider",
+      "text": "Jaskiniowy pająk",
+      "draft": true
+    },
+    "monster.crag-warg.name": {
+      "en": "Crag warg",
+      "text": "Warg z turni",
+      "draft": true
+    },
+    "monster.deer.name": {
+      "en": "Deer",
+      "text": "Jeleń",
+      "draft": true
+    },
+    "monster.den-bear.name": {
+      "en": "Den bear",
+      "text": "Niedźwiedź z gawry",
+      "draft": true
+    },
+    "monster.dungeon-cairn-walker.name": {
+      "en": "Cairn walker",
+      "text": "Wędrowiec kopca",
+      "draft": true
+    },
+    "monster.dungeon-grave-hound.name": {
+      "en": "Grave hound",
+      "text": "Grobowy ogar",
+      "draft": true
+    },
+    "monster.dungeon-gully-goblin.name": {
+      "en": "Gully goblin",
+      "text": "Goblin z wąwozu",
+      "draft": true
+    },
+    "monster.dungeon-hold-sentry.name": {
+      "en": "Hold sentry",
+      "text": "Wartownik strażnicy",
+      "draft": true
+    },
+    "monster.dungeon-tomb-brute.name": {
+      "en": "Tomb brute",
+      "text": "Osiłek z grobowca",
+      "draft": true
+    },
+    "monster.dungeon-war-bear.name": {
+      "en": "War bear",
+      "text": "Niedźwiedź bojowy",
+      "draft": true
+    },
+    "monster.dungeon-wolf.name": {
+      "en": "Wolf",
+      "text": "Wilk",
+      "draft": true
+    },
+    "monster.fen-adder.name": {
+      "en": "Fen adder",
+      "text": "Żmija bagienna",
+      "draft": true
+    },
+    "monster.fox.name": {
+      "en": "Fox",
+      "text": "Lis",
+      "draft": true
+    },
+    "monster.grave-hound.name": {
+      "en": "Grave hound",
+      "text": "Grobowy ogar",
+      "draft": true
+    },
+    "monster.grey-rat.name": {
+      "en": "Grey rat",
+      "text": "Szary szczur",
+      "draft": true
+    },
+    "monster.gully-chief.name": {
+      "en": "Gully chief",
+      "text": "Wódz z wąwozu",
+      "draft": true
+    },
+    "monster.gully-goblin.name": {
+      "en": "Gully goblin",
+      "text": "Goblin z wąwozu",
+      "draft": true
+    },
+    "monster.hare.name": {
+      "en": "Hare",
+      "text": "Zając",
+      "draft": true
+    },
+    "monster.hold-sentry.name": {
+      "en": "Hold sentry",
+      "text": "Wartownik strażnicy",
+      "draft": true
+    },
+    "monster.horn-guard.name": {
+      "en": "Horn guard",
+      "text": "Rogaty strażnik",
+      "draft": true
+    },
+    "monster.rat.name": {
+      "en": "Rat",
+      "text": "Szczur",
+      "draft": true
+    },
+    "monster.stone-troll.name": {
+      "en": "Stone troll",
+      "text": "Kamienny troll",
+      "draft": true
+    },
+    "monster.stone-warden.name": {
+      "en": "Stone warden",
+      "text": "Kamienny strażnik",
+      "draft": true
+    },
+    "monster.straw-dummy.name": {
+      "en": "Straw dummy",
+      "text": "Słomiana kukła",
+      "draft": true
+    },
+    "monster.tomb-brute.name": {
+      "en": "Tomb brute",
+      "text": "Osiłek z grobowca",
+      "draft": true
+    },
+    "monster.villager.name": {
+      "en": "Villager",
+      "text": "Wieśniak",
+      "draft": true
+    },
+    "monster.war-bear.name": {
+      "en": "War bear",
+      "text": "Niedźwiedź bojowy",
+      "draft": true
+    },
+    "monster.wolf.name": {
+      "en": "Wolf",
+      "text": "Wilk",
+      "draft": true
+    }
+  }
+}

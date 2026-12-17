@@ -1,0 +1,530 @@
+{
+  "format": 1,
+  "entries": {
+    "item.abbey-psalter.name": {
+      "en": "Abbey psalter",
+      "text": "Psałterz z opactwa",
+      "draft": true
+    },
+    "item.adder-skin.name": {
+      "en": "Adder skin",
+      "text": "Żmijowa skóra",
+      "draft": true
+    },
+    "item.apple.name": {
+      "en": "Apple",
+      "text": "Jabłko",
+      "draft": true
+    },
+    "item.ash-pitchfork.name": {
+      "en": "Ash pitchfork",
+      "text": "Jesionowe widły",
+      "draft": true
+    },
+    "item.backpack.name": {
+      "en": "Backpack",
+      "text": "Plecak",
+      "draft": true
+    },
+    "item.barrel.name": {
+      "en": "Barrel",
+      "text": "Beczka",
+      "draft": true
+    },
+    "item.bear-claw.name": {
+      "en": "Bear claw",
+      "text": "Niedźwiedzi pazur",
+      "draft": true
+    },
+    "item.bear-hide.name": {
+      "en": "Bear hide",
+      "text": "Niedźwiedzia skóra",
+      "draft": true
+    },
+    "item.bearwards-hook-pike.name": {
+      "en": "Bearward's hook-pike",
+      "text": "Pika z hakiem niedźwiednika",
+      "draft": true
+    },
+    "item.bearwards-horn.name": {
+      "en": "Bearward's horn",
+      "text": "Róg niedźwiednika",
+      "draft": true
+    },
+    "item.bed.name": {
+      "en": "Bed",
+      "text": "Łóżko",
+      "draft": true
+    },
+    "item.boar-corpse.name": {
+      "en": "Boar corpse",
+      "text": "Zwłoki dzika",
+      "draft": true
+    },
+    "item.boar-hide.name": {
+      "en": "Boar hide",
+      "text": "Skóra dzika",
+      "draft": true
+    },
+    "item.boar-tusk.name": {
+      "en": "Boar tusk",
+      "text": "Kieł dzika",
+      "draft": true
+    },
+    "item.bone-dust.name": {
+      "en": "Bone dust",
+      "text": "Kościany pył",
+      "draft": true
+    },
+    "item.bread.name": {
+      "en": "Bread",
+      "text": "Chleb",
+      "draft": true
+    },
+    "item.burrow-tail.name": {
+      "en": "Burrow tail",
+      "text": "Ogon szczura z nor",
+      "draft": true
+    },
+    "item.cairn-keepers-fork.name": {
+      "en": "Cairn-keeper's fork",
+      "text": "Widły stróża kopca",
+      "draft": true
+    },
+    "item.cairn-seal.name": {
+      "en": "Cairn seal",
+      "text": "Pieczęć kopca",
+      "draft": true
+    },
+    "item.captains-signet.name": {
+      "en": "Captain's signet",
+      "text": "Sygnet kapitana",
+      "draft": true
+    },
+    "item.captains-warhammer.name": {
+      "en": "Captain's warhammer",
+      "text": "Młot bojowy kapitana",
+      "draft": true
+    },
+    "item.chair.name": {
+      "en": "Chair",
+      "text": "Krzesło",
+      "draft": true
+    },
+    "item.chart-scrap.name": {
+      "en": "Chart scrap",
+      "text": "Skrawek mapy",
+      "draft": true
+    },
+    "item.cheese.name": {
+      "en": "Cheese",
+      "text": "Ser",
+      "draft": true
+    },
+    "item.chest.name": {
+      "en": "Chest",
+      "text": "Skrzynia",
+      "draft": true
+    },
+    "item.chipped-knife.name": {
+      "en": "Chipped kitchen knife",
+      "text": "Wyszczerbiony nóż kuchenny",
+      "draft": true
+    },
+    "item.copper-ring.name": {
+      "en": "Copper ring",
+      "text": "Miedziany pierścień",
+      "draft": true
+    },
+    "item.crate.name": {
+      "en": "Crate",
+      "text": "Skrzynka",
+      "draft": true
+    },
+    "item.crypt-key.name": {
+      "en": "Crypt key",
+      "text": "Klucz do krypty",
+      "draft": true
+    },
+    "item.dads-loaf.name": {
+      "en": "Dad's loaf",
+      "text": "Bochen taty",
+      "draft": true
+    },
+    "item.flint-dagger.name": {
+      "en": "Flint dagger",
+      "text": "Krzemienny sztylet",
+      "draft": true
+    },
+    "item.foremans-tally.name": {
+      "en": "Foreman's tally",
+      "text": "Rachunki nadzorcy",
+      "draft": true
+    },
+    "item.fox-pelt.name": {
+      "en": "Fox pelt",
+      "text": "Lisia skóra",
+      "draft": true
+    },
+    "item.goblin-ear.name": {
+      "en": "Goblin ear",
+      "text": "Ucho goblina",
+      "draft": true
+    },
+    "item.gold-coin.name": {
+      "en": "Zloty",
+      "text": "Złoty",
+      "draft": true
+    },
+    "item.grey-fang.name": {
+      "en": "Grey fang",
+      "text": "Szary kieł",
+      "draft": true
+    },
+    "item.hall-key.name": {
+      "en": "Hall key",
+      "text": "Klucz do sali",
+      "draft": true
+    },
+    "item.hare-pelt.name": {
+      "en": "Hare pelt",
+      "text": "Zajęcza skóra",
+      "draft": true
+    },
+    "item.hazel-wand.name": {
+      "en": "Hazel wand",
+      "text": "Leszczynowa różdżka",
+      "draft": true
+    },
+    "item.healing-herb.name": {
+      "en": "Healing herb",
+      "text": "Zioło lecznicze",
+      "draft": true
+    },
+    "item.health-potion.name": {
+      "en": "Health potion",
+      "text": "Mikstura zdrowia",
+      "draft": true
+    },
+    "item.hide-jerkin.name": {
+      "en": "Hide jerkin",
+      "text": "Skórzany kaftan",
+      "draft": true
+    },
+    "item.hold-key.name": {
+      "en": "Hold key",
+      "text": "Klucz do strażnicy",
+      "draft": true
+    },
+    "item.hood.name": {
+      "en": "Hood",
+      "text": "Kaptur",
+      "draft": true
+    },
+    "item.horn-fragment.name": {
+      "en": "Horn fragment",
+      "text": "Odłamek rogu",
+      "draft": true
+    },
+    "item.hornsteel-blade.name": {
+      "en": "Hornsteel blade",
+      "text": "Ostrze z rogu i stali",
+      "draft": true
+    },
+    "item.house-list.name": {
+      "en": "House list",
+      "text": "Spis domów",
+      "draft": true
+    },
+    "item.house-lost-note.name": {
+      "en": "Notice: house lost, rent unpaid",
+      "text": "Zawiadomienie: utrata domu, zaległy czynsz",
+      "draft": true
+    },
+    "item.iron-cleaver.name": {
+      "en": "Iron cleaver",
+      "text": "Żelazny tasak",
+      "draft": true
+    },
+    "item.iron-key.name": {
+      "en": "Iron key",
+      "text": "Żelazny klucz",
+      "draft": true
+    },
+    "item.iron-ore.name": {
+      "en": "Iron ore",
+      "text": "Ruda żelaza",
+      "draft": true
+    },
+    "item.iron-shield.name": {
+      "en": "Iron shield",
+      "text": "Żelazna tarcza",
+      "draft": true
+    },
+    "item.kitchen-knife.name": {
+      "en": "Kitchen knife",
+      "text": "Nóż kuchenny",
+      "draft": true
+    },
+    "item.leather-boots.name": {
+      "en": "Leather boots",
+      "text": "Skórzane buty",
+      "draft": true
+    },
+    "item.leather-cap-1.name": {
+      "en": "Leather cap +1",
+      "text": "Skórzana czapka +1",
+      "draft": true
+    },
+    "item.leather-cap-2.name": {
+      "en": "Leather cap +2",
+      "text": "Skórzana czapka +2",
+      "draft": true
+    },
+    "item.leather-cap-3.name": {
+      "en": "Leather cap +3",
+      "text": "Skórzana czapka +3",
+      "draft": true
+    },
+    "item.leather-cap.name": {
+      "en": "Leather cap",
+      "text": "Skórzana czapka",
+      "draft": true
+    },
+    "item.linen-shirt.name": {
+      "en": "Linen shirt",
+      "text": "Lniana koszula",
+      "draft": true
+    },
+    "item.linen-trousers-1.name": {
+      "en": "Linen trousers +1",
+      "text": "Lniane spodnie +1",
+      "draft": true
+    },
+    "item.linen-trousers-2.name": {
+      "en": "Linen trousers +2",
+      "text": "Lniane spodnie +2",
+      "draft": true
+    },
+    "item.linen-trousers-3.name": {
+      "en": "Linen trousers +3",
+      "text": "Lniane spodnie +3",
+      "draft": true
+    },
+    "item.linen-trousers.name": {
+      "en": "Linen trousers",
+      "text": "Lniane spodnie",
+      "draft": true
+    },
+    "item.log.name": {
+      "en": "Log",
+      "text": "Kłoda",
+      "draft": true
+    },
+    "item.masons-maul.name": {
+      "en": "Mason's maul",
+      "text": "Młot kamieniarza",
+      "draft": true
+    },
+    "item.mending-charm.name": {
+      "en": "Mending charm",
+      "text": "Amulet leczący",
+      "draft": true
+    },
+    "item.mums-meal.name": {
+      "en": "Mum's meal",
+      "text": "Posiłek mamy",
+      "draft": true
+    },
+    "item.night-stiletto.name": {
+      "en": "Night stiletto",
+      "text": "Nocny stylet",
+      "draft": true
+    },
+    "item.oak-club.name": {
+      "en": "Oak club",
+      "text": "Dębowa pałka",
+      "draft": true
+    },
+    "item.old-ledger.name": {
+      "en": "Old ledger",
+      "text": "Stara księga",
+      "draft": true
+    },
+    "item.old-pitchfork.name": {
+      "en": "Old rusty pitchfork",
+      "text": "Stare zardzewiałe widły",
+      "draft": true
+    },
+    "item.padded-vest-1.name": {
+      "en": "Padded vest +1",
+      "text": "Pikowana kamizelka +1",
+      "draft": true
+    },
+    "item.padded-vest-2.name": {
+      "en": "Padded vest +2",
+      "text": "Pikowana kamizelka +2",
+      "draft": true
+    },
+    "item.padded-vest-3.name": {
+      "en": "Padded vest +3",
+      "text": "Pikowana kamizelka +3",
+      "draft": true
+    },
+    "item.padded-vest.name": {
+      "en": "Padded vest",
+      "text": "Pikowana kamizelka",
+      "draft": true
+    },
+    "item.parcel.name": {
+      "en": "Parcel",
+      "text": "Paczka",
+      "draft": true
+    },
+    "item.pebble.name": {
+      "en": "Pebble",
+      "text": "Kamyk",
+      "draft": true
+    },
+    "item.plank-shield-1.name": {
+      "en": "Plank shield +1",
+      "text": "Tarcza z desek +1",
+      "draft": true
+    },
+    "item.plank-shield-2.name": {
+      "en": "Plank shield +2",
+      "text": "Tarcza z desek +2",
+      "draft": true
+    },
+    "item.plank-shield-3.name": {
+      "en": "Plank shield +3",
+      "text": "Tarcza z desek +3",
+      "draft": true
+    },
+    "item.plank-shield.name": {
+      "en": "Plank shield",
+      "text": "Tarcza z desek",
+      "draft": true
+    },
+    "item.rat-corpse.name": {
+      "en": "Rat corpse",
+      "text": "Zwłoki szczura",
+      "draft": true
+    },
+    "item.rat-hide.name": {
+      "en": "Rat hide",
+      "text": "Szczurza skóra",
+      "draft": true
+    },
+    "item.rat-tail.name": {
+      "en": "Rat tail",
+      "text": "Szczurzy ogon",
+      "draft": true
+    },
+    "item.shaft-key.name": {
+      "en": "Shaft key",
+      "text": "Klucz do szybu",
+      "draft": true
+    },
+    "item.sling.name": {
+      "en": "Sling",
+      "text": "Proca",
+      "draft": true
+    },
+    "item.small-health-potion.name": {
+      "en": "Small health potion",
+      "text": "Mała mikstura zdrowia",
+      "draft": true
+    },
+    "item.small-mana-potion.name": {
+      "en": "Small mana potion",
+      "text": "Mała mikstura many",
+      "draft": true
+    },
+    "item.spider-silk.name": {
+      "en": "Spider silk",
+      "text": "Pajęczy jedwab",
+      "draft": true
+    },
+    "item.stash.name": {
+      "en": "Chest",
+      "text": "Skrzynia",
+      "draft": true
+    },
+    "item.steel-dirk.name": {
+      "en": "Steel dirk",
+      "text": "Stalowy puginał",
+      "draft": true
+    },
+    "item.stool.name": {
+      "en": "Stool",
+      "text": "Stołek",
+      "draft": true
+    },
+    "item.studded-mace.name": {
+      "en": "Studded mace",
+      "text": "Nabijana maczuga",
+      "draft": true
+    },
+    "item.taming-bell.name": {
+      "en": "Taming bell",
+      "text": "Dzwonek oswajający",
+      "draft": true
+    },
+    "item.torch.name": {
+      "en": "Torch",
+      "text": "Pochodnia",
+      "draft": true
+    },
+    "item.troll-tooth.name": {
+      "en": "Troll tooth",
+      "text": "Ząb trolla",
+      "draft": true
+    },
+    "item.venison.name": {
+      "en": "Venison",
+      "text": "Udziec",
+      "draft": true
+    },
+    "item.ward-charm.name": {
+      "en": "Warding charm",
+      "text": "Amulet ochronny",
+      "draft": true
+    },
+    "item.warden-shard.name": {
+      "en": "Warden's shard",
+      "text": "Odłamek strażnika",
+      "draft": true
+    },
+    "item.warg-fang.name": {
+      "en": "Warg fang",
+      "text": "Kieł warga",
+      "draft": true
+    },
+    "item.wolf-corpse.name": {
+      "en": "Wolf corpse",
+      "text": "Zwłoki wilka",
+      "draft": true
+    },
+    "item.wolf-fang.name": {
+      "en": "Wolf fang",
+      "text": "Wilczy kieł",
+      "draft": true
+    },
+    "item.wolf-pelt.name": {
+      "en": "Wolf pelt",
+      "text": "Wilcza skóra",
+      "draft": true
+    },
+    "item.wooden-amulet.name": {
+      "en": "Wooden amulet",
+      "text": "Drewniany amulet",
+      "draft": true
+    },
+    "item.work-gloves.name": {
+      "en": "Work gloves",
+      "text": "Rękawice robocze",
+      "draft": true
+    }
+  }
+}
