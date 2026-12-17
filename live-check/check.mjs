@@ -3994,7 +3994,9 @@ var Nn = J(1, hn), Z = J(0, gn), Pn = J(0, 54), Fn = J(0, 49), Q = wn(64), In = 
 		shown: Y([!0, !1])
 	},
 	trackQuest: { id: Tn(Q) },
-	buyOutfit: { offer: Q }
+	buyOutfit: { offer: Q },
+	buyGender: { gender: Y(["male", "female"]) },
+	buyName: { name: Q }
 });
 X("type", {
 	hello: {
