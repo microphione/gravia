@@ -33,7 +33,7 @@
     },
     "monster.cairn-lord.name": {
       "en": "Cairn lord",
-      "text": "Pan kopca",
+      "text": "Władca kopca",
       "draft": true
     },
     "monster.cairn-walker.name": {
@@ -88,7 +88,7 @@
     },
     "monster.dungeon-tomb-brute.name": {
       "en": "Tomb brute",
-      "text": "Osiłek z grobowca",
+      "text": "Zbir z grobowca",
       "draft": true
     },
     "monster.dungeon-war-bear.name": {
@@ -168,7 +168,7 @@
     },
     "monster.tomb-brute.name": {
       "en": "Tomb brute",
-      "text": "Osiłek z grobowca",
+      "text": "Zbir z grobowca",
       "draft": true
     },
     "monster.villager.name": {

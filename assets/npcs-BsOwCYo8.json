@@ -48,7 +48,7 @@
     },
     "npc.agnes.choice.cheeky-yes-2-back.text": {
       "en": "Lantern first, adoration second.",
-      "text": "Najpierw latarnia, uwielbienie potem.",
+      "text": "Najpierw lampa, uwielbienie potem.",
       "draft": true
     },
     "npc.agnes.choice.cheeky-yes-back.text": {
@@ -168,7 +168,7 @@
     },
     "npc.agnes.choice.taught-skin-back.text": {
       "en": "A clean cut, then. Thank you.",
-      "text": "Czyste cięcie, więc. Dziękuję.",
+      "text": "Zatem czyste cięcie. Dziękuję.",
       "draft": true
     },
     "npc.agnes.choice.teach-loom.text": {
@@ -188,7 +188,7 @@
     },
     "npc.agnes.choice.work-back.text": {
       "en": "No cloth for me today.",
-      "text": "Dziś bez płótna dla mnie.",
+      "text": "Dziś nie ma dla mnie płótna.",
       "draft": true
     },
     "npc.agnes.choice.work-offer-2.text": {
@@ -223,7 +223,7 @@
     },
     "npc.agnes.node.ask-yes.line": {
       "en": "The wind off the hill came early and cold. Skin four rats and show me the hides.",
-      "text": "Wiatr ze wzgórza przyszedł wcześnie i zimny. Oskóruj cztery szczury i pokaż mi skóry.",
+      "text": "Wiatr ze wzgórza nadszedł wcześnie i jest mroźny. Oskóruj cztery szczury i pokaż mi skóry.",
       "draft": true
     },
     "npc.agnes.node.cheeky-yes-2.line": {
@@ -283,7 +283,7 @@
     },
     "npc.agnes.node.silk-thanks.line": {
       "en": "Soft and strong, just as I hoped. Here is a cap for your trouble.",
-      "text": "Miękki i mocny, tak jak miałam nadzieję. Weź czapkę za fatygę.",
+      "text": "Miękkie i mocne, tak jak miałam nadzieję. Weź czapkę za fatygę.",
       "draft": true
     },
     "npc.agnes.node.silk-yes.line": {
@@ -363,7 +363,7 @@
     },
     "npc.anselm.choice.after-light.text": {
       "en": "How is the chapel light now?",
-      "text": "Jak tam światło w kaplicy?",
+      "text": "Czy w kaplicy jest już jasno?",
       "draft": true
     },
     "npc.anselm.choice.after-shaft.text": {
@@ -388,12 +388,12 @@
     },
     "npc.anselm.choice.ask-cheeky-2.text": {
       "en": "A book in a goblin den. What could go wrong?",
-      "text": "Księga w jamie goblinów. Co może pójść źle?",
+      "text": "Księga w jamie goblinów. Cóż może pójść źle?",
       "draft": true
     },
     "npc.anselm.choice.ask-cheeky-3.text": {
       "en": "A stone warden? I shall knock, very politely.",
-      "text": "Kamienny strażnik? Zapukam, bardzo grzecznie.",
+      "text": "Kamienny strażnik? Zapukam bardzo grzecznie.",
       "draft": true
     },
     "npc.anselm.choice.ask-cheeky-4.text": {
@@ -403,7 +403,7 @@
     },
     "npc.anselm.choice.ask-cheeky-5.text": {
       "en": "Bones under a hill. Such cheerful work.",
-      "text": "Kości pod wzgórzem. Radosna robota.",
+      "text": "Kości pod wzgórzem. Wesołe zajęcie.",
       "draft": true
     },
     "npc.anselm.choice.ask-cheeky.text": {
@@ -443,7 +443,7 @@
     },
     "npc.anselm.choice.bones-thanks-back.text": {
       "en": "Peace to them, and to you.",
-      "text": "Pokój im, i tobie.",
+      "text": "Pokój im i tobie.",
       "draft": true
     },
     "npc.anselm.choice.bones-yes-back.text": {
@@ -468,7 +468,7 @@
     },
     "npc.anselm.choice.chapel-back.text": {
       "en": "Peace, brother, and thanks.",
-      "text": "Pokój z tobą, bracie, i dzięki.",
+      "text": "Dziękuję i pokój z tobą, bracie.",
       "draft": true
     },
     "npc.anselm.choice.chapel-dim.text": {
@@ -488,7 +488,7 @@
     },
     "npc.anselm.choice.cheeky-yes-2-back.text": {
       "en": "Softly. I will tread softly.",
-      "text": "Cicho. Będę stąpać cicho.",
+      "text": "Cicho. Postaram się iść bezszelestnie.",
       "draft": true
     },
     "npc.anselm.choice.cheeky-yes-3-back.text": {
@@ -568,7 +568,7 @@
     },
     "npc.anselm.choice.offer-more-3-back.text": {
       "en": "One shard of a very rude rock.",
-      "text": "Jeden odłamek bardzo niegrzecznej skały.",
+      "text": "Jeden odłamek bardzo nieuprzejmej skały.",
       "draft": true
     },
     "npc.anselm.choice.offer-more-3.text": {
@@ -643,7 +643,7 @@
     },
     "npc.anselm.choice.shaft-yes-back.text": {
       "en": "Down I go, brother, gently.",
-      "text": "Schodzę, bracie, łagodnie.",
+      "text": "Zejdę, bracie, ostrożnie.",
       "draft": true
     },
     "npc.anselm.choice.thanks-back.text": {
@@ -863,7 +863,7 @@
     },
     "npc.anselm.node.shaft-yes.line": {
       "en": "Look for a timbered gate on the Quarry's east rim, past the boulders. Their chief keeps the board in the foreman's hall, at the bottom.",
-      "text": "Szukaj bramy z bali na wschodniej krawędzi kamieniołomu, za głazami. Ich wódz trzyma tablicę w hali nadzorcy, na dnie.",
+      "text": "Szukaj bramy z bali na wschodniej krawędzi kamieniołomu, za głazami. Ich wódz trzyma tablicę w sali nadzorcy, na dnie.",
       "draft": true
     },
     "npc.anselm.node.shaft.line": {
@@ -978,7 +978,7 @@
     },
     "npc.bram.choice.offer-more-back.text": {
       "en": "Five adders, skinned. Simple enough.",
-      "text": "Pięć żmij, oskórowanych. Prosta sprawa.",
+      "text": "Pięć oskórowanych żmij. Prosta sprawa.",
       "draft": true
     },
     "npc.bram.choice.offer-more.text": {
@@ -1043,7 +1043,7 @@
     },
     "npc.bram.node.offer-more.line": {
       "en": "Five adders, skinned. The fen by my door is full of them.",
-      "text": "Pięć żmij, oskórowanych. Bagno przy moich drzwiach aż się od nich roi.",
+      "text": "Pięć oskórowanych żmij. Bagno przy moich drzwiach aż się od nich roi.",
       "draft": true
     },
     "npc.bram.node.offer.line": {
@@ -1058,7 +1058,7 @@
     },
     "npc.dad.choice.bye.text": {
       "en": "Good day, Dad.",
-      "text": "Miłego dnia, Tato.",
+      "text": "Dobrego dnia, Tato.",
       "draft": true
     },
     "npc.dad.choice.field-back.text": {
@@ -1078,7 +1078,7 @@
     },
     "npc.dad.choice.lesson-joke.text": {
       "en": "No charge? You must be someone else's father.",
-      "text": "Bez opłaty? Chyba jesteś czyimś ojcem.",
+      "text": "Bez opłaty? Musisz być cudzym ojcem.",
       "draft": true
     },
     "npc.dad.choice.lesson-why.text": {
@@ -1108,7 +1108,7 @@
     },
     "npc.dad.choice.loaf-yes-back.text": {
       "en": "One moment.",
-      "text": "Chwileczkę.",
+      "text": "Daj mi chwilę.",
       "draft": true
     },
     "npc.dad.choice.loaf-yes-hand-in.text": {
@@ -1128,12 +1128,12 @@
     },
     "npc.dad.choice.market-field.text": {
       "en": "Any work for me, Dad?",
-      "text": "Masz dla mnie jakąś robotę, Tato?",
+      "text": "Masz dla mnie jakąś pracę, Tato?",
       "draft": true
     },
     "npc.dad.choice.market.text": {
       "en": "How is the market today?",
-      "text": "Jak dziś na targu?",
+      "text": "Jak dziś wygląda targ?",
       "draft": true
     },
     "npc.dad.choice.taught-back.text": {
@@ -1153,7 +1153,7 @@
     },
     "npc.dad.line": {
       "en": "There you are, child! The market is slow today, and my feet are tired.",
-      "text": "Oto jesteś, dziecko! Na targu dziś ruch słaby, a nogi mnie bolą.",
+      "text": "Oto i ty, dziecko! Na targu dziś ruch słaby, a nogi mnie bolą.",
       "draft": true
     },
     "npc.dad.name": {
@@ -1183,7 +1183,7 @@
     },
     "npc.dad.node.loaf-yes.line": {
       "en": "Did she, now? Hand it here, I have not eaten since dawn.",
-      "text": "Doprawdy? Dawaj go tu, nic nie jadłem od świtu.",
+      "text": "Doprawdy? Podaj go tutaj, nic nie jadłem od świtu.",
       "draft": true
     },
     "npc.dad.node.market.line": {
@@ -1218,7 +1218,7 @@
     },
     "npc.edda.choice.ask-cheeky-3.text": {
       "en": "A crown of stones. The latest fashion, surely.",
-      "text": "Korona z kamieni. Najnowsza moda, pewnie.",
+      "text": "Korona z kamieni. Zapewne najnowsza moda.",
       "draft": true
     },
     "npc.edda.choice.ask-cheeky.text": {
@@ -1233,7 +1233,7 @@
     },
     "npc.edda.choice.ask-warg.text": {
       "en": "Your goats will sleep tonight.",
-      "text": "Twoje kozy dziś pośpią.",
+      "text": "Twoje kozy prześpią tę noc w spokoju.",
       "draft": true
     },
     "npc.edda.choice.bye.text": {
@@ -1248,7 +1248,7 @@
     },
     "npc.edda.choice.cairn-thanks-back.text": {
       "en": "Vest and coin, gladly taken.",
-      "text": "Kamizelka i monety, chętnie biorę.",
+      "text": "Pikowany kubrak i monety, chętnie biorę.",
       "draft": true
     },
     "npc.edda.choice.cairn-yes-back.text": {
@@ -1258,7 +1258,7 @@
     },
     "npc.edda.choice.cheeky-yes-2-back.text": {
       "en": "Happy and lost. Off I go.",
-      "text": "Wesoło się zgubię. Idę.",
+      "text": "Zgubię się z przyjemnością. Idę.",
       "draft": true
     },
     "npc.edda.choice.cheeky-yes-3-back.text": {
@@ -1338,7 +1338,7 @@
     },
     "npc.edda.choice.offer-more-3-back.text": {
       "en": "Stairs, wargs, summit. Lovely.",
-      "text": "Schody, wargowie, szczyt. Cudnie.",
+      "text": "Schody, wargowie, szczyt. Wyśmienicie.",
       "draft": true
     },
     "npc.edda.choice.offer-more-3.text": {
@@ -1433,7 +1433,7 @@
     },
     "npc.edda.node.cairn-thanks.line": {
       "en": "The seal, and you walk back down on your own feet. Keep this vest and the coin; you have earned both.",
-      "text": "Pieczęć, a ty schodzisz na własnych nogach. Zatrzymaj tę kamizelkę i monety, jedno i drugie ci się należy.",
+      "text": "Pieczęć, a ty schodzisz na własnych nogach. Zatrzymaj ten pikowany kubrak i monety; jedno i drugie ci się należy.",
       "draft": true
     },
     "npc.edda.node.cairn-yes.line": {
@@ -1443,7 +1443,7 @@
     },
     "npc.edda.node.cheeky-yes-2.line": {
       "en": "Then you will be happy for a while. Three helm fragments, at the end of the deep stairs.",
-      "text": "To będzie ci wesoło przez jakiś czas. Trzy odłamki hełmów, na końcu głębokich schodów.",
+      "text": "Zatem przez jakiś czas będzie ci wesoło. Trzy odłamki hełmów, na końcu głębokich schodów.",
       "draft": true
     },
     "npc.edda.node.cheeky-yes-3.line": {
@@ -1508,7 +1508,7 @@
     },
     "npc.edda.node.offer.line": {
       "en": "The slopes above have turned ugly, and my goats pay for it.",
-      "text": "Stoki powyżej zrobiły się paskudne, a płacą za to moje kozy.",
+      "text": "Stoki powyżej stały się groźne, a płacą za to moje kozy.",
       "draft": true
     },
     "npc.edda.node.view-reply.line": {
@@ -1533,7 +1533,7 @@
     },
     "npc.farmer.choice.ask-cheeky-2.text": {
       "en": "Posies after rats. I do rise in the world.",
-      "text": "Kwiatki po szczurach. Pnę się w górę.",
+      "text": "Kwiaty po szczurach. Cóż za awans.",
       "draft": true
     },
     "npc.farmer.choice.ask-cheeky-3.text": {
@@ -1548,7 +1548,7 @@
     },
     "npc.farmer.choice.ask-herbs-back.text": {
       "en": "The little ones will have them.",
-      "text": "Maluchy je dostaną.",
+      "text": "Dzieci je dostaną.",
       "draft": true
     },
     "npc.farmer.choice.ask-herbs.text": {
@@ -1578,12 +1578,12 @@
     },
     "npc.farmer.choice.bye.text": {
       "en": "Good day, farmer.",
-      "text": "Dobrego dnia, rolniku.",
+      "text": "Dobrego dnia, gospodarzu.",
       "draft": true
     },
     "npc.farmer.choice.catch-cheeky.text": {
       "en": "Kind words. Now name the catch.",
-      "text": "Miłe słowa. Teraz powiedz, gdzie haczyk.",
+      "text": "Miłe słowa. Teraz powiedz, jaki w tym podstęp.",
       "draft": true
     },
     "npc.farmer.choice.catch-reply-back.text": {
@@ -1598,12 +1598,12 @@
     },
     "npc.farmer.choice.cheeky-yes-2-back.text": {
       "en": "Meadow, then. Boots and all.",
-      "text": "Na łąkę, więc. Razem z butami.",
+      "text": "Zatem na łąkę. Razem z butami.",
       "draft": true
     },
     "npc.farmer.choice.cheeky-yes-3-back.text": {
       "en": "Barn open, cows safe. Understood.",
-      "text": "Stodoła otwarta, krowy bezpieczne. Jasne.",
+      "text": "Stodoła otwarta, krowy bezpieczne. Rozumiem.",
       "draft": true
     },
     "npc.farmer.choice.cheeky-yes-back.text": {
@@ -1633,7 +1633,7 @@
     },
     "npc.farmer.choice.hand-in.text": {
       "en": "Five rat tails, counted twice.",
-      "text": "Pięć szczurzych ogonów, liczone dwa razy.",
+      "text": "Pięć szczurzych ogonów, liczonych dwa razy.",
       "draft": true
     },
     "npc.farmer.choice.more-back.text": {
@@ -1653,7 +1653,7 @@
     },
     "npc.farmer.choice.offer-more-2-back.text": {
       "en": "Six herbs, not weeds. Easy enough.",
-      "text": "Sześć ziół, nie chwastów. Łatwizna.",
+      "text": "Sześć ziół, nie chwastów. Nietrudne.",
       "draft": true
     },
     "npc.farmer.choice.offer-more-2.text": {
@@ -1663,7 +1663,7 @@
     },
     "npc.farmer.choice.offer-more-3-back.text": {
       "en": "Two. Not pond water. Plain enough.",
-      "text": "Dwie. Nie woda ze stawu. Jasne.",
+      "text": "Dwie. Nie woda ze stawu. Rozumiem.",
       "draft": true
     },
     "npc.farmer.choice.offer-more-3.text": {
@@ -1673,7 +1673,7 @@
     },
     "npc.farmer.choice.offer-more-back.text": {
       "en": "Five tails, no stories. Understood.",
-      "text": "Pięć ogonów, bez opowieści. Jasne.",
+      "text": "Pięć ogonów, bez opowieści. Rozumiem.",
       "draft": true
     },
     "npc.farmer.choice.offer-more.text": {
@@ -1693,7 +1693,7 @@
     },
     "npc.farmer.choice.offer-no.text": {
       "en": "Maybe later, farmer.",
-      "text": "Może później, rolniku.",
+      "text": "Może później, gospodarzu.",
       "draft": true
     },
     "npc.farmer.choice.rats-back.text": {
@@ -1723,7 +1723,7 @@
     },
     "npc.farmer.choice.thanks-back.text": {
       "en": "Tails delivered. Rats retired.",
-      "text": "Ogony dostarczone. Szczury na emeryturze.",
+      "text": "Ogony dostarczone. Szczury spoczywają w pokoju.",
       "draft": true
     },
     "npc.farmer.choice.thanks-herbs-back.text": {
@@ -1783,17 +1783,17 @@
     },
     "npc.farmer.name": {
       "en": "Farmer",
-      "text": "Rolnik",
+      "text": "Gospodarz",
       "draft": true
     },
     "npc.farmer.node.ask-herbs-yes.line": {
       "en": "Aye. The little ones are down with fever. Bring me six healing herbs.",
-      "text": "Ano. Maluchy leżą w gorączce. Przynieś mi sześć ziół leczniczych.",
+      "text": "Ano. Dzieci leżą w gorączce. Przynieś mi sześć ziół leczniczych.",
       "draft": true
     },
     "npc.farmer.node.ask-potions-yes.line": {
       "en": "Winter is coming. Bring me two health potions, and the barn is yours to call friend.",
-      "text": "Idzie zima. Przynieś mi dwie mikstury zdrowia, a moja stodoła będzie ci przyjazna.",
+      "text": "Idzie zima. Przynieś mi dwie mikstury zdrowia, a moja stodoła będzie dla ciebie zawsze otwarta.",
       "draft": true
     },
     "npc.farmer.node.ask-yes.line": {
@@ -1803,12 +1803,12 @@
     },
     "npc.farmer.node.catch-reply.line": {
       "en": "No catch, only the winter, and a shelf with no potions. Ask me what, and I will tell you.",
-      "text": "Żadnego haczyka, tylko zima i półka bez mikstur. Zapytaj, o co chodzi, a powiem.",
+      "text": "Żadnego podstępu, tylko zima i półka bez mikstur. Zapytaj, o co chodzi, a powiem.",
       "draft": true
     },
     "npc.farmer.node.cheeky-yes-2.line": {
       "en": "Posies bite less than rats. Six healing herbs from the meadow, green and whole, if you please.",
-      "text": "Kwiatki gryzą mniej niż szczury. Sześć ziół leczniczych z łąki, zielonych i całych, jeśli łaska.",
+      "text": "Kwiaty gryzą mniej niż szczury. Sześć ziół leczniczych z łąki, zielonych i całych, jeśli łaska.",
       "draft": true
     },
     "npc.farmer.node.cheeky-yes-3.line": {
@@ -1833,7 +1833,7 @@
     },
     "npc.farmer.node.hand-in-potions-thanks.line": {
       "en": "Fine brewing! You have my thanks again.",
-      "text": "Piękne warzenie! Znów masz moje dzięki.",
+      "text": "Dobrze uwarzone! Znów masz moje dzięki.",
       "draft": true
     },
     "npc.farmer.node.hand-in-thanks.line": {
@@ -1883,7 +1883,7 @@
     },
     "npc.farmer.node.rats-reply.line": {
       "en": "Considerate as a reeve, and as hard to be rid of.",
-      "text": "Uprzejme jak wójt, i tak samo trudno się ich pozbyć.",
+      "text": "Uprzejme jak wójt i równie trudne do wyproszenia.",
       "draft": true
     },
     "npc.farmer.node.rats.line": {
@@ -1898,7 +1898,7 @@
     },
     "npc.farmer.node.work.line": {
       "en": "There is always work on a farm.",
-      "text": "Na gospodarstwie zawsze jest robota.",
+      "text": "W gospodarstwie zawsze jest robota.",
       "draft": true
     },
     "npc.ferryman.choice.bye.text": {
@@ -1943,7 +1943,7 @@
     },
     "npc.greta.line": {
       "en": "Welcome in. Sit where you like; there is bread and cheese for anyone who is hungry.",
-      "text": "Zapraszam do środka. Siadaj, gdzie chcesz; jest chleb i ser dla każdego, kto jest głodny.",
+      "text": "Zapraszam do środka. Siadaj, gdzie chcesz; jest chleb i ser dla każdego głodnego.",
       "draft": true
     },
     "npc.greta.name": {
@@ -1968,7 +1968,7 @@
     },
     "npc.handyman.choice.does-joke-back.text": {
       "en": "Then we shall stay friends.",
-      "text": "To zostaniemy przyjaciółmi.",
+      "text": "Zostaniemy więc przyjaciółmi.",
       "draft": true
     },
     "npc.handyman.choice.does-joke.text": {
@@ -1983,12 +1983,12 @@
     },
     "npc.handyman.choice.does.text": {
       "en": "Which jobs does he do, exactly?",
-      "text": "Jakie dokładnie roboty on wykonuje?",
+      "text": "Jakie dokładnie prace wykonuje ten człowiek?",
       "draft": true
     },
     "npc.handyman.choice.send.text": {
       "en": "Send a worker with a ladder ({price} gold).",
-      "text": "Poślij robotnika z drabiną ({price} złotych).",
+      "text": "Poślij budowniczego z drabiną ({price} złotych).",
       "draft": true
     },
     "npc.handyman.choice.sent-back.text": {
@@ -1998,17 +1998,17 @@
     },
     "npc.handyman.line": {
       "en": "I look after the houses of Linden. Want work done on yours? I send a worker.",
-      "text": "Opiekuję się domami w Linden. Chcesz coś zrobić w swoim? Poślę robotnika.",
+      "text": "Opiekuję się domami w Linden. Chcesz coś zrobić w swoim? Poślę budowniczego.",
       "draft": true
     },
     "npc.handyman.name": {
       "en": "Handyman",
-      "text": "Złota rączka",
+      "text": "Majster",
       "draft": true
     },
     "npc.handyman.node.does-joke-reply.line": {
       "en": "Rare, and I mean to keep it so. A bill that follows the hammer ruins friendships.",
-      "text": "Rzadkość, i zamierzam ją zachować. Rachunek po młotku psuje przyjaźnie.",
+      "text": "Rzadkość, którą zamierzam zachować. Rachunek po młotku psuje przyjaźń.",
       "draft": true
     },
     "npc.handyman.node.does.line": {
@@ -2023,7 +2023,7 @@
     },
     "npc.hanna.choice.bye.text": {
       "en": "I must be going, Hanna.",
-      "text": "Muszę iść, Hanna.",
+      "text": "Muszę iść, Hanno.",
       "draft": true
     },
     "npc.hanna.choice.glade-back.text": {
@@ -2063,7 +2063,7 @@
     },
     "npc.hanna.choice.know-cheeky.text": {
       "en": "Everybody, you say. Even those hiding.",
-      "text": "Wszyscy, mówisz. Nawet ci, co się chowają.",
+      "text": "Wszyscy, mówisz. Nawet ci, którzy się chowają.",
       "draft": true
     },
     "npc.hanna.choice.lookout-back.text": {
@@ -2078,7 +2078,7 @@
     },
     "npc.hanna.choice.market-back.text": {
       "en": "Stalls and looms. I will find them.",
-      "text": "Stragany i krosna. Znajdę ich.",
+      "text": "Stragany i krosna. Znajdę je.",
       "draft": true
     },
     "npc.hanna.choice.market.text": {
@@ -2113,7 +2113,7 @@
     },
     "npc.hanna.choice.town-back.text": {
       "en": "Enough directions, thanks.",
-      "text": "Dość wskazówek, dzięki.",
+      "text": "Dość wskazówek, dziękuję.",
       "draft": true
     },
     "npc.hanna.choice.town.text": {
@@ -2128,7 +2128,7 @@
     },
     "npc.hanna.line": {
       "en": "Hello! I know where everybody is.",
-      "text": "Cześć! Wiem, gdzie kto jest.",
+      "text": "Witaj! Wiem, gdzie kto jest.",
       "draft": true
     },
     "npc.hanna.name": {
@@ -2273,7 +2273,7 @@
     },
     "npc.home-maker.choice.floors-add.text": {
       "en": "Can I have another floor?",
-      "text": "Mogę dostać jeszcze jedno piętro?",
+      "text": "Czy da się dodać piętro?",
       "draft": true
     },
     "npc.home-maker.choice.floors-back.text": {
@@ -2283,7 +2283,7 @@
     },
     "npc.home-maker.choice.floors-remove.text": {
       "en": "Can a floor be taken away?",
-      "text": "Da się zabrać piętro?",
+      "text": "Czy można usunąć piętro?",
       "draft": true
     },
     "npc.home-maker.choice.floors.text": {
@@ -2308,7 +2308,7 @@
     },
     "npc.home-maker.choice.move.text": {
       "en": "What can you move for me?",
-      "text": "Co możesz mi poprzestawiać?",
+      "text": "Co możesz przestawić?",
       "draft": true
     },
     "npc.home-maker.choice.remove-back.text": {
@@ -2318,17 +2318,17 @@
     },
     "npc.home-maker.line": {
       "en": "Good day. I work here until my hours are up. What shall it be?",
-      "text": "Dzień dobry. Pracuję tu, póki nie skończą mi się godziny. Co będzie?",
+      "text": "Witaj. Pracuję tu, dopóki starczy mi godzin. Czego trzeba?",
       "draft": true
     },
     "npc.home-maker.name": {
       "en": "House worker",
-      "text": "Robotnik",
+      "text": "Budowniczy",
       "draft": true
     },
     "npc.home-maker.node.add.line": {
       "en": "Above or below?",
-      "text": "Nad czy pod?",
+      "text": "W górę czy w dół?",
       "draft": true
     },
     "npc.home-maker.node.built.line": {
@@ -2338,17 +2338,17 @@
     },
     "npc.home-maker.node.floors.line": {
       "en": "Floors I can add, and take away when they stand empty.",
-      "text": "Piętra mogę dodać, a zabrać, gdy stoją puste.",
+      "text": "Piętra mogę dodawać, a usuwać tylko puste.",
       "draft": true
     },
     "npc.home-maker.node.move.line": {
       "en": "I move things inside your house. What shall it be?",
-      "text": "Przestawiam rzeczy w twoim domu. Co będzie?",
+      "text": "Przestawiam rzeczy w twoim domu. Co mam ruszyć?",
       "draft": true
     },
     "npc.home-maker.node.remove.line": {
       "en": "The outermost one of its side. It must stand empty.",
-      "text": "Skrajne po swojej stronie. Musi stać puste.",
+      "text": "Tylko skrajne po swojej stronie. Musi być puste.",
       "draft": true
     },
     "npc.house-agent.choice.bye.text": {
@@ -2373,7 +2373,7 @@
     },
     "npc.house-agent.choice.extend-yes.text": {
       "en": "Send him. The house wants room ({price} gold).",
-      "text": "Poślij go. Dom chce miejsca ({price} złotych).",
+      "text": "Poślij go. Dom wymaga miejsca ({price} złotych).",
       "draft": true
     },
     "npc.house-agent.choice.gave-up-back.text": {
@@ -2393,12 +2393,12 @@
     },
     "npc.house-agent.name": {
       "en": "House agent",
-      "text": "Pośrednik",
+      "text": "Zarządca",
       "draft": true
     },
     "npc.house-agent.node.extend-later.line": {
       "en": "The handyman sits in the reeve's office, across High Street from the green. Find him and he sends the worker when you order.",
-      "text": "Złota rączka siedzi w urzędzie wójta, po drugiej stronie Wysokiej Ulicy od placu. Znajdź go, a pośle robotnika na twoje zlecenie.",
+      "text": "Majster siedzi w urzędzie wójta, po drugiej stronie Wysokiej Ulicy, naprzeciw placu. Znajdź go, a pośle budowniczego na twoje zlecenie.",
       "draft": true
     },
     "npc.house-agent.node.extend-sent.line": {
@@ -2408,7 +2408,7 @@
     },
     "npc.house-agent.node.extend.line": {
       "en": "It is yours now. Shall I send for the worker to extend the house now? He charges {price} gold for coming, and each job is paid on top.",
-      "text": "Jest już twój. Mam teraz posłać po robotnika, żeby rozbudował dom? Bierze {price} złotych za przyjście, a każda robota płatna jest osobno.",
+      "text": "Jest już twój. Czy mam posłać po budowniczego, by rozbudował dom? Za samo przybycie bierze {price} złotych, a każda praca płatna jest osobno.",
       "draft": true
     },
     "npc.house-agent.node.gave-up.line": {
@@ -2428,22 +2428,22 @@
     },
     "npc.house-guide.choice.sold-back.text": {
       "en": "Then I shall touch everything.",
-      "text": "To teraz dotknę wszystkiego.",
+      "text": "Skoro tak, dotknę wszystkiego.",
       "draft": true
     },
     "npc.house-guide.line": {
       "en": "Welcome, look around as you like, but please touch nothing. This house is for sale for {price} gold.",
-      "text": "Witaj, rozejrzyj się do woli, ale proszę, niczego nie dotykaj. Ten dom jest na sprzedaż za {price} złotych.",
+      "text": "Witaj, rozejrzyj się do woli, lecz proszę, niczego nie dotykaj. Ten dom jest na sprzedaż za {price} złotych.",
       "draft": true
     },
     "npc.house-guide.name": {
       "en": "House guide",
-      "text": "Przewodnik",
+      "text": "Stróż domu",
       "draft": true
     },
     "npc.house-guide.node.sold.line": {
       "en": "It is yours now. The house agent will look after it.",
-      "text": "Jest już twój. Zajmie się nim pośrednik.",
+      "text": "Jest już twój. Zajmie się nim zarządca.",
       "draft": true
     },
     "npc.jacob.choice.after-back.text": {
@@ -2518,7 +2518,7 @@
     },
     "npc.jacob.choice.offer-more-back.text": {
       "en": "Ore, logs, shield. Plain enough.",
-      "text": "Ruda, kłody, tarcza. Jasne.",
+      "text": "Ruda, kłody, tarcza. Proste.",
       "draft": true
     },
     "npc.jacob.choice.offer-more.text": {
@@ -2528,7 +2528,7 @@
     },
     "npc.jacob.choice.offer-no.text": {
       "en": "Let me think on it.",
-      "text": "Daj mi to przemyśleć.",
+      "text": "Muszę to przemyśleć.",
       "draft": true
     },
     "npc.jacob.choice.ore-back.text": {
@@ -2538,7 +2538,7 @@
     },
     "npc.jacob.choice.ore-seen-back.text": {
       "en": "To the forge, then.",
-      "text": "Do kuźni, zatem.",
+      "text": "Zatem do kuźni.",
       "draft": true
     },
     "npc.jacob.choice.ore.text": {
@@ -2553,27 +2553,27 @@
     },
     "npc.jacob.choice.taught-mining-back.text": {
       "en": "Where it glints. Understood.",
-      "text": "Tam, gdzie błyska. Jasne.",
+      "text": "Tam, gdzie błyska. Rozumiem.",
       "draft": true
     },
     "npc.jacob.choice.taught-smithing-back.text": {
       "en": "Heat, hammer, colour. Understood.",
-      "text": "Żar, młot, barwa. Jasne.",
+      "text": "Żar, młot, barwa. Rozumiem.",
       "draft": true
     },
     "npc.jacob.choice.teach-merging.text": {
       "en": "Show me two into one. ({price} zloty)",
-      "text": "Pokaż mi dwa w jedno. ({price} złotych)",
+      "text": "Naucz mnie scalać rzeczy. ({price} złotych)",
       "draft": true
     },
     "npc.jacob.choice.teach-mining.text": {
       "en": "Teach me the pick. ({price} zloty)",
-      "text": "Naucz mnie kilofa. ({price} złotych)",
+      "text": "Naucz mnie władać kilofem. ({price} złotych)",
       "draft": true
     },
     "npc.jacob.choice.teach-smithing.text": {
       "en": "Teach me the hammer. ({price} zloty)",
-      "text": "Naucz mnie młota. ({price} złotych)",
+      "text": "Naucz mnie kuć młotem. ({price} złotych)",
       "draft": true
     },
     "npc.jacob.choice.thanks-back.text": {
@@ -2588,7 +2588,7 @@
     },
     "npc.jacob.choice.wolves-reply-back.text": {
       "en": "A blade, then. Fair.",
-      "text": "Ostrze, więc. Słusznie.",
+      "text": "Zatem ostrze. Słusznie.",
       "draft": true
     },
     "npc.jacob.choice.work-back.text": {
@@ -2628,12 +2628,12 @@
     },
     "npc.jacob.node.cheeky-yes.line": {
       "en": "Quiet for iron, child. Three ore from the quarry first, then a shield at my forge, and mind the wolves.",
-      "text": "Spokojny jak na żelazo, dziecko. Najpierw trzy rudy z kamieniołomu, potem tarcza w mojej kuźni, i uważaj na wilki.",
+      "text": "Spokojny jak na żelazo, dziecko. Najpierw trzy rudy z kamieniołomu, potem tarcza w mojej kuźni; uważaj też na wilki.",
       "draft": true
     },
     "npc.jacob.node.forge.line": {
       "en": "Use my forge with three iron ore and two logs in your backpack and an iron shield comes of them. Two equal pieces and coins, and I merge them into one better. I sell blades and maces too, and buy what the hunt leaves.",
-      "text": "Użyj mojej kuźni z trzema bryłami rudy żelaza i dwoma kłodami w plecaku, a wyjdzie z nich żelazna tarcza. Dwie równe rzeczy i monety, a scalę je w jedną lepszą. Sprzedaję też ostrza i buławy, a kupuję, co zostawią łowy.",
+      "text": "Użyj mojej kuźni z trzema bryłami rudy żelaza i dwoma kłodami w plecaku, a wyjdzie z nich żelazna tarcza. Dwie równe rzeczy i monety, a scalę je w jedną lepszą. Sprzedaję też ostrza i maczugi, a kupuję, co zostawią łowy.",
       "draft": true
     },
     "npc.jacob.node.gate-reply.line": {
@@ -2653,7 +2653,7 @@
     },
     "npc.jacob.node.offer.line": {
       "en": "The gate on the hill road has seen better days, child, and I mean to make it hold.",
-      "text": "Brama na wzgórzowej drodze widziała lepsze dni, dziecko, i chcę, żeby wytrzymała.",
+      "text": "Brama przy drodze na wzgórze widziała lepsze dni, dziecko, a ja zamierzam sprawić, by wytrzymała.",
       "draft": true
     },
     "npc.jacob.node.ore-seen.line": {
@@ -2693,7 +2693,7 @@
     },
     "npc.martha.choice.after-back.text": {
       "en": "Then I will keep my eyes open.",
-      "text": "Będę czujnie wypatrywać.",
+      "text": "Nie spuszczę oka z okolicy.",
       "draft": true
     },
     "npc.martha.choice.after.text": {
@@ -2703,12 +2703,12 @@
     },
     "npc.martha.choice.ask-cheeky-2.text": {
       "en": "Still herbs? I will be talking to the meadow.",
-      "text": "Znów zioła? Pogadam z tą łąką.",
+      "text": "Znów zioła? Porozmawiam z łąką.",
       "draft": true
     },
     "npc.martha.choice.ask-cheeky.text": {
       "en": "Herbs? Your garden has clearly given up.",
-      "text": "Zioła? Twój ogródek najwyraźniej się poddał.",
+      "text": "Zioła? Twój ogród najwyraźniej się poddał.",
       "draft": true
     },
     "npc.martha.choice.ask-mend.text": {
@@ -2723,7 +2723,7 @@
     },
     "npc.martha.choice.ask.text": {
       "en": "A basket of herbs, coming up.",
-      "text": "Kosz ziół już się robi.",
+      "text": "Kosz ziół zaraz będzie.",
       "draft": true
     },
     "npc.martha.choice.brew-back.text": {
@@ -2738,7 +2738,7 @@
     },
     "npc.martha.choice.brew-reply-back.text": {
       "en": "Low fire. I shall behave too.",
-      "text": "Mały ogień. Ja też się zachowam.",
+      "text": "Mały ogień. Ja też zachowam spokój.",
       "draft": true
     },
     "npc.martha.choice.brew.text": {
@@ -2753,7 +2753,7 @@
     },
     "npc.martha.choice.cheeky-yes-2-back.text": {
       "en": "The meadow and I shall talk.",
-      "text": "Ja i łąka sobie pogadamy.",
+      "text": "Łąka i ja porozmawiamy.",
       "draft": true
     },
     "npc.martha.choice.cheeky-yes-back.text": {
@@ -2768,7 +2768,7 @@
     },
     "npc.martha.choice.hand-in.text": {
       "en": "Something for your remedy, mother.",
-      "text": "Mam coś do twojego lekarstwa, matko.",
+      "text": "Przynoszę coś do twojego lekarstwa, matko.",
       "draft": true
     },
     "npc.martha.choice.herbs-back.text": {
@@ -2868,7 +2868,7 @@
     },
     "npc.martha.choice.teach-herbs.text": {
       "en": "Teach me the leaves. ({price} zloty)",
-      "text": "Naucz mnie liści. ({price} złotych)",
+      "text": "Naucz mnie rozpoznawać zioła. ({price} złotych)",
       "draft": true
     },
     "npc.martha.choice.thanks-back.text": {
@@ -2883,7 +2883,7 @@
     },
     "npc.martha.choice.work-offer-2.text": {
       "en": "Will you teach me the old way?",
-      "text": "Nauczysz mnie tego starego sposobu?",
+      "text": "Nauczysz mnie dawnego sposobu?",
       "draft": true
     },
     "npc.martha.choice.work-offer.text": {
@@ -2918,7 +2918,7 @@
     },
     "npc.martha.node.brew-reply.line": {
       "en": "Suspicious, dear? That is called cooking, and the pot is honest. Keep the fire low and it behaves.",
-      "text": "Podejrzane, kochanie? To się zowie gotowaniem, a garnek jest uczciwy. Trzymaj mały ogień, a będzie grzeczny.",
+      "text": "Podejrzane, kochanie? To się zowie gotowaniem, a garnek jest uczciwy. Trzymaj mały ogień, a będzie potulny.",
       "draft": true
     },
     "npc.martha.node.brew.line": {
@@ -2928,12 +2928,12 @@
     },
     "npc.martha.node.cheeky-yes-2.line": {
       "en": "Do, dear, the meadow listens well. Bring me five healing herbs, fresh and whole, and I shall tie you a charm.",
-      "text": "Pogadaj, kochanie, łąka dobrze słucha. Przynieś mi pięć ziół leczniczych, świeżych i całych, a zwiążę ci amulet.",
+      "text": "Porozmawiaj, kochanie, łąka dobrze słucha. Przynieś mi pięć ziół leczniczych, świeżych i całych, a zwiążę ci amulet.",
       "draft": true
     },
     "npc.martha.node.cheeky-yes.line": {
       "en": "Near enough, dear, the weeds won. Pick me three healing herbs from the meadow, then brew a health potion.",
-      "text": "Prawie, kochanie, chwasty wygrały. Zerwij mi trzy zioła lecznicze na łące, a potem uwarz miksturę zdrowia.",
+      "text": "Niemal, kochanie, chwasty wygrały. Zerwij mi trzy zioła lecznicze na łące, a potem uwarz miksturę zdrowia.",
       "draft": true
     },
     "npc.martha.node.hand-in-thanks.line": {
@@ -2983,7 +2983,7 @@
     },
     "npc.martha.node.offer-more.line": {
       "en": "Three healing herbs from the meadow, then a health potion. Any weed will not do, so look closely.",
-      "text": "Trzy zioła lecznicze z łąki, potem mikstura zdrowia. Nie każdy chwast się nada, więc patrz uważnie.",
+      "text": "Trzy zioła lecznicze z łąki, potem mikstura zdrowia. Nie każda roślina się nadaje, więc patrz uważnie.",
       "draft": true
     },
     "npc.martha.node.offer.line": {
@@ -3033,7 +3033,7 @@
     },
     "npc.mum.choice.hand-in.text": {
       "en": "Your knife, mended. Here it is.",
-      "text": "Twój nóż, naprawiony. Proszę.",
+      "text": "Twój nóż, naprawiony. Oto on.",
       "draft": true
     },
     "npc.mum.choice.help-back.text": {
@@ -3083,7 +3083,7 @@
     },
     "npc.mum.choice.smith-back.text": {
       "en": "Smoke and noise. Easy enough.",
-      "text": "Dym i hałas. Łatwizna.",
+      "text": "Dym i hałas. Łatwo trafić.",
       "draft": true
     },
     "npc.mum.choice.smith.text": {
@@ -3153,7 +3153,7 @@
     },
     "npc.mum.line": {
       "en": "Up at last, dear! Your soup is going cold, and you stare as if you had never seen your own house.",
-      "text": "Nareszcie na nogach, kochanie! Zupa stygnie, a ty gapisz się, jakbyś własnego domu nie {g:widział|widziała}.",
+      "text": "Nareszcie na nogach, kochanie! Zupa stygnie, a ty patrzysz, jakbyś własnego domu nie {g:widział|widziała}.",
       "draft": true
     },
     "npc.mum.name": {
@@ -3218,7 +3218,7 @@
     },
     "npc.mum.node.where.line": {
       "en": "At home, dear. The stove there, the table here. Did yesterday's wedding muddle you that much?",
-      "text": "W domu, kochanie. Tam piec, tu stół. Aż tak namieszało ci wczorajsze wesele?",
+      "text": "W domu, kochanie. Tam piec, tu stół. Aż tak zamąciło ci w głowie wczorajsze wesele?",
       "draft": true
     },
     "npc.mum.node.who-joke.line": {
@@ -3233,7 +3233,7 @@
     },
     "npc.nicholas.choice.after-bounty.text": {
       "en": "How are the carts faring?",
-      "text": "Jak się mają wozy?",
+      "text": "Czy wozy jadą bezpiecznie?",
       "draft": true
     },
     "npc.nicholas.choice.ask-bounty.text": {
@@ -3288,7 +3288,7 @@
     },
     "npc.nicholas.choice.cheeky-yes-back.text": {
       "en": "Hide-and-seek in a mine. Splendid.",
-      "text": "Chowany w kopalni. Wspaniale.",
+      "text": "Zabawa w chowanego w kopalni. Wspaniale.",
       "draft": true
     },
     "npc.nicholas.choice.hand-in-bounty.text": {
@@ -3313,7 +3313,7 @@
     },
     "npc.nicholas.choice.house-reply-back.text": {
       "en": "Fair beats charming. I agree.",
-      "text": "Rzetelnie bije uroczo. Zgoda.",
+      "text": "Rzetelność przewyższa urok. Zgoda.",
       "draft": true
     },
     "npc.nicholas.choice.house.text": {
@@ -3338,7 +3338,7 @@
     },
     "npc.nicholas.choice.ledger-thanks-back.text": {
       "en": "Vest gladly taken, reeve.",
-      "text": "Kamizelka chętnie przyjęta, wójcie.",
+      "text": "Kubrak chętnie przyjęty, wójcie.",
       "draft": true
     },
     "npc.nicholas.choice.ledger-yes-back.text": {
@@ -3358,7 +3358,7 @@
     },
     "npc.nicholas.choice.offer-more-2-back.text": {
       "en": "Six ears, one warren. Simple.",
-      "text": "Sześć uszu, jedne nory. Proste.",
+      "text": "Sześć uszu z jednych nor. Proste.",
       "draft": true
     },
     "npc.nicholas.choice.offer-more-2.text": {
@@ -3388,7 +3388,7 @@
     },
     "npc.nicholas.choice.store-back.text": {
       "en": "Six chests. Thanks, reeve.",
-      "text": "Sześć skrzyń. Dzięki, wójcie.",
+      "text": "Sześć skrzyń. Dziękuję, wójcie.",
       "draft": true
     },
     "npc.nicholas.choice.store-cheeky.text": {
@@ -3408,7 +3408,7 @@
     },
     "npc.nicholas.choice.work-offer-2.text": {
       "en": "Is there coin for goblin ears?",
-      "text": "Jest zapłata za uszy goblinów?",
+      "text": "Czy jest zapłata za uszy goblinów?",
       "draft": true
     },
     "npc.nicholas.choice.work-offer.text": {
@@ -3458,12 +3458,12 @@
     },
     "npc.nicholas.node.house-reply.line": {
       "en": "Fair, child, which is better than charming. Every coin goes in my book, and every door is honest.",
-      "text": "Rzetelnie, dziecko, a to lepsze niż uroczo. Każda moneta trafia do mojej księgi, a każde drzwi są uczciwe.",
+      "text": "Rzetelnie, dziecko, a to ważniejsze niż urok. Każda moneta trafia do mojej księgi, a każde drzwi są uczciwe.",
       "draft": true
     },
     "npc.nicholas.node.house.line": {
       "en": "A house nobody owns keeps its door open: step inside and talk to the house guide, from 8:00 to 20:00. The price is taken from your backpack.",
-      "text": "Dom bez właściciela stoi z otwartymi drzwiami: wejdź i porozmawiaj z przewodnikiem po domu, od 8:00 do 20:00. Cena idzie z twojego plecaka.",
+      "text": "Dom bez właściciela stoi z otwartymi drzwiami: wejdź i porozmawiaj ze stróżem domu, od 8:00 do 20:00. Cenę pobiera się z twojego plecaka.",
       "draft": true
     },
     "npc.nicholas.node.inside.line": {
@@ -3473,7 +3473,7 @@
     },
     "npc.nicholas.node.ledger-thanks.line": {
       "en": "My ledger, a little damp but whole. Take this vest, and my thanks.",
-      "text": "Moja księga, trochę wilgotna, ale cała. Weź tę kamizelkę i moje dzięki.",
+      "text": "Moja księga, trochę wilgotna, ale cała. Weź ten kubrak i przyjmij moją wdzięczność.",
       "draft": true
     },
     "npc.nicholas.node.ledger-yes.line": {
@@ -3488,7 +3488,7 @@
     },
     "npc.nicholas.node.offer-2.line": {
       "en": "The reeve keeps his purse open for this, child, but it is no stroll.",
-      "text": "Wójt trzyma na to sakiewkę otwartą, dziecko, ale to nie spacerek.",
+      "text": "Wójt trzyma na to sakiewkę otwartą, dziecko, ale to nie przechadzka.",
       "draft": true
     },
     "npc.nicholas.node.offer-more-2.line": {
@@ -3503,7 +3503,7 @@
     },
     "npc.nicholas.node.offer.line": {
       "en": "I would go myself, child, but a clerk and a mine do not agree.",
-      "text": "Poszedłbym sam, dziecko, ale pisarz z kopalnią się nie zgadza.",
+      "text": "Poszedłbym sam, dziecko, ale pisarz i kopalnia nie idą w parze.",
       "draft": true
     },
     "npc.nicholas.node.store-reply.line": {
@@ -3523,7 +3523,7 @@
     },
     "npc.osric.choice.after.text": {
       "en": "How does the larder stand now?",
-      "text": "Jak stoi teraz spiżarnia?",
+      "text": "Jak wygląda teraz spiżarnia?",
       "draft": true
     },
     "npc.osric.choice.ask-cheeky.text": {
@@ -3553,7 +3553,7 @@
     },
     "npc.osric.choice.bye.text": {
       "en": "Softly now. Farewell.",
-      "text": "Cicho już. Bywaj.",
+      "text": "Cicho już. Żegnaj.",
       "draft": true
     },
     "npc.osric.choice.cheeky-yes-back.text": {
@@ -3588,7 +3588,7 @@
     },
     "npc.osric.choice.stalk.text": {
       "en": "How do I walk like a shadow?",
-      "text": "Jak chodzić jak cień?",
+      "text": "Jak stąpać jak cień?",
       "draft": true
     },
     "npc.osric.choice.taught-sneaking-back.text": {
@@ -3598,12 +3598,12 @@
     },
     "npc.osric.choice.teach-sneaking.text": {
       "en": "Teach me to stalk. ({price} zloty)",
-      "text": "Naucz mnie się skradać. ({price} złotych)",
+      "text": "Naucz mnie skradać się. ({price} złotych)",
       "draft": true
     },
     "npc.osric.choice.thanks-back.text": {
       "en": "Dark and soft. Splendid, Osric.",
-      "text": "Ciemny i miękki. Wspaniały, Osric.",
+      "text": "Ciemny i miękki. Znakomicie, Osric.",
       "draft": true
     },
     "npc.osric.choice.trade.text": {
@@ -3613,7 +3613,7 @@
     },
     "npc.osric.choice.venison-seen-back.text": {
       "en": "The rest will follow, quietly.",
-      "text": "Reszta nadejdzie, po cichu.",
+      "text": "Reszta przyjdzie po cichu.",
       "draft": true
     },
     "npc.osric.choice.work-back.text": {
@@ -3648,7 +3648,7 @@
     },
     "npc.osric.node.ask-yes.line": {
       "en": "Creep up on a deer and show me its venison. Then bring me three in all, and the larder is full.",
-      "text": "Podkradnij się do jelenia i pokaż mi jego udziec. Potem przynieś mi trzy w sumie, a spiżarnia będzie pełna.",
+      "text": "Podkradnij się do jelenia i pokaż mi jego udziec. Potem przynieś w sumie trzy, a spiżarnia będzie pełna.",
       "draft": true
     },
     "npc.osric.node.bright-cheeky-reply.line": {
@@ -3678,7 +3678,7 @@
     },
     "npc.osric.node.stalk.line": {
       "en": "Go low and slow, and wear nothing bright. A creature that does not see you cannot run from you.",
-      "text": "Idź nisko i powoli, i nie noś nic jaskrawego. Stworzenie, które cię nie widzi, nie ucieknie przed tobą.",
+      "text": "Idź nisko i powoli, bez jaskrawych barw. Stworzenie, które cię nie widzi, nie ucieknie przed tobą.",
       "draft": true
     },
     "npc.osric.node.taught-sneaking.line": {
@@ -3698,7 +3698,7 @@
     },
     "npc.postman.choice.bye.text": {
       "en": "Safe roads, postman.",
-      "text": "Bezpiecznych dróg, listonoszu.",
+      "text": "Bezpiecznych dróg, posłańcu.",
       "draft": true
     },
     "npc.postman.choice.rent-back.text": {
@@ -3728,12 +3728,12 @@
     },
     "npc.postman.line": {
       "en": "Letters and parcels, carried to any town that has a letter box. What can I do for you?",
-      "text": "Listy i paczki, noszone do każdego miasta z pudłem. W czym mogę pomóc?",
+      "text": "Listy i paczki dostarczam do każdego miasta, które ma pudło. Czym mogę służyć?",
       "draft": true
     },
     "npc.postman.name": {
       "en": "Postman",
-      "text": "Listonosz",
+      "text": "Posłaniec",
       "draft": true
     },
     "npc.postman.node.rent.line": {
@@ -3748,12 +3748,12 @@
     },
     "npc.ruth.choice.after-grain.text": {
       "en": "Any more thieves in the sacks?",
-      "text": "Jakieś jeszcze złodzieje w workach?",
+      "text": "Czy w workach są jeszcze złodzieje?",
       "draft": true
     },
     "npc.ruth.choice.after-ridge.text": {
       "en": "How are the carts faring?",
-      "text": "Jak się mają wozy?",
+      "text": "Czy wozy jeżdżą już spokojnie?",
       "draft": true
     },
     "npc.ruth.choice.ask-cheeky-2.text": {
@@ -3763,7 +3763,7 @@
     },
     "npc.ruth.choice.ask-cheeky.text": {
       "en": "Rats in the flour? That explains the crust.",
-      "text": "Szczury w mące? Teraz rozumiem skórkę.",
+      "text": "Szczury w mące? To wyjaśnia skórkę.",
       "draft": true
     },
     "npc.ruth.choice.ask-grain.text": {
@@ -3778,7 +3778,7 @@
     },
     "npc.ruth.choice.bye.text": {
       "en": "Farewell. Floury as ever.",
-      "text": "Bywaj. Mączna jak zawsze.",
+      "text": "Żegnaj. Mączna jak zawsze.",
       "draft": true
     },
     "npc.ruth.choice.cheeky-yes-2-back.text": {
@@ -3808,12 +3808,12 @@
     },
     "npc.ruth.choice.grain-yes-back.text": {
       "en": "Six tails for a loaf. Agreed.",
-      "text": "Sześć ogonów za bochen. Stoi.",
+      "text": "Sześć ogonów za bochen. Zgoda.",
       "draft": true
     },
     "npc.ruth.choice.grain.text": {
       "en": "Need a hand with the flour?",
-      "text": "Pomóc ci z mąką?",
+      "text": "Potrzebujesz pomocy przy mące?",
       "draft": true
     },
     "npc.ruth.choice.hand-in-grain.text": {
@@ -3913,7 +3913,7 @@
     },
     "npc.ruth.node.cheeky-yes-2.line": {
       "en": "A stern look may do for carters, not wolves. Bring me four wolf pelts from the Ridge Way, and a sharper argument.",
-      "text": "Surowe spojrzenie poskutkuje na wozaków, nie na wilki. Przynieś mi cztery wilcze skóry z Grzbietowej Drogi i mocniejszy argument.",
+      "text": "Surowe spojrzenie poskutkuje na woźniców, nie na wilki. Przynieś mi cztery wilcze skóry z Grzbietowej Drogi i mocniejszy argument.",
       "draft": true
     },
     "npc.ruth.node.cheeky-yes.line": {
@@ -3948,7 +3948,7 @@
     },
     "npc.ruth.node.offer-2.line": {
       "en": "The carters are nervous, and a nervous carter is a slow one.",
-      "text": "Wozacy są niespokojni, a niespokojny wozak jedzie wolno.",
+      "text": "Woźnice są niespokojni, a niespokojny woźnica jedzie wolno.",
       "draft": true
     },
     "npc.ruth.node.offer-more-2.line": {
@@ -3963,7 +3963,7 @@
     },
     "npc.ruth.node.offer.line": {
       "en": "My granary has more guests than sacks, and none of them pay rent.",
-      "text": "W moim spichlerzu więcej gości niż worków, a żaden nie płaci czynszu.",
+      "text": "W moim spichlerzu jest więcej gości niż worków, a żaden nie płaci czynszu.",
       "draft": true
     },
     "npc.ruth.node.ridge-after.line": {
@@ -3973,12 +3973,12 @@
     },
     "npc.ruth.node.ridge-thanks.line": {
       "en": "Four pelts, and the carters will drink to you. Take these potions, the road is long.",
-      "text": "Cztery skóry i wozacy wypiją za ciebie. Weź te mikstury, droga daleka.",
+      "text": "Cztery skóry i woźnice wypiją za ciebie. Weź te mikstury, droga daleka.",
       "draft": true
     },
     "npc.ruth.node.ridge-yes.line": {
       "en": "Wolves come down from the lookout and chase my cart on the Ridge Way. Bring me four of their pelts, and the carters will know the road is safe.",
-      "text": "Wilki schodzą z czatowni i gonią mój wóz na Grzbietowej Drodze. Przynieś mi cztery ich skóry, a wozacy będą wiedzieć, że droga jest bezpieczna.",
+      "text": "Wilki schodzą z czatowni i gonią mój wóz na Grzbietowej Drodze. Przynieś mi cztery ich skóry, a woźnice będą wiedzieć, że droga jest bezpieczna.",
       "draft": true
     },
     "npc.ruth.node.ridge.line": {
@@ -3993,7 +3993,7 @@
     },
     "npc.simon.choice.after-claws.text": {
       "en": "How are the bears now?",
-      "text": "Jak tam teraz z niedźwiedziami?",
+      "text": "Jak się mają niedźwiedzie?",
       "draft": true
     },
     "npc.simon.choice.after-hearths.text": {
@@ -4028,7 +4028,7 @@
     },
     "npc.simon.choice.ask-cheeky-4.text": {
       "en": "A bearward's horn? I will knock first.",
-      "text": "Róg niedźwiednika? Zapukam najpierw.",
+      "text": "Róg niedźwiednika? Najpierw zapukam.",
       "draft": true
     },
     "npc.simon.choice.ask-cheeky.text": {
@@ -4068,7 +4068,7 @@
     },
     "npc.simon.choice.cheeky-yes-2-back.text": {
       "en": "Good logs, not charm. Understood.",
-      "text": "Kłody, nie urok. Jasne.",
+      "text": "Kłody, nie urok. Rozumiem.",
       "draft": true
     },
     "npc.simon.choice.cheeky-yes-3-back.text": {
@@ -4083,7 +4083,7 @@
     },
     "npc.simon.choice.cheeky-yes-back.text": {
       "en": "Rude boars, noted. On my way.",
-      "text": "Niegrzeczne dziki, zapisane. Idę.",
+      "text": "Niegrzeczne dziki, zapamiętam. Idę.",
       "draft": true
     },
     "npc.simon.choice.claws-after-back.text": {
@@ -4113,7 +4113,7 @@
     },
     "npc.simon.choice.cutting-cheeky.text": {
       "en": "The axe works. I only swing it.",
-      "text": "Siekiera pracuje. Ja tylko macham.",
+      "text": "Pracuje siekiera. Ja tylko nią wymachuję.",
       "draft": true
     },
     "npc.simon.choice.cutting-reply-back.text": {
@@ -4158,7 +4158,7 @@
     },
     "npc.simon.choice.hearths-ask.text": {
       "en": "Shall I swing an axe for you?",
-      "text": "Mam pomachać dla ciebie siekierą?",
+      "text": "Mam dla ciebie chwycić za siekierę?",
       "draft": true
     },
     "npc.simon.choice.hearths-back.text": {
@@ -4203,7 +4203,7 @@
     },
     "npc.simon.choice.logs-cheeky.text": {
       "en": "Everyone eats logs here, it seems.",
-      "text": "Wygląda na to, że tu wszyscy jedzą kłody.",
+      "text": "Zdaje się, że tu wszyscy żywią się kłodami.",
       "draft": true
     },
     "npc.simon.choice.logs-reply-back.text": {
@@ -4228,7 +4228,7 @@
     },
     "npc.simon.choice.offer-more-3-back.text": {
       "en": "Three claws. Eat first. Understood.",
-      "text": "Trzy pazury. Najpierw jeść. Jasne.",
+      "text": "Trzy pazury. Najpierw jeść. Rozumiem.",
       "draft": true
     },
     "npc.simon.choice.offer-more-3.text": {
@@ -4258,7 +4258,7 @@
     },
     "npc.simon.choice.offer-no-2.text": {
       "en": "Maybe after supper.",
-      "text": "Może po kolacji.",
+      "text": "Może po wieczerzy.",
       "draft": true
     },
     "npc.simon.choice.offer-no-3.text": {
@@ -4273,12 +4273,12 @@
     },
     "npc.simon.choice.offer-no.text": {
       "en": "After I have eaten.",
-      "text": "Jak coś zjem.",
+      "text": "Gdy się posilę.",
       "draft": true
     },
     "npc.simon.choice.taught-cutting-back.text": {
       "en": "I will practise. Thanks.",
-      "text": "Poćwiczę. Dzięki.",
+      "text": "Poćwiczę. Dziękuję.",
       "draft": true
     },
     "npc.simon.choice.teach-cutting.text": {
@@ -4288,7 +4288,7 @@
     },
     "npc.simon.choice.thanks-back.text": {
       "en": "Firs safe, boars gone.",
-      "text": "Jodły bezpieczne, dziki znikły.",
+      "text": "Jodły bezpieczne, dziki odeszły.",
       "draft": true
     },
     "npc.simon.choice.work-back.text": {
@@ -4348,7 +4348,7 @@
     },
     "npc.simon.node.cheeky-yes-3.line": {
       "en": "Bears care little for manners, child. Bring me three bear claws from the hollow by the hut path, and go well fed.",
-      "text": "Niedźwiedzie mają maniery w nosie, dziecko. Przynieś mi trzy pazury z zagłębienia przy ścieżce do chaty i idź z pełnym brzuchem.",
+      "text": "Niedźwiedzie nie dbają o maniery, dziecko. Przynieś mi trzy pazury z zagłębienia przy ścieżce do chaty i idź z pełnym brzuchem.",
       "draft": true
     },
     "npc.simon.node.cheeky-yes-4.line": {
@@ -4363,12 +4363,12 @@
     },
     "npc.simon.node.claws-after.line": {
       "en": "The wood is quieter now. The bears will be back, as bears are.",
-      "text": "W lesie ciszej. Niedźwiedzie wrócą, jak to niedźwiedzie.",
+      "text": "Las jest cichszy. Niedźwiedzie wrócą, taka ich natura.",
       "draft": true
     },
     "npc.simon.node.claws-thanks.line": {
       "en": "Three fine claws. Take these trousers; thorns will not tear them.",
-      "text": "Trzy piękne pazury. Weź te spodnie; ciernie ich nie rozedrą.",
+      "text": "Trzy okazałe pazury. Weź te spodnie; ciernie ich nie rozedrą.",
       "draft": true
     },
     "npc.simon.node.claws-yes.line": {
@@ -4403,7 +4403,7 @@
     },
     "npc.simon.node.hearths-thanks.line": {
       "en": "Three good logs. Low, then across: that is how the axe goes.",
-      "text": "Trzy dobre kłody. Nisko, potem w poprzek: tak pracuje siekiera.",
+      "text": "Trzy dobre kłody. Nisko, potem w poprzek: tak się obchodzi z siekierą.",
       "draft": true
     },
     "npc.simon.node.hearths-yes.line": {
@@ -4418,12 +4418,12 @@
     },
     "npc.simon.node.hold-after.line": {
       "en": "The knoll is quiet now. My traps hold, for the season.",
-      "text": "Pagórek jest teraz cichy. Moje pułapki wytrzymają, przynajmniej na ten sezon.",
+      "text": "Pagórek jest teraz cichy. Moje pułapki wytrzymają, przynajmniej na tę porę roku.",
       "draft": true
     },
     "npc.simon.node.hold.line": {
       "en": "Lord Wystan's toll hold, child, in the meadow east of my cottage. A bear from its knoll breaks my traps every autumn, and Odo's horn is what draws them.",
-      "text": "Strażnica celna, dziecko, ta, co należała do lorda Wystan, na łące na wschód od mojego domku. Niedźwiedź z jej pagórka co jesień psuje mi pułapki, a przyciąga je róg Odo.",
+      "text": "Strażnica celna lorda Wystana, dziecko, na łące na wschód od mojego domku. Niedźwiedź z jej pagórka co jesień niszczy mi pułapki, a przyciąga je róg Odo.",
       "draft": true
     },
     "npc.simon.node.horn-thanks.line": {
@@ -4548,7 +4548,7 @@
     },
     "npc.thomas.choice.after.text": {
       "en": "How goes the granary?",
-      "text": "Jak tam spichlerz?",
+      "text": "Jak się ma spichlerz?",
       "draft": true
     },
     "npc.thomas.choice.ask-cellar.text": {
@@ -4583,7 +4583,7 @@
     },
     "npc.thomas.choice.cellar-after-back.text": {
       "en": "Deeper holes. Wonderful.",
-      "text": "Głębsze nory. Cudownie.",
+      "text": "Głębsze nory. Doprawdy znakomicie.",
       "draft": true
     },
     "npc.thomas.choice.cellar-back.text": {
@@ -4658,7 +4658,7 @@
     },
     "npc.thomas.choice.offer-more-2-back.text": {
       "en": "Stairs, torch, tails. Plain enough.",
-      "text": "Schody, pochodnia, ogony. Jasne.",
+      "text": "Schody, pochodnia, ogony. Całkiem jasne.",
       "draft": true
     },
     "npc.thomas.choice.offer-more-2.text": {
@@ -4668,7 +4668,7 @@
     },
     "npc.thomas.choice.offer-more-back.text": {
       "en": "Five tails, and you count. Fair.",
-      "text": "Pięć ogonów, a ty liczysz. Sprawiedliwie.",
+      "text": "Pięć ogonów, a ty liczysz. Uczciwie.",
       "draft": true
     },
     "npc.thomas.choice.offer-more.text": {
@@ -4743,7 +4743,7 @@
     },
     "npc.thomas.node.ask-yes.line": {
       "en": "There are rats in the granary, more than ever, and they come down from the north. Bring me five rat tails and I will count them.",
-      "text": "W spichlerzu są szczury, więcej niż kiedykolwiek, i schodzą z północy. Przynieś mi pięć szczurzych ogonów, a je policzę.",
+      "text": "W spichlerzu są szczury, więcej niż kiedykolwiek, i schodzą z północy. Przynieś mi pięć szczurzych ogonów, a ja je policzę.",
       "draft": true
     },
     "npc.thomas.node.cellar-after.line": {
@@ -4778,7 +4778,7 @@
     },
     "npc.thomas.node.fight-reply.line": {
       "en": "Elegance is for the chapel, child. Out here the backing away, the eating and the drinking keep you alive.",
-      "text": "Wytworność jest od kaplicy, dziecko. Tu przy życiu trzyma cofanie się, jedzenie i picie.",
+      "text": "Wytworność zostaw kaplicy, dziecko. Tu przy życiu trzyma cofanie się, jedzenie i picie.",
       "draft": true
     },
     "npc.thomas.node.fight.line": {
@@ -4828,7 +4828,7 @@
     },
     "npc.thomas.node.work.line": {
       "en": "Work? There is always some on a farm.",
-      "text": "Robota? Na gospodarstwie zawsze jakaś się znajdzie.",
+      "text": "Robota? W gospodarstwie zawsze jakaś się znajdzie.",
       "draft": true
     },
     "npc.trader.choice.bye.text": {
@@ -4893,12 +4893,12 @@
     },
     "npc.trader.node.cart-cheeky-reply.line": {
       "en": "Sad, aye, and heavy besides. Cheese does not carry itself uphill.",
-      "text": "Smutna, ano, i do tego ciężka. Ser sam pod górę nie wejdzie.",
+      "text": "Smutna, owszem, i do tego ciężka. Ser sam pod górę nie wejdzie.",
       "draft": true
     },
     "npc.trader.node.news.line": {
       "en": "Slow days. The road is quiet and my cart is full.",
-      "text": "Powolne dni. Trakt cichy, a mój wóz pełny.",
+      "text": "Dni płyną wolno. Trakt cichy, a mój wóz pełny.",
       "draft": true
     },
     "npc.trader.node.prices-cheeky-reply.line": {
@@ -4913,7 +4913,7 @@
     },
     "npc.tutorial-ferryman.choice.across-back.text": {
       "en": "Of course they do.",
-      "text": "Pewnie, że chcą.",
+      "text": "Oczywiście, że chcą.",
       "draft": true
     },
     "npc.tutorial-ferryman.choice.across.text": {
@@ -4933,7 +4933,7 @@
     },
     "npc.tutorial-ferryman.choice.joke-back.text": {
       "en": "Then I will not dawdle.",
-      "text": "To nie będę się ociągać.",
+      "text": "Zatem nie zwlekam.",
       "draft": true
     },
     "npc.tutorial-ferryman.choice.joke.text": {
@@ -4983,7 +4983,7 @@
     },
     "npc.tutorial-smith.choice.knife-done-back.text": {
       "en": "Mum will be glad.",
-      "text": "Mama się ucieszy.",
+      "text": "Matka się ucieszy.",
       "draft": true
     },
     "npc.tutorial-smith.choice.knife-hand-in.text": {
@@ -4993,7 +4993,7 @@
     },
     "npc.tutorial-smith.choice.knife-start.text": {
       "en": "Can you fix this?",
-      "text": "Da się to naprawić?",
+      "text": "Potrafisz to naprawić?",
       "draft": true
     },
     "npc.tutorial-smith.choice.knife-yes-back.text": {
@@ -5023,7 +5023,7 @@
     },
     "npc.tutorial-smith.node.joke-reply.line": {
       "en": "Restful, aye. Wait until I light the second fire.",
-      "text": "Wypoczynek, ano. Poczekaj, aż rozpalę drugi ogień.",
+      "text": "Wypoczynek, owszem. Poczekaj, aż rozpalę drugi ogień.",
       "draft": true
     },
     "npc.tutorial-smith.node.knife-done.line": {
@@ -5033,7 +5033,7 @@
     },
     "npc.tutorial-smith.node.knife-yes.line": {
       "en": "Aye, a chipped edge is quick work. Hand it over, and stand clear of the sparks.",
-      "text": "Ano, wyszczerbione ostrze to szybka robota. Dawaj go i odsuń się od iskier.",
+      "text": "Owszem, wyszczerbione ostrze to szybka robota. Podaj je i odsuń się od iskier.",
       "draft": true
     },
     "npc.tutorial-smith.node.knife.line": {
@@ -5043,7 +5043,7 @@
     },
     "npc.victor.choice.after-chart.text": {
       "en": "And the chart, how does it read?",
-      "text": "A mapa, co z niej wyczytać?",
+      "text": "A co wyczytujesz z mapy?",
       "draft": true
     },
     "npc.victor.choice.ask-chart.text": {
@@ -5063,7 +5063,7 @@
     },
     "npc.victor.choice.chart-after-back.text": {
       "en": "Read it well, then.",
-      "text": "To czytaj ją dobrze.",
+      "text": "Czytaj ją więc uważnie.",
       "draft": true
     },
     "npc.victor.choice.chart-back.text": {
@@ -5108,12 +5108,12 @@
     },
     "npc.victor.choice.offer-more-back.text": {
       "en": "Lookout, islet, maze. Plain enough.",
-      "text": "Czatownia, wysepka, labirynt. Jasne.",
+      "text": "Czatownia, wysepka, labirynt. Rozumiem.",
       "draft": true
     },
     "npc.victor.choice.offer-more.text": {
       "en": "Where did the pieces fly to?",
-      "text": "Dokąd poleciały te kawałki?",
+      "text": "Dokąd trafiły te kawałki?",
       "draft": true
     },
     "npc.victor.choice.offer-no.text": {
@@ -5148,7 +5148,7 @@
     },
     "npc.victor.choice.tale.text": {
       "en": "Tell me your best sea tale.",
-      "text": "Opowiedz mi swoją najlepszą morską historię.",
+      "text": "Opowiedz mi swoją najlepszą morską opowieść.",
       "draft": true
     },
     "npc.victor.choice.voyage.text": {
@@ -5163,7 +5163,7 @@
     },
     "npc.victor.line": {
       "en": "There you are, child. The old boat still floats, and so do I.",
-      "text": "No jesteś, dziecko. Stara łódź wciąż pływa, i ja też.",
+      "text": "Oto jesteś, dziecko. Stara łódź wciąż pływa, a ja razem z nią.",
       "draft": true
     },
     "npc.victor.name": {
@@ -5183,7 +5183,7 @@
     },
     "npc.victor.node.chart-yes.line": {
       "en": "My father's sea chart was torn in three and hidden past the Crag: on the lookout, on the lake's islet and in the old manor's maze. Bring me the pieces, and I will know the way out once my boat is mended.",
-      "text": "Morską mapę mojego ojca podarto na troje i ukryto za Turnią: na czatowni, na wysepce jeziora i w labiryncie starego dworu. Przynieś mi kawałki, a gdy łódź będzie naprawiona, poznam drogę stąd.",
+      "text": "Morską mapę mojego ojca rozdarto na trzy części i ukryto za Turnią: na czatowni, na wysepce jeziora i w labiryncie starego dworu. Przynieś mi kawałki, a gdy łódź będzie naprawiona, poznam drogę stąd.",
       "draft": true
     },
     "npc.victor.node.chart.line": {
@@ -5208,7 +5208,7 @@
     },
     "npc.victor.node.offer.line": {
       "en": "The pieces went far and wide, child, and I need younger legs than mine.",
-      "text": "Kawałki poleciały daleko i szeroko, dziecko, a potrzeba mi młodszych nóg niż moje.",
+      "text": "Kawałki rozproszyły się po całej okolicy, dziecko, a potrzeba mi młodszych nóg niż moje.",
       "draft": true
     },
     "npc.victor.node.sea.line": {

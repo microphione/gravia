@@ -23,7 +23,7 @@
     },
     "quest.cairn-lord.name": {
       "en": "The cairn lord",
-      "text": "Pan kopca",
+      "text": "Władca kopca",
       "draft": true
     },
     "quest.cellar-rats.name": {
@@ -43,7 +43,7 @@
     },
     "quest.farmer-potions.name": {
       "en": "Potions for the farm",
-      "text": "Mikstury dla gospodarstwa",
+      "text": "Mikstury dla zagrody",
       "draft": true
     },
     "quest.goblin-bounty.name": {
@@ -83,7 +83,7 @@
     },
     "quest.mothers-remedy.name": {
       "en": "Mother's remedy",
-      "text": "Lekarstwo dla matki",
+      "text": "Lekarstwo matki Marthy",
       "draft": true
     },
     "quest.mums-knife.name": {
@@ -163,7 +163,7 @@
     },
     "quest.wolves-on-the-ridge.name": {
       "en": "Wolves on the ridge",
-      "text": "Wilki na grzbiecie",
+      "text": "Wilki na Grzbietowej Drodze",
       "draft": true
     },
     "story.a-day-at-home.name": {
@@ -178,7 +178,7 @@
     },
     "story.farmers-trouble.name": {
       "en": "The farmer's troubles",
-      "text": "Kłopoty rolnika",
+      "text": "Kłopoty gospodarza",
       "draft": true
     },
     "story.linden-depths.name": {

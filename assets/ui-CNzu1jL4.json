@@ -383,7 +383,7 @@
     },
     "edit.page-guide": {
       "en": "Guide",
-      "text": "Przewodnik"
+      "text": "Stróż domu"
     },
     "edit.page-houses": {
       "en": "House list",
@@ -803,7 +803,7 @@
     },
     "note.guide-gone": {
       "en": "The guide has gone home. Come back after 8:00.",
-      "text": "Przewodnik poszedł do domu. Wróć po 8:00."
+      "text": "Stróż domu poszedł już do siebie. Wróć po 8:00."
     },
     "note.locked": {
       "en": "It is locked.",
@@ -1006,15 +1006,15 @@
     },
     "note.worker-away": {
       "en": "The worker is not at your house.",
-      "text": "Robotnika nie ma w twoim domu."
+      "text": "Budowniczego nie ma w twoim domu."
     },
     "note.worker-comes": {
       "en": "The worker comes in.",
-      "text": "Robotnik wchodzi."
+      "text": "Budowniczy wchodzi."
     },
     "note.worker-gone": {
       "en": "The worker has gone home.",
-      "text": "Robotnik poszedł do domu."
+      "text": "Budowniczy poszedł do domu."
     },
     "note.world-refresh": {
       "en": "The world refreshes in one minute.",
@@ -1555,7 +1555,7 @@
     },
     "talk.does-buy": {
       "en": "You buy this house; the house agent takes it over.",
-      "text": "Kupujesz ten dom; zajmuje się tym pośrednik."
+      "text": "Kupujesz ten dom; zajmuje się tym zarządca."
     },
     "talk.does-depart": {
       "en": "You leave the island for good and cannot come back.",
@@ -1583,7 +1583,7 @@
     },
     "talk.does-maker-visit": {
       "en": "The worker comes to your house.",
-      "text": "Robotnik przychodzi do twojego domu."
+      "text": "Budowniczy przychodzi do twojego domu."
     },
     "talk.does-merge": {
       "en": "Shows what can be merged.",

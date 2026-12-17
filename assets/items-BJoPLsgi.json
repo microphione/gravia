@@ -228,7 +228,7 @@
     },
     "item.hornsteel-blade.name": {
       "en": "Hornsteel blade",
-      "text": "Ostrze z rogu i stali",
+      "text": "Rogowo-stalowe ostrze",
       "draft": true
     },
     "item.house-list.name": {
@@ -238,7 +238,7 @@
     },
     "item.house-lost-note.name": {
       "en": "Notice: house lost, rent unpaid",
-      "text": "Zawiadomienie: utrata domu, zaległy czynsz",
+      "text": "Zawiadomienie: dom stracony, czynsz zaległy",
       "draft": true
     },
     "item.iron-cleaver.name": {
@@ -358,22 +358,22 @@
     },
     "item.padded-vest-1.name": {
       "en": "Padded vest +1",
-      "text": "Pikowana kamizelka +1",
+      "text": "Pikowany kubrak +1",
       "draft": true
     },
     "item.padded-vest-2.name": {
       "en": "Padded vest +2",
-      "text": "Pikowana kamizelka +2",
+      "text": "Pikowany kubrak +2",
       "draft": true
     },
     "item.padded-vest-3.name": {
       "en": "Padded vest +3",
-      "text": "Pikowana kamizelka +3",
+      "text": "Pikowany kubrak +3",
       "draft": true
     },
     "item.padded-vest.name": {
       "en": "Padded vest",
-      "text": "Pikowana kamizelka",
+      "text": "Pikowany kubrak",
       "draft": true
     },
     "item.parcel.name": {
@@ -463,7 +463,7 @@
     },
     "item.studded-mace.name": {
       "en": "Studded mace",
-      "text": "Nabijana maczuga",
+      "text": "Okuta maczuga",
       "draft": true
     },
     "item.taming-bell.name": {
