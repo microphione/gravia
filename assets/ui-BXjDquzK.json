@@ -1819,6 +1819,86 @@
       "text": "Nie można użyć pliku czaszek:",
       "draft": true
     },
+    "ui.chat.all": {
+      "en": "All",
+      "text": "Wszyscy"
+    },
+    "ui.chat.flood": {
+      "en": "Slow down: wait a moment before you speak again.",
+      "text": "Zwolnij: odczekaj chwilę, zanim znów coś powiesz."
+    },
+    "ui.chat.local": {
+      "en": "Local",
+      "text": "Tutaj"
+    },
+    "ui.chat.placeholder": {
+      "en": "Say something",
+      "text": "Napisz coś"
+    },
+    "ui.chat.reply-farewell-1": {
+      "en": "Safe travels, and mind the dark paths after sunset!",
+      "text": "Szczęśliwej drogi i uważaj na ciemne ścieżki po zachodzie słońca!"
+    },
+    "ui.chat.reply-farewell-2": {
+      "en": "Farewell for now. Come back when you have tales to tell.",
+      "text": "Do zobaczenia. Wróć, gdy będzie co opowiadać."
+    },
+    "ui.chat.reply-greeting-1": {
+      "en": "Good day to you, traveller! The road has been quiet, so your voice is welcome.",
+      "text": "Dzień dobry! Drogi były ciche, więc twój głos jest tu mile widziany."
+    },
+    "ui.chat.reply-greeting-2": {
+      "en": "Well met! Pull up a stool and tell me what brings you to our village.",
+      "text": "Witaj! Przysuń sobie stołek i powiedz, co cię sprowadza do naszej wsi."
+    },
+    "ui.chat.reply-other-1": {
+      "en": "Is that so? You must tell me more by the fire sometime.",
+      "text": "Czyżby? Opowiesz mi o tym więcej kiedyś przy ognisku."
+    },
+    "ui.chat.reply-other-2": {
+      "en": "Aye, so it goes in these parts. The days are long, but the company is good.",
+      "text": "No tak, tak to już bywa w tych stronach. Dni są długie, ale towarzystwo dobre."
+    },
+    "ui.chat.reply-other-3": {
+      "en": "I hear you, traveller. This village has seen stranger things.",
+      "text": "Słyszę, co mówisz. Ta wieś widziała już dziwniejsze rzeczy."
+    },
+    "ui.chat.reply-question-1": {
+      "en": "A fine question. The elders say the best answers are found by walking the roads and talking to folk.",
+      "text": "Dobre pytanie. Starsi powiadają, że najlepsze odpowiedzi znajduje się, wędrując drogami i rozmawiając z ludźmi."
+    },
+    "ui.chat.reply-question-2": {
+      "en": "Hmm, I cannot say for certain. Ask the smith, for he hears everything that passes through the market.",
+      "text": "Hmm, nie wiem tego na pewno. Zapytaj kowala, bo on słyszy wszystko, co przechodzi przez rynek."
+    },
+    "ui.chat.reply-question-3": {
+      "en": "That I do not know, friend, but the villagers may. Do ask around.",
+      "text": "Tego nie wiem, przyjacielu, ale mieszkańcy mogą wiedzieć. Popytaj."
+    },
+    "ui.chat.reply-thanks-1": {
+      "en": "You are most welcome. A kind word costs nothing and is worth a good deal.",
+      "text": "Nie ma za co. Dobre słowo nic nie kosztuje, a jest sporo warte."
+    },
+    "ui.chat.reply-thanks-2": {
+      "en": "No thanks needed, friend. We look after one another here.",
+      "text": "Nie trzeba dziękować, przyjacielu. U nas ludzie się wspierają."
+    },
+    "ui.chat.responder-name": {
+      "en": "Town crier",
+      "text": "Herold"
+    },
+    "ui.chat.send": {
+      "en": "Send",
+      "text": "Wyślij"
+    },
+    "ui.chat.title": {
+      "en": "Chat",
+      "text": "Czat"
+    },
+    "ui.chat.you": {
+      "en": "You",
+      "text": "Ty"
+    },
     "ui.container.back": {
       "en": "Back",
       "text": "Wstecz"
@@ -2018,6 +2098,10 @@
     "ui.login.back": {
       "en": "Back",
       "text": "Wstecz"
+    },
+    "ui.login.chat-note": {
+      "en": "Chat lines are kept so the game's keeper can keep play fair.",
+      "text": "Rozmowy na czacie są zapisywane, żeby opiekun gry mógł dbać o uczciwą grę."
     },
     "ui.login.continue": {
       "en": "Continue",
