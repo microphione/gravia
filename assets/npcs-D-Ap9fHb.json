@@ -876,6 +876,36 @@
       "text": "Dla gotowych może znaleźć się zadanie.",
       "draft": true
     },
+    "npc.baker.choice.ask.text": {
+      "en": "Anything new?",
+      "text": "Co nowego?",
+      "draft": true
+    },
+    "npc.baker.choice.back.text": {
+      "en": "Thanks.",
+      "text": "Dzięki.",
+      "draft": true
+    },
+    "npc.baker.choice.bye.text": {
+      "en": "Good day.",
+      "text": "Dobrego dnia.",
+      "draft": true
+    },
+    "npc.baker.line": {
+      "en": "Mum's loaves are good. Mine are better, but do not tell her.",
+      "text": "Chleby mamy są dobre. Moje są lepsze, ale jej nie mów.",
+      "draft": true
+    },
+    "npc.baker.name": {
+      "en": "Bertha",
+      "text": "Bertha",
+      "draft": true
+    },
+    "npc.baker.node.news.line": {
+      "en": "Flour, water, patience. Mostly patience.",
+      "text": "Mąka, woda, cierpliwość. Głównie cierpliwość.",
+      "draft": true
+    },
     "npc.boatman.choice.board-ok-back.text": {
       "en": "Thank you.",
       "text": "Dziękuję.",
@@ -1054,6 +1084,36 @@
     "npc.bram.node.who.line": {
       "en": "Bram, and I keep the jetty and mend the nets. The islet is a short walk on planks.",
       "text": "Bram, pilnuję pomostu i łatam sieci. Na wysepkę prowadzi krótka droga po deskach.",
+      "draft": true
+    },
+    "npc.carter.choice.ask.text": {
+      "en": "Anything new?",
+      "text": "Co nowego?",
+      "draft": true
+    },
+    "npc.carter.choice.back.text": {
+      "en": "Thanks.",
+      "text": "Dzięki.",
+      "draft": true
+    },
+    "npc.carter.choice.bye.text": {
+      "en": "Good day.",
+      "text": "Dobrego dnia.",
+      "draft": true
+    },
+    "npc.carter.line": {
+      "en": "The cart has a wobbly wheel and I have a wobbly back. We understand each other.",
+      "text": "Wóz ma chwiejne koło, a ja chwiejne plecy. Rozumiemy się.",
+      "draft": true
+    },
+    "npc.carter.name": {
+      "en": "Joss",
+      "text": "Joss",
+      "draft": true
+    },
+    "npc.carter.node.news.line": {
+      "en": "The roads here are short. I make up for it by complaining.",
+      "text": "Drogi tu są krótkie. Nadrabiam narzekaniem.",
       "draft": true
     },
     "npc.dad.choice.bye.text": {
@@ -1901,6 +1961,36 @@
       "text": "W gospodarstwie zawsze jest robota.",
       "draft": true
     },
+    "npc.farmhand.choice.ask.text": {
+      "en": "Anything new?",
+      "text": "Co nowego?",
+      "draft": true
+    },
+    "npc.farmhand.choice.back.text": {
+      "en": "Thanks.",
+      "text": "Dzięki.",
+      "draft": true
+    },
+    "npc.farmhand.choice.bye.text": {
+      "en": "Good day.",
+      "text": "Dobrego dnia.",
+      "draft": true
+    },
+    "npc.farmhand.line": {
+      "en": "Dad's turnips are the best on the island. Also the only ones.",
+      "text": "Rzepa taty jest najlepsza na wyspie. I jedyna.",
+      "draft": true
+    },
+    "npc.farmhand.name": {
+      "en": "Cob",
+      "text": "Cob",
+      "draft": true
+    },
+    "npc.farmhand.node.news.line": {
+      "en": "Keep out of the field if the rats bother you. They bother me too.",
+      "text": "Omijaj pole, jeśli przeszkadzają ci szczury. Mnie też przeszkadzają.",
+      "draft": true
+    },
     "npc.ferryman.choice.bye.text": {
       "en": "Not yet. The water will keep.",
       "text": "Jeszcze nie. Woda poczeka.",
@@ -1919,6 +2009,96 @@
     "npc.ferryman.name": {
       "en": "Ferryman",
       "text": "Przewoźnik",
+      "draft": true
+    },
+    "npc.fisher.choice.ask.text": {
+      "en": "Anything new?",
+      "text": "Co nowego?",
+      "draft": true
+    },
+    "npc.fisher.choice.back.text": {
+      "en": "Thanks.",
+      "text": "Dzięki.",
+      "draft": true
+    },
+    "npc.fisher.choice.bye.text": {
+      "en": "Good day.",
+      "text": "Dobrego dnia.",
+      "draft": true
+    },
+    "npc.fisher.line": {
+      "en": "Nothing biting today. Nothing ever bites on the day you come to look.",
+      "text": "Dziś nic nie bierze. Nic nigdy nie bierze w dniu, w którym ktoś przyjdzie popatrzeć.",
+      "draft": true
+    },
+    "npc.fisher.name": {
+      "en": "Tam",
+      "text": "Tam",
+      "draft": true
+    },
+    "npc.fisher.node.news.line": {
+      "en": "The ferryman rows to the big island. I stay with my own water.",
+      "text": "Przewoźnik wiosłuje na dużą wyspę. Ja zostaję przy swojej wodzie.",
+      "draft": true
+    },
+    "npc.gardener.choice.ask.text": {
+      "en": "Anything new?",
+      "text": "Co nowego?",
+      "draft": true
+    },
+    "npc.gardener.choice.back.text": {
+      "en": "Thanks.",
+      "text": "Dzięki.",
+      "draft": true
+    },
+    "npc.gardener.choice.bye.text": {
+      "en": "Good day.",
+      "text": "Dobrego dnia.",
+      "draft": true
+    },
+    "npc.gardener.line": {
+      "en": "Mind the beds, dear. They look like weeds, and they are, but they are my weeds.",
+      "text": "Uważaj na grządki, kochanie. Wyglądają jak chwasty i nimi są, ale to moje chwasty.",
+      "draft": true
+    },
+    "npc.gardener.name": {
+      "en": "Olwen",
+      "text": "Olwen",
+      "draft": true
+    },
+    "npc.gardener.node.news.line": {
+      "en": "Berries by the thicket are free, if you can get past the thorns.",
+      "text": "Jagody przy zaroślach są za darmo, o ile przebijesz się przez ciernie.",
+      "draft": true
+    },
+    "npc.granny.choice.ask.text": {
+      "en": "Anything new?",
+      "text": "Co nowego?",
+      "draft": true
+    },
+    "npc.granny.choice.back.text": {
+      "en": "Thanks.",
+      "text": "Dzięki.",
+      "draft": true
+    },
+    "npc.granny.choice.bye.text": {
+      "en": "Good day.",
+      "text": "Dobrego dnia.",
+      "draft": true
+    },
+    "npc.granny.line": {
+      "en": "Sit a while, child. The sea never tires of looking at us.",
+      "text": "Przysiądź na chwilę, dziecko. Morze nigdy nie nudzi się patrzeniem na nas.",
+      "draft": true
+    },
+    "npc.granny.name": {
+      "en": "Granny Wren",
+      "text": "Babcia Wren",
+      "draft": true
+    },
+    "npc.granny.node.news.line": {
+      "en": "Every spring it brings something new to the shore. Mostly weeds.",
+      "text": "Co wiosnę przynosi na brzeg coś nowego. Głównie chwasty.",
       "draft": true
     },
     "npc.greta.choice.bye.text": {

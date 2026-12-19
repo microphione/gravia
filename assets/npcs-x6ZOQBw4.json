@@ -3404,6 +3404,108 @@
           ]
         }
       ]
+    },
+    {
+      "id": "granny",
+      "name": "Granny Wren",
+      "look": { "body": "woman", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["K","J","r","R"], "sleeve": ["X","i","N","A"], "legs": ["v","w","W","x"], "hair": ["x","x","k","k"] } },
+      "line": "Sit a while, child. The sea never tires of looking at us.",
+      "choices": [
+        { "id": "ask", "text": "Anything new?", "effect": "say", "tone": "ask", "next": "news" },
+        { "id": "bye", "text": "Good day.", "effect": "end", "tone": "no" }
+      ],
+      "nodes": [
+        {
+          "id": "news",
+          "line": "Every spring it brings something new to the shore. Mostly weeds.",
+          "choices": [{ "id": "back", "text": "Thanks.", "effect": "say", "tone": "yes" }]
+        }
+      ]
+    },
+    {
+      "id": "fisher",
+      "name": "Tam",
+      "look": { "body": "man", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["c","b","B","C"], "sleeve": ["c","b","B","C"], "legs": ["S","m","M","k"], "hair": ["t","s","S","m"] } },
+      "line": "Nothing biting today. Nothing ever bites on the day you come to look.",
+      "choices": [
+        { "id": "ask", "text": "Anything new?", "effect": "say", "tone": "ask", "next": "news" },
+        { "id": "bye", "text": "Good day.", "effect": "end", "tone": "no" }
+      ],
+      "nodes": [
+        {
+          "id": "news",
+          "line": "The ferryman rows to the big island. I stay with my own water.",
+          "choices": [{ "id": "back", "text": "Thanks.", "effect": "say", "tone": "yes" }]
+        }
+      ]
+    },
+    {
+      "id": "baker",
+      "name": "Bertha",
+      "look": { "body": "woman", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["z","y","Y","H"], "sleeve": ["z","y","Y","H"], "legs": ["v","w","W","x"], "hair": ["y","Q","I","k"] } },
+      "line": "Mum's loaves are good. Mine are better, but do not tell her.",
+      "choices": [
+        { "id": "ask", "text": "Anything new?", "effect": "say", "tone": "ask", "next": "news" },
+        { "id": "bye", "text": "Good day.", "effect": "end", "tone": "no" }
+      ],
+      "nodes": [
+        {
+          "id": "news",
+          "line": "Flour, water, patience. Mostly patience.",
+          "choices": [{ "id": "back", "text": "Thanks.", "effect": "say", "tone": "yes" }]
+        }
+      ]
+    },
+    {
+      "id": "gardener",
+      "name": "Olwen",
+      "look": { "body": "woman", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["h","g","G","F"], "sleeve": ["h","g","G","F"], "legs": ["u","U","x","k"], "hair": ["V","v","w","W"] } },
+      "line": "Mind the beds, dear. They look like weeds, and they are, but they are my weeds.",
+      "choices": [
+        { "id": "ask", "text": "Anything new?", "effect": "say", "tone": "ask", "next": "news" },
+        { "id": "bye", "text": "Good day.", "effect": "end", "tone": "no" }
+      ],
+      "nodes": [
+        {
+          "id": "news",
+          "line": "Berries by the thicket are free, if you can get past the thorns.",
+          "choices": [{ "id": "back", "text": "Thanks.", "effect": "say", "tone": "yes" }]
+        }
+      ]
+    },
+    {
+      "id": "carter",
+      "name": "Joss",
+      "look": { "body": "man", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["v","w","W","x"], "sleeve": ["v","w","W","x"], "legs": ["m","M","k","k"], "hair": ["M","k","k","k"] } },
+      "line": "The cart has a wobbly wheel and I have a wobbly back. We understand each other.",
+      "choices": [
+        { "id": "ask", "text": "Anything new?", "effect": "say", "tone": "ask", "next": "news" },
+        { "id": "bye", "text": "Good day.", "effect": "end", "tone": "no" }
+      ],
+      "nodes": [
+        {
+          "id": "news",
+          "line": "The roads here are short. I make up for it by complaining.",
+          "choices": [{ "id": "back", "text": "Thanks.", "effect": "say", "tone": "yes" }]
+        }
+      ]
+    },
+    {
+      "id": "farmhand",
+      "name": "Cob",
+      "look": { "body": "man", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["E","r","R","I"], "legs": ["S","m","M","k"], "belt": ["z","y","Y","H"], "hair": ["y","Q","I","k"] } },
+      "line": "Dad's turnips are the best on the island. Also the only ones.",
+      "choices": [
+        { "id": "ask", "text": "Anything new?", "effect": "say", "tone": "ask", "next": "news" },
+        { "id": "bye", "text": "Good day.", "effect": "end", "tone": "no" }
+      ],
+      "nodes": [
+        {
+          "id": "news",
+          "line": "Keep out of the field if the rats bother you. They bother me too.",
+          "choices": [{ "id": "back", "text": "Thanks.", "effect": "say", "tone": "yes" }]
+        }
+      ]
     }
   ]
 }
