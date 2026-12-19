@@ -201,6 +201,10 @@
       "en": "Close",
       "text": "Zamknij"
     },
+    "choice.drink": {
+      "en": "Drink",
+      "text": "Pij"
+    },
     "choice.eat": {
       "en": "Eat",
       "text": "Jedz"
