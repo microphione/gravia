@@ -4921,6 +4921,7 @@ var zn = Y(1, bn), Z = Y(0, xn), Bn = Y(0, 54), Vn = Y(0, 49), Q = kn(64), Hn = 
 	dir: Y(0, 16)
 }, {
 	face: Y(0, 3),
+	oneStep: X([!0]),
 	action: Q,
 	choice: Q,
 	at: Wn,
