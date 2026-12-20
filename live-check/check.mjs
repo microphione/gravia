@@ -3234,7 +3234,7 @@ var Xe = {
 		dy: 0
 	}
 };
-[...te.map((e) => Xe[e])], l.indexOf("amulet"), f(12e4, 20);
+[...te.map((e) => Xe[e])];
 // ../../packages/shared/src/quest.ts
 var Ze = ["village", "guard"], Qe = -100;
 function $e(e, t) {
@@ -3453,15 +3453,15 @@ var dt = [
 function ft(e) {
 	return typeof e == "string" && dt.includes(e);
 }
-// ../../packages/shared/src/house-agent.ts
-var pt = "home-maker", mt = [
+// ../../packages/shared/src/achievements.ts
+var pt = [
 	"shirt",
 	"sleeve",
 	"legs",
 	"belt",
 	"boots",
 	"hair"
-], ht = [
+], mt = "home-maker", ht = [
 	...Object.values({
 		helmet: "straw-hat",
 		armour: "plain-shirt",
@@ -4040,8 +4040,8 @@ function mn(e, t, n, r) {
 	if (o !== void 0) {
 		if (!K(o)) r.push(S("npc-look-colours-object", void 0, ...t));
 		else {
-			q(o, mt, [...i, ["look-colours"]], r);
-			for (let [e, n] of Object.entries(o)) !mt.some((t) => t === e) || Array.isArray(n) && n.length === 4 && n.every((e) => typeof e == "string" && /^[A-Za-z]$/.test(e)) || r.push(S("npc-look-colour", { material: e }, ...t));
+			q(o, pt, [...i, ["look-colours"]], r);
+			for (let [e, n] of Object.entries(o)) !pt.some((t) => t === e) || Array.isArray(n) && n.length === 4 && n.every((e) => typeof e == "string" && /^[A-Za-z]$/.test(e)) || r.push(S("npc-look-colour", { material: e }, ...t));
 		}
 	}
 }
@@ -4093,13 +4093,13 @@ function hn(e, t, n) {
 		if (rn(e, d, void 0, f, r), e.nodes !== void 0) an(e, d, f, r);
 		else for (let { target: e, where: t } of f.nexts) r.push(S("npc-next-unknown", { target: e }, ...t));
 		e.shop === void 0 ? f.hasTrade && r.push(S("npc-trade-needs-shop", void 0, u)) : pn(e, d, f, n, r), e.smith === void 0 ? f.hasMerge && r.push(S("npc-merge-needs-smith", void 0, u)) : (un(e.smith, d, r), f.hasMerge || r.push(S("npc-smith-needs-merge", void 0, u))), e.look !== void 0 && mn(e.look, d, n, r), f.isHouseAgent && on(e, d, f, r), f.isHouseMaker && cn(e, d, f, r), f.isHandyman && ln(e, d, f, r), f.houseVisits > 0 && s.push(s.length === 0 ? u : [typeof l == "string" ? "npc-more" : "npc-entry-more", u[1]]), l === "home-maker" && K(e.houseMaker) && K(e.houseMaker.prices) && (c = e.houseMaker.prices.visit), f.isHouseGuide && f.houseBuys !== 1 && r.push(S("npc-guide-needs-buy", void 0, u)), o.set(f.npc, f.startedQuests);
-	}), s.length > 0 && c === void 0 && r.push(S("npc-visit-needs-fee", { npc: pt }, ...s)), t !== void 0) for (let e of t.quests) {
+	}), s.length > 0 && c === void 0 && r.push(S("npc-visit-needs-fee", { npc: mt }, ...s)), t !== void 0) for (let e of t.quests) {
 		let t = o.get(e.giver);
 		t === void 0 ? r.push(S("npc-giver-unknown", { giver: String(e.giver) }, ["quest", String(e.id)])) : t.has(e.id) || r.push(S("npc-giver-no-start", { giver: String(e.giver) }, ["quest", String(e.id)]));
 	}
 	return r;
 }
-[
+l.indexOf("amulet"), f(12e4, 20), [
 	[0, -1],
 	[1, 0],
 	[0, 1],

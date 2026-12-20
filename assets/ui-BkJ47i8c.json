@@ -337,6 +337,14 @@
       "en": "Your warding charm kept all your items and is gone.",
       "text": "Twój amulet ochronny zachował wszystkie twoje rzeczy i przepadł."
     },
+    "death.woke.mum": {
+      "en": "Get up, you've soiled yourself.",
+      "text": "Wstawaj, {g:zesrałeś|zesrałaś} się."
+    },
+    "death.woke.stranger": {
+      "en": "Get up, you've soiled yourself.",
+      "text": "Wstawaj, {g:zesrałeś|zesrałaś} się."
+    },
     "dungeon.band": {
       "en": "For levels {min} to {max}",
       "text": "Dla poziomów od {min} do {max}"
@@ -1978,6 +1986,10 @@
     "ui.death.title": {
       "en": "You are dead",
       "text": "Nie żyjesz"
+    },
+    "ui.death.woke-title": {
+      "en": "You wake up",
+      "text": "Budzisz się"
     },
     "ui.editor.done": {
       "en": "Done",
