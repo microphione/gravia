@@ -1467,7 +1467,7 @@ var ee = ["forge", "loom"], N = [
 function P(e, t, n, r) {
 	return e.level === r && t >= e.x0 && t <= e.x1 && n >= e.y0 && n <= e.y1;
 }
-var F = "none", ne = 2, re = 16, ie = [
+var ne = "none", re = 2, F = 16, ie = [
 	"x",
 	"y",
 	"level",
@@ -1575,17 +1575,17 @@ function se(e, t) {
 	}, P = C.length === 0 ? te : {
 		...te,
 		workplaces: C
-	}, F = O.length === 0 ? P : {
+	}, ne = O.length === 0 ? P : {
 		...P,
 		gates: O
-	}, ne = A.length === 0 ? F : {
-		...F,
-		arrivals: A
-	}, re = k === void 0 ? ne : {
+	}, re = A.length === 0 ? ne : {
 		...ne,
-		houses: k
-	}, ie = e.markers.dungeons, ae = ie === void 0 || ie.length === 0 ? re : {
+		arrivals: A
+	}, F = k === void 0 ? re : {
 		...re,
+		houses: k
+	}, ie = e.markers.dungeons, ae = ie === void 0 || ie.length === 0 ? F : {
+		...F,
 		dungeons: ie
 	}, oe = e.markers.towns;
 	return oe === void 0 || oe.length === 0 ? ae : {
@@ -1624,157 +1624,159 @@ function pe(e, t, n, r) {
 function V(e, t, n, r) {
 	for (let i of Object.keys(e)) t.includes(i) || r.push(S("key-unknown", { key: i }, ...n));
 }
-function me(e, t) {
-	let n = /* @__PURE__ */ new Map();
-	if (!L(e)) return t.push(S("tiles-file-not-object")), n;
+function me(e, t, n) {
+	let r = /* @__PURE__ */ new Map();
+	if (!L(e)) return t.push(S("tiles-file-not-object")), r;
 	V(e, ["format", "tiles"], [["tiles-file"]], t), e.format !== 1 && t.push(S("tiles-format"));
-	let r = e.tiles;
-	if (!Array.isArray(r)) return t.push(S("tiles-list")), n;
-	let i = /* @__PURE__ */ new Set();
-	return r.forEach((e, r) => {
+	let i = e.tiles;
+	if (!Array.isArray(i)) return t.push(S("tiles-list")), r;
+	let a = /* @__PURE__ */ new Set();
+	return i.forEach((e, i) => {
 		if (B(t)) return;
 		if (!L(e)) {
-			t.push(S("tile-entry-not-object", { index: r }));
+			t.push(S("tile-entry-not-object", { index: i }));
 			return;
 		}
-		let a = e.id, o = R(a) ? ["tile-type", a] : ["tile-entry", r];
-		V(e, /* @__PURE__ */ "id.name.image.layer.blocks.opens.openImage.swing.container.bed.herb.pickedImage.workplace.node.depot.gate.stall.mailbox.walkCost.movable.item.joined.turnsTo.quest.shutImage.torch.outImage.passable.raises.sittable.flat.burned".split("."), [o], t);
-		let s = !0;
-		!R(a) || a < 1 ? (t.push(S("tile-id", void 0, o)), s = !1) : i.has(a) ? (t.push(S("id-repeated", void 0, o)), s = !1) : i.add(a);
-		let c = e.layer;
-		c !== 0 && c !== 1 && c !== 3 && (t.push(S("tile-layer", void 0, o)), s = !1);
-		let l = e.blocks;
-		typeof l == "boolean" ? c === 3 && l && (t.push(S("tile-layer3-blocks", void 0, o)), s = !1) : (t.push(S("tile-blocks", void 0, o)), s = !1), z(e.name) || (t.push(S("name-required", void 0, o)), s = !1), z(e.image) || (t.push(S("tile-image", void 0, o)), s = !1);
-		let u = e.opens;
-		u === void 0 ? e.openImage !== void 0 && (t.push(S("tile-open-image-only", void 0, o)), s = !1) : u !== "door" && u !== "window" ? (t.push(S("tile-opens", void 0, o)), s = !1) : (c !== 1 && (t.push(S("tile-opens-layer", void 0, o)), s = !1), l !== !0 && (t.push(S("tile-opens-blocks", void 0, o)), s = !1), z(e.openImage) || (t.push(S("tile-open-image", void 0, o)), s = !1));
-		let d = e.swing;
-		d !== void 0 && (N.some((e) => e === d) ? u !== "door" && (t.push(S("tile-swing-door", void 0, o)), s = !1) : (t.push(S("tile-swing", void 0, o)), s = !1));
-		let f = e.container;
-		f !== void 0 && (f === !0 ? c === 1 ? l === !0 ? u !== void 0 && (t.push(S("tile-container-opens", void 0, o)), s = !1) : (t.push(S("tile-container-blocks", void 0, o)), s = !1) : (t.push(S("tile-container-layer", void 0, o)), s = !1) : (t.push(S("tile-true-when-present", { field: "container" }, o)), s = !1));
-		let p = e.bed;
-		p !== void 0 && (p === !0 ? c === 1 ? l === !0 ? u === void 0 ? f !== void 0 && (t.push(S("tile-bed-container", void 0, o)), s = !1) : (t.push(S("tile-bed-opens", void 0, o)), s = !1) : (t.push(S("tile-bed-blocks", void 0, o)), s = !1) : (t.push(S("tile-bed-layer", void 0, o)), s = !1) : (t.push(S("tile-true-when-present", { field: "bed" }, o)), s = !1));
-		let m = e.depot;
-		m !== void 0 && (m === !0 ? c === 1 ? l === !0 ? [
-			u,
-			f,
+		let o = e.id, s = R(o) ? ["tile-type", o] : ["tile-entry", i];
+		V(e, /* @__PURE__ */ "id.name.image.layer.blocks.opens.openImage.swing.container.bed.herb.pickedImage.workplace.node.depot.gate.stall.mailbox.walkCost.movable.item.pushTool.joined.turnsTo.quest.shutImage.torch.outImage.passable.raises.sittable.flat.burned".split("."), [s], t);
+		let c = !0;
+		!R(o) || o < 1 ? (t.push(S("tile-id", void 0, s)), c = !1) : a.has(o) ? (t.push(S("id-repeated", void 0, s)), c = !1) : a.add(o);
+		let l = e.layer;
+		l !== 0 && l !== 1 && l !== 3 && (t.push(S("tile-layer", void 0, s)), c = !1);
+		let u = e.blocks;
+		typeof u == "boolean" ? l === 3 && u && (t.push(S("tile-layer3-blocks", void 0, s)), c = !1) : (t.push(S("tile-blocks", void 0, s)), c = !1), z(e.name) || (t.push(S("name-required", void 0, s)), c = !1), z(e.image) || (t.push(S("tile-image", void 0, s)), c = !1);
+		let d = e.opens;
+		d === void 0 ? e.openImage !== void 0 && (t.push(S("tile-open-image-only", void 0, s)), c = !1) : d !== "door" && d !== "window" ? (t.push(S("tile-opens", void 0, s)), c = !1) : (l !== 1 && (t.push(S("tile-opens-layer", void 0, s)), c = !1), u !== !0 && (t.push(S("tile-opens-blocks", void 0, s)), c = !1), z(e.openImage) || (t.push(S("tile-open-image", void 0, s)), c = !1));
+		let f = e.swing;
+		f !== void 0 && (N.some((e) => e === f) ? d !== "door" && (t.push(S("tile-swing-door", void 0, s)), c = !1) : (t.push(S("tile-swing", void 0, s)), c = !1));
+		let p = e.container;
+		p !== void 0 && (p === !0 ? l === 1 ? u === !0 ? d !== void 0 && (t.push(S("tile-container-opens", void 0, s)), c = !1) : (t.push(S("tile-container-blocks", void 0, s)), c = !1) : (t.push(S("tile-container-layer", void 0, s)), c = !1) : (t.push(S("tile-true-when-present", { field: "container" }, s)), c = !1));
+		let m = e.bed;
+		m !== void 0 && (m === !0 ? l === 1 ? u === !0 ? d === void 0 ? p !== void 0 && (t.push(S("tile-bed-container", void 0, s)), c = !1) : (t.push(S("tile-bed-opens", void 0, s)), c = !1) : (t.push(S("tile-bed-blocks", void 0, s)), c = !1) : (t.push(S("tile-bed-layer", void 0, s)), c = !1) : (t.push(S("tile-true-when-present", { field: "bed" }, s)), c = !1));
+		let h = e.depot;
+		h !== void 0 && (h === !0 ? l === 1 ? u === !0 ? [
+			d,
 			p,
+			m,
 			e.herb,
 			e.node,
 			e.workplace
-		].some((e) => e !== void 0) && (t.push(S("tile-depot-roles", void 0, o)), s = !1) : (t.push(S("tile-depot-blocks", void 0, o)), s = !1) : (t.push(S("tile-depot-layer", void 0, o)), s = !1) : (t.push(S("tile-true-when-present", { field: "depot" }, o)), s = !1));
-		let h = e.gate;
-		h !== void 0 && (h === !0 ? c === 1 ? l === !0 ? [
-			u,
-			f,
+		].some((e) => e !== void 0) && (t.push(S("tile-depot-roles", void 0, s)), c = !1) : (t.push(S("tile-depot-blocks", void 0, s)), c = !1) : (t.push(S("tile-depot-layer", void 0, s)), c = !1) : (t.push(S("tile-true-when-present", { field: "depot" }, s)), c = !1));
+		let _ = e.gate;
+		_ !== void 0 && (_ === !0 ? l === 1 ? u === !0 ? [
+			d,
 			p,
+			m,
 			e.herb,
 			e.node,
 			e.workplace,
 			e.depot
-		].some((e) => e !== void 0) && (t.push(S("tile-gate-roles", void 0, o)), s = !1) : (t.push(S("tile-gate-blocks", void 0, o)), s = !1) : (t.push(S("tile-gate-layer", void 0, o)), s = !1) : (t.push(S("tile-true-when-present", { field: "gate" }, o)), s = !1));
-		let _ = e.stall;
-		_ !== void 0 && (_ === !0 ? c === 1 ? l === !0 ? [
-			u,
-			f,
+		].some((e) => e !== void 0) && (t.push(S("tile-gate-roles", void 0, s)), c = !1) : (t.push(S("tile-gate-blocks", void 0, s)), c = !1) : (t.push(S("tile-gate-layer", void 0, s)), c = !1) : (t.push(S("tile-true-when-present", { field: "gate" }, s)), c = !1));
+		let v = e.stall;
+		v !== void 0 && (v === !0 ? l === 1 ? u === !0 ? [
+			d,
 			p,
+			m,
 			e.herb,
 			e.node,
 			e.workplace,
 			e.depot,
-			h
-		].some((e) => e !== void 0) && (t.push(S("tile-stall-roles", void 0, o)), s = !1) : (t.push(S("tile-stall-blocks", void 0, o)), s = !1) : (t.push(S("tile-stall-layer", void 0, o)), s = !1) : (t.push(S("tile-true-when-present", { field: "stall" }, o)), s = !1));
-		let v = e.mailbox;
-		v !== void 0 && (v === !0 ? c === 1 ? l === !0 ? [
-			u,
-			f,
+			_
+		].some((e) => e !== void 0) && (t.push(S("tile-stall-roles", void 0, s)), c = !1) : (t.push(S("tile-stall-blocks", void 0, s)), c = !1) : (t.push(S("tile-stall-layer", void 0, s)), c = !1) : (t.push(S("tile-true-when-present", { field: "stall" }, s)), c = !1));
+		let y = e.mailbox;
+		y !== void 0 && (y === !0 ? l === 1 ? u === !0 ? [
+			d,
 			p,
+			m,
 			e.herb,
 			e.node,
 			e.workplace,
 			e.depot,
-			h,
 			_,
+			v,
 			e.quest
-		].some((e) => e !== void 0) && (t.push(S("tile-mailbox-roles", void 0, o)), s = !1) : (t.push(S("tile-mailbox-blocks", void 0, o)), s = !1) : (t.push(S("tile-mailbox-layer", void 0, o)), s = !1) : (t.push(S("tile-true-when-present", { field: "mailbox" }, o)), s = !1));
-		let y = e.walkCost;
-		y !== void 0 && (!R(y) || y < 50 || y > 250 ? (t.push(S("whole-range", {
+		].some((e) => e !== void 0) && (t.push(S("tile-mailbox-roles", void 0, s)), c = !1) : (t.push(S("tile-mailbox-blocks", void 0, s)), c = !1) : (t.push(S("tile-mailbox-layer", void 0, s)), c = !1) : (t.push(S("tile-true-when-present", { field: "mailbox" }, s)), c = !1));
+		let b = e.walkCost;
+		b !== void 0 && (!R(b) || b < 50 || b > 250 ? (t.push(S("whole-range", {
 			field: "walkCost",
 			min: 50,
 			max: 250
-		}, o)), s = !1) : c === 0 ? l !== !1 && (t.push(S("tile-walk-cost-blocks", void 0, o)), s = !1) : (t.push(S("tile-walk-cost-layer", void 0, o)), s = !1));
-		let b = e.herb, x = e.workplace, C = e.node;
-		C !== void 0 && (L(C) ? (V(C, [
+		}, s)), c = !1) : l === 0 ? u !== !1 && (t.push(S("tile-walk-cost-blocks", void 0, s)), c = !1) : (t.push(S("tile-walk-cost-layer", void 0, s)), c = !1));
+		let x = e.herb, C = e.workplace, w = e.node;
+		w !== void 0 && (L(w) ? (V(w, [
 			"trade",
 			"item",
 			"regrowMs"
-		], [o, ["tile-node"]], t), g.some((e) => e === C.trade) || (t.push(S("tile-node-trade", { list: g.join(", ") }, o)), s = !1), z(C.item) || (t.push(S("tile-node-item", void 0, o)), s = !1), (!R(C.regrowMs) || C.regrowMs < 1) && (t.push(S("tile-node-regrow", void 0, o)), s = !1)) : (t.push(S("tile-node-object", void 0, o)), s = !1)), C !== void 0 && !z(e.pickedImage) && (t.push(S("tile-node-picked-image", void 0, o)), s = !1), b === void 0 ? e.pickedImage !== void 0 && C === void 0 && (t.push(S("tile-picked-image-only", void 0, o)), s = !1) : (z(b) || (t.push(S("tile-item-id", { field: "herb" }, o)), s = !1), z(e.pickedImage) || (t.push(S("tile-herb-picked-image", void 0, o)), s = !1)), x !== void 0 && x !== !0 && !ee.some((e) => e === x) && (t.push(S("tile-workplace", void 0, o)), s = !1), (b !== void 0 || x !== void 0 || C !== void 0) && (c === 1 ? l !== !0 && (t.push(S("tile-herb-blocks", void 0, o)), s = !1) : (t.push(S("tile-herb-layer", void 0, o)), s = !1), [
-			u,
-			f,
+		], [s, ["tile-node"]], t), g.some((e) => e === w.trade) || (t.push(S("tile-node-trade", { list: g.join(", ") }, s)), c = !1), z(w.item) || (t.push(S("tile-node-item", void 0, s)), c = !1), (!R(w.regrowMs) || w.regrowMs < 1) && (t.push(S("tile-node-regrow", void 0, s)), c = !1)) : (t.push(S("tile-node-object", void 0, s)), c = !1)), w !== void 0 && !z(e.pickedImage) && (t.push(S("tile-node-picked-image", void 0, s)), c = !1), x === void 0 ? e.pickedImage !== void 0 && w === void 0 && (t.push(S("tile-picked-image-only", void 0, s)), c = !1) : (z(x) || (t.push(S("tile-item-id", { field: "herb" }, s)), c = !1), z(e.pickedImage) || (t.push(S("tile-herb-picked-image", void 0, s)), c = !1)), C !== void 0 && C !== !0 && !ee.some((e) => e === C) && (t.push(S("tile-workplace", void 0, s)), c = !1), (x !== void 0 || C !== void 0 || w !== void 0) && (l === 1 ? u !== !0 && (t.push(S("tile-herb-blocks", void 0, s)), c = !1) : (t.push(S("tile-herb-layer", void 0, s)), c = !1), [
+			d,
 			p,
-			b,
-			C,
-			x
-		].filter((e) => e !== void 0).length > 1 && (t.push(S("tile-one-role", void 0, o)), s = !1));
-		let w = e.quest;
-		w !== void 0 && (w === !0 ? f !== !0 && (t.push(S("tile-quest-container", void 0, o)), s = !1) : (t.push(S("tile-true-when-present", { field: "quest" }, o)), s = !1));
-		let T = e.movable;
-		T !== void 0 && (T === !0 ? c === 1 ? [
-			u,
-			h,
 			m,
-			b,
-			C,
-			w
-		].some((e) => e !== void 0) ? (t.push(S("tile-movable-roles", void 0, o)), s = !1) : _ === void 0 ? v !== void 0 && (t.push(S("tile-movable-mailbox", void 0, o)), s = !1) : (t.push(S("tile-movable-stall", void 0, o)), s = !1) : (t.push(S("tile-movable-layer", void 0, o)), s = !1) : (t.push(S("tile-true-when-present", { field: "movable" }, o)), s = !1));
-		let E = e.joined;
-		E !== void 0 && (N.some((e) => e === E) ? c !== 1 && (t.push(S("tile-joined-layer", void 0, o)), s = !1) : (t.push(S("tile-joined", void 0, o)), s = !1));
-		let D = e.turnsTo;
-		D !== void 0 && (!R(D) || D < 1) && (t.push(S("tile-turns-to", void 0, o)), s = !1);
-		let O = e.item;
-		O !== void 0 && (z(O) ? T === !0 ? E !== void 0 && (t.push(S("tile-item-joined", void 0, o)), s = !1) : (t.push(S("tile-item-movable", void 0, o)), s = !1) : (t.push(S("tile-item-id", { field: "item" }, o)), s = !1));
-		let k = e.shutImage;
-		k !== void 0 && (z(k) ? u !== "window" && (t.push(S("tile-shut-image-window", void 0, o)), s = !1) : (t.push(S("string-required", { field: "shutImage" }, o)), s = !1));
-		let A = e.torch, j = e.outImage;
-		A === void 0 ? j !== void 0 && (t.push(S("tile-out-image-only", void 0, o)), s = !1) : (A !== "standing" && A !== "south" && A !== "east" ? (t.push(S("tile-torch", void 0, o)), s = !1) : ((c !== 1 || l !== !0) && (t.push(S("tile-torch-layer", void 0, o)), s = !1), [
-			u,
-			f,
-			p,
-			b,
-			C,
 			x,
+			w,
+			C
+		].filter((e) => e !== void 0).length > 1 && (t.push(S("tile-one-role", void 0, s)), c = !1));
+		let T = e.quest;
+		T !== void 0 && (T === !0 ? p !== !0 && (t.push(S("tile-quest-container", void 0, s)), c = !1) : (t.push(S("tile-true-when-present", { field: "quest" }, s)), c = !1));
+		let E = e.movable;
+		E !== void 0 && (E === !0 ? l === 1 ? [
+			d,
+			_,
+			h,
+			x,
+			w,
+			T
+		].some((e) => e !== void 0) ? (t.push(S("tile-movable-roles", void 0, s)), c = !1) : v === void 0 ? y !== void 0 && (t.push(S("tile-movable-mailbox", void 0, s)), c = !1) : (t.push(S("tile-movable-stall", void 0, s)), c = !1) : (t.push(S("tile-movable-layer", void 0, s)), c = !1) : (t.push(S("tile-true-when-present", { field: "movable" }, s)), c = !1));
+		let D = e.joined;
+		D !== void 0 && (N.some((e) => e === D) ? l !== 1 && (t.push(S("tile-joined-layer", void 0, s)), c = !1) : (t.push(S("tile-joined", void 0, s)), c = !1));
+		let O = e.turnsTo;
+		O !== void 0 && (!R(O) || O < 1) && (t.push(S("tile-turns-to", void 0, s)), c = !1);
+		let k = e.item;
+		k !== void 0 && (z(k) ? E === !0 ? D !== void 0 && (t.push(S("tile-item-joined", void 0, s)), c = !1) : (t.push(S("tile-item-movable", void 0, s)), c = !1) : (t.push(S("tile-item-id", { field: "item" }, s)), c = !1));
+		let A = e.pushTool;
+		A !== void 0 && (z(A) ? E === !0 ? n !== void 0 && !n.some((e) => e.id === A) && (t.push(S("tile-push-tool-item", { item: A }, s)), c = !1) : (t.push(S("tile-push-tool-movable", void 0, s)), c = !1) : (t.push(S("tile-item-id", { field: "pushTool" }, s)), c = !1));
+		let j = e.shutImage;
+		j !== void 0 && (z(j) ? d !== "window" && (t.push(S("tile-shut-image-window", void 0, s)), c = !1) : (t.push(S("string-required", { field: "shutImage" }, s)), c = !1));
+		let M = e.torch, P = e.outImage;
+		M === void 0 ? P !== void 0 && (t.push(S("tile-out-image-only", void 0, s)), c = !1) : (M !== "standing" && M !== "south" && M !== "east" ? (t.push(S("tile-torch", void 0, s)), c = !1) : ((l !== 1 || u !== !0) && (t.push(S("tile-torch-layer", void 0, s)), c = !1), [
+			d,
+			p,
 			m,
+			x,
+			w,
+			C,
 			h,
 			_,
 			v,
-			w,
+			y,
 			T,
-			O,
-			E
-		].some((e) => e !== void 0) && (t.push(S("tile-torch-roles", void 0, o)), s = !1)), z(j) || (t.push(S("tile-torch-out-image", void 0, o)), s = !1));
-		let M = e.passable;
-		M !== void 0 && (M === !0 ? T !== !0 && E === void 0 ? (t.push(S("tile-passable-kind", void 0, o)), s = !1) : [
-			f,
-			u,
+			E,
+			k,
+			D
+		].some((e) => e !== void 0) && (t.push(S("tile-torch-roles", void 0, s)), c = !1)), z(P) || (t.push(S("tile-torch-out-image", void 0, s)), c = !1));
+		let ne = e.passable;
+		ne !== void 0 && (ne === !0 ? E !== !0 && D === void 0 ? (t.push(S("tile-passable-kind", void 0, s)), c = !1) : [
 			p,
-			_,
+			d,
+			m,
 			v,
-			w,
-			A
-		].some((e) => e !== void 0) && (t.push(S("tile-passable-roles", void 0, o)), s = !1) : (t.push(S("tile-true-when-present", { field: "passable" }, o)), s = !1));
-		let P = e.sittable;
-		P !== void 0 && (te.some((e) => e === P) ? M !== !0 && (t.push(S("tile-sittable-passable", void 0, o)), s = !1) : (t.push(S("tile-sittable", void 0, o)), s = !1));
-		let F = e.raises;
-		F !== void 0 && (F !== 1 && F !== 2 && F !== 3 ? (t.push(S("tile-raises", void 0, o)), s = !1) : c !== 1 && (t.push(S("tile-raises-layer", void 0, o)), s = !1));
-		let ne = e.flat;
-		ne !== void 0 && (ne === !0 ? c !== 1 || l !== !1 ? (t.push(S("tile-flat-layer", void 0, o)), s = !1) : (T !== void 0 || F !== void 0 || E !== void 0) && (t.push(S("tile-flat-roles", void 0, o)), s = !1) : (t.push(S("tile-true-when-present", { field: "flat" }, o)), s = !1));
-		let re = e.burned;
-		re !== void 0 && (!R(re) || re < 1 ? (t.push(S("tile-burned-id", void 0, o)), s = !1) : [
+			y,
 			T,
-			f,
-			u,
-			p
-		].some((e) => e !== void 0) && (t.push(S("tile-burned-roles", void 0, o)), s = !1)), s && R(a) && n.set(a, e);
-	}), be(r, t), _e(r, t), n;
+			M
+		].some((e) => e !== void 0) && (t.push(S("tile-passable-roles", void 0, s)), c = !1) : (t.push(S("tile-true-when-present", { field: "passable" }, s)), c = !1));
+		let re = e.sittable;
+		re !== void 0 && (te.some((e) => e === re) ? ne !== !0 && (t.push(S("tile-sittable-passable", void 0, s)), c = !1) : (t.push(S("tile-sittable", void 0, s)), c = !1));
+		let F = e.raises;
+		F !== void 0 && (F !== 1 && F !== 2 && F !== 3 ? (t.push(S("tile-raises", void 0, s)), c = !1) : l !== 1 && (t.push(S("tile-raises-layer", void 0, s)), c = !1));
+		let ie = e.flat;
+		ie !== void 0 && (ie === !0 ? l !== 1 || u !== !1 ? (t.push(S("tile-flat-layer", void 0, s)), c = !1) : (E !== void 0 || F !== void 0 || D !== void 0) && (t.push(S("tile-flat-roles", void 0, s)), c = !1) : (t.push(S("tile-true-when-present", { field: "flat" }, s)), c = !1));
+		let ae = e.burned;
+		ae !== void 0 && (!R(ae) || ae < 1 ? (t.push(S("tile-burned-id", void 0, s)), c = !1) : [
+			E,
+			p,
+			d,
+			m
+		].some((e) => e !== void 0) && (t.push(S("tile-burned-roles", void 0, s)), c = !1)), c && R(o) && r.set(o, e);
+	}), be(i, t), _e(i, t), r;
 }
 var he = ["layer", "blocks"], ge = [
 	"movable",
@@ -1889,11 +1891,11 @@ function Se(e, t, n) {
 			"area"
 		], [c], r);
 		let l = e.id;
-		ue(l) ? l === "none" ? r.push(S("map-town-id-reserved", { id: F }, c)) : i.has(l) ? r.push(S("map-town-id-twice", void 0, c)) : i.add(l) : r.push(S("map-slug", { field: "id" }, c));
+		ue(l) ? l === "none" ? r.push(S("map-town-id-reserved", { id: ne }, c)) : i.has(l) ? r.push(S("map-town-id-twice", void 0, c)) : i.add(l) : r.push(S("map-slug", { field: "id" }, c));
 		let u = e.name, d = typeof u == "string" ? Array.from(u).length : 0;
-		typeof u != "string" || d < ne || d > re || u !== u.trim() ? r.push(S("map-town-name", {
-			min: ne,
-			max: re
+		typeof u != "string" || d < re || d > F || u !== u.trim() ? r.push(S("map-town-name", {
+			min: re,
+			max: F
 		}, c)) : a.has(u.toLowerCase()) ? r.push(S("map-town-name-twice", void 0, c)) : a.add(u.toLowerCase());
 		let f = e.area;
 		if (!L(f) || ![
@@ -1982,7 +1984,7 @@ function Ee(e, t, n, r, i, a, o, s, c) {
 	return !p || h || g;
 }
 function De(e, t, n, r, i, a, o) {
-	let s = me(t, n);
+	let s = me(t, n, a);
 	if (!L(e)) {
 		n.push(S("map-not-object"));
 		return;
@@ -2624,19 +2626,19 @@ function De(e, t, n, r, i, a, o) {
 			E !== void 0 && n.push(S(E, T, l));
 		});
 	}
-	let F = w.dungeons === void 0 ? [] : Me(w.dungeons, e, s, {
+	let ne = w.dungeons === void 0 ? [] : Me(w.dungeons, e, s, {
 		sizeOk: u,
 		structureOk: h,
 		widthTiles: g,
 		heightTiles: x,
 		levelCount: C
-	}, n), ne = w.things;
-	if (ne !== void 0 && !Array.isArray(ne)) {
+	}, n), re = w.things;
+	if (re !== void 0 && !Array.isArray(re)) {
 		n.push(S("map-things-list"));
 		return;
 	}
-	let re = /* @__PURE__ */ new Set();
-	for (let e of [...Array.isArray(E) ? E : [], ...Array.isArray(j) ? j : []]) L(e) && R(e.x) && R(e.y) && R(e.level) && re.add(`${e.level},${e.x},${e.y}`);
+	let F = /* @__PURE__ */ new Set();
+	for (let e of [...Array.isArray(E) ? E : [], ...Array.isArray(j) ? j : []]) L(e) && R(e.x) && R(e.y) && R(e.level) && F.add(`${e.level},${e.x},${e.y}`);
 	let ie = [];
 	if ((Array.isArray(A) ? A : []).forEach((e, t) => {
 		let n = L(e) ? e.area : void 0;
@@ -2647,7 +2649,7 @@ function De(e, t, n, r, i, a, o) {
 			x1: n.x1,
 			y1: n.y1
 		});
-	}), ke(ne ?? [], {
+	}), ke(re ?? [], {
 		map: e,
 		known: s,
 		items: a,
@@ -2656,11 +2658,11 @@ function De(e, t, n, r, i, a, o) {
 		widthTiles: g,
 		heightTiles: x,
 		levelCount: C,
-		jumps: re,
+		jumps: F,
 		areas: ie
-	}, n), F.length > 0 && n.length === 0) {
+	}, n), ne.length > 0 && n.length === 0) {
 		let r = se(e, t);
-		for (let e of F) Ne(r, e) || n.push(e.problem);
+		for (let e of ne) Ne(r, e) || n.push(e.problem);
 	}
 }
 var Oe = {
@@ -4427,6 +4429,8 @@ var gn = 1e5, _n = {
 	"tile-turns-to": "{at}: \"turnsTo\" must be the id of a tile type, a whole number of 1 or more.",
 	"tile-item-movable": "{at}: \"item\" is only for a movable tile type.",
 	"tile-item-joined": "{at}: a joined tile type is never lifted, so it has no \"item\".",
+	"tile-push-tool-movable": "{at}: \"pushTool\" is only for a movable tile type.",
+	"tile-push-tool-item": "{at}: \"pushTool\" names the item \"{item}\", which is not in the items file.",
 	"tile-shut-image-window": "{at}: \"shutImage\" is only allowed on a window (a type with \"opens\": \"window\").",
 	"tile-torch": "{at}: \"torch\" must be \"standing\", \"south\" or \"east\".",
 	"tile-torch-layer": "{at}: a torch tile type must be on layer 1 and block.",

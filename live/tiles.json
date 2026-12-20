@@ -386,6 +386,8 @@
     { "id": 397, "name": "dead-villager-c", "image": "dead-villager-c", "layer": 1, "blocks": false, "flat": true },
     { "id": 398, "name": "dead-mum", "image": "dead-mum", "layer": 1, "blocks": false, "flat": true },
     { "id": 399, "name": "dead-dad", "image": "dead-dad", "layer": 1, "blocks": false, "flat": true },
-    { "id": 400, "name": "flame", "image": "flame", "layer": 1, "blocks": false, "flat": true }
+    { "id": 400, "name": "flame", "image": "flame", "layer": 1, "blocks": false, "flat": true },
+    { "id": 401, "name": "hay-bundle", "image": "hay-bundle", "layer": 1, "blocks": true, "movable": true, "pushTool": "old-pitchfork", "raises": 1 },
+    { "id": 402, "name": "hay-bed", "image": "hay-bed", "layer": 1, "blocks": true, "movable": true, "passable": true, "raises": 1, "sittable": "south" }
   ]
 }

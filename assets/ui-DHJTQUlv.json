@@ -900,6 +900,10 @@
       "en": "Cannot throw there.",
       "text": "Nie można tam rzucić."
     },
+    "note.shove-tool": {
+      "en": "You need the pitchfork in your hand.",
+      "text": "Musisz mieć widły w ręce."
+    },
     "note.shove-wait": {
       "en": "Not so fast.",
       "text": "Nie tak szybko."
