@@ -1,13 +1,14 @@
 {
   "format": 3,
-  "rev": 61,
-  "savedAt": "2026-12-20T01:05:37.706Z",
+  "rev": 62,
+  "savedAt": "2026-12-20T07:04:32.602Z",
   "by": "script",
+  "note": "T-451: burned twins, bodies, flame, five night kinds",
   "files": {
     "maps/test.json": "312db210083b58c8c71a6d500d7325f5223d7aa9807f08d7b598f12d3c2631e6",
-    "tiles.json": "fe61e28a76bf34c997ce3371e2eb500ab5379ac238346959d431034f526b86a6",
+    "tiles.json": "422705e74d1e60ef9199652bd2bffa3bc8bbd801526a443cb375a9baa21cc251",
     "monsters.json": "0d3872c60303625ef73fb85e7484ea1b0586680fd4f251d54b8a8e8f77908674",
-    "npcs.json": "b911bf9d8d83cef27a10792be4c5ffbb1a9287046e9aa520ff8cdb93f28b083a",
+    "npcs.json": "79fc548ababe3e635c44aa5ba3f06a553814966220e6f1954373a380d6a7efec",
     "quests.json": "be50729980f75298956281b8ca9ad514c141b8ddc7b6ee7e0cf5c7b4193d9fe2"
   }
 }

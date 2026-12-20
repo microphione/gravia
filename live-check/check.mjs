@@ -1083,6 +1083,14 @@ var e = {
 			kind: "other",
 			weight: 100,
 			value: 0
+		},
+		{
+			id: "parents-medallion",
+			name: "Mum's medallion",
+			stackLimit: 1,
+			kind: "other",
+			weight: 50,
+			value: 0
 		}
 	]
 }, t = [
@@ -3453,12 +3461,17 @@ var pt = "home-maker", mt = [
 	"belt",
 	"boots",
 	"hair"
-], ht = [...Object.values({
-	helmet: "straw-hat",
-	armour: "plain-shirt",
-	legs: "plain-trousers",
-	boots: "plain-boots"
-}), "hood"], gt = [
+], ht = [
+	...Object.values({
+		helmet: "straw-hat",
+		armour: "plain-shirt",
+		legs: "plain-trousers",
+		boots: "plain-boots"
+	}),
+	"hood",
+	"full-helm",
+	"plate-armour"
+], gt = [
 	"quest",
 	"stageNext",
 	"arrival",
@@ -4261,7 +4274,7 @@ var gn = 1e5, _n = {
 	"npc-look-parts": "{at}: the look \"parts\" must be a list.",
 	"npc-look-part-twice": "{at}: the look part \"{part}\" is listed more than once.",
 	"npc-look-part-equipment": "{at}: the look part \"{part}\" is equipment, which an NPC never wears.",
-	"npc-look-part-unknown": "{at}: the look part \"{part}\" is not a plain part or \"hood\".",
+	"npc-look-part-unknown": "{at}: the look part \"{part}\" is not a plain part, \"hood\", \"full-helm\" or \"plate-armour\".",
 	"npc-look-colours-object": "{at}: the look \"colours\" must be an object of outfit materials.",
 	"npc-look-colour": "{at}: the look colour \"{material}\" must be a list of four palette keys (one letter each): light, mid, dark, darkest.",
 	"npc-guide-true": "{at}: \"houseGuide\" must be true.",

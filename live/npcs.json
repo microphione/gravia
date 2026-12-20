@@ -3506,6 +3506,51 @@
           "choices": [{ "id": "back", "text": "Thanks.", "effect": "say", "tone": "yes" }]
         }
       ]
+    },
+    {
+      "id": "ferryman-villager",
+      "name": "Ferryman",
+      "look": { "body": "man", "parts": ["plain-shirt", "plain-trousers", "plain-boots"], "colours": { "shirt": ["c", "b", "B", "C"], "sleeve": ["X", "i", "N", "A"], "legs": ["B", "C", "C", "k"], "hair": ["T", "t", "s", "S"] } },
+      "line": "The crossing is short, and Linden waits on the far shore. Ready to leave the island for good?",
+      "choices": [
+        { "id": "bye", "text": "A moment more.", "effect": "end", "tone": "no" }
+      ]
+    },
+    {
+      "id": "ferryman-hiding",
+      "name": "Ferryman",
+      "look": { "body": "man", "parts": ["plain-shirt", "plain-trousers", "plain-boots"], "colours": { "shirt": ["c", "b", "B", "C"], "sleeve": ["X", "i", "N", "A"], "legs": ["B", "C", "C", "k"], "hair": ["T", "t", "s", "S"] } },
+      "line": "The crossing is short, and Linden waits on the far shore. Ready to leave the island for good?",
+      "choices": [
+        { "id": "bye", "text": "A moment more.", "effect": "end", "tone": "no" }
+      ]
+    },
+    {
+      "id": "farmhand-hiding",
+      "name": "Cob",
+      "look": { "body": "man", "parts": ["plain-shirt", "plain-trousers", "plain-boots"], "colours": { "shirt": ["E", "r", "R", "I"], "legs": ["S", "m", "M", "k"], "belt": ["z", "y", "Y", "H"], "hair": ["y", "Q", "I", "k"] } },
+      "line": "Dad's turnips are the best on the island. Also the only ones.",
+      "choices": [
+        { "id": "bye", "text": "Good day.", "effect": "end", "tone": "no" }
+      ]
+    },
+    {
+      "id": "granny-hiding",
+      "name": "Granny Wren",
+      "look": { "body": "woman", "parts": ["plain-shirt", "plain-trousers", "plain-boots"], "colours": { "shirt": ["K", "J", "r", "R"], "sleeve": ["X", "i", "N", "A"], "legs": ["v", "w", "W", "x"], "hair": ["x", "x", "k", "k"] } },
+      "line": "Sit a while, child. The sea never tires of looking at us.",
+      "choices": [
+        { "id": "bye", "text": "Good day.", "effect": "end", "tone": "no" }
+      ]
+    },
+    {
+      "id": "armoured-stranger",
+      "name": "Stranger",
+      "look": { "body": "man", "parts": ["plain-boots", "plain-trousers", "plate-armour", "full-helm"], "colours": { "legs": ["m", "M", "k", "O"], "boots": ["M", "k", "O", "O"] } },
+      "line": "...",
+      "choices": [
+        { "id": "bye", "text": "(leave)", "effect": "end", "tone": "no" }
+      ]
     }
   ]
 }
