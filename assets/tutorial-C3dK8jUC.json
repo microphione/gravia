@@ -1,0 +1,371 @@
+{
+  "format": 1,
+  "entries": {
+    "tutorial.ask-mum.guide": {
+      "en": "Talk to Mum. She has a task for you.",
+      "text": "Porozmawiaj z mamą. Ma dla ciebie zadanie."
+    },
+    "tutorial.back-to-mum.guide": {
+      "en": "Give Mum the knife. Tap her or press E.",
+      "text": "Daj mamie nóż. Dotknij jej lub wciśnij E.",
+      "draft": true
+    },
+    "tutorial.back-to-mum.remind": {
+      "en": "You were to bring me the knife.",
+      "text": "{g:Miałeś|Miałaś} mi przynieść nóż.",
+      "draft": true
+    },
+    "tutorial.back-to-mum.touchGuide": {
+      "en": "Give Mum the knife. Tap her.",
+      "text": "Daj mamie nóż. Dotknij jej.",
+      "draft": true
+    },
+    "tutorial.boat.guide": {
+      "en": "Beat the guard on the beach. Reach the boat.",
+      "text": "Pokonaj strażnika na plaży. Dojdź do łodzi.",
+      "draft": true
+    },
+    "tutorial.boat.remind": {
+      "en": "You were to get to the boat in the cove.",
+      "text": "{g:Miałeś|Miałaś} dojść do łodzi w zatoczce.",
+      "draft": true
+    },
+    "tutorial.dad-walk.guide": {
+      "en": "Follow the arrow to Dad's stall.",
+      "text": "Idź za strzałką do straganu taty.",
+      "draft": true
+    },
+    "tutorial.dad-walk.remind": {
+      "en": "You were to take the loaf to Dad.",
+      "text": "{g:Miałeś|Miałaś} zanieść bochen tacie.",
+      "draft": true
+    },
+    "tutorial.dad.guide": {
+      "en": "Give Dad the loaf. Tap him or press E.",
+      "text": "Daj tacie bochen. Dotknij go lub wciśnij E.",
+      "draft": true
+    },
+    "tutorial.dad.remind": {
+      "en": "You were to take the loaf to Dad.",
+      "text": "{g:Miałeś|Miałaś} zanieść bochen tacie.",
+      "draft": true
+    },
+    "tutorial.dad.touchGuide": {
+      "en": "Give Dad the loaf. Tap him.",
+      "text": "Daj tacie bochen. Dotknij go.",
+      "draft": true
+    },
+    "tutorial.downstairs.guide": {
+      "en": "Go downstairs. Something smells good.",
+      "text": "Zejdź na dół. Coś pięknie pachnie."
+    },
+    "tutorial.dress-all.guide": {
+      "en": "Take the shirt from the wardrobe, wear boots.",
+      "text": "Weź koszulę z szafy, załóż buty."
+    },
+    "tutorial.dress-all.leather-boots.fetch.guide": {
+      "en": "Drag the boots from the floor to a slot.",
+      "text": "Przeciągnij buty z podłogi do miejsca."
+    },
+    "tutorial.dress-all.leather-boots.fetch.touchGuide": {
+      "en": "Touch the boots, drag them to a slot.",
+      "text": "Dotknij butów, przeciągnij je do miejsca."
+    },
+    "tutorial.dress-all.leather-boots.wear.guide": {
+      "en": "Open the equipment, drag the boots on.",
+      "text": "Otwórz ekwipunek i przeciągnij buty."
+    },
+    "tutorial.dress-all.leather-boots.wear.touchGuide": {
+      "en": "Tap the bag button, drag the boots on.",
+      "text": "Stuknij plecak i przeciągnij buty."
+    },
+    "tutorial.dress-all.linen-shirt.fetch.guide": {
+      "en": "Take the shirt from the wardrobe.",
+      "text": "Weź koszulę z szafy."
+    },
+    "tutorial.dress-all.linen-shirt.fetch.touchGuide": {
+      "en": "Tap the wardrobe, take the shirt.",
+      "text": "Stuknij szafę, weź koszulę."
+    },
+    "tutorial.dress-all.linen-shirt.wear.guide": {
+      "en": "Open the equipment, drag the shirt on.",
+      "text": "Otwórz ekwipunek i przeciągnij koszulę."
+    },
+    "tutorial.dress-all.linen-shirt.wear.touchGuide": {
+      "en": "Tap the bag button, drag the shirt on.",
+      "text": "Stuknij plecak i przeciągnij koszulę."
+    },
+    "tutorial.dress-all.linen-trousers.fetch.guide": {
+      "en": "Drag the trousers from the floor to a slot.",
+      "text": "Przeciągnij spodnie z podłogi do miejsca."
+    },
+    "tutorial.dress-all.linen-trousers.fetch.touchGuide": {
+      "en": "Touch the trousers, drag them to a slot.",
+      "text": "Dotknij spodni, przeciągnij je do miejsca."
+    },
+    "tutorial.dress-all.linen-trousers.wear.guide": {
+      "en": "Open the equipment, drag the trousers on.",
+      "text": "Otwórz ekwipunek i przeciągnij spodnie."
+    },
+    "tutorial.dress-all.linen-trousers.wear.touchGuide": {
+      "en": "Tap the bag button, drag the trousers on.",
+      "text": "Stuknij plecak i przeciągnij spodnie."
+    },
+    "tutorial.dress-all.touchGuide": {
+      "en": "Tap the wardrobe, take the shirt, wear boots.",
+      "text": "Stuknij szafę, weź koszulę, załóż buty."
+    },
+    "tutorial.dress.guide": {
+      "en": "Open the equipment, drag the trousers on.",
+      "text": "Otwórz ekwipunek i przeciągnij spodnie."
+    },
+    "tutorial.dress.touchGuide": {
+      "en": "Tap the bag button, drag the trousers on.",
+      "text": "Stuknij plecak i przeciągnij spodnie."
+    },
+    "tutorial.eat-look.guide": {
+      "en": "Hold Ctrl, click the soup on the table.",
+      "text": "Przytrzymaj Ctrl, kliknij zupę na stole."
+    },
+    "tutorial.eat-look.mums-meal.held.guide": {
+      "en": "Now click the soup on the table.",
+      "text": "Teraz kliknij zupę na stole."
+    },
+    "tutorial.eat-look.mums-meal.held.touchGuide": {
+      "en": "Keep holding, tap the soup.",
+      "text": "Trzymaj dalej, stuknij zupę."
+    },
+    "tutorial.eat-look.mums-meal.menu.guide": {
+      "en": "Pick Eat.",
+      "text": "Wybierz Jedz."
+    },
+    "tutorial.eat-look.mums-meal.menu.touchGuide": {
+      "en": "Pick Eat.",
+      "text": "Wybierz Jedz."
+    },
+    "tutorial.eat-look.touchGuide": {
+      "en": "Hold the magnifier, tap the soup.",
+      "text": "Przytrzymaj lupę, stuknij zupę."
+    },
+    "tutorial.eat-sit.guide": {
+      "en": "Click the star or press E, pick Sit.",
+      "text": "Kliknij gwiazdkę lub E, wybierz Usiądź."
+    },
+    "tutorial.eat-sit.touchGuide": {
+      "en": "Tap the star, pick Sit.",
+      "text": "Stuknij gwiazdkę, wybierz Usiądź."
+    },
+    "tutorial.eat.guide": {
+      "en": "Walk onto the marked chair.",
+      "text": "Wejdź na zaznaczone krzesło."
+    },
+    "tutorial.eat.touchGuide": {
+      "en": "Walk onto the marked chair.",
+      "text": "Wejdź na zaznaczone krzesło."
+    },
+    "tutorial.equip.guide": {
+      "en": "Open the equipment, drag the trousers on.",
+      "text": "Otwórz ekwipunek i przeciągnij spodnie."
+    },
+    "tutorial.equip.touchGuide": {
+      "en": "Tap the bag button, drag the trousers on.",
+      "text": "Stuknij plecak i przeciągnij spodnie."
+    },
+    "tutorial.escape.guide": {
+      "en": "Sneak to the burned dock. Find the ferryman.",
+      "text": "Skradaj się do pomostu. Znajdź przewoźnika.",
+      "draft": true
+    },
+    "tutorial.escape.remind": {
+      "en": "You were to find the ferryman at the burned dock.",
+      "text": "{g:Miałeś|Miałaś} znaleźć przewoźnika przy spalonym pomoście.",
+      "draft": true
+    },
+    "tutorial.ferryman.guide": {
+      "en": "Talk to the man in the bushes.",
+      "text": "Pogadaj z człowiekiem w krzakach.",
+      "draft": true
+    },
+    "tutorial.ferryman.remind": {
+      "en": "You were to talk to the man in the bushes.",
+      "text": "{g:Miałeś|Miałaś} pogadać z człowiekiem w krzakach.",
+      "draft": true
+    },
+    "tutorial.hay.guide": {
+      "en": "Fork in hand: push the hay to the wall.",
+      "text": "Z widłami w ręku: zgarnij siano do ściany.",
+      "draft": true
+    },
+    "tutorial.hay.remind": {
+      "en": "You were to fork the hay over in the storehouse. Dad will be cross.",
+      "text": "{g:Miałeś|Miałaś} iść to siano w magazynie przerzucić. Ojciec będzie zły.",
+      "draft": true
+    },
+    "tutorial.keepsake.guide": {
+      "en": "He is gone. Go in. Take the medallion.",
+      "text": "Poszedł. Wejdź. Weź medalion.",
+      "draft": true
+    },
+    "tutorial.keepsake.remind": {
+      "en": "You were to take Mum's medallion.",
+      "text": "{g:Miałeś|Miałaś} wziąć medalion mamy.",
+      "draft": true
+    },
+    "tutorial.knife-tile.guide": {
+      "en": "Walk onto the marked tile by the chest.",
+      "text": "Wejdź na zaznaczone pole przy skrzyni."
+    },
+    "tutorial.knife-tile.touchGuide": {
+      "en": "Walk onto the marked tile by the chest.",
+      "text": "Wejdź na zaznaczone pole przy skrzyni."
+    },
+    "tutorial.knife.chipped-knife.fetch.guide": {
+      "en": "Drag the knife into your backpack.",
+      "text": "Przeciągnij nóż do plecaka."
+    },
+    "tutorial.knife.chipped-knife.menu.guide": {
+      "en": "Now pick Open.",
+      "text": "Teraz wybierz Otwórz."
+    },
+    "tutorial.knife.guide": {
+      "en": "Click the star or press E, pick Open.",
+      "text": "Kliknij gwiazdkę lub E, wybierz Otwórz."
+    },
+    "tutorial.knife.touchGuide": {
+      "en": "Tap the star, pick Open.",
+      "text": "Stuknij gwiazdkę, wybierz Otwórz."
+    },
+    "tutorial.leave.guide": {
+      "en": "Talk to the ferryman. Leave the island.",
+      "text": "Pogadaj z przewoźnikiem. Opuść wyspę.",
+      "draft": true
+    },
+    "tutorial.leave.remind": {
+      "en": "You were to leave the island by boat.",
+      "text": "{g:Miałeś|Miałaś} opuścić wyspę łodzią.",
+      "draft": true
+    },
+    "tutorial.mum-walk.guide": {
+      "en": "Follow the arrow home to Mum.",
+      "text": "Idź za strzałką do domu, do mamy.",
+      "draft": true
+    },
+    "tutorial.mum-walk.remind": {
+      "en": "You were to bring me the knife.",
+      "text": "{g:Miałeś|Miałaś} mi przynieść nóż.",
+      "draft": true
+    },
+    "tutorial.nap.guide": {
+      "en": "Tired. Lie down on the hay and rest.",
+      "text": "Padasz z nóg. Połóż się na sianie.",
+      "draft": true
+    },
+    "tutorial.nap.remind": {
+      "en": "You were to rest on the hay in the storehouse.",
+      "text": "{g:Miałeś|Miałaś} odpocząć na sianie w magazynie.",
+      "draft": true
+    },
+    "tutorial.night-home.guide": {
+      "en": "Sneak (C) past the guards. Go home.",
+      "text": "Skradaj się (C) obok strażników. Idź do domu.",
+      "draft": true
+    },
+    "tutorial.night-home.remind": {
+      "en": "You were to sneak past the guards and go home.",
+      "text": "{g:Miałeś|Miałaś} się przekraść obok strażników i iść do domu.",
+      "draft": true
+    },
+    "tutorial.night-wake.guide": {
+      "en": "Night. Smoke over the village. Go home.",
+      "text": "Noc. Dym nad wioską. Idź do domu.",
+      "draft": true
+    },
+    "tutorial.night-wake.remind": {
+      "en": "The village is burning. You were to go home.",
+      "text": "Wioska płonie. {g:Miałeś|Miałaś} iść do domu.",
+      "draft": true
+    },
+    "tutorial.pitchfork.guide": {
+      "en": "Pick up the pitchfork by the barn door.",
+      "text": "Weź widły sprzed drzwi stodoły.",
+      "draft": true
+    },
+    "tutorial.pitchfork.remind": {
+      "en": "You were to chase the rats out of the storehouse. Dad will be cross.",
+      "text": "{g:Miałeś|Miałaś} przegonić szczury z magazynu. Ojciec będzie zły.",
+      "draft": true
+    },
+    "tutorial.rats.guide": {
+      "en": "Hold the pitchfork. Go in, kill the rats.",
+      "text": "Weź widły. Wejdź i zabij szczury.",
+      "draft": true
+    },
+    "tutorial.rats.remind": {
+      "en": "You were to chase the rats out of the storehouse. Dad will be cross.",
+      "text": "{g:Miałeś|Miałaś} przegonić szczury z magazynu. Ojciec będzie zły.",
+      "draft": true
+    },
+    "tutorial.smith-walk.guide": {
+      "en": "Follow the arrow to the smithy.",
+      "text": "Idź za strzałką do kuźni.",
+      "draft": true
+    },
+    "tutorial.smith-walk.remind": {
+      "en": "You were to take the knife to the smith. I am waiting.",
+      "text": "{g:Miałeś|Miałaś} zanieść nóż kowalowi. Czekam.",
+      "draft": true
+    },
+    "tutorial.smith.guide": {
+      "en": "Ask the smith to mend the knife.",
+      "text": "Poproś kowala o naprawę noża.",
+      "draft": true
+    },
+    "tutorial.smith.remind": {
+      "en": "You were to take the knife to the smith. I am waiting.",
+      "text": "{g:Miałeś|Miałaś} zanieść nóż kowalowi. Czekam.",
+      "draft": true
+    },
+    "tutorial.to-store.guide": {
+      "en": "Follow the lane south to the storehouse.",
+      "text": "Idź drogą na południe do magazynu.",
+      "draft": true
+    },
+    "tutorial.to-store.remind": {
+      "en": "You were to chase the rats out of the storehouse. Dad will be cross.",
+      "text": "{g:Miałeś|Miałaś} przegonić szczury z magazynu. Ojciec będzie zły.",
+      "draft": true
+    },
+    "tutorial.trousers.guide": {
+      "en": "Drag the trousers from the floor to a slot.",
+      "text": "Przeciągnij spodnie z podłogi do miejsca."
+    },
+    "tutorial.trousers.touchGuide": {
+      "en": "Touch the trousers and drag them to a slot.",
+      "text": "Dotknij spodni i przeciągnij je do miejsca."
+    },
+    "tutorial.wake.guide": {
+      "en": "Mum is here. Tap her or press E to talk.",
+      "text": "Mama tu jest. Dotknij jej lub naciśnij E."
+    },
+    "tutorial.warning.guide": {
+      "en": "Someone hides by the cart. Talk to him.",
+      "text": "Ktoś kryje się przy wozie. Pogadaj z nim.",
+      "draft": true
+    },
+    "tutorial.warning.remind": {
+      "en": "Someone hides by the cart. Talk to him.",
+      "text": "Ktoś kryje się przy wozie. Pogadaj z nim.",
+      "draft": true
+    },
+    "tutorial.witness.guide": {
+      "en": "Stay hidden. Watch. Do not move.",
+      "text": "Ukryj się. Patrz. Nie ruszaj się.",
+      "draft": true
+    },
+    "tutorial.witness.remind": {
+      "en": "You were to watch from the window, hidden.",
+      "text": "{g:Miałeś|Miałaś} patrzeć z okna, ukryt{g:y|a}.",
+      "draft": true
+    }
+  }
+}

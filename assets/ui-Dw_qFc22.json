@@ -337,6 +337,10 @@
       "en": "Your warding charm kept all your items and is gone.",
       "text": "Twój amulet ochronny zachował wszystkie twoje rzeczy i przepadł."
     },
+    "death.woke.farmhand": {
+      "en": "Get up, you've soiled yourself.",
+      "text": "Wstawaj, {g:zesrałeś|zesrałaś} się."
+    },
     "death.woke.mum": {
       "en": "Get up, you've soiled yourself.",
       "text": "Wstawaj, {g:zesrałeś|zesrałaś} się."

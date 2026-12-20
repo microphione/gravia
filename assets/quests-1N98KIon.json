@@ -762,12 +762,7 @@
         "count": 1
       },
       "reward": {
-        "items": [
-          {
-            "item": "old-pitchfork",
-            "count": 1
-          }
-        ],
+        "items": [],
         "standing": []
       },
       "minLevel": 1
