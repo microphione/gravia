@@ -3142,7 +3142,7 @@ function qe(e, t) {
 			return;
 		}
 		let o = e.id, s = typeof o == "string" ? ["monster", o] : ["monster-entry", a];
-		"speedTilesPerSecond" in e && n.push(S("monster-speed-old", void 0, s)), Ue(Object.fromEntries(Object.entries(e).filter(([e]) => e !== "speedTilesPerSecond")), /* @__PURE__ */ "id.name.health.speed.body.damage.attackIntervalMs.passive.flees.leashTiles.respawnMs.respawnMaxMs.experience.loot.rare.boss.hide.nameColour.critChance.noticeTiles.single.poison.homeWait.pushesParcels.switchesTarget.slots".split("."), [s], n), typeof o != "string" || !/^[a-z0-9-]+$/.test(o) ? n.push(S("id-format", void 0, s)) : i.has(o) ? n.push(S("id-repeated", void 0, s)) : i.add(o), (typeof e.name != "string" || e.name === "") && n.push(S("name-required", void 0, s)), W(e, "health", 1, 1e5, [s], n), W(e, "speed", 1, Be, [s], n);
+		"speedTilesPerSecond" in e && n.push(S("monster-speed-old", void 0, s)), Ue(Object.fromEntries(Object.entries(e).filter(([e]) => e !== "speedTilesPerSecond")), /* @__PURE__ */ "id.name.health.speed.body.damage.attackIntervalMs.passive.flees.leashTiles.respawnMs.respawnMaxMs.experience.loot.rare.boss.hide.nameColour.critChance.noticeTiles.single.poison.homeWait.pushesParcels.switchesTarget.still.slots".split("."), [s], n), typeof o != "string" || !/^[a-z0-9-]+$/.test(o) ? n.push(S("id-format", void 0, s)) : i.has(o) ? n.push(S("id-repeated", void 0, s)) : i.add(o), (typeof e.name != "string" || e.name === "") && n.push(S("name-required", void 0, s)), W(e, "health", 1, 1e5, [s], n), W(e, "speed", 1, Be, [s], n);
 		let c = e.body;
 		(!He(c) || c < 2 || c > 256 || c % 2 != 0) && n.push(S("monster-body", {
 			field: "body",
@@ -3159,13 +3159,14 @@ function qe(e, t) {
 			let t = e.respawnMs;
 			W(e, "respawnMaxMs", He(t) && t >= 0 ? t : 0, 864e5, [s], n);
 		}
-		if (W(e, "experience", 0, 1e6, [s], n), e.critChance !== void 0 && W(e, "critChance", 0, 100, [s], n), e.single !== void 0 && e.single !== !0 && n.push(S("true-when-written", { field: "single" }, s)), e.switchesTarget !== void 0 && e.switchesTarget !== !0 && n.push(S("true-when-written", { field: "switchesTarget" }, s)), e.slots !== void 0 && (e.slots === 0 ? (Array.isArray(e.loot) && e.loot.length > 0 || e.rare !== void 0) && n.push(S("monster-slots-no-drop", void 0, s)) : n.push(S("monster-slots-zero", { field: "slots" }, s))), e.pushesParcels !== void 0 && typeof e.pushesParcels != "boolean" && n.push(S("monster-pushes-parcels", { field: "pushesParcels" }, s)), e.homeWait !== void 0) {
+		if (W(e, "experience", 0, 1e6, [s], n), e.critChance !== void 0 && W(e, "critChance", 0, 100, [s], n), e.single !== void 0 && e.single !== !0 && n.push(S("true-when-written", { field: "single" }, s)), e.switchesTarget !== void 0 && e.switchesTarget !== !0 && n.push(S("true-when-written", { field: "switchesTarget" }, s)), e.still !== void 0 && e.still !== !0 && n.push(S("true-when-written", { field: "still" }, s)), e.slots !== void 0 && (e.slots === 0 ? (Array.isArray(e.loot) && e.loot.length > 0 || e.rare !== void 0) && n.push(S("monster-slots-no-drop", void 0, s)) : n.push(S("monster-slots-zero", { field: "slots" }, s))), e.pushesParcels !== void 0 && typeof e.pushesParcels != "boolean" && n.push(S("monster-pushes-parcels", { field: "pushesParcels" }, s)), e.homeWait !== void 0) {
 			if (e.homeWait !== !0) n.push(S("true-when-written", { field: "homeWait" }, s));
 			else for (let t of [
 				"rare",
 				"boss",
 				"single",
-				"respawnMaxMs"
+				"respawnMaxMs",
+				"still"
 			]) e[t] !== void 0 && n.push(S("monster-home-wait-with", {
 				field: "homeWait",
 				other: t

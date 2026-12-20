@@ -389,6 +389,36 @@
       "loot": [{ "item": "venison", "chance": 60, "count": 1 }]
     },
     {
+      "id": "store-rat",
+      "name": "Store rat",
+      "health": 8,
+      "speed": 86,
+      "body": 128,
+      "damage": { "min": 0, "max": 1 },
+      "attackIntervalMs": 4000,
+      "critChance": 10,
+      "pushesParcels": false,
+      "leashTiles": 6,
+      "respawnMs": 600000,
+      "experience": 0
+    },
+    {
+      "id": "night-soldier",
+      "name": "Night soldier",
+      "health": 60,
+      "speed": 71,
+      "body": 192,
+      "damage": { "min": 5, "max": 9 },
+      "attackIntervalMs": 2000,
+      "critChance": 10,
+      "pushesParcels": false,
+      "still": true,
+      "leashTiles": 6,
+      "noticeTiles": 4,
+      "respawnMs": 600000,
+      "experience": 0
+    },
+    {
       "id": "fen-adder",
       "name": "Fen adder",
       "health": 50,
