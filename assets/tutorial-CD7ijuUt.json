@@ -357,6 +357,26 @@
       "text": "Ktoś kryje się przy wozie. Pogadaj z nim.",
       "draft": true
     },
+    "tutorial.witness-dad.guide": {
+      "en": "Stay hidden. Watch. Do not move.",
+      "text": "Ukryj się. Patrz. Nie ruszaj się.",
+      "draft": true
+    },
+    "tutorial.witness-dad.remind": {
+      "en": "You were to watch from the window, hidden.",
+      "text": "{g:Miałeś|Miałaś} patrzeć z okna, ukryt{g:y|a}.",
+      "draft": true
+    },
+    "tutorial.witness-mum.guide": {
+      "en": "Stay hidden. Watch. Do not move.",
+      "text": "Ukryj się. Patrz. Nie ruszaj się.",
+      "draft": true
+    },
+    "tutorial.witness-mum.remind": {
+      "en": "You were to watch from the window, hidden.",
+      "text": "{g:Miałeś|Miałaś} patrzeć z okna, ukryt{g:y|a}.",
+      "draft": true
+    },
     "tutorial.witness.guide": {
       "en": "Stay hidden. Watch. Do not move.",
       "text": "Ukryj się. Patrz. Nie ruszaj się.",

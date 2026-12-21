@@ -1,12 +1,12 @@
 {
   "format": 3,
-  "rev": 64,
-  "savedAt": "2026-12-20T22:13:20.059Z",
+  "rev": 65,
+  "savedAt": "2026-12-21T13:18:22.558Z",
   "by": "script",
-  "note": "T-444 tutorial rework: the longer island, Dad's storehouse, the cove, day and night people, talks and quests",
+  "note": "T-455 round 2: night stage markers 536-538 moved",
   "files": {
-    "maps/test.json": "626065f6e8bc596e6d311b63970cca06be81cfff7ee2f881d695375c0f434d05",
-    "tiles.json": "68aae1357ee7b52bbc05fb1089f4587f78c29b1086fc2e1b19487dbf89a69ab9",
+    "maps/test.json": "507435bf41dbbab33d4fd87224b66cc08a8172bfecbd6a8759444907d35a9b22",
+    "tiles.json": "92916b019253fbb3071bab5d758099f65d8e07b9c31f31fffa3739fb4808298d",
     "monsters.json": "0d3872c60303625ef73fb85e7484ea1b0586680fd4f251d54b8a8e8f77908674",
     "npcs.json": "92afc629ef7fae6961413ea4a2e65a017c6277d8755d2e33b8489fbba55ff38a",
     "quests.json": "2f8abd948b4cb1152b29bb416ec46ac1747575a7e4b192305e6e18721cdf25fb"

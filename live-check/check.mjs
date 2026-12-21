@@ -1638,7 +1638,7 @@ function me(e, t, n) {
 			return;
 		}
 		let o = e.id, s = R(o) ? ["tile-type", o] : ["tile-entry", i];
-		V(e, /* @__PURE__ */ "id.name.image.layer.blocks.opens.openImage.swing.container.bed.herb.pickedImage.workplace.node.depot.gate.stall.mailbox.walkCost.movable.item.pushTool.joined.turnsTo.quest.shutImage.torch.outImage.passable.raises.sittable.flat.burned".split("."), [s], t);
+		V(e, /* @__PURE__ */ "id.name.image.layer.blocks.opens.openImage.swing.container.bed.herb.pickedImage.workplace.node.depot.gate.stall.mailbox.walkCost.movable.item.pushTool.joined.turnsTo.quest.shutImage.torch.outImage.passable.raises.sittable.flat.glow.burned".split("."), [s], t);
 		let c = !0;
 		!R(o) || o < 1 ? (t.push(S("tile-id", void 0, s)), c = !1) : a.has(o) ? (t.push(S("id-repeated", void 0, s)), c = !1) : a.add(o);
 		let l = e.layer;
@@ -1769,8 +1769,14 @@ function me(e, t, n) {
 		F !== void 0 && (F !== 1 && F !== 2 && F !== 3 ? (t.push(S("tile-raises", void 0, s)), c = !1) : l !== 1 && (t.push(S("tile-raises-layer", void 0, s)), c = !1));
 		let ie = e.flat;
 		ie !== void 0 && (ie === !0 ? l !== 1 || u !== !1 ? (t.push(S("tile-flat-layer", void 0, s)), c = !1) : (E !== void 0 || F !== void 0 || D !== void 0) && (t.push(S("tile-flat-roles", void 0, s)), c = !1) : (t.push(S("tile-true-when-present", { field: "flat" }, s)), c = !1));
-		let ae = e.burned;
-		ae !== void 0 && (!R(ae) || ae < 1 ? (t.push(S("tile-burned-id", void 0, s)), c = !1) : [
+		let ae = e.glow;
+		ae !== void 0 && (!R(ae) || ae < 1 || ae > 4) && (t.push(S("whole-range", {
+			field: "glow",
+			min: 1,
+			max: 4
+		}, s)), c = !1);
+		let oe = e.burned;
+		oe !== void 0 && (!R(oe) || oe < 1 ? (t.push(S("tile-burned-id", void 0, s)), c = !1) : [
 			E,
 			p,
 			d,
