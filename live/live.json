@@ -1,12 +1,11 @@
 {
   "format": 3,
-  "rev": 65,
-  "savedAt": "2026-12-21T13:18:22.558Z",
+  "rev": 66,
+  "savedAt": "2026-12-21T23:09:26.505Z",
   "by": "script",
-  "note": "T-455 round 2: night stage markers 536-538 moved",
   "files": {
-    "maps/test.json": "507435bf41dbbab33d4fd87224b66cc08a8172bfecbd6a8759444907d35a9b22",
-    "tiles.json": "92916b019253fbb3071bab5d758099f65d8e07b9c31f31fffa3739fb4808298d",
+    "maps/test.json": "8f825d1a6797599734fbca78b63d338e2e41c4ec6b1d77301a883e31a74e5508",
+    "tiles.json": "478e1cb727f09ea1c06fdd384631e7ffb7b065e6f6671c07f2db63bf67a1bd82",
     "monsters.json": "0d3872c60303625ef73fb85e7484ea1b0586680fd4f251d54b8a8e8f77908674",
     "npcs.json": "92afc629ef7fae6961413ea4a2e65a017c6277d8755d2e33b8489fbba55ff38a",
     "quests.json": "2f8abd948b4cb1152b29bb416ec46ac1747575a7e4b192305e6e18721cdf25fb"

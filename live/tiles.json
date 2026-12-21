@@ -390,6 +390,6 @@
     { "id": 401, "name": "hay-bundle", "image": "hay-bundle", "layer": 1, "blocks": true, "movable": true, "pushTool": "old-pitchfork", "raises": 1 },
     { "id": 402, "name": "hay-bed", "image": "hay-bed", "layer": 1, "blocks": true, "movable": true, "passable": true, "raises": 1, "sittable": "south" },
     { "id": 403, "name": "flame-high", "image": "flame-high", "layer": 3, "blocks": false, "glow": 3 },
-    { "id": 404, "name": "candle-lit", "image": "candle-lit", "layer": 3, "blocks": false, "glow": 3 }
+    { "id": 404, "name": "candle-lit", "image": "candle-lit", "layer": 3, "blocks": false, "glow": 1 }
   ]
 }
