@@ -725,6 +725,46 @@
       "en": "Good day.",
       "text": "Dobrego dnia."
     },
+    "npc.baker.choice.first-filler-cheeky.reply": {
+      "en": "Then I will tell her who ate her honey cake.",
+      "text": "To ja jej powiem, kto zjadł jej miodownik."
+    },
+    "npc.baker.choice.first-filler-cheeky.text": {
+      "en": "Too late. I am telling her tonight.",
+      "text": "Za późno. Powiem jej dziś wieczorem."
+    },
+    "npc.baker.choice.first-filler-yes.reply": {
+      "en": "Good. A warm roll for you some day, then.",
+      "text": "Dobrze. Kiedyś dostaniesz za to ciepłą bułkę."
+    },
+    "npc.baker.choice.first-filler-yes.text": {
+      "en": "Your secret is safe with me.",
+      "text": "Twój sekret jest ze mną bezpieczny."
+    },
+    "npc.baker.choice.news-filler-ask.reply": {
+      "en": "Dough rises when it pleases, not when I do.",
+      "text": "Ciasto rośnie, kiedy chce, a nie kiedy ja chcę."
+    },
+    "npc.baker.choice.news-filler-ask.text": {
+      "en": "Why so much patience?",
+      "text": "Czemu aż tyle cierpliwości?"
+    },
+    "npc.baker.choice.news-filler-cheeky.reply": {
+      "en": "Then you get flat bread. Many do.",
+      "text": "To wyjdzie ci płaski chleb. Wielu tak kończy."
+    },
+    "npc.baker.choice.news-filler-cheeky.text": {
+      "en": "I have no patience. I will skip that part.",
+      "text": "Nie mam cierpliwości. Pominę tę część."
+    },
+    "npc.baker.choice.news-filler-yes.reply": {
+      "en": "Honest and early. I rise before the roosters.",
+      "text": "Uczciwa i wczesna. Wstaję przed kogutami."
+    },
+    "npc.baker.choice.news-filler-yes.text": {
+      "en": "Sounds like honest work.",
+      "text": "Brzmi jak uczciwa praca."
+    },
     "npc.baker.line": {
       "en": "Mum's loaves are good. Mine are better, but do not tell her.",
       "text": "Chleby mamy są dobre. Moje są lepsze, ale jej nie mów."
@@ -893,6 +933,46 @@
       "en": "Good day.",
       "text": "Dobrego dnia."
     },
+    "npc.carter.choice.first-filler-cheeky.reply": {
+      "en": "Depends on the day. Today the cart is winning.",
+      "text": "Zależy od dnia. Dziś wygrywa wóz."
+    },
+    "npc.carter.choice.first-filler-cheeky.text": {
+      "en": "I wonder which of you pulls the other.",
+      "text": "Ciekawe, kto tu kogo ciągnie."
+    },
+    "npc.carter.choice.first-filler-yes.reply": {
+      "en": "The wheel might. My back has given up hoping.",
+      "text": "Koło może. Moje plecy straciły nadzieję."
+    },
+    "npc.carter.choice.first-filler-yes.text": {
+      "en": "I hope you both mend soon.",
+      "text": "Obyście obaj szybko wydobrzeli."
+    },
+    "npc.carter.choice.news-filler-ask.reply": {
+      "en": "The roads, the weather, the wheel. In that order.",
+      "text": "Na drogi, pogodę i koło. W tej kolejności."
+    },
+    "npc.carter.choice.news-filler-ask.text": {
+      "en": "What do you complain about most?",
+      "text": "Na co narzekasz najczęściej?"
+    },
+    "npc.carter.choice.news-filler-cheeky.reply": {
+      "en": "Years of practice. I could teach you, but you would only complain.",
+      "text": "Lata praktyki. Mógłbym cię nauczyć, ale tylko byś {g:marudził|marudziła}."
+    },
+    "npc.carter.choice.news-filler-cheeky.text": {
+      "en": "You do seem good at it.",
+      "text": "Wychodzi ci to świetnie."
+    },
+    "npc.carter.choice.news-filler-yes.reply": {
+      "en": "Wait until you carry a load. Then they grow.",
+      "text": "Poczekaj, aż poniesiesz ładunek. Wtedy się wydłużają."
+    },
+    "npc.carter.choice.news-filler-yes.text": {
+      "en": "Short roads suit me fine.",
+      "text": "Krótkie drogi mi pasują."
+    },
     "npc.carter.line": {
       "en": "The cart has a wobbly wheel and I have a wobbly back. We understand each other.",
       "text": "Wóz ma chwiejne koło, a ja chwiejne plecy. Rozumiemy się."
@@ -909,7 +989,31 @@
       "en": "Good day, Dad.",
       "text": "Dobrego dnia, Tato."
     },
+    "npc.dad.choice.bread-filler-cheeky.reply": {
+      "en": "Then your nose is as sleepy as my customers, child.",
+      "text": "To twój nos śpi jak moi klienci, dziecko."
+    },
+    "npc.dad.choice.bread-filler-cheeky.text": {
+      "en": "Bread? I smell nothing at all.",
+      "text": "Chleb? Ja nic nie czuję."
+    },
     "npc.dad.choice.bread-market.text": {
+      "en": "How is the market today?",
+      "text": "Jak dziś wygląda targ?"
+    },
+    "npc.dad.choice.bread-old-bye.text": {
+      "en": "Good day, Dad.",
+      "text": "Dobrego dnia, Tato."
+    },
+    "npc.dad.choice.bread-old-filler-cheeky.reply": {
+      "en": "Then your nose is as sleepy as my customers, child.",
+      "text": "To twój nos śpi jak moi klienci, dziecko."
+    },
+    "npc.dad.choice.bread-old-filler-cheeky.text": {
+      "en": "Bread? I smell nothing at all.",
+      "text": "Chleb? Ja nic nie czuję."
+    },
+    "npc.dad.choice.bread-old-market.text": {
       "en": "How is the market today?",
       "text": "Jak dziś wygląda targ?"
     },
@@ -917,9 +1021,41 @@
       "en": "Good day, Dad.",
       "text": "Dobrego dnia, Tato."
     },
+    "npc.dad.choice.first-filler-cheeky.reply": {
+      "en": "Sitting is hard work when nobody buys, child.",
+      "text": "Siedzenie to ciężka praca, kiedy nikt nie kupuje, dziecko."
+    },
+    "npc.dad.choice.first-filler-cheeky.text": {
+      "en": "Tired feet? You sit all day.",
+      "text": "Zmęczone nogi? Przecież siedzisz cały dzień."
+    },
+    "npc.dad.choice.first-filler-yes.reply": {
+      "en": "So do I, child. So does your mother's purse.",
+      "text": "Też mam nadzieję, dziecko. Sakiewka twojej matki również."
+    },
+    "npc.dad.choice.first-filler-yes.text": {
+      "en": "I hope trade picks up, Dad.",
+      "text": "Oby ruch się poprawił, tato."
+    },
     "npc.dad.choice.job-bye.text": {
       "en": "Going, Dad.",
       "text": "Idę, tato."
+    },
+    "npc.dad.choice.job-filler-cheeky.reply": {
+      "en": "The stall missed you too. It has nobody else to talk to.",
+      "text": "Stragan też tęsknił. Nie ma do kogo gadać."
+    },
+    "npc.dad.choice.job-filler-cheeky.text": {
+      "en": "I missed you, Dad. And your stall.",
+      "text": "{g:Tęskniłem|Tęskniłam}, tato. Za straganem też."
+    },
+    "npc.dad.choice.job-filler-yes.reply": {
+      "en": "Two of them, and one pitchfork. Mind both, child.",
+      "text": "W dwóch rękach i z jednymi widłami. Uważaj na wszystkie, dziecko."
+    },
+    "npc.dad.choice.job-filler-yes.text": {
+      "en": "Your storehouse is in good hands.",
+      "text": "Twój magazyn jest w dobrych rękach."
     },
     "npc.dad.choice.joke-ask.text": {
       "en": "How do I chase them out?",
@@ -929,6 +1065,22 @@
       "en": "Going, going.",
       "text": "Już idę, już."
     },
+    "npc.dad.choice.joke-filler-cheeky.reply": {
+      "en": "I tried. They never have a copper on them.",
+      "text": "Próbowałem. Nigdy nie mają przy sobie miedziaka."
+    },
+    "npc.dad.choice.joke-filler-cheeky.text": {
+      "en": "Charge the rats rent instead.",
+      "text": "Pobieraj od szczurów czynsz."
+    },
+    "npc.dad.choice.joke-filler-yes.reply": {
+      "en": "I will hold you to that, child.",
+      "text": "Trzymam cię za słowo, dziecko."
+    },
+    "npc.dad.choice.joke-filler-yes.text": {
+      "en": "The sacks are safe with me.",
+      "text": "Worki są ze mną bezpieczne."
+    },
     "npc.dad.choice.loaf-done-ask.text": {
       "en": "How do I chase them out?",
       "text": "Jak mam je przegonić?"
@@ -936,6 +1088,14 @@
     "npc.dad.choice.loaf-done-back.text": {
       "en": "Consider them chased.",
       "text": "Uznaj je za przegonione."
+    },
+    "npc.dad.choice.loaf-done-filler-yes.reply": {
+      "en": "Good. My flour is scared enough for us both.",
+      "text": "To dobrze. Moja mąka boi się za nas oboje."
+    },
+    "npc.dad.choice.loaf-done-filler-yes.text": {
+      "en": "Rats do not scare me.",
+      "text": "Szczury mnie nie straszą."
     },
     "npc.dad.choice.loaf-done-joke.text": {
       "en": "Bread in, rats out. A fair trade.",
@@ -953,6 +1113,22 @@
       "en": "Good luck, Dad.",
       "text": "Powodzenia, Tato."
     },
+    "npc.dad.choice.market-filler-ask.reply": {
+      "en": "Whatever I have just run out of, child. Always.",
+      "text": "To, czego mi akurat zabrakło, dziecko. Zawsze."
+    },
+    "npc.dad.choice.market-filler-ask.text": {
+      "en": "What sells best?",
+      "text": "Co sprzedaje się najlepiej?"
+    },
+    "npc.dad.choice.market-filler-cheeky.reply": {
+      "en": "Then trade is in your blood, child.",
+      "text": "To handel masz we krwi, dziecko."
+    },
+    "npc.dad.choice.market-filler-cheeky.text": {
+      "en": "I count mine three times.",
+      "text": "Ja liczę swoje trzy razy."
+    },
     "npc.dad.choice.market-more.text": {
       "en": "One more thing, Dad.",
       "text": "Jeszcze jedno, Tato."
@@ -966,6 +1142,30 @@
       "text": "Już idę, tato.",
       "draft": true
     },
+    "npc.dad.choice.store-filler-ask.reply": {
+      "en": "So the floor dries, child, and the rats lose their beds.",
+      "text": "Żeby podłoga wyschła, dziecko, a szczury straciły legowiska."
+    },
+    "npc.dad.choice.store-filler-ask.text": {
+      "en": "Why the hay to the wall?",
+      "text": "Czemu siano pod ścianę?"
+    },
+    "npc.dad.choice.store-filler-cheeky.reply": {
+      "en": "Rats first, child. Then the hay is yours.",
+      "text": "Najpierw szczury, dziecko. Potem siano jest twoje."
+    },
+    "npc.dad.choice.store-filler-cheeky.text": {
+      "en": "A nap on the hay is my favourite part.",
+      "text": "Drzemka na sianie to moja ulubiona część."
+    },
+    "npc.dad.choice.store-filler-yes.reply": {
+      "en": "Simple, aye. Mind the pointy end.",
+      "text": "Proste, owszem. Uważaj na ostry koniec."
+    },
+    "npc.dad.choice.store-filler-yes.text": {
+      "en": "Pitchfork, rats, hay. Simple enough.",
+      "text": "Widły, szczury, siano. Proste."
+    },
     "npc.dad.choice.work.text": {
       "en": "Remind me what to do.",
       "text": "Przypomnij mi, co mam zrobić."
@@ -977,6 +1177,10 @@
     "npc.dad.name": {
       "en": "Dad",
       "text": "Tata"
+    },
+    "npc.dad.node.bread-old.line": {
+      "en": "There you are, child! Is that bread I smell? Did your mother send something?",
+      "text": "Oto i ty, dziecko! Czy to chleb tak pachnie? Mama coś przysłała?"
     },
     "npc.dad.node.bread.line": {
       "en": "There you are, child! Is that bread I smell? Did your mother send something?",
@@ -1567,9 +1771,33 @@
       "text": "Będę się trzymać nisko.",
       "draft": true
     },
+    "npc.farmhand-hiding.choice.first-filler-cheeky.reply": {
+      "en": "It will have to be. Pull your elbows in and breathe quieter.",
+      "text": "Musi wystarczyć. Wciągnij łokcie i oddychaj ciszej."
+    },
+    "npc.farmhand-hiding.choice.first-filler-cheeky.text": {
+      "en": "This cart is not big enough for two.",
+      "text": "Ten wóz jest za mały na dwoje."
+    },
+    "npc.farmhand-hiding.choice.first-filler-yes.reply": {
+      "en": "Lower. Your head shows over the wheel.",
+      "text": "Niżej. Głowa ci wystaje znad koła."
+    },
+    "npc.farmhand-hiding.choice.first-filler-yes.text": {
+      "en": "I am down. I am hiding.",
+      "text": "Już leżę. Chowam się."
+    },
     "npc.farmhand-hiding.choice.past-back.text": {
       "en": "I will manage alone.",
       "text": "Poradzę sobie {g:sam|sama}."
+    },
+    "npc.farmhand-hiding.choice.past-filler-cheeky.reply": {
+      "en": "Mum does not carry a sword. Mostly.",
+      "text": "Mama nie nosi miecza. Zazwyczaj."
+    },
+    "npc.farmhand-hiding.choice.past-filler-cheeky.text": {
+      "en": "Sneaking? I tiptoe past Mum every night.",
+      "text": "Skradanie? Co noc przemykam obok Mamy."
     },
     "npc.farmhand-hiding.choice.past.text": {
       "en": "How do I get past them?",
@@ -1581,9 +1809,57 @@
       "text": "Za plecami. Rozumiem.",
       "draft": true
     },
+    "npc.farmhand-hiding.choice.taught-filler-ask.reply": {
+      "en": "Me? I have hidden from my own chores for years. I will manage.",
+      "text": "Ja? Od lat chowam się przed robotą. Poradzę sobie."
+    },
+    "npc.farmhand-hiding.choice.taught-filler-ask.text": {
+      "en": "Will you be all right, Cob?",
+      "text": "Dasz sobie radę, Cob?"
+    },
+    "npc.farmhand-hiding.choice.taught-filler-cheeky.reply": {
+      "en": "The second lesson is: go. Quietly.",
+      "text": "Druga lekcja brzmi: idź. Po cichu."
+    },
+    "npc.farmhand-hiding.choice.taught-filler-cheeky.text": {
+      "en": "I was hoping for a second lesson.",
+      "text": "{g:Liczyłem|Liczyłam} na drugą lekcję."
+    },
+    "npc.farmhand-hiding.choice.taught-filler-yes.reply": {
+      "en": "Good. Then stop talking to me and use it.",
+      "text": "Dobrze. To przestań gadać i rób to."
+    },
+    "npc.farmhand-hiding.choice.taught-filler-yes.text": {
+      "en": "Low and behind. I remember.",
+      "text": "Nisko i za plecami. Pamiętam."
+    },
     "npc.farmhand-hiding.choice.taught-go.text": {
       "en": "Going. Stay hidden, Cob.",
       "text": "Idę. Chowaj się, Cob."
+    },
+    "npc.farmhand-hiding.choice.taught-sneaking-filler-ask.reply": {
+      "en": "Then you stop and hold still. Better yet, do not be there.",
+      "text": "To stój i ani drgnij. A najlepiej w ogóle tam nie bądź."
+    },
+    "npc.farmhand-hiding.choice.taught-sneaking-filler-ask.text": {
+      "en": "What if they turn around?",
+      "text": "A jeśli się odwrócą?"
+    },
+    "npc.farmhand-hiding.choice.taught-sneaking-filler-cheeky.reply": {
+      "en": "Rude keeps you alive tonight.",
+      "text": "Dziś nieuprzejmość trzyma przy życiu."
+    },
+    "npc.farmhand-hiding.choice.taught-sneaking-filler-cheeky.text": {
+      "en": "Sneaking is just walking, but rude.",
+      "text": "Skradanie to chodzenie, tylko nieuprzejme."
+    },
+    "npc.farmhand-hiding.choice.taught-sneaking-filler-yes.reply": {
+      "en": "Here, behind the cart? Fine. Now do it out there.",
+      "text": "Tu, za wozem? Dobrze. A teraz tam, na serio."
+    },
+    "npc.farmhand-hiding.choice.taught-sneaking-filler-yes.text": {
+      "en": "Let me try it here first.",
+      "text": "Spróbuję najpierw tutaj."
     },
     "npc.farmhand-hiding.choice.teach-sneaking.text": {
       "en": "Teach me to sneak.",
@@ -1594,6 +1870,22 @@
       "en": "Then I will hide.",
       "text": "To się schowam.",
       "draft": true
+    },
+    "npc.farmhand-hiding.choice.who-filler-cheeky.reply": {
+      "en": "Jokes later. Now keep your head down.",
+      "text": "Żarty później. Teraz trzymaj głowę nisko."
+    },
+    "npc.farmhand-hiding.choice.who-filler-cheeky.text": {
+      "en": "Rude guests, then.",
+      "text": "Niegrzeczni goście, znaczy."
+    },
+    "npc.farmhand-hiding.choice.who-filler-yes.reply": {
+      "en": "Quieter than that. Whisper, if you must.",
+      "text": "Ciszej niż teraz. Szeptem, jeśli musisz."
+    },
+    "npc.farmhand-hiding.choice.who-filler-yes.text": {
+      "en": "I will stay quiet.",
+      "text": "Będę cicho."
     },
     "npc.farmhand-hiding.choice.who-more.text": {
       "en": "And how do I get past?",
@@ -1638,9 +1930,41 @@
       "text": "Pójdę do domu, ostrożnie.",
       "draft": true
     },
+    "npc.farmhand-waker.choice.first-filler-cheeky.reply": {
+      "en": "Brave is for soldiers. I prefer breathing.",
+      "text": "Odwaga jest dla żołnierzy. Ja wolę oddychać."
+    },
+    "npc.farmhand-waker.choice.first-filler-cheeky.text": {
+      "en": "Hiding in a storehouse? Very brave.",
+      "text": "Chowasz się w magazynie? Bardzo odważnie."
+    },
+    "npc.farmhand-waker.choice.first-filler-yes.reply": {
+      "en": "Good. Even the hay rustles too loud tonight.",
+      "text": "Dobrze. Dziś nawet siano szeleści za głośno."
+    },
+    "npc.farmhand-waker.choice.first-filler-yes.text": {
+      "en": "I will keep my voice down.",
+      "text": "Będę mówić cicho."
+    },
     "npc.farmhand-waker.choice.wake-bye.text": {
       "en": "I will go home, carefully.",
       "text": "Pójdę do domu, ostrożnie."
+    },
+    "npc.farmhand-waker.choice.wake-filler-cheeky.reply": {
+      "en": "Do not get used to it. Soldiers know about hay too.",
+      "text": "Nie przyzwyczajaj się. Żołnierze też wiedzą, co to siano."
+    },
+    "npc.farmhand-waker.choice.wake-filler-cheeky.text": {
+      "en": "The hay was very comfortable.",
+      "text": "Siano było bardzo wygodne."
+    },
+    "npc.farmhand-waker.choice.wake-filler-yes.reply": {
+      "en": "Duck sooner, then. And lower.",
+      "text": "To schyl się wcześniej. I niżej."
+    },
+    "npc.farmhand-waker.choice.wake-filler-yes.text": {
+      "en": "Next time I will duck.",
+      "text": "Następnym razem się schylę."
     },
     "npc.farmhand-waker.choice.wake-what.text": {
       "en": "What happened here?",
@@ -1650,6 +1974,30 @@
       "en": "I will be careful.",
       "text": "Będę uważać.",
       "draft": true
+    },
+    "npc.farmhand-waker.choice.what-filler-ask.reply": {
+      "en": "Some ran for the dock. I do not know who made it.",
+      "text": "Niektórzy pobiegli do przystani. Nie wiem, komu się udało."
+    },
+    "npc.farmhand-waker.choice.what-filler-ask.text": {
+      "en": "Did anyone else get away?",
+      "text": "Ktoś jeszcze uciekł?"
+    },
+    "npc.farmhand-waker.choice.what-filler-cheeky.reply": {
+      "en": "You snored through it. I nearly gave us away to stop you.",
+      "text": "{g:Chrapałeś|Chrapałaś}. Mało brakowało, a zdradziłbym nas, żeby cię uciszyć."
+    },
+    "npc.farmhand-waker.choice.what-filler-cheeky.text": {
+      "en": "And I slept through all of it.",
+      "text": "A ja to wszystko {g:przespałem|przespałam}."
+    },
+    "npc.farmhand-waker.choice.what-filler-yes.reply": {
+      "en": "Safe is a big word. Alive will do.",
+      "text": "Cały to duże słowo. Wystarczy, że żyję."
+    },
+    "npc.farmhand-waker.choice.what-filler-yes.text": {
+      "en": "I am glad you are safe, Hobb.",
+      "text": "Cieszę się, że jesteś cały, Hobb."
     },
     "npc.farmhand-waker.choice.what.text": {
       "en": "What happened here?",
@@ -1687,9 +2035,73 @@
       "en": "Good day.",
       "text": "Dobrego dnia."
     },
+    "npc.farmhand.choice.first-filler-cheeky.reply": {
+      "en": "That is what I tell the turnips.",
+      "text": "Tak właśnie mówię rzepie."
+    },
+    "npc.farmhand.choice.first-filler-cheeky.text": {
+      "en": "Best by default. Still counts.",
+      "text": "Najlepsza z braku innych. Też się liczy."
+    },
+    "npc.farmhand.choice.first-filler-yes.reply": {
+      "en": "They should. I talk to them every morning.",
+      "text": "Powinna. Rozmawiam z nią co rano."
+    },
+    "npc.farmhand.choice.first-filler-yes.text": {
+      "en": "They do look very healthy.",
+      "text": "Wygląda na bardzo zdrową."
+    },
+    "npc.farmhand.choice.news-filler-ask.reply": {
+      "en": "Slower when you watch. That is the trick of it.",
+      "text": "Wolniej, kiedy się patrzy. Na tym polega cała sztuka."
+    },
+    "npc.farmhand.choice.news-filler-ask.text": {
+      "en": "How fast do they grow?",
+      "text": "Jak szybko rośnie?"
+    },
+    "npc.farmhand.choice.news-filler-cheeky.reply": {
+      "en": "Someone has to do it. The turnips insist.",
+      "text": "Ktoś musi. Rzepa nalega."
+    },
+    "npc.farmhand.choice.news-filler-cheeky.text": {
+      "en": "Riveting work, Cob.",
+      "text": "Pasjonująca praca, Cob."
+    },
+    "npc.farmhand.choice.news-filler-yes.reply": {
+      "en": "Pull up a sack. Do not blink, you might miss one.",
+      "text": "Siadaj na worku. Nie mrugaj, bo coś przegapisz."
+    },
+    "npc.farmhand.choice.news-filler-yes.text": {
+      "en": "I could watch with you a while.",
+      "text": "Mogę chwilę popatrzeć z tobą."
+    },
     "npc.farmhand.choice.rats-bye.text": {
       "en": "Wish me luck.",
       "text": "Trzymaj kciuki."
+    },
+    "npc.farmhand.choice.rats-filler-ask.reply": {
+      "en": "One bit my boot once. I still have the boot. Mostly.",
+      "text": "Jeden ugryzł mnie kiedyś w but. But wciąż mam. Prawie cały."
+    },
+    "npc.farmhand.choice.rats-filler-ask.text": {
+      "en": "Why do you keep away?",
+      "text": "Czemu trzymasz się z daleka?"
+    },
+    "npc.farmhand.choice.rats-filler-cheeky.reply": {
+      "en": "Afraid? No. Sensible. There is a difference.",
+      "text": "Boję? Nie. Jestem rozsądny. To różnica."
+    },
+    "npc.farmhand.choice.rats-filler-cheeky.text": {
+      "en": "A grown man, afraid of rats.",
+      "text": "Dorosły chłop boi się szczurów."
+    },
+    "npc.farmhand.choice.rats-filler-yes.reply": {
+      "en": "Bring it from a distance. I am fond of my boots.",
+      "text": "Przynieś je z daleka. Lubię swoje buty."
+    },
+    "npc.farmhand.choice.rats-filler-yes.text": {
+      "en": "I will bring you news of the flour.",
+      "text": "Przyniosę ci wieści o mące."
     },
     "npc.farmhand.line": {
       "en": "Dad's turnips are the best on the island. Also the only ones.",
@@ -1712,10 +2124,50 @@
       "text": "Pójdę ją znaleźć.",
       "draft": true
     },
+    "npc.ferryman-hiding.choice.first-filler-cheeky.reply": {
+      "en": "Half is more than most got tonight.",
+      "text": "Pół to więcej, niż większość dostała tej nocy."
+    },
+    "npc.ferryman-hiding.choice.first-filler-cheeky.text": {
+      "en": "Safe boat, burned dock. Half good news.",
+      "text": "Cała łódź, spalona przystań. Pół dobrej nowiny."
+    },
+    "npc.ferryman-hiding.choice.first-filler-yes.reply": {
+      "en": "Lower still. Whisper.",
+      "text": "Jeszcze ciszej. Szeptem."
+    },
+    "npc.ferryman-hiding.choice.first-filler-yes.text": {
+      "en": "Low voice. Understood.",
+      "text": "Cicho. Rozumiem."
+    },
     "npc.ferryman-hiding.choice.soldier-back.text": {
       "en": "I will deal with him.",
       "text": "Poradzę sobie z nim.",
       "draft": true
+    },
+    "npc.ferryman-hiding.choice.soldier-filler-ask.reply": {
+      "en": "Alone, but armed. Do not let him call for help.",
+      "text": "Sam, ale uzbrojony. Nie pozwól mu wezwać pomocy."
+    },
+    "npc.ferryman-hiding.choice.soldier-filler-ask.text": {
+      "en": "Is he alone?",
+      "text": "Jest sam?"
+    },
+    "npc.ferryman-hiding.choice.soldier-filler-cheeky.reply": {
+      "en": "He would not fit in the boat with his armour on.",
+      "text": "Nie zmieściłby się w łodzi w tej zbroi."
+    },
+    "npc.ferryman-hiding.choice.soldier-filler-cheeky.text": {
+      "en": "Row him away instead. Far away.",
+      "text": "Odwieź go łodzią. Daleko."
+    },
+    "npc.ferryman-hiding.choice.soldier-filler-yes.reply": {
+      "en": "Ready as it ever was. Go carefully.",
+      "text": "Gotowa jak zawsze. Idź ostrożnie."
+    },
+    "npc.ferryman-hiding.choice.soldier-filler-yes.text": {
+      "en": "Wait in the boat. Keep it ready.",
+      "text": "Czekaj w łodzi. Miej ją gotową."
     },
     "npc.ferryman-hiding.choice.soldier.text": {
       "en": "What about the soldier?",
@@ -1726,6 +2178,22 @@
       "en": "Behind the bushes. Got it.",
       "text": "Za krzakami. Jasne.",
       "draft": true
+    },
+    "npc.ferryman-hiding.choice.where-filler-cheeky.reply": {
+      "en": "Secret enough that the soldiers missed it. So far.",
+      "text": "Na tyle tajne, że żołnierze jej nie znaleźli. Na razie."
+    },
+    "npc.ferryman-hiding.choice.where-filler-cheeky.text": {
+      "en": "A gap in the bushes. Very secret.",
+      "text": "Dziura w krzakach. Bardzo tajne."
+    },
+    "npc.ferryman-hiding.choice.where-filler-yes.reply": {
+      "en": "I have hidden it from tax men for years. Soldiers are easier.",
+      "text": "Od lat chowam ją przed poborcami. Żołnierze to pestka."
+    },
+    "npc.ferryman-hiding.choice.where-filler-yes.text": {
+      "en": "You kept the boat hidden well.",
+      "text": "Dobrze ukryłeś łódź."
     },
     "npc.ferryman-hiding.choice.where.text": {
       "en": "Where is the boat?",
@@ -1761,6 +2229,46 @@
       "en": "Good day.",
       "text": "Dobrego dnia.",
       "draft": true
+    },
+    "npc.ferryman-villager.choice.first-filler-cheeky.reply": {
+      "en": "Only if you do it properly. No fidgeting.",
+      "text": "Tylko jeśli zrobisz to porządnie. Bez wiercenia się."
+    },
+    "npc.ferryman-villager.choice.first-filler-cheeky.text": {
+      "en": "Doing nothing. I am good at that too.",
+      "text": "Nicnierobienie? Ja też to umiem."
+    },
+    "npc.ferryman-villager.choice.first-filler-yes.reply": {
+      "en": "The finest. Tomorrow I may even row.",
+      "text": "Najpiękniejszy. Jutro może nawet powiosłuję."
+    },
+    "npc.ferryman-villager.choice.first-filler-yes.text": {
+      "en": "It is a fine day indeed.",
+      "text": "Rzeczywiście piękny dzień."
+    },
+    "npc.ferryman-villager.choice.news-filler-ask.reply": {
+      "en": "I told one it was small. Word gets around.",
+      "text": "Powiedziałem jednej, że jest mała. Wieści szybko się rozchodzą."
+    },
+    "npc.ferryman-villager.choice.news-filler-ask.text": {
+      "en": "Why are the fish sulking?",
+      "text": "Czemu ryby się boczą?"
+    },
+    "npc.ferryman-villager.choice.news-filler-cheeky.reply": {
+      "en": "We get along famously.",
+      "text": "Świetnie się dogadujemy."
+    },
+    "npc.ferryman-villager.choice.news-filler-cheeky.text": {
+      "en": "A sleepy wind and a sleepy ferryman.",
+      "text": "Senny wiatr i senny przewoźnik."
+    },
+    "npc.ferryman-villager.choice.news-filler-yes.reply": {
+      "en": "It is the only idea I have had all week.",
+      "text": "To jedyny pomysł, jaki miałem w tym tygodniu."
+    },
+    "npc.ferryman-villager.choice.news-filler-yes.text": {
+      "en": "Resting sounds like a fine idea.",
+      "text": "Odpoczynek brzmi jak dobry pomysł."
     },
     "npc.ferryman-villager.line": {
       "en": "Fine day for the water, and for doing nothing at all. The fish agree with me.",
@@ -1805,6 +2313,46 @@
       "en": "Good day.",
       "text": "Dobrego dnia."
     },
+    "npc.fisher.choice.first-filler-cheeky.reply": {
+      "en": "Shy? They are laughing at me under the water.",
+      "text": "Nieśmiałe? One się ze mnie śmieją pod wodą."
+    },
+    "npc.fisher.choice.first-filler-cheeky.text": {
+      "en": "Maybe the fish are shy.",
+      "text": "Może ryby są nieśmiałe."
+    },
+    "npc.fisher.choice.first-filler-yes.reply": {
+      "en": "Too late. They heard you coming.",
+      "text": "Za późno. Usłyszały, jak idziesz."
+    },
+    "npc.fisher.choice.first-filler-yes.text": {
+      "en": "I will keep quiet, then.",
+      "text": "To będę cicho."
+    },
+    "npc.fisher.choice.news-filler-ask.reply": {
+      "en": "More people, more noise, fewer fish. I have heard enough.",
+      "text": "Więcej ludzi, więcej hałasu, mniej ryb. Tyle mi wystarczy."
+    },
+    "npc.fisher.choice.news-filler-ask.text": {
+      "en": "What is on the big island?",
+      "text": "Co jest na dużej wyspie?"
+    },
+    "npc.fisher.choice.news-filler-cheeky.reply": {
+      "en": "It likes me fine. It is the fish who hold a grudge.",
+      "text": "Woda mnie lubi. To ryby chowają urazę."
+    },
+    "npc.fisher.choice.news-filler-cheeky.text": {
+      "en": "Your water does not seem to like you.",
+      "text": "Twoja woda chyba cię nie lubi."
+    },
+    "npc.fisher.choice.news-filler-yes.reply": {
+      "en": "Luck has nothing to do with it. Patience does, and I am out of it.",
+      "text": "Szczęście nie ma tu nic do rzeczy. Cierpliwość ma, a mnie jej brak."
+    },
+    "npc.fisher.choice.news-filler-yes.text": {
+      "en": "Good luck with the next cast.",
+      "text": "Powodzenia przy następnym rzucie."
+    },
     "npc.fisher.line": {
       "en": "Nothing biting today. Nothing ever bites on the day you come to look.",
       "text": "Dziś nic nie bierze. Nic nigdy nie bierze w dniu, w którym ktoś przyjdzie popatrzeć."
@@ -1829,6 +2377,46 @@
       "en": "Good day.",
       "text": "Dobrego dnia."
     },
+    "npc.gardener.choice.first-filler-cheeky.reply": {
+      "en": "Thank you, dear. Nobody else ever notices.",
+      "text": "Dziękuję, kochanie. Nikt inny tego nie zauważa."
+    },
+    "npc.gardener.choice.first-filler-cheeky.text": {
+      "en": "Lovely weeds. Very well kept.",
+      "text": "Piękne chwasty. Bardzo zadbane."
+    },
+    "npc.gardener.choice.first-filler-yes.reply": {
+      "en": "Good. The nettles do not forgive.",
+      "text": "Dobrze. Pokrzywy nie wybaczają."
+    },
+    "npc.gardener.choice.first-filler-yes.text": {
+      "en": "I will step around them.",
+      "text": "Obejdę je dookoła."
+    },
+    "npc.gardener.choice.news-filler-ask.reply": {
+      "en": "Sweet as honey, once you pick the thorns out of your hands.",
+      "text": "Słodkie jak miód, kiedy już wyjmiesz ciernie z rąk."
+    },
+    "npc.gardener.choice.news-filler-ask.text": {
+      "en": "Are the berries sweet?",
+      "text": "Czy jagody są słodkie?"
+    },
+    "npc.gardener.choice.news-filler-cheeky.reply": {
+      "en": "The thorns, dear. I just told you.",
+      "text": "W cierniach, kochanie. Przecież mówię."
+    },
+    "npc.gardener.choice.news-filler-cheeky.text": {
+      "en": "Free berries. There must be a catch.",
+      "text": "Darmowe jagody. Musi być jakiś haczyk."
+    },
+    "npc.gardener.choice.news-filler-yes.reply": {
+      "en": "Take gloves. Or take your time.",
+      "text": "Weź rękawice. Albo się nie spiesz."
+    },
+    "npc.gardener.choice.news-filler-yes.text": {
+      "en": "I will try my luck with them.",
+      "text": "Spróbuję szczęścia."
+    },
     "npc.gardener.line": {
       "en": "Mind the beds, dear. They look like weeds, and they are, but they are my weeds.",
       "text": "Uważaj na grządki, kochanie. Wyglądają jak chwasty i nimi są, ale to moje chwasty."
@@ -1851,10 +2439,50 @@
       "text": "Dziękuję, babciu. Ukryj się dobrze.",
       "draft": true
     },
+    "npc.granny-hiding.choice.first-filler-cheeky.reply": {
+      "en": "I am a granny, child. Soldiers never look twice at a granny.",
+      "text": "Jestem babcią, dziecko. Żołnierze nie patrzą dwa razy na babcie."
+    },
+    "npc.granny-hiding.choice.first-filler-cheeky.text": {
+      "en": "You are not hiding very well, Granny.",
+      "text": "Nie chowasz się zbyt dobrze, babciu."
+    },
+    "npc.granny-hiding.choice.first-filler-yes.reply": {
+      "en": "Yes. And quietly, or they will hear you.",
+      "text": "Tak. I cicho, bo cię usłyszą."
+    },
+    "npc.granny-hiding.choice.first-filler-yes.text": {
+      "en": "East, then the thicket path.",
+      "text": "Na wschód, potem ścieżką przez zarośla."
+    },
     "npc.granny-hiding.choice.guards-back.text": {
       "en": "Thank you.",
       "text": "Dziękuję.",
       "draft": true
+    },
+    "npc.granny-hiding.choice.guards-filler-ask.reply": {
+      "en": "Two I saw. The dark hides the rest, child.",
+      "text": "Dwóch widziałam. Resztę skrywa ciemność, dziecko."
+    },
+    "npc.granny-hiding.choice.guards-filler-ask.text": {
+      "en": "Are there only two?",
+      "text": "Tylko dwóch?"
+    },
+    "npc.granny-hiding.choice.guards-filler-cheeky.reply": {
+      "en": "Brave words, child. Keep them behind your teeth.",
+      "text": "Odważne słowa, dziecko. Trzymaj je za zębami."
+    },
+    "npc.granny-hiding.choice.guards-filler-cheeky.text": {
+      "en": "Two guards and me. Poor guards.",
+      "text": "Dwóch strażników i ja. Biedni strażnicy."
+    },
+    "npc.granny-hiding.choice.guards-filler-yes.reply": {
+      "en": "That is right. Like a mouse past the cat.",
+      "text": "Właśnie. Jak mysz obok kota."
+    },
+    "npc.granny-hiding.choice.guards-filler-yes.text": {
+      "en": "Behind them, and quiet.",
+      "text": "Za nimi i po cichu."
     },
     "npc.granny-hiding.line": {
       "en": "Hush, child. The ferryman ran for the dock: east along the high street, then down the thicket path. Guards stand on the way.",
@@ -1882,6 +2510,46 @@
     "npc.granny.choice.bye.text": {
       "en": "Good day.",
       "text": "Dobrego dnia."
+    },
+    "npc.granny.choice.first-filler-cheeky.reply": {
+      "en": "Only at night, child, and then it snores.",
+      "text": "Tylko nocą, dziecko, i wtedy chrapie."
+    },
+    "npc.granny.choice.first-filler-cheeky.text": {
+      "en": "I bet it blinks when we are not looking.",
+      "text": "Pewnie mruga, kiedy nie patrzymy."
+    },
+    "npc.granny.choice.first-filler-yes.reply": {
+      "en": "It is. I have looked at it for seventy years and it still surprises me.",
+      "text": "Prawda. Patrzę na nie od siedemdziesięciu lat, a wciąż mnie zaskakuje."
+    },
+    "npc.granny.choice.first-filler-yes.text": {
+      "en": "It is a lovely view.",
+      "text": "Piękny widok."
+    },
+    "npc.granny.choice.news-filler-ask.reply": {
+      "en": "A barrel of apples, the year I was wed. We ate them for a month.",
+      "text": "Beczkę jabłek, w roku mojego ślubu. Jedliśmy je przez miesiąc."
+    },
+    "npc.granny.choice.news-filler-ask.text": {
+      "en": "What was the best thing it brought?",
+      "text": "Co najlepszego kiedyś przyniosło?"
+    },
+    "npc.granny.choice.news-filler-cheeky.reply": {
+      "en": "It has, child. It just has poor taste in plants.",
+      "text": "Już się zajęło, dziecko. Tylko gust ma kiepski."
+    },
+    "npc.granny.choice.news-filler-cheeky.text": {
+      "en": "The sea should take up gardening.",
+      "text": "Morze powinno zająć się ogrodem."
+    },
+    "npc.granny.choice.news-filler-yes.reply": {
+      "en": "Good. Young eyes see more than mine.",
+      "text": "Dobrze. Młode oczy widzą więcej niż moje."
+    },
+    "npc.granny.choice.news-filler-yes.text": {
+      "en": "I will keep an eye on the shore.",
+      "text": "Będę wypatrywać na brzegu."
     },
     "npc.granny.line": {
       "en": "Sit a while, child. The sea never tires of looking at us.",
@@ -2772,9 +3440,41 @@
       "en": "Whole, I promise.",
       "text": "Cały, obiecuję."
     },
+    "npc.mum.choice.ask-yes-filler-ask.reply": {
+      "en": "The one in the kitchen, dear. That is why we call it so.",
+      "text": "Ta w kuchni, kochanie. Dlatego tak ją nazywamy."
+    },
+    "npc.mum.choice.ask-yes-filler-ask.text": {
+      "en": "Which chest is the kitchen chest?",
+      "text": "Która skrzynia jest kuchenna?"
+    },
+    "npc.mum.choice.ask-yes-filler-cheeky.reply": {
+      "en": "Then there is no bread, dear, and you explain why to your father.",
+      "text": "To nie będzie chleba, kochanie, i {g:sam|sama} wytłumaczysz to ojcu."
+    },
+    "npc.mum.choice.ask-yes-filler-cheeky.text": {
+      "en": "I could bring it back in pieces, you know.",
+      "text": "Mogę go przecież przynieść w kawałkach."
+    },
+    "npc.mum.choice.ask-yes-filler-yes.reply": {
+      "en": "So will your father. Mind the knife, dear.",
+      "text": "Ojcu też się spodoba. Uważaj na nóż, kochanie."
+    },
+    "npc.mum.choice.ask-yes-filler-yes.text": {
+      "en": "Bread for Dad. I like this plan.",
+      "text": "Chleb dla taty. Podoba mi się ten plan."
+    },
     "npc.mum.choice.bye.text": {
       "en": "Later, Mum.",
       "text": "Później, Mamo."
+    },
+    "npc.mum.choice.first-filler-cheeky.reply": {
+      "en": "And slept half the morning away, dear. The smith will not walk here himself.",
+      "text": "{g:Przespałeś|Przespałaś} pół ranka, kochanie. Kowal sam tu nie przyjdzie."
+    },
+    "npc.mum.choice.first-filler-cheeky.text": {
+      "en": "A knife? Mum, I have only just woken up.",
+      "text": "Nóż? Mamo, dopiero co otwieram oczy."
     },
     "npc.mum.choice.hand-in.text": {
       "en": "Your knife, mended. Here it is.",
@@ -2784,17 +3484,105 @@
       "en": "To the square, then.",
       "text": "Zatem na plac."
     },
+    "npc.mum.choice.more-filler-ask.reply": {
+      "en": "He says waiting is for customers, dear. He has never once been one.",
+      "text": "Mówi, że czekanie jest dla kupujących, kochanie. A sam nigdy kupującym nie był."
+    },
+    "npc.mum.choice.more-filler-ask.text": {
+      "en": "Why does Dad not like to wait?",
+      "text": "Czemu tata nie lubi czekać?"
+    },
+    "npc.mum.choice.more-filler-cheeky.reply": {
+      "en": "The loaf is going stale, dear, and you are going to the square.",
+      "text": "Bochen czerstwieje, kochanie, a ty idziesz na plac."
+    },
+    "npc.mum.choice.more-filler-cheeky.text": {
+      "en": "The loaf and I are resting a little.",
+      "text": "Bochen i ja trochę odpoczywamy."
+    },
+    "npc.mum.choice.more-filler-yes.reply": {
+      "en": "In that order, dear. Not the other way round.",
+      "text": "W tej kolejności, kochanie. Nie odwrotnie."
+    },
+    "npc.mum.choice.more-filler-yes.text": {
+      "en": "Right. The loaf, the square, Dad.",
+      "text": "Jasne. Bochen, plac, tata."
+    },
     "npc.mum.choice.rats-bye.text": {
       "en": "I will mind them, Mum.",
       "text": "Będę uważać, Mamo."
+    },
+    "npc.mum.choice.rats-filler-ask.reply": {
+      "en": "Soup, dear. It is always soup. Be glad of it.",
+      "text": "Zupa, kochanie. Zawsze jest zupa. Ciesz się nią."
+    },
+    "npc.mum.choice.rats-filler-ask.text": {
+      "en": "What is for supper?",
+      "text": "Co będzie na kolację?"
+    },
+    "npc.mum.choice.rats-filler-cheeky.reply": {
+      "en": "So said your father, once. He still limps when it rains.",
+      "text": "Tak mówił kiedyś twój ojciec. Do dziś kuleje, kiedy pada."
+    },
+    "npc.mum.choice.rats-filler-cheeky.text": {
+      "en": "My toes can look after themselves.",
+      "text": "Moje palce same o siebie zadbają."
+    },
+    "npc.mum.choice.rats-filler-yes.reply": {
+      "en": "Good. I will keep a bowl warm.",
+      "text": "Dobrze. Zostawię ci ciepłą miskę."
+    },
+    "npc.mum.choice.rats-filler-yes.text": {
+      "en": "Home for supper, I promise.",
+      "text": "Wrócę na kolację, obiecuję."
     },
     "npc.mum.choice.ready-bye.text": {
       "en": "In a moment, Mum.",
       "text": "Za chwilę, Mamo."
     },
+    "npc.mum.choice.ready-filler-ask.reply": {
+      "en": "Supper, dear. Turnips do not chop themselves.",
+      "text": "Kolację, kochanie. Rzepa sama się nie pokroi."
+    },
+    "npc.mum.choice.ready-filler-ask.text": {
+      "en": "What will you cook with it?",
+      "text": "Co nim ugotujesz?"
+    },
+    "npc.mum.choice.ready-filler-cheeky.reply": {
+      "en": "By the smith, dear. You carried it. That counts a little.",
+      "text": "Kowal, kochanie. Ty go {g:niosłeś|niosłaś}. To też się trochę liczy."
+    },
+    "npc.mum.choice.ready-filler-cheeky.text": {
+      "en": "Mended by me, practically.",
+      "text": "Właściwie to ja go {g:naprawiłem|naprawiłam}."
+    },
     "npc.mum.choice.smith-back.text": {
       "en": "Smoke and noise. Easy enough.",
       "text": "Dym i hałas. Łatwo trafić."
+    },
+    "npc.mum.choice.smith-filler-ask.reply": {
+      "en": "Friendly enough, if you do not touch his tools.",
+      "text": "Dość miły, jeśli nie dotykasz jego narzędzi."
+    },
+    "npc.mum.choice.smith-filler-ask.text": {
+      "en": "Is he friendly?",
+      "text": "Czy jest miły?"
+    },
+    "npc.mum.choice.smith-filler-cheeky.reply": {
+      "en": "Nobody is louder than me when supper goes cold, dear.",
+      "text": "Nikt nie jest głośniejszy ode mnie, kiedy stygnie kolacja, kochanie."
+    },
+    "npc.mum.choice.smith-filler-cheeky.text": {
+      "en": "Louder than you, Mum? Impossible.",
+      "text": "Głośniejszy od ciebie, Mamo? Niemożliwe."
+    },
+    "npc.mum.choice.smith-filler-yes.reply": {
+      "en": "Say it loudly, dear. He hears nothing over the hammer.",
+      "text": "Głośno, kochanie. Przez młot nic nie słyszy."
+    },
+    "npc.mum.choice.smith-filler-yes.text": {
+      "en": "I will say hello from you.",
+      "text": "Pozdrowię go od ciebie."
     },
     "npc.mum.choice.smith.text": {
       "en": "Where is the smith?",
@@ -2804,17 +3592,97 @@
       "en": "On my way, Mum.",
       "text": "Już idę, Mamo."
     },
+    "npc.mum.choice.taken-filler-cheeky.reply": {
+      "en": "If it could, dear, I would not need you.",
+      "text": "Gdyby mógł, kochanie, nie prosiłabym ciebie."
+    },
+    "npc.mum.choice.taken-filler-cheeky.text": {
+      "en": "The knife could walk there by itself.",
+      "text": "Nóż mógłby tam pójść sam."
+    },
+    "npc.mum.choice.taken-filler-yes.reply": {
+      "en": "Right. And no dawdling by the well.",
+      "text": "Jasne. I nie guzdraj się przy studni."
+    },
+    "npc.mum.choice.taken-filler-yes.text": {
+      "en": "Kitchen chest, then the smith. Right.",
+      "text": "Kuchenna skrzynia, potem kowal. Jasne."
+    },
     "npc.mum.choice.thanks-back.text": {
       "en": "On my way, Mum.",
       "text": "Już idę, Mamo."
+    },
+    "npc.mum.choice.thanks-filler-ask.reply": {
+      "en": "Follow the lane into the village, dear. Your father is the one with tired feet.",
+      "text": "Idź drogą do wioski, kochanie. Ojciec to ten ze zmęczonymi nogami."
+    },
+    "npc.mum.choice.thanks-filler-ask.text": {
+      "en": "Where is the square?",
+      "text": "Gdzie jest plac?"
+    },
+    "npc.mum.choice.thanks-filler-cheeky.reply": {
+      "en": "Your father will, dear. He counts the crumbs.",
+      "text": "Ojciec się dowie, kochanie. Liczy okruszki."
+    },
+    "npc.mum.choice.thanks-filler-cheeky.text": {
+      "en": "Just one bite on the way. Nobody will know.",
+      "text": "Jeden kęs po drodze. Nikt się nie dowie."
+    },
+    "npc.mum.choice.thanks-filler-yes.reply": {
+      "en": "It does. Keep your nose out of it, dear.",
+      "text": "Prawda? Tylko trzymaj od niego nos z daleka, kochanie."
+    },
+    "npc.mum.choice.thanks-filler-yes.text": {
+      "en": "It smells wonderful.",
+      "text": "Pięknie pachnie."
     },
     "npc.mum.choice.wake-bye.text": {
       "en": "I am up, Mum.",
       "text": "Już wstaję, Mamo."
     },
+    "npc.mum.choice.wake-filler-ask.reply": {
+      "en": "You fell in a heap and slept like a log, dear. Whatever it was, be more careful next time.",
+      "text": "{g:Padłeś|Padłaś} jak kłoda, kochanie. Cokolwiek to było, następnym razem uważaj."
+    },
+    "npc.mum.choice.wake-filler-ask.text": {
+      "en": "What happened to me?",
+      "text": "Co mi się stało?"
+    },
+    "npc.mum.choice.wake-filler-cheeky.reply": {
+      "en": "Call it what you like, dear. I call it washing day.",
+      "text": "Nazywaj to, jak chcesz, kochanie. Ja to nazywam praniem."
+    },
+    "npc.mum.choice.wake-filler-cheeky.text": {
+      "en": "I prefer to call it a deep rest.",
+      "text": "Wolę to nazywać głębokim odpoczynkiem."
+    },
+    "npc.mum.choice.wake-filler-yes.reply": {
+      "en": "Good. And open a window while you are at it.",
+      "text": "Dobrze. I przy okazji otwórz okno."
+    },
+    "npc.mum.choice.wake-filler-yes.text": {
+      "en": "I will wash, I promise.",
+      "text": "Umyję się, obiecuję."
+    },
     "npc.mum.choice.walk-joke-back.text": {
       "en": "Consider them used.",
       "text": "Uznaj je za użyte."
+    },
+    "npc.mum.choice.walk-joke-filler-ask.reply": {
+      "en": "From the hearth to the well and back, all day long. Mine are worn thin, dear.",
+      "text": "Od paleniska do studni i z powrotem, cały dzień. Moje są już zdarte, kochanie."
+    },
+    "npc.mum.choice.walk-joke-filler-ask.text": {
+      "en": "Do you use yours much, Mum?",
+      "text": "A ty często używasz swoich, Mamo?"
+    },
+    "npc.mum.choice.walk-joke-filler-cheeky.reply": {
+      "en": "So did you, dear, and we managed.",
+      "text": "Ty też, kochanie, a jakoś daliśmy radę."
+    },
+    "npc.mum.choice.walk-joke-filler-cheeky.text": {
+      "en": "Mine came without instructions.",
+      "text": "Moje przyszły bez instrukcji."
     },
     "npc.mum.choice.walk-joke-more.text": {
       "en": "Noted. One more thing.",
@@ -2840,9 +3708,41 @@
       "en": "I see. Thank you.",
       "text": "Rozumiem. Dziękuję."
     },
+    "npc.mum.choice.who-filler-ask.reply": {
+      "en": "Sleep late and eat my soup, mostly. Today you could start helping, dear.",
+      "text": "Głównie śpisz do południa i jesz moją zupę. Dziś możesz zacząć pomagać, kochanie."
+    },
+    "npc.mum.choice.who-filler-ask.text": {
+      "en": "And what do I do all day?",
+      "text": "A ja co robię całymi dniami?"
+    },
     "npc.mum.choice.who-joke-back.text": {
       "en": "So I shall.",
       "text": "Tak zrobię."
+    },
+    "npc.mum.choice.who-joke-filler-ask.reply": {
+      "en": "Few, dear. Elbows off the table would be a start.",
+      "text": "Niewiele, kochanie. Łokcie ze stołu to byłby dobry początek."
+    },
+    "npc.mum.choice.who-joke-filler-ask.text": {
+      "en": "What manners do I have?",
+      "text": "A jakie ja mam maniery?"
+    },
+    "npc.mum.choice.who-joke-filler-cheeky.reply": {
+      "en": "That I believe. The dust on your shelf agrees.",
+      "text": "W to wierzę. Kurz na twojej półce się zgadza."
+    },
+    "npc.mum.choice.who-joke-filler-cheeky.text": {
+      "en": "I am very tidy. I barely move.",
+      "text": "{g:Porządny|Porządna} ze mnie. Nie ruszam się."
+    },
+    "npc.mum.choice.who-joke-filler-yes.reply": {
+      "en": "Now that I would like to see, dear.",
+      "text": "To chętnie zobaczę, kochanie."
+    },
+    "npc.mum.choice.who-joke-filler-yes.text": {
+      "en": "I will set the table tonight.",
+      "text": "Dziś ja nakryję do stołu."
     },
     "npc.mum.choice.who-joke.text": {
       "en": "Mother, market, soup. A tidy household.",
@@ -4264,6 +5164,22 @@
       "en": "Give me a moment.",
       "text": "Daj mi chwilę."
     },
+    "npc.tutorial-ferryman.choice.across-filler-ask.reply": {
+      "en": "Some day, when the smoke clears. Not tonight.",
+      "text": "Kiedyś, gdy dym opadnie. Nie tej nocy."
+    },
+    "npc.tutorial-ferryman.choice.across-filler-ask.text": {
+      "en": "Will we come back here?",
+      "text": "Wrócimy tu jeszcze?"
+    },
+    "npc.tutorial-ferryman.choice.across-filler-cheeky.reply": {
+      "en": "Behave in the boat first. Sit still.",
+      "text": "Najpierw zachowuj się w łodzi. Siedź spokojnie."
+    },
+    "npc.tutorial-ferryman.choice.across-filler-cheeky.text": {
+      "en": "A temple? I had better behave.",
+      "text": "Świątynia? Lepiej będę się zachowywać."
+    },
     "npc.tutorial-ferryman.choice.across.text": {
       "en": "What waits in Linden?",
       "text": "Co czeka w Linden?",
@@ -4285,6 +5201,22 @@
     "npc.tutorial-ferryman.choice.joke-bye.text": {
       "en": "Give me a moment.",
       "text": "Daj mi chwilę."
+    },
+    "npc.tutorial-ferryman.choice.joke-reply-filler-ask.reply": {
+      "en": "Far enough to bring them down on us. Keep it low.",
+      "text": "Na tyle daleko, żeby ściągnąć ich na nas. Mów cicho."
+    },
+    "npc.tutorial-ferryman.choice.joke-reply-filler-ask.text": {
+      "en": "How far does sound carry?",
+      "text": "Jak daleko niesie się dźwięk?"
+    },
+    "npc.tutorial-ferryman.choice.joke-reply-filler-cheeky.reply": {
+      "en": "You would row us in circles. Sit down.",
+      "text": "{g:Kręciłbyś|Kręciłabyś} nas w kółko. Siadaj."
+    },
+    "npc.tutorial-ferryman.choice.joke-reply-filler-cheeky.text": {
+      "en": "Then I will row and you talk.",
+      "text": "To ja wiosłuję, a ty mów."
     },
     "npc.tutorial-ferryman.choice.joke.text": {
       "en": "Quite a night for a boat ride.",
@@ -4318,6 +5250,46 @@
       "en": "Good day, smith.",
       "text": "Do widzenia, kowalu."
     },
+    "npc.tutorial-smith.choice.done-filler-ask.reply": {
+      "en": "Pots, hinges, ploughs. Bring me something broken some day.",
+      "text": "Garnki, zawiasy, pługi. Przynieś mi kiedyś coś zepsutego."
+    },
+    "npc.tutorial-smith.choice.done-filler-ask.text": {
+      "en": "Do you mend anything else?",
+      "text": "Naprawiasz coś jeszcze?"
+    },
+    "npc.tutorial-smith.choice.done-filler-cheeky.reply": {
+      "en": "Keep them so. I am a smith, not a healer.",
+      "text": "Niech tak zostanie. Jestem kowalem, nie uzdrowicielem."
+    },
+    "npc.tutorial-smith.choice.done-filler-cheeky.text": {
+      "en": "My fingers are very attached to me.",
+      "text": "Moje palce są do mnie bardzo przywiązane."
+    },
+    "npc.tutorial-smith.choice.done-filler-yes.reply": {
+      "en": "I know. But it is nice to hear.",
+      "text": "Wiem. Ale miło to usłyszeć."
+    },
+    "npc.tutorial-smith.choice.done-filler-yes.text": {
+      "en": "Fine work, smith.",
+      "text": "Dobra robota, kowalu."
+    },
+    "npc.tutorial-smith.choice.first-filler-ask.reply": {
+      "en": "Soften iron, harden steel, and singe eyebrows. Mostly mine.",
+      "text": "Zmiękczyć żelazo, zahartować stal i osmalić brwi. Zwykle moje."
+    },
+    "npc.tutorial-smith.choice.first-filler-ask.text": {
+      "en": "What can the fire do?",
+      "text": "Co potrafi ogień?"
+    },
+    "npc.tutorial-smith.choice.first-filler-yes.reply": {
+      "en": "Good. They do not mind you.",
+      "text": "Dobrze. One na ciebie nie uważają."
+    },
+    "npc.tutorial-smith.choice.first-filler-yes.text": {
+      "en": "I will mind the sparks.",
+      "text": "Będę uważać na iskry."
+    },
     "npc.tutorial-smith.choice.joke-back.text": {
       "en": "I will wait outside.",
       "text": "Poczekam na zewnątrz."
@@ -4325,6 +5297,22 @@
     "npc.tutorial-smith.choice.joke-more.text": {
       "en": "Back to business, then.",
       "text": "Wróćmy do rzeczy."
+    },
+    "npc.tutorial-smith.choice.joke-reply-filler-ask.reply": {
+      "en": "One for the iron, one for my tea. Both matter.",
+      "text": "Jeden dla żelaza, drugi na herbatę. Oba są ważne."
+    },
+    "npc.tutorial-smith.choice.joke-reply-filler-ask.text": {
+      "en": "Why a second fire?",
+      "text": "Po co drugi ogień?"
+    },
+    "npc.tutorial-smith.choice.joke-reply-filler-cheeky.reply": {
+      "en": "Many have tried. The hammer wakes them all.",
+      "text": "Wielu próbowało. Młot budzi każdego."
+    },
+    "npc.tutorial-smith.choice.joke-reply-filler-cheeky.text": {
+      "en": "I could nap right here.",
+      "text": "{g:Mógłbym|Mogłabym} się tu zdrzemnąć."
     },
     "npc.tutorial-smith.choice.joke.text": {
       "en": "Fire, soot and noise. Truly restful.",
@@ -4338,6 +5326,38 @@
       "en": "Mum will be glad.",
       "text": "Matka się ucieszy."
     },
+    "npc.tutorial-smith.choice.knife-done-filler-ask.reply": {
+      "en": "From your mother, aye. She feeds me when the fire is low.",
+      "text": "Od twojej matki owszem. Karmi mnie, kiedy ogień przygasa."
+    },
+    "npc.tutorial-smith.choice.knife-done-filler-ask.text": {
+      "en": "Her gratitude? Is that all you charge?",
+      "text": "Jej wdzięczność? Tylko tyle bierzesz?"
+    },
+    "npc.tutorial-smith.choice.knife-done-filler-cheeky.reply": {
+      "en": "Most things in this forge are.",
+      "text": "Jak większość rzeczy w tej kuźni."
+    },
+    "npc.tutorial-smith.choice.knife-done-filler-cheeky.text": {
+      "en": "Sharper than me, then.",
+      "text": "Ostrzejszy ode mnie, znaczy."
+    },
+    "npc.tutorial-smith.choice.knife-done-filler-yes.reply": {
+      "en": "Better. New ones never had a smith like me.",
+      "text": "Lepiej. Nowe nigdy nie miały takiego kowala jak ja."
+    },
+    "npc.tutorial-smith.choice.knife-done-filler-yes.text": {
+      "en": "It looks as good as new.",
+      "text": "Wygląda jak nowy."
+    },
+    "npc.tutorial-smith.choice.knife-filler-ask.reply": {
+      "en": "Your mother cuts turnips like she fights wolves. I have seen it.",
+      "text": "Twoja matka kroi rzepę, jakby walczyła z wilkami. Widziałem to."
+    },
+    "npc.tutorial-smith.choice.knife-filler-ask.text": {
+      "en": "How did it get chipped?",
+      "text": "Jak on się wyszczerbił?"
+    },
     "npc.tutorial-smith.choice.knife-hand-in-old.text": {
       "en": "Here is the knife.",
       "text": "Oto nóż."
@@ -4347,6 +5367,22 @@
       "text": "Oto on. Naprawisz go?"
     },
     "npc.tutorial-smith.choice.knife-joke.text": {
+      "en": "Fire, soot and noise. Truly restful.",
+      "text": "Ogień, sadza i hałas. Istny wypoczynek."
+    },
+    "npc.tutorial-smith.choice.knife-old-back.text": {
+      "en": "Later, smith.",
+      "text": "Później, kowalu."
+    },
+    "npc.tutorial-smith.choice.knife-old-filler-ask.reply": {
+      "en": "Your mother cuts turnips like she fights wolves. I have seen it.",
+      "text": "Twoja matka kroi rzepę, jakby walczyła z wilkami. Widziałem to."
+    },
+    "npc.tutorial-smith.choice.knife-old-filler-ask.text": {
+      "en": "How did it get chipped?",
+      "text": "Jak on się wyszczerbił?"
+    },
+    "npc.tutorial-smith.choice.knife-old-joke.text": {
       "en": "Fire, soot and noise. Truly restful.",
       "text": "Ogień, sadza i hałas. Istny wypoczynek."
     },
@@ -4370,6 +5406,10 @@
       "en": "There. Sharper than the day it was forged. Back to your mother with it; the fee is her thanks.",
       "text": "Gotowe. Ostrzejszy niż w dniu, gdy go wykuto. Wracaj z nim do matki; zapłatą jest jej wdzięczność.",
       "draft": true
+    },
+    "npc.tutorial-smith.node.knife-old.line": {
+      "en": "Your mother's knife, is it? Chipped, I hear. Let me see what the iron says.",
+      "text": "Nóż twojej matki, tak? Podobno wyszczerbiony. Zobaczmy, co powie żelazo."
     },
     "npc.tutorial-smith.node.knife.line": {
       "en": "Your mother's knife, is it? Chipped, I hear. Let me see what the iron says.",

@@ -3140,6 +3140,7 @@
       "line": "Up at last, dear! You stare as if you had never seen your own house. Would you take my chipped knife to the smith?",
       "choices": [
         { "id": "where", "text": "Mum, where am I?", "effect": "say", "tone": "ask", "next": "where" },
+        { "id": "first-filler-cheeky", "text": "A knife? Mum, I have only just woken up.", "effect": "say", "tone": "cheeky", "reply": "And slept half the morning away, dear. The smith will not walk here himself." },
         { "id": "ask-knife", "text": "I will take your knife to the smith.", "effect": "quest-start", "tone": "yes", "next": "ask-yes", "quest": "mums-knife", "requires": [{ "type": "level", "min": 1 }, { "type": "quest", "quest": "mums-knife", "state": "none" }] },
         { "id": "bye", "text": "Later, Mum.", "effect": "end", "tone": "no" }
       ],
@@ -3158,6 +3159,7 @@
           "id": "who",
           "line": "Your mother, dear. Your father trades at the market, and I see to it that you eat.",
           "choices": [
+            { "id": "who-filler-ask", "text": "And what do I do all day?", "effect": "say", "tone": "ask", "reply": "Sleep late and eat my soup, mostly. Today you could start helping, dear." },
             { "id": "who-joke", "text": "Mother, market, soup. A tidy household.", "effect": "say", "tone": "cheeky", "next": "who-joke" },
             { "id": "who-more", "text": "Another question, Mum.", "effect": "say", "tone": "yes" },
             { "id": "who-back", "text": "I see. Thank you.", "effect": "end", "tone": "no" }
@@ -3167,6 +3169,8 @@
           "id": "walk-joke",
           "line": "Cheap, too, and you were born with a pair. Use them, dear.",
           "choices": [
+            { "id": "walk-joke-filler-ask", "text": "Do you use yours much, Mum?", "effect": "say", "tone": "ask", "reply": "From the hearth to the well and back, all day long. Mine are worn thin, dear." },
+            { "id": "walk-joke-filler-cheeky", "text": "Mine came without instructions.", "effect": "say", "tone": "cheeky", "reply": "So did you, dear, and we managed." },
             { "id": "walk-joke-more", "text": "Noted. One more thing.", "effect": "say", "tone": "yes" },
             { "id": "walk-joke-back", "text": "Consider them used.", "effect": "end", "tone": "no" }
           ]
@@ -3175,6 +3179,9 @@
           "id": "who-joke",
           "line": "Tidy until you wake, dear. Keep it so, and mind your manners at table.",
           "choices": [
+            { "id": "who-joke-filler-ask", "text": "What manners do I have?", "effect": "say", "tone": "ask", "reply": "Few, dear. Elbows off the table would be a start." },
+            { "id": "who-joke-filler-cheeky", "text": "I am very tidy. I barely move.", "effect": "say", "tone": "cheeky", "reply": "That I believe. The dust on your shelf agrees." },
+            { "id": "who-joke-filler-yes", "text": "I will set the table tonight.", "effect": "say", "tone": "yes", "reply": "Now that I would like to see, dear." },
             { "id": "who-joke-back", "text": "So I shall.", "effect": "end", "tone": "no" }
           ]
         },
@@ -3182,6 +3189,9 @@
           "id": "ask-yes",
           "line": "Good child. The knife is in the kitchen chest, the smith at the end of the path. Bring it back whole, and there is bread for your father.",
           "choices": [
+            { "id": "ask-yes-filler-ask", "text": "Which chest is the kitchen chest?", "effect": "say", "tone": "ask", "reply": "The one in the kitchen, dear. That is why we call it so." },
+            { "id": "ask-yes-filler-cheeky", "text": "I could bring it back in pieces, you know.", "effect": "say", "tone": "cheeky", "reply": "Then there is no bread, dear, and you explain why to your father." },
+            { "id": "ask-yes-filler-yes", "text": "Bread for Dad. I like this plan.", "effect": "say", "tone": "yes", "reply": "So will your father. Mind the knife, dear." },
             { "id": "ask-yes-back", "text": "Whole, I promise.", "effect": "end", "tone": "no" }
           ]
         },
@@ -3190,6 +3200,8 @@
           "line": "The knife is in the kitchen chest, dear, and the smith is at the end of the path.",
           "choices": [
             { "id": "smith", "text": "Where is the smith?", "effect": "say", "tone": "ask", "next": "smith" },
+            { "id": "taken-filler-cheeky", "text": "The knife could walk there by itself.", "effect": "say", "tone": "cheeky", "reply": "If it could, dear, I would not need you." },
+            { "id": "taken-filler-yes", "text": "Kitchen chest, then the smith. Right.", "effect": "say", "tone": "yes", "reply": "Right. And no dawdling by the well." },
             { "id": "taken-bye", "text": "On my way, Mum.", "effect": "end", "tone": "no" }
           ]
         },
@@ -3197,6 +3209,9 @@
           "id": "smith",
           "line": "At the end of the path, where the smoke rises. You cannot miss him, he is loud.",
           "choices": [
+            { "id": "smith-filler-ask", "text": "Is he friendly?", "effect": "say", "tone": "ask", "reply": "Friendly enough, if you do not touch his tools." },
+            { "id": "smith-filler-cheeky", "text": "Louder than you, Mum? Impossible.", "effect": "say", "tone": "cheeky", "reply": "Nobody is louder than me when supper goes cold, dear." },
+            { "id": "smith-filler-yes", "text": "I will say hello from you.", "effect": "say", "tone": "yes", "reply": "Say it loudly, dear. He hears nothing over the hammer." },
             { "id": "smith-back", "text": "Smoke and noise. Easy enough.", "effect": "end", "tone": "no" }
           ]
         },
@@ -3204,6 +3219,8 @@
           "id": "ready",
           "line": "Is that my knife? Let me see it, dear.",
           "choices": [
+            { "id": "ready-filler-ask", "text": "What will you cook with it?", "effect": "say", "tone": "ask", "reply": "Supper, dear. Turnips do not chop themselves." },
+            { "id": "ready-filler-cheeky", "text": "Mended by me, practically.", "effect": "say", "tone": "cheeky", "reply": "By the smith, dear. You carried it. That counts a little." },
             { "id": "hand-in", "text": "Your knife, mended. Here it is.", "effect": "quest-done", "tone": "yes", "next": "thanks", "quest": "mums-knife", "requires": [{ "type": "quest", "quest": "mums-knife", "state": "active" }, { "type": "quest", "quest": "smith-knife", "state": "done" }] },
             { "id": "ready-bye", "text": "In a moment, Mum.", "effect": "end", "tone": "no" }
           ]
@@ -3212,6 +3229,9 @@
           "id": "thanks",
           "line": "Whole again, and sharp! Here, the loaf for your father. Take it to his stall on the square, dear.",
           "choices": [
+            { "id": "thanks-filler-ask", "text": "Where is the square?", "effect": "say", "tone": "ask", "reply": "Follow the lane into the village, dear. Your father is the one with tired feet." },
+            { "id": "thanks-filler-cheeky", "text": "Just one bite on the way. Nobody will know.", "effect": "say", "tone": "cheeky", "reply": "Your father will, dear. He counts the crumbs." },
+            { "id": "thanks-filler-yes", "text": "It smells wonderful.", "effect": "say", "tone": "yes", "reply": "It does. Keep your nose out of it, dear." },
             { "id": "thanks-back", "text": "On my way, Mum.", "effect": "end", "tone": "no" }
           ]
         },
@@ -3219,6 +3239,9 @@
           "id": "more",
           "line": "The loaf, dear! Your father is at his stall on the square, and he does not like to wait.",
           "choices": [
+            { "id": "more-filler-ask", "text": "Why does Dad not like to wait?", "effect": "say", "tone": "ask", "reply": "He says waiting is for customers, dear. He has never once been one." },
+            { "id": "more-filler-cheeky", "text": "The loaf and I are resting a little.", "effect": "say", "tone": "cheeky", "reply": "The loaf is going stale, dear, and you are going to the square." },
+            { "id": "more-filler-yes", "text": "Right. The loaf, the square, Dad.", "effect": "say", "tone": "yes", "reply": "In that order, dear. Not the other way round." },
             { "id": "more-back", "text": "To the square, then.", "effect": "end", "tone": "no" }
           ]
         },
@@ -3226,6 +3249,9 @@
           "id": "rats",
           "line": "Your father's storehouse, dear? Mind your toes in there, and be home for supper.",
           "choices": [
+            { "id": "rats-filler-ask", "text": "What is for supper?", "effect": "say", "tone": "ask", "reply": "Soup, dear. It is always soup. Be glad of it." },
+            { "id": "rats-filler-cheeky", "text": "My toes can look after themselves.", "effect": "say", "tone": "cheeky", "reply": "So said your father, once. He still limps when it rains." },
+            { "id": "rats-filler-yes", "text": "Home for supper, I promise.", "effect": "say", "tone": "yes", "reply": "Good. I will keep a bowl warm." },
             { "id": "rats-bye", "text": "I will mind them, Mum.", "effect": "end", "tone": "no" }
           ]
         },
@@ -3233,6 +3259,9 @@
           "id": "wake",
           "line": "And wash, dear. I am not scrubbing that again.",
           "choices": [
+            { "id": "wake-filler-ask", "text": "What happened to me?", "effect": "say", "tone": "ask", "reply": "You fell in a heap and slept like a log, dear. Whatever it was, be more careful next time." },
+            { "id": "wake-filler-cheeky", "text": "I prefer to call it a deep rest.", "effect": "say", "tone": "cheeky", "reply": "Call it what you like, dear. I call it washing day." },
+            { "id": "wake-filler-yes", "text": "I will wash, I promise.", "effect": "say", "tone": "yes", "reply": "Good. And open a window while you are at it." },
             { "id": "wake-bye", "text": "I am up, Mum.", "effect": "end", "tone": "no" }
           ]
         }
@@ -3251,7 +3280,9 @@
       "look": { "body": "man", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["w","W","x","k"], "sleeve": ["S","m","M","k"], "belt": ["S","m","M","k"], "legs": ["m","M","k","k"], "hair": ["u","U","x","k"] } },
       "line": "Mind the sparks. Bring me a chipped blade or a bent nail, and I will see what the fire can do.",
       "choices": [
+        { "id": "first-filler-ask", "text": "What can the fire do?", "effect": "say", "tone": "ask", "reply": "Soften iron, harden steel, and singe eyebrows. Mostly mine." },
         { "id": "joke", "text": "Fire, soot and noise. Truly restful.", "effect": "say", "tone": "cheeky", "next": "joke-reply" },
+        { "id": "first-filler-yes", "text": "I will mind the sparks.", "effect": "say", "tone": "yes", "reply": "Good. They do not mind you." },
         { "id": "bye", "text": "Good day, smith.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
@@ -3259,16 +3290,29 @@
           "id": "knife",
           "line": "Your mother's knife, is it? Chipped, I hear. Let me see what the iron says.",
           "choices": [
+            { "id": "knife-filler-ask", "text": "How did it get chipped?", "effect": "say", "tone": "ask", "reply": "Your mother cuts turnips like she fights wolves. I have seen it." },
             { "id": "knife-joke", "text": "Fire, soot and noise. Truly restful.", "effect": "say", "tone": "cheeky", "next": "joke-reply" },
             { "id": "knife-hand-in", "text": "Here it is. Can you mend it?", "effect": "quest-done", "tone": "yes", "next": "knife-done", "quest": "smith-knife", "requires": [{ "type": "quest", "quest": "mums-knife", "state": "active" }, { "type": "quest", "quest": "smith-knife", "state": "none" }] },
-            { "id": "knife-hand-in-old", "text": "Here is the knife.", "effect": "quest-done", "tone": "yes", "next": "knife-done", "quest": "smith-knife", "requires": [{ "type": "quest", "quest": "smith-knife", "state": "active" }] },
             { "id": "knife-back", "text": "Later, smith.", "effect": "end", "tone": "no" }
+          ]
+        },
+        {
+          "id": "knife-old",
+          "line": "Your mother's knife, is it? Chipped, I hear. Let me see what the iron says.",
+          "choices": [
+            { "id": "knife-old-filler-ask", "text": "How did it get chipped?", "effect": "say", "tone": "ask", "reply": "Your mother cuts turnips like she fights wolves. I have seen it." },
+            { "id": "knife-old-joke", "text": "Fire, soot and noise. Truly restful.", "effect": "say", "tone": "cheeky", "next": "joke-reply" },
+            { "id": "knife-hand-in-old", "text": "Here is the knife.", "effect": "quest-done", "tone": "yes", "next": "knife-done", "quest": "smith-knife", "requires": [{ "type": "quest", "quest": "smith-knife", "state": "active" }] },
+            { "id": "knife-old-back", "text": "Later, smith.", "effect": "end", "tone": "no" }
           ]
         },
         {
           "id": "knife-done",
           "line": "There. Sharper than the day it was forged. Back to your mother with it; the fee is her thanks.",
           "choices": [
+            { "id": "knife-done-filler-ask", "text": "Her gratitude? Is that all you charge?", "effect": "say", "tone": "ask", "reply": "From your mother, aye. She feeds me when the fire is low." },
+            { "id": "knife-done-filler-cheeky", "text": "Sharper than me, then.", "effect": "say", "tone": "cheeky", "reply": "Most things in this forge are." },
+            { "id": "knife-done-filler-yes", "text": "It looks as good as new.", "effect": "say", "tone": "yes", "reply": "Better. New ones never had a smith like me." },
             { "id": "knife-done-back", "text": "Mum will be glad.", "effect": "end", "tone": "no" }
           ]
         },
@@ -3276,6 +3320,8 @@
           "id": "joke-reply",
           "line": "Restful, aye. Wait until I light the second fire.",
           "choices": [
+            { "id": "joke-reply-filler-ask", "text": "Why a second fire?", "effect": "say", "tone": "ask", "reply": "One for the iron, one for my tea. Both matter." },
+            { "id": "joke-reply-filler-cheeky", "text": "I could nap right here.", "effect": "say", "tone": "cheeky", "reply": "Many have tried. The hammer wakes them all." },
             { "id": "joke-more", "text": "Back to business, then.", "effect": "say", "tone": "yes" },
             { "id": "joke-back", "text": "I will wait outside.", "effect": "end", "tone": "no" }
           ]
@@ -3284,13 +3330,16 @@
           "id": "done",
           "line": "Back again? That edge will outlast us both. Mind your fingers with it.",
           "choices": [
+            { "id": "done-filler-ask", "text": "Do you mend anything else?", "effect": "say", "tone": "ask", "reply": "Pots, hinges, ploughs. Bring me something broken some day." },
+            { "id": "done-filler-cheeky", "text": "My fingers are very attached to me.", "effect": "say", "tone": "cheeky", "reply": "Keep them so. I am a smith, not a healer." },
+            { "id": "done-filler-yes", "text": "Fine work, smith.", "effect": "say", "tone": "yes", "reply": "I know. But it is nice to hear." },
             { "id": "done-bye", "text": "Good day, smith.", "effect": "end", "tone": "no" }
           ]
         }
       ],
       "openings": [
         { "node": "knife", "requires": [{ "type": "quest", "quest": "mums-knife", "state": "active" }, { "type": "quest", "quest": "smith-knife", "state": "none" }] },
-        { "node": "knife", "requires": [{ "type": "quest", "quest": "smith-knife", "state": "active" }] },
+        { "node": "knife-old", "requires": [{ "type": "quest", "quest": "smith-knife", "state": "active" }] },
         { "node": "done", "requires": [{ "type": "quest", "quest": "smith-knife", "state": "done" }] }
       ]
     },
@@ -3301,6 +3350,8 @@
       "line": "There you are, child! The market is slow today, and my feet are tired.",
       "choices": [
         { "id": "market", "text": "How is the market today?", "effect": "say", "tone": "ask", "next": "market" },
+        { "id": "first-filler-cheeky", "text": "Tired feet? You sit all day.", "effect": "say", "tone": "cheeky", "reply": "Sitting is hard work when nobody buys, child." },
+        { "id": "first-filler-yes", "text": "I hope trade picks up, Dad.", "effect": "say", "tone": "yes", "reply": "So do I, child. So does your mother's purse." },
         { "id": "bye", "text": "Good day, Dad.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
@@ -3308,6 +3359,8 @@
           "id": "market",
           "line": "Slow as honey in winter. Folk count each copper twice before they spend it.",
           "choices": [
+            { "id": "market-filler-ask", "text": "What sells best?", "effect": "say", "tone": "ask", "reply": "Whatever I have just run out of, child. Always." },
+            { "id": "market-filler-cheeky", "text": "I count mine three times.", "effect": "say", "tone": "cheeky", "reply": "Then trade is in your blood, child." },
             { "id": "market-more", "text": "One more thing, Dad.", "effect": "say", "tone": "yes" },
             { "id": "market-back", "text": "Good luck, Dad.", "effect": "end", "tone": "no" }
           ]
@@ -3317,9 +3370,19 @@
           "line": "There you are, child! Is that bread I smell? Did your mother send something?",
           "choices": [
             { "id": "bread-market", "text": "How is the market today?", "effect": "say", "tone": "ask", "next": "market" },
+            { "id": "bread-filler-cheeky", "text": "Bread? I smell nothing at all.", "effect": "say", "tone": "cheeky", "reply": "Then your nose is as sleepy as my customers, child." },
             { "id": "loaf-hand-in", "text": "Mum sent this loaf for you.", "effect": "quest-done", "tone": "yes", "next": "loaf-done", "quest": "dads-loaf", "requires": [{ "type": "quest", "quest": "mums-knife", "state": "done" }, { "type": "quest", "quest": "dads-loaf", "state": "none" }] },
-            { "id": "loaf-hand-in-old", "text": "Here is the loaf.", "effect": "quest-done", "tone": "yes", "next": "loaf-done", "quest": "dads-loaf", "requires": [{ "type": "quest", "quest": "dads-loaf", "state": "active" }] },
             { "id": "bread-bye", "text": "Good day, Dad.", "effect": "end", "tone": "no" }
+          ]
+        },
+        {
+          "id": "bread-old",
+          "line": "There you are, child! Is that bread I smell? Did your mother send something?",
+          "choices": [
+            { "id": "bread-old-market", "text": "How is the market today?", "effect": "say", "tone": "ask", "next": "market" },
+            { "id": "bread-old-filler-cheeky", "text": "Bread? I smell nothing at all.", "effect": "say", "tone": "cheeky", "reply": "Then your nose is as sleepy as my customers, child." },
+            { "id": "loaf-hand-in-old", "text": "Here is the loaf.", "effect": "quest-done", "tone": "yes", "next": "loaf-done", "quest": "dads-loaf", "requires": [{ "type": "quest", "quest": "dads-loaf", "state": "active" }] },
+            { "id": "bread-old-bye", "text": "Good day, Dad.", "effect": "end", "tone": "no" }
           ]
         },
         {
@@ -3328,6 +3391,7 @@
           "choices": [
             { "id": "loaf-done-ask", "text": "How do I chase them out?", "effect": "say", "tone": "ask", "next": "store" },
             { "id": "loaf-done-joke", "text": "Bread in, rats out. A fair trade.", "effect": "say", "tone": "cheeky", "next": "joke" },
+            { "id": "loaf-done-filler-yes", "text": "Rats do not scare me.", "effect": "say", "tone": "yes", "reply": "Good. My flour is scared enough for us both." },
             { "id": "loaf-done-back", "text": "Consider them chased.", "effect": "end", "tone": "no" }
           ]
         },
@@ -3336,6 +3400,8 @@
           "line": "Fair as any trade on this square, child. Now go, before they start on the sacks.",
           "choices": [
             { "id": "joke-ask", "text": "How do I chase them out?", "effect": "say", "tone": "ask", "next": "store" },
+            { "id": "joke-filler-cheeky", "text": "Charge the rats rent instead.", "effect": "say", "tone": "cheeky", "reply": "I tried. They never have a copper on them." },
+            { "id": "joke-filler-yes", "text": "The sacks are safe with me.", "effect": "say", "tone": "yes", "reply": "I will hold you to that, child." },
             { "id": "joke-bye", "text": "Going, going.", "effect": "end", "tone": "no" }
           ]
         },
@@ -3343,6 +3409,9 @@
           "id": "store",
           "line": "The pitchfork is by the storehouse door. Hold it, drive the rats out, fork the hay to the wall. Rest on the hay after, if you are tired.",
           "choices": [
+            { "id": "store-filler-ask", "text": "Why the hay to the wall?", "effect": "say", "tone": "ask", "reply": "So the floor dries, child, and the rats lose their beds." },
+            { "id": "store-filler-cheeky", "text": "A nap on the hay is my favourite part.", "effect": "say", "tone": "cheeky", "reply": "Rats first, child. Then the hay is yours." },
+            { "id": "store-filler-yes", "text": "Pitchfork, rats, hay. Simple enough.", "effect": "say", "tone": "yes", "reply": "Simple, aye. Mind the pointy end." },
             { "id": "store-back", "text": "On my way, Dad.", "effect": "end", "tone": "no" }
           ]
         },
@@ -3351,13 +3420,15 @@
           "line": "Back again, child? The storehouse is far south down the lane, and the pitchfork is by its door.",
           "choices": [
             { "id": "work", "text": "Remind me what to do.", "effect": "say", "tone": "ask", "next": "store" },
+            { "id": "job-filler-cheeky", "text": "I missed you, Dad. And your stall.", "effect": "say", "tone": "cheeky", "reply": "The stall missed you too. It has nobody else to talk to." },
+            { "id": "job-filler-yes", "text": "Your storehouse is in good hands.", "effect": "say", "tone": "yes", "reply": "Two of them, and one pitchfork. Mind both, child." },
             { "id": "job-bye", "text": "Going, Dad.", "effect": "end", "tone": "no" }
           ]
         }
       ],
       "openings": [
         { "node": "bread", "requires": [{ "type": "quest", "quest": "mums-knife", "state": "done" }, { "type": "quest", "quest": "dads-loaf", "state": "none" }] },
-        { "node": "bread", "requires": [{ "type": "quest", "quest": "dads-loaf", "state": "active" }] },
+        { "node": "bread-old", "requires": [{ "type": "quest", "quest": "dads-loaf", "state": "active" }] },
         { "node": "job", "requires": [{ "type": "quest", "quest": "dads-loaf", "state": "done" }] }
       ]
     },
@@ -3377,6 +3448,8 @@
           "id": "across",
           "line": "A bigger village with a temple and a market. Safe, I hope. Our island has burned.",
           "choices": [
+            { "id": "across-filler-ask", "text": "Will we come back here?", "effect": "say", "tone": "ask", "reply": "Some day, when the smoke clears. Not tonight." },
+            { "id": "across-filler-cheeky", "text": "A temple? I had better behave.", "effect": "say", "tone": "cheeky", "reply": "Behave in the boat first. Sit still." },
             { "id": "across-back", "text": "I see.", "effect": "say", "tone": "yes" },
             { "id": "across-bye", "text": "Give me a moment.", "effect": "end", "tone": "no" }
           ]
@@ -3385,6 +3458,8 @@
           "id": "joke-reply",
           "line": "Hush. Sound carries over water, and soldiers have ears.",
           "choices": [
+            { "id": "joke-reply-filler-ask", "text": "How far does sound carry?", "effect": "say", "tone": "ask", "reply": "Far enough to bring them down on us. Keep it low." },
+            { "id": "joke-reply-filler-cheeky", "text": "Then I will row and you talk.", "effect": "say", "tone": "cheeky", "reply": "You would row us in circles. Sit down." },
             { "id": "joke-back", "text": "Then I will whisper.", "effect": "say", "tone": "yes" },
             { "id": "joke-bye", "text": "Give me a moment.", "effect": "end", "tone": "no" }
           ]
@@ -3398,13 +3473,20 @@
       "line": "Sit a while, child. The sea never tires of looking at us.",
       "choices": [
         { "id": "ask", "text": "Anything new?", "effect": "say", "tone": "ask", "next": "news" },
+        { "id": "first-filler-cheeky", "text": "I bet it blinks when we are not looking.", "effect": "say", "tone": "cheeky", "reply": "Only at night, child, and then it snores." },
+        { "id": "first-filler-yes", "text": "It is a lovely view.", "effect": "say", "tone": "yes", "reply": "It is. I have looked at it for seventy years and it still surprises me." },
         { "id": "bye", "text": "Good day.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
           "id": "news",
           "line": "Every spring it brings something new to the shore. Mostly weeds.",
-          "choices": [{ "id": "back", "text": "Thanks.", "effect": "end", "tone": "no" }]
+          "choices": [
+            { "id": "news-filler-ask", "text": "What was the best thing it brought?", "effect": "say", "tone": "ask", "reply": "A barrel of apples, the year I was wed. We ate them for a month." },
+            { "id": "news-filler-cheeky", "text": "The sea should take up gardening.", "effect": "say", "tone": "cheeky", "reply": "It has, child. It just has poor taste in plants." },
+            { "id": "news-filler-yes", "text": "I will keep an eye on the shore.", "effect": "say", "tone": "yes", "reply": "Good. Young eyes see more than mine." },
+            { "id": "back", "text": "Thanks.", "effect": "end", "tone": "no" }
+          ]
         }
       ]
     },
@@ -3415,13 +3497,20 @@
       "line": "Nothing biting today. Nothing ever bites on the day you come to look.",
       "choices": [
         { "id": "ask", "text": "Anything new?", "effect": "say", "tone": "ask", "next": "news" },
+        { "id": "first-filler-cheeky", "text": "Maybe the fish are shy.", "effect": "say", "tone": "cheeky", "reply": "Shy? They are laughing at me under the water." },
+        { "id": "first-filler-yes", "text": "I will keep quiet, then.", "effect": "say", "tone": "yes", "reply": "Too late. They heard you coming." },
         { "id": "bye", "text": "Good day.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
           "id": "news",
           "line": "The ferryman rows to the big island. I stay with my own water.",
-          "choices": [{ "id": "back", "text": "Thanks.", "effect": "end", "tone": "no" }]
+          "choices": [
+            { "id": "news-filler-ask", "text": "What is on the big island?", "effect": "say", "tone": "ask", "reply": "More people, more noise, fewer fish. I have heard enough." },
+            { "id": "news-filler-cheeky", "text": "Your water does not seem to like you.", "effect": "say", "tone": "cheeky", "reply": "It likes me fine. It is the fish who hold a grudge." },
+            { "id": "news-filler-yes", "text": "Good luck with the next cast.", "effect": "say", "tone": "yes", "reply": "Luck has nothing to do with it. Patience does, and I am out of it." },
+            { "id": "back", "text": "Thanks.", "effect": "end", "tone": "no" }
+          ]
         }
       ]
     },
@@ -3432,13 +3521,20 @@
       "line": "Mum's loaves are good. Mine are better, but do not tell her.",
       "choices": [
         { "id": "ask", "text": "Anything new?", "effect": "say", "tone": "ask", "next": "news" },
+        { "id": "first-filler-cheeky", "text": "Too late. I am telling her tonight.", "effect": "say", "tone": "cheeky", "reply": "Then I will tell her who ate her honey cake." },
+        { "id": "first-filler-yes", "text": "Your secret is safe with me.", "effect": "say", "tone": "yes", "reply": "Good. A warm roll for you some day, then." },
         { "id": "bye", "text": "Good day.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
           "id": "news",
           "line": "Flour, water, patience. Mostly patience.",
-          "choices": [{ "id": "back", "text": "Thanks.", "effect": "end", "tone": "no" }]
+          "choices": [
+            { "id": "news-filler-ask", "text": "Why so much patience?", "effect": "say", "tone": "ask", "reply": "Dough rises when it pleases, not when I do." },
+            { "id": "news-filler-cheeky", "text": "I have no patience. I will skip that part.", "effect": "say", "tone": "cheeky", "reply": "Then you get flat bread. Many do." },
+            { "id": "news-filler-yes", "text": "Sounds like honest work.", "effect": "say", "tone": "yes", "reply": "Honest and early. I rise before the roosters." },
+            { "id": "back", "text": "Thanks.", "effect": "end", "tone": "no" }
+          ]
         }
       ]
     },
@@ -3449,13 +3545,20 @@
       "line": "Mind the beds, dear. They look like weeds, and they are, but they are my weeds.",
       "choices": [
         { "id": "ask", "text": "Anything new?", "effect": "say", "tone": "ask", "next": "news" },
+        { "id": "first-filler-cheeky", "text": "Lovely weeds. Very well kept.", "effect": "say", "tone": "cheeky", "reply": "Thank you, dear. Nobody else ever notices." },
+        { "id": "first-filler-yes", "text": "I will step around them.", "effect": "say", "tone": "yes", "reply": "Good. The nettles do not forgive." },
         { "id": "bye", "text": "Good day.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
           "id": "news",
           "line": "Berries by the thicket are free, if you can get past the thorns.",
-          "choices": [{ "id": "back", "text": "Thanks.", "effect": "end", "tone": "no" }]
+          "choices": [
+            { "id": "news-filler-ask", "text": "Are the berries sweet?", "effect": "say", "tone": "ask", "reply": "Sweet as honey, once you pick the thorns out of your hands." },
+            { "id": "news-filler-cheeky", "text": "Free berries. There must be a catch.", "effect": "say", "tone": "cheeky", "reply": "The thorns, dear. I just told you." },
+            { "id": "news-filler-yes", "text": "I will try my luck with them.", "effect": "say", "tone": "yes", "reply": "Take gloves. Or take your time." },
+            { "id": "back", "text": "Thanks.", "effect": "end", "tone": "no" }
+          ]
         }
       ]
     },
@@ -3466,13 +3569,20 @@
       "line": "The cart has a wobbly wheel and I have a wobbly back. We understand each other.",
       "choices": [
         { "id": "ask", "text": "Anything new?", "effect": "say", "tone": "ask", "next": "news" },
+        { "id": "first-filler-cheeky", "text": "I wonder which of you pulls the other.", "effect": "say", "tone": "cheeky", "reply": "Depends on the day. Today the cart is winning." },
+        { "id": "first-filler-yes", "text": "I hope you both mend soon.", "effect": "say", "tone": "yes", "reply": "The wheel might. My back has given up hoping." },
         { "id": "bye", "text": "Good day.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
           "id": "news",
           "line": "The roads here are short. I make up for it by complaining.",
-          "choices": [{ "id": "back", "text": "Thanks.", "effect": "end", "tone": "no" }]
+          "choices": [
+            { "id": "news-filler-ask", "text": "What do you complain about most?", "effect": "say", "tone": "ask", "reply": "The roads, the weather, the wheel. In that order." },
+            { "id": "news-filler-cheeky", "text": "You do seem good at it.", "effect": "say", "tone": "cheeky", "reply": "Years of practice. I could teach you, but you would only complain." },
+            { "id": "news-filler-yes", "text": "Short roads suit me fine.", "effect": "say", "tone": "yes", "reply": "Wait until you carry a load. Then they grow." },
+            { "id": "back", "text": "Thanks.", "effect": "end", "tone": "no" }
+          ]
         }
       ]
     },
@@ -3483,18 +3593,30 @@
       "line": "Dad's turnips are the best on the island. Also the only ones.",
       "choices": [
         { "id": "ask", "text": "Anything new?", "effect": "say", "tone": "ask", "next": "news" },
+        { "id": "first-filler-cheeky", "text": "Best by default. Still counts.", "effect": "say", "tone": "cheeky", "reply": "That is what I tell the turnips." },
+        { "id": "first-filler-yes", "text": "They do look very healthy.", "effect": "say", "tone": "yes", "reply": "They should. I talk to them every morning." },
         { "id": "bye", "text": "Good day.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
           "id": "news",
           "line": "Nothing new. Turnips grow, and I watch them do it.",
-          "choices": [{ "id": "back", "text": "I will let you watch.", "effect": "end", "tone": "no" }]
+          "choices": [
+            { "id": "news-filler-ask", "text": "How fast do they grow?", "effect": "say", "tone": "ask", "reply": "Slower when you watch. That is the trick of it." },
+            { "id": "news-filler-cheeky", "text": "Riveting work, Cob.", "effect": "say", "tone": "cheeky", "reply": "Someone has to do it. The turnips insist." },
+            { "id": "news-filler-yes", "text": "I could watch with you a while.", "effect": "say", "tone": "yes", "reply": "Pull up a sack. Do not blink, you might miss one." },
+            { "id": "back", "text": "I will let you watch.", "effect": "end", "tone": "no" }
+          ]
         },
         {
           "id": "rats",
           "line": "Off to the storehouse? That is where the rats got at the flour. I keep well away.",
-          "choices": [{ "id": "rats-bye", "text": "Wish me luck.", "effect": "end", "tone": "no" }]
+          "choices": [
+            { "id": "rats-filler-ask", "text": "Why do you keep away?", "effect": "say", "tone": "ask", "reply": "One bit my boot once. I still have the boot. Mostly." },
+            { "id": "rats-filler-cheeky", "text": "A grown man, afraid of rats.", "effect": "say", "tone": "cheeky", "reply": "Afraid? No. Sensible. There is a difference." },
+            { "id": "rats-filler-yes", "text": "I will bring you news of the flour.", "effect": "say", "tone": "yes", "reply": "Bring it from a distance. I am fond of my boots." },
+            { "id": "rats-bye", "text": "Wish me luck.", "effect": "end", "tone": "no" }
+          ]
         }
       ],
       "openings": [
@@ -3508,13 +3630,20 @@
       "line": "Fine day for the water, and for doing nothing at all. The fish agree with me.",
       "choices": [
         { "id": "ask", "text": "Anything new?", "effect": "say", "tone": "ask", "next": "news" },
+        { "id": "first-filler-cheeky", "text": "Doing nothing. I am good at that too.", "effect": "say", "tone": "cheeky", "reply": "Only if you do it properly. No fidgeting." },
+        { "id": "first-filler-yes", "text": "It is a fine day indeed.", "effect": "say", "tone": "yes", "reply": "The finest. Tomorrow I may even row." },
         { "id": "bye", "text": "Good day.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
           "id": "news",
           "line": "The fish are sulking and the wind is lazy. I rest my oars, and so should you.",
-          "choices": [{ "id": "back", "text": "Thanks.", "effect": "end", "tone": "no" }]
+          "choices": [
+            { "id": "news-filler-ask", "text": "Why are the fish sulking?", "effect": "say", "tone": "ask", "reply": "I told one it was small. Word gets around." },
+            { "id": "news-filler-cheeky", "text": "A sleepy wind and a sleepy ferryman.", "effect": "say", "tone": "cheeky", "reply": "We get along famously." },
+            { "id": "news-filler-yes", "text": "Resting sounds like a fine idea.", "effect": "say", "tone": "yes", "reply": "It is the only idea I have had all week." },
+            { "id": "back", "text": "Thanks.", "effect": "end", "tone": "no" }
+          ]
         }
       ]
     },
@@ -3525,6 +3654,8 @@
       "line": "Down, down! The dock burned, but my boat is safe. Keep your voice low.",
       "choices": [
         { "id": "where", "text": "Where is the boat?", "effect": "say", "tone": "ask", "next": "where" },
+        { "id": "first-filler-cheeky", "text": "Safe boat, burned dock. Half good news.", "effect": "say", "tone": "cheeky", "reply": "Half is more than most got tonight." },
+        { "id": "first-filler-yes", "text": "Low voice. Understood.", "effect": "say", "tone": "yes", "reply": "Lower still. Whisper." },
         { "id": "bye", "text": "I will go and find it.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
@@ -3533,6 +3664,8 @@
           "line": "In the little cove just south of the dock, behind the bushes. There is a gap in them. Look for it.",
           "choices": [
             { "id": "soldier", "text": "What about the soldier?", "effect": "say", "tone": "ask", "next": "soldier" },
+            { "id": "where-filler-cheeky", "text": "A gap in the bushes. Very secret.", "effect": "say", "tone": "cheeky", "reply": "Secret enough that the soldiers missed it. So far." },
+            { "id": "where-filler-yes", "text": "You kept the boat hidden well.", "effect": "say", "tone": "yes", "reply": "I have hidden it from tax men for years. Soldiers are easier." },
             { "id": "where-back", "text": "Behind the bushes. Got it.", "effect": "end", "tone": "no" }
           ]
         },
@@ -3540,6 +3673,9 @@
           "id": "soldier",
           "line": "One soldier stands on the beach, in the narrow neck. You must put him down first. I will wait in the boat.",
           "choices": [
+            { "id": "soldier-filler-ask", "text": "Is he alone?", "effect": "say", "tone": "ask", "reply": "Alone, but armed. Do not let him call for help." },
+            { "id": "soldier-filler-cheeky", "text": "Row him away instead. Far away.", "effect": "say", "tone": "cheeky", "reply": "He would not fit in the boat with his armour on." },
+            { "id": "soldier-filler-yes", "text": "Wait in the boat. Keep it ready.", "effect": "say", "tone": "yes", "reply": "Ready as it ever was. Go carefully." },
             { "id": "soldier-back", "text": "I will deal with him.", "effect": "end", "tone": "no" }
           ]
         }
@@ -3552,6 +3688,8 @@
       "line": "Get down! Soldiers are everywhere, and they kill on sight. Hide behind this cart!",
       "choices": [
         { "id": "past", "text": "How do I get past them?", "effect": "say", "tone": "ask", "next": "past" },
+        { "id": "first-filler-cheeky", "text": "This cart is not big enough for two.", "effect": "say", "tone": "cheeky", "reply": "It will have to be. Pull your elbows in and breathe quieter." },
+        { "id": "first-filler-yes", "text": "I am down. I am hiding.", "effect": "say", "tone": "yes", "reply": "Lower. Your head shows over the wheel." },
         { "id": "bye", "text": "I will keep low.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
@@ -3560,6 +3698,7 @@
           "line": "Sneak. Soldiers have sharp eyes, but a quiet step slips by. I will teach you, free.",
           "choices": [
             { "id": "who", "text": "Who are they?", "effect": "say", "tone": "ask", "next": "who" },
+            { "id": "past-filler-cheeky", "text": "Sneaking? I tiptoe past Mum every night.", "effect": "say", "tone": "cheeky", "reply": "Mum does not carry a sword. Mostly." },
             { "id": "teach-sneaking", "text": "Teach me to sneak.", "effect": "teach", "tone": "yes", "lesson": "sneaking", "price": 0, "next": "taught-sneaking" },
             { "id": "past-back", "text": "I will manage alone.", "effect": "end", "tone": "no" }
           ]
@@ -3569,6 +3708,8 @@
           "line": "I do not know. They burned the village and kill anyone they see. Stay out of sight.",
           "choices": [
             { "id": "who-more", "text": "And how do I get past?", "effect": "say", "tone": "ask", "next": "past" },
+            { "id": "who-filler-cheeky", "text": "Rude guests, then.", "effect": "say", "tone": "cheeky", "reply": "Jokes later. Now keep your head down." },
+            { "id": "who-filler-yes", "text": "I will stay quiet.", "effect": "say", "tone": "yes", "reply": "Quieter than that. Whisper, if you must." },
             { "id": "who-back", "text": "Then I will hide.", "effect": "end", "tone": "no" }
           ]
         },
@@ -3576,6 +3717,9 @@
           "id": "taught-sneaking",
           "line": "Press C, or tap the sneak button. Keep behind the guards, wait where they look, then pass behind them.",
           "choices": [
+            { "id": "taught-sneaking-filler-ask", "text": "What if they turn around?", "effect": "say", "tone": "ask", "reply": "Then you stop and hold still. Better yet, do not be there." },
+            { "id": "taught-sneaking-filler-cheeky", "text": "Sneaking is just walking, but rude.", "effect": "say", "tone": "cheeky", "reply": "Rude keeps you alive tonight." },
+            { "id": "taught-sneaking-filler-yes", "text": "Let me try it here first.", "effect": "say", "tone": "yes", "reply": "Here, behind the cart? Fine. Now do it out there." },
             { "id": "taught-bye", "text": "Behind them. Understood.", "effect": "end", "tone": "no" }
           ]
         },
@@ -3583,6 +3727,9 @@
           "id": "taught",
           "line": "Still here? Keep low, and keep behind them.",
           "choices": [
+            { "id": "taught-filler-ask", "text": "Will you be all right, Cob?", "effect": "say", "tone": "ask", "reply": "Me? I have hidden from my own chores for years. I will manage." },
+            { "id": "taught-filler-cheeky", "text": "I was hoping for a second lesson.", "effect": "say", "tone": "cheeky", "reply": "The second lesson is: go. Quietly." },
+            { "id": "taught-filler-yes", "text": "Low and behind. I remember.", "effect": "say", "tone": "yes", "reply": "Good. Then stop talking to me and use it." },
             { "id": "taught-go", "text": "Going. Stay hidden, Cob.", "effect": "end", "tone": "no" }
           ]
         }
@@ -3598,6 +3745,8 @@
       "line": "Hush, child. The ferryman ran for the dock: east along the high street, then down the thicket path. Guards stand on the way.",
       "choices": [
         { "id": "ask", "text": "How many guards?", "effect": "say", "tone": "ask", "next": "guards" },
+        { "id": "first-filler-cheeky", "text": "You are not hiding very well, Granny.", "effect": "say", "tone": "cheeky", "reply": "I am a granny, child. Soldiers never look twice at a granny." },
+        { "id": "first-filler-yes", "text": "East, then the thicket path.", "effect": "say", "tone": "yes", "reply": "Yes. And quietly, or they will hear you." },
         { "id": "bye", "text": "Thank you, Granny. Stay hidden.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
@@ -3605,6 +3754,9 @@
           "id": "guards",
           "line": "I saw two from the window. Keep behind them and be quiet.",
           "choices": [
+            { "id": "guards-filler-ask", "text": "Are there only two?", "effect": "say", "tone": "ask", "reply": "Two I saw. The dark hides the rest, child." },
+            { "id": "guards-filler-cheeky", "text": "Two guards and me. Poor guards.", "effect": "say", "tone": "cheeky", "reply": "Brave words, child. Keep them behind your teeth." },
+            { "id": "guards-filler-yes", "text": "Behind them, and quiet.", "effect": "say", "tone": "yes", "reply": "That is right. Like a mouse past the cat." },
             { "id": "guards-back", "text": "Thank you.", "effect": "end", "tone": "no" }
           ]
         }
@@ -3643,6 +3795,8 @@
       "line": "Shh! Keep your voice down. Soldiers are out there.",
       "choices": [
         { "id": "what", "text": "What happened here?", "effect": "say", "tone": "ask", "next": "what" },
+        { "id": "first-filler-cheeky", "text": "Hiding in a storehouse? Very brave.", "effect": "say", "tone": "cheeky", "reply": "Brave is for soldiers. I prefer breathing." },
+        { "id": "first-filler-yes", "text": "I will keep my voice down.", "effect": "say", "tone": "yes", "reply": "Good. Even the hay rustles too loud tonight." },
         { "id": "bye", "text": "I will go home, carefully.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
@@ -3650,6 +3804,9 @@
           "id": "what",
           "line": "The village burned. I hid in the storehouse and have not dared to leave. Go home, but go carefully.",
           "choices": [
+            { "id": "what-filler-ask", "text": "Did anyone else get away?", "effect": "say", "tone": "ask", "reply": "Some ran for the dock. I do not know who made it." },
+            { "id": "what-filler-cheeky", "text": "And I slept through all of it.", "effect": "say", "tone": "cheeky", "reply": "You snored through it. I nearly gave us away to stop you." },
+            { "id": "what-filler-yes", "text": "I am glad you are safe, Hobb.", "effect": "say", "tone": "yes", "reply": "Safe is a big word. Alive will do." },
             { "id": "what-back", "text": "I will be careful.", "effect": "end", "tone": "no" }
           ]
         },
@@ -3658,6 +3815,8 @@
           "line": "You came in half dead and dropped on the hay. Go carefully this time.",
           "choices": [
             { "id": "wake-what", "text": "What happened here?", "effect": "say", "tone": "ask", "next": "what" },
+            { "id": "wake-filler-cheeky", "text": "The hay was very comfortable.", "effect": "say", "tone": "cheeky", "reply": "Do not get used to it. Soldiers know about hay too." },
+            { "id": "wake-filler-yes", "text": "Next time I will duck.", "effect": "say", "tone": "yes", "reply": "Duck sooner, then. And lower." },
             { "id": "wake-bye", "text": "I will go home, carefully.", "effect": "end", "tone": "no" }
           ]
         }
