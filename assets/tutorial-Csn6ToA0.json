@@ -1,6 +1,110 @@
 {
   "format": 1,
   "entries": {
+    "tutorial.ambush-aim.awake.guide": {
+      "en": "He saw you. Get away, then sneak back.",
+      "text": "Zauważył cię. Odejdź i wróć po cichu."
+    },
+    "tutorial.ambush-aim.gone.guide": {
+      "en": "Step back. He returns to his post.",
+      "text": "Cofnij się. Wraca na swój posterunek."
+    },
+    "tutorial.ambush-aim.guide": {
+      "en": "Stay low. Click the soldier.",
+      "text": "Nie prostuj się. Kliknij żołnierza."
+    },
+    "tutorial.ambush-aim.remind": {
+      "en": "You were to strike the soldier from behind.",
+      "text": "{g:Miałeś|Miałaś} uderzyć żołnierza od tyłu."
+    },
+    "tutorial.ambush-aim.touchGuide": {
+      "en": "Stay low. Tap the soldier.",
+      "text": "Nie prostuj się. Stuknij żołnierza."
+    },
+    "tutorial.ambush-aim.upright.guide": {
+      "en": "Press C to sneak.",
+      "text": "Wciśnij C, by się skradać."
+    },
+    "tutorial.ambush-aim.upright.touchGuide": {
+      "en": "Tap the sneak button.",
+      "text": "Stuknij przycisk skradania."
+    },
+    "tutorial.ambush-sneak.awake.guide": {
+      "en": "He saw you. Get away, then sneak back.",
+      "text": "Zauważył cię. Odejdź i wróć po cichu."
+    },
+    "tutorial.ambush-sneak.gone.guide": {
+      "en": "Step back. He returns to his post.",
+      "text": "Cofnij się. Wraca na swój posterunek."
+    },
+    "tutorial.ambush-sneak.guide": {
+      "en": "Press C to sneak.",
+      "text": "Wciśnij C, by się skradać."
+    },
+    "tutorial.ambush-sneak.remind": {
+      "en": "You were to strike the soldier from behind.",
+      "text": "{g:Miałeś|Miałaś} uderzyć żołnierza od tyłu."
+    },
+    "tutorial.ambush-sneak.touchGuide": {
+      "en": "Tap the sneak button.",
+      "text": "Stuknij przycisk skradania."
+    },
+    "tutorial.ambush-strike.awake.guide": {
+      "en": "He saw you. Get away, then sneak back.",
+      "text": "Zauważył cię. Odejdź i wróć po cichu."
+    },
+    "tutorial.ambush-strike.gone.guide": {
+      "en": "Step back. He returns to his post.",
+      "text": "Cofnij się. Wraca na swój posterunek."
+    },
+    "tutorial.ambush-strike.guide": {
+      "en": "Step up behind him: you strike his back.",
+      "text": "Podejdź od tyłu: uderzysz go w plecy."
+    },
+    "tutorial.ambush-strike.remind": {
+      "en": "You were to strike the soldier from behind.",
+      "text": "{g:Miałeś|Miałaś} uderzyć żołnierza od tyłu."
+    },
+    "tutorial.ambush-strike.unaimed.guide": {
+      "en": "Click the soldier first.",
+      "text": "Najpierw kliknij żołnierza."
+    },
+    "tutorial.ambush-strike.unaimed.touchGuide": {
+      "en": "Tap the soldier first.",
+      "text": "Najpierw stuknij żołnierza."
+    },
+    "tutorial.ambush-strike.upright.guide": {
+      "en": "Press C to sneak.",
+      "text": "Wciśnij C, by się skradać."
+    },
+    "tutorial.ambush-strike.upright.touchGuide": {
+      "en": "Tap the sneak button.",
+      "text": "Stuknij przycisk skradania."
+    },
+    "tutorial.ambush-walk.awake.guide": {
+      "en": "He saw you. Get away, then sneak back.",
+      "text": "Zauważył cię. Odejdź i wróć po cichu."
+    },
+    "tutorial.ambush-walk.gone.guide": {
+      "en": "Step back. He returns to his post.",
+      "text": "Cofnij się. Wraca na swój posterunek."
+    },
+    "tutorial.ambush-walk.guide": {
+      "en": "Sneak to the marked tile behind the soldier.",
+      "text": "Skradaj się na zaznaczone pole za żołnierzem."
+    },
+    "tutorial.ambush-walk.remind": {
+      "en": "You were to strike the soldier from behind.",
+      "text": "{g:Miałeś|Miałaś} uderzyć żołnierza od tyłu."
+    },
+    "tutorial.ambush-walk.upright.guide": {
+      "en": "Press C to sneak.",
+      "text": "Wciśnij C, by się skradać."
+    },
+    "tutorial.ambush-walk.upright.touchGuide": {
+      "en": "Tap the sneak button.",
+      "text": "Stuknij przycisk skradania."
+    },
     "tutorial.ask-mum.guide": {
       "en": "Talk to Mum. She has a task for you.",
       "text": "Porozmawiaj z mamą. Ma dla ciebie zadanie."
@@ -172,14 +276,17 @@
       "text": "Stuknij plecak i przeciągnij spodnie."
     },
     "tutorial.escape.guide": {
-      "en": "Sneak (C) behind a guard, click, step: 150%.",
-      "text": "Skradaj się (C) za strażnikiem, klik, krok.",
-      "draft": true
+      "en": "Sneak (C) past the soldiers to the dock.",
+      "text": "Skradaj się (C) obok żołnierzy na pomost."
     },
     "tutorial.escape.remind": {
       "en": "You were to find the ferryman at the burned dock.",
       "text": "{g:Miałeś|Miałaś} znaleźć przewoźnika przy spalonym pomoście.",
       "draft": true
+    },
+    "tutorial.escape.touchGuide": {
+      "en": "Sneak again, past the soldiers to the dock.",
+      "text": "Znów się skradaj, obok żołnierzy na pomost."
     },
     "tutorial.ferryman.guide": {
       "en": "Talk to the man in the bushes.",
