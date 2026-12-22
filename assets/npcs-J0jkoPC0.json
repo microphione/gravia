@@ -213,6 +213,22 @@
       "en": "Those rats never looked so smart.",
       "text": "Te szczury nigdy nie wyglądały tak elegancko."
     },
+    "npc.agnes.choice.jerkin-out-bye.text": {
+      "en": "Back to needle and thread.",
+      "text": "Wracam do igły i nici."
+    },
+    "npc.agnes.choice.jerkin-out-filler-cheeky.reply": {
+      "en": "They never were, child. Do not ask their opinion.",
+      "text": "Nigdy nie przepadały, dziecko. Nie pytaj ich o zdanie."
+    },
+    "npc.agnes.choice.jerkin-out-filler-cheeky.text": {
+      "en": "The rats are not keen on fashion.",
+      "text": "Szczury nie przepadają za modą."
+    },
+    "npc.agnes.choice.jerkin-out-skin.text": {
+      "en": "How did the trick with hides go?",
+      "text": "Jak to było z tym zdejmowaniem skór?"
+    },
     "npc.agnes.choice.loom-back.text": {
       "en": "Four rat hides. I will try.",
       "text": "Cztery szczurze skóry. Spróbuję."
@@ -353,6 +369,22 @@
       "en": "I trust your eye for a thread.",
       "text": "Ufam twojemu oku do nici."
     },
+    "npc.agnes.choice.silk-out-bye.text": {
+      "en": "Back to the spiders, Agnes.",
+      "text": "Wracam do pająków, Agnes."
+    },
+    "npc.agnes.choice.silk-out-filler-cheeky.reply": {
+      "en": "Then bargain harder, child, and from a distance.",
+      "text": "To targuj się twardziej, dziecko, i z daleka."
+    },
+    "npc.agnes.choice.silk-out-filler-cheeky.text": {
+      "en": "The spiders drive a hard bargain.",
+      "text": "Pająki twardo się targują."
+    },
+    "npc.agnes.choice.silk-out-skin.text": {
+      "en": "May we talk of hides instead?",
+      "text": "Możemy pomówić o skórach?"
+    },
     "npc.agnes.choice.silk-thanks-back.text": {
       "en": "A fine cap for a few bites.",
       "text": "Ładna czapka za parę ukąszeń."
@@ -485,6 +517,10 @@
       "en": "Warm enough for any winter.",
       "text": "Ciepły na każdą zimę."
     },
+    "npc.agnes.choice.thanks-silk.text": {
+      "en": "Does the loom want anything else?",
+      "text": "Krosnu trzeba czegoś jeszcze?"
+    },
     "npc.agnes.choice.work-back.text": {
       "en": "No cloth for me today.",
       "text": "Dziś nie ma dla mnie płótna."
@@ -561,6 +597,10 @@
       "en": "Four good hides. Now sew them into a jerkin at my loom: small stitches, even stitches.",
       "text": "Cztery dobre skóry. Teraz zszyj je w kaftan na moim krośnie: drobne ściegi, równe ściegi."
     },
+    "npc.agnes.node.jerkin-out.line": {
+      "en": "Come closer to the light, child. How far along is our jerkin?",
+      "text": "Podejdź do światła, dziecko. Jak postępuje nasz kaftan?"
+    },
     "npc.agnes.node.loom.line": {
       "en": "Use my loom with four rat hides in your backpack and a hide jerkin comes of them. Wear it, and bites hurt less.",
       "text": "Użyj mojego krosna z czterema szczurzymi skórami w plecaku, a wyjdzie z nich skórzany kaftan. Noś go, a ugryzienia mniej bolą."
@@ -584,6 +624,10 @@
     "npc.agnes.node.silk-after.line": {
       "en": "The new cloth is already on the loom.",
       "text": "Nowe płótno już jest na krośnie."
+    },
+    "npc.agnes.node.silk-out.line": {
+      "en": "My loom creaks with impatience, child. Did the spiders part with their silk?",
+      "text": "Krosno aż trzeszczy z niecierpliwości, dziecko. Oddały pająki swój jedwab?"
     },
     "npc.agnes.node.silk-thanks.line": {
       "en": "Soft and strong, just as I hoped. Here is a cap for your trouble.",
@@ -665,6 +709,22 @@
       "en": "A book like that belongs in a chapel.",
       "text": "Taka księga powinna być w kaplicy."
     },
+    "npc.anselm.choice.abbey-out-bye.text": {
+      "en": "Back to the abbey, brother.",
+      "text": "Wracam do opactwa, bracie."
+    },
+    "npc.anselm.choice.abbey-out-filler-cheeky.reply": {
+      "en": "Then they will not miss the book, child.",
+      "text": "Więc nie będą za nią tęsknić, dziecko."
+    },
+    "npc.anselm.choice.abbey-out-filler-cheeky.text": {
+      "en": "Goblins are slow readers, brother.",
+      "text": "Gobliny wolno czytają, bracie."
+    },
+    "npc.anselm.choice.abbey-out-other.text": {
+      "en": "May I ask about something else?",
+      "text": "Mogę zapytać o coś innego?"
+    },
     "npc.anselm.choice.abbey-thanks-back.text": {
       "en": "Good cloth for a good book.",
       "text": "Dobre sukno na dobrą księgę."
@@ -688,6 +748,10 @@
     "npc.anselm.choice.abbey-thanks-filler-cheeky.text": {
       "en": "Will this cloth make me look holy?",
       "text": "Będę w tym suknie wyglądać świątobliwie?"
+    },
+    "npc.anselm.choice.abbey-thanks-light.text": {
+      "en": "Can you read in such dim light?",
+      "text": "Da się czytać w takim półmroku?"
     },
     "npc.anselm.choice.abbey-yes-back.text": {
       "en": "With a light, and some luck.",
@@ -724,6 +788,10 @@
     "npc.anselm.choice.after-bones.text": {
       "en": "Is the barrow quiet now?",
       "text": "Czy kurhan już ucichł?"
+    },
+    "npc.anselm.choice.after-crypt.text": {
+      "en": "Is the crypt quiet now?",
+      "text": "Czy w krypcie już spokój?"
     },
     "npc.anselm.choice.after-filler-yes.reply": {
       "en": "And you to the chapel, child. The door will know your step.",
@@ -797,9 +865,17 @@
       "en": "Bones under a hill. Such cheerful work.",
       "text": "Kości pod wzgórzem. Wesołe zajęcie."
     },
+    "npc.anselm.choice.ask-cheeky-crypt.text": {
+      "en": "A captain, a crypt, a signet. A quiet afternoon.",
+      "text": "Kapitan, krypta, sygnet. Spokojne popołudnie."
+    },
     "npc.anselm.choice.ask-cheeky.text": {
       "en": "Dark, you say? I had quite missed it.",
       "text": "Ciemno, powiadasz? Jakoś mi to umknęło."
+    },
+    "npc.anselm.choice.ask-crypt.text": {
+      "en": "I will bring the signet.",
+      "text": "Przyniosę sygnet."
     },
     "npc.anselm.choice.ask-light.text": {
       "en": "Light is on its way, brother.",
@@ -885,6 +961,26 @@
       "en": "A barrow is no place to go walking.",
       "text": "Kurhan to nie miejsce na spacery."
     },
+    "npc.anselm.choice.bones-out-bye.text": {
+      "en": "Back to the barrow, brother.",
+      "text": "Wracam do kurhanu, bracie."
+    },
+    "npc.anselm.choice.bones-out-filler-cheeky.reply": {
+      "en": "So does grace, child, and it is harder to brush off.",
+      "text": "Łaska też, dziecko, i trudniej ją strzepnąć."
+    },
+    "npc.anselm.choice.bones-out-filler-cheeky.text": {
+      "en": "Bone dust gets everywhere, brother.",
+      "text": "Kościany pył włazi wszędzie, bracie."
+    },
+    "npc.anselm.choice.bones-out-other.text": {
+      "en": "May we speak of the living?",
+      "text": "Pomówimy o żywych?"
+    },
+    "npc.anselm.choice.bones-out-shaft.text": {
+      "en": "Do others wait for a prayer?",
+      "text": "Czy inni też czekają na modlitwę?"
+    },
     "npc.anselm.choice.bones-thanks-back.text": {
       "en": "Peace to them, and to you.",
       "text": "Pokój im i tobie."
@@ -892,6 +988,10 @@
     "npc.anselm.choice.bones-thanks-bye.text": {
       "en": "Rest well tonight, brother.",
       "text": "Śpij spokojnie, bracie."
+    },
+    "npc.anselm.choice.bones-thanks-crypt.text": {
+      "en": "What lies deeper still, brother?",
+      "text": "Co leży jeszcze głębiej, bracie?"
     },
     "npc.anselm.choice.bones-thanks-filler-ask.reply": {
       "en": "Before evening prayer, child. They have waited long enough.",
@@ -968,6 +1068,38 @@
     "npc.anselm.choice.chapel-filler-cheeky.text": {
       "en": "Do I at least wake to a soft pillow?",
       "text": "A poduszka przy budzeniu chociaż miękka?"
+    },
+    "npc.anselm.choice.chapel-out-abbey.text": {
+      "en": "Are all the chapel's books here?",
+      "text": "Czy są tu wszystkie księgi kaplicy?"
+    },
+    "npc.anselm.choice.chapel-out-bye.text": {
+      "en": "I will take care, brother.",
+      "text": "Będę uważać, bracie."
+    },
+    "npc.anselm.choice.chapel-out-dim.text": {
+      "en": "Could it be brighter in here?",
+      "text": "Nie mogłoby tu być jaśniej?"
+    },
+    "npc.anselm.choice.chapel-out-filler-ask.reply": {
+      "en": "I do, child, and then the night and I keep watch.",
+      "text": "Ja, dziecko, a potem noc i ja trzymamy straż."
+    },
+    "npc.anselm.choice.chapel-out-filler-ask.text": {
+      "en": "Who lights the candles at night?",
+      "text": "Kto nocą zapala świece?"
+    },
+    "npc.anselm.choice.chapel-out-filler-cheeky.reply": {
+      "en": "A fine plan, child. A place for you stays ready all the same.",
+      "text": "Dobry plan, dziecko. Miejsce dla ciebie i tak będzie czekać."
+    },
+    "npc.anselm.choice.chapel-out-filler-cheeky.text": {
+      "en": "I plan to wake up elsewhere.",
+      "text": "Zamierzam budzić się gdzie indziej."
+    },
+    "npc.anselm.choice.chapel-out-sell.text": {
+      "en": "Do you buy what I find out there?",
+      "text": "Kupisz, co znajdę po drodze?"
     },
     "npc.anselm.choice.chapel-sell.text": {
       "en": "Will you buy what the dead leave?",
@@ -1081,6 +1213,10 @@
       "en": "Until later, brother.",
       "text": "Do zobaczenia, bracie."
     },
+    "npc.anselm.choice.cheeky-yes-crypt-back.text": {
+      "en": "I will see to it.",
+      "text": "Zajmę się tym."
+    },
     "npc.anselm.choice.cheeky-yes-crypt-bye.text": {
       "en": "I leave you the quiet.",
       "text": "Zostawiam ci ciszę, bracie."
@@ -1117,6 +1253,10 @@
       "en": "Did the candles really complain?",
       "text": "Świece naprawdę się skarżyły?"
     },
+    "npc.anselm.choice.crypt-after-back.text": {
+      "en": "I see.",
+      "text": "Rozumiem."
+    },
     "npc.anselm.choice.crypt-after-bye.text": {
       "en": "May your lamps burn well.",
       "text": "Niech ci lampy jasno płoną."
@@ -1136,6 +1276,14 @@
     "npc.anselm.choice.crypt-after-filler-cheeky.text": {
       "en": "Lamps that put themselves out. Handy.",
       "text": "Lampy, co same gasną. Wygodne."
+    },
+    "npc.anselm.choice.crypt-ask.text": {
+      "en": "And below the barrow, brother?",
+      "text": "A co jest pod kurhanem, bracie?"
+    },
+    "npc.anselm.choice.crypt-back.text": {
+      "en": "Not yet, brother.",
+      "text": "Jeszcze nie, bracie."
     },
     "npc.anselm.choice.crypt-filler-ask.reply": {
       "en": "He sealed his own Watch with it, child. A man does not set that down lightly.",
@@ -1161,6 +1309,30 @@
       "en": "The Watch deserves to be remembered.",
       "text": "Straż zasługuje na pamięć."
     },
+    "npc.anselm.choice.crypt-out-bye.text": {
+      "en": "Down to the crypt, brother.",
+      "text": "Schodzę do krypty, bracie."
+    },
+    "npc.anselm.choice.crypt-out-filler-cheeky.reply": {
+      "en": "Quiet is what they have earned, child. Peace, not yet.",
+      "text": "Na ciszę zasłużyli, dziecko. Na spokój wciąż czekają."
+    },
+    "npc.anselm.choice.crypt-out-filler-cheeky.text": {
+      "en": "It is very quiet down there.",
+      "text": "Bardzo tam cicho."
+    },
+    "npc.anselm.choice.crypt-out-other.text": {
+      "en": "May I speak of other things, brother?",
+      "text": "Mogę o czymś innym, bracie?"
+    },
+    "npc.anselm.choice.crypt-out-shaft.text": {
+      "en": "What lies below the quarry, brother?",
+      "text": "Co leży pod kamieniołomem, bracie?"
+    },
+    "npc.anselm.choice.crypt-thanks-back.text": {
+      "en": "Peace to them, and to you.",
+      "text": "Pokój im i tobie."
+    },
     "npc.anselm.choice.crypt-thanks-bye.text": {
       "en": "Farewell, brother.",
       "text": "Bywaj, bracie."
@@ -1180,6 +1352,14 @@
     "npc.anselm.choice.crypt-thanks-filler-cheeky.text": {
       "en": "Potions and coins? The chapel pays well.",
       "text": "Mikstury i monety? Kaplica dobrze płaci."
+    },
+    "npc.anselm.choice.crypt-thanks-shaft.text": {
+      "en": "Who else waits for a prayer?",
+      "text": "Kto jeszcze czeka na modlitwę?"
+    },
+    "npc.anselm.choice.crypt-yes-back.text": {
+      "en": "I will go down.",
+      "text": "Zejdę na dół."
     },
     "npc.anselm.choice.crypt-yes-bye.text": {
       "en": "Pray for me, brother.",
@@ -1209,6 +1389,10 @@
       "en": "I like how still it is in here.",
       "text": "Dobrze się tu siedzi w ciszy."
     },
+    "npc.anselm.choice.hand-in-abbey-other.text": {
+      "en": "I found your psalter, brother.",
+      "text": "{g:Znalazłem|Znalazłam} twój psałterz, bracie."
+    },
     "npc.anselm.choice.hand-in-abbey.text": {
       "en": "The abbey psalter, safe and whole.",
       "text": "Psałterz z opactwa, cały i zdrowy."
@@ -1217,9 +1401,29 @@
       "en": "Five handfuls of bone dust. Grim.",
       "text": "Pięć garści kościanego pyłu. Ponura rzecz."
     },
+    "npc.anselm.choice.hand-in-crypt.text": {
+      "en": "The captain's signet, brother.",
+      "text": "Sygnet kapitana, bracie."
+    },
+    "npc.anselm.choice.hand-in-light-abbey.text": {
+      "en": "I have your two torches as well.",
+      "text": "Mam też twoje dwie pochodnie."
+    },
+    "npc.anselm.choice.hand-in-light-other.text": {
+      "en": "Here are the torches for your lamps.",
+      "text": "Oto pochodnie do kaplicy."
+    },
     "npc.anselm.choice.hand-in-light.text": {
       "en": "Two torches, as promised.",
       "text": "Dwie pochodnie, jak się umówiliśmy."
+    },
+    "npc.anselm.choice.hand-in-shaft-bones.text": {
+      "en": "I bring the foreman's board as well.",
+      "text": "Mam też tablicę nadzorcy."
+    },
+    "npc.anselm.choice.hand-in-shaft-crypt.text": {
+      "en": "And here is the foreman's board.",
+      "text": "A oto i tablica nadzorcy."
     },
     "npc.anselm.choice.hand-in-shaft.text": {
       "en": "The foreman's tally board, brother.",
@@ -1248,6 +1452,22 @@
     "npc.anselm.choice.hand-in.text": {
       "en": "A shard of the stone warden.",
       "text": "Odłamek kamiennego strażnika."
+    },
+    "npc.anselm.choice.hill-out-bye.text": {
+      "en": "Back up the hill, brother.",
+      "text": "Wracam na wzgórze, bracie."
+    },
+    "npc.anselm.choice.hill-out-filler-cheeky.reply": {
+      "en": "Stone seldom preaches, child. That is left to me.",
+      "text": "Kamień rzadko prawi kazania, dziecko. To zostaje mnie."
+    },
+    "npc.anselm.choice.hill-out-filler-cheeky.text": {
+      "en": "He is a warden of few words.",
+      "text": "Ten strażnik jest małomówny."
+    },
+    "npc.anselm.choice.hill-out-other.text": {
+      "en": "A question aside, brother?",
+      "text": "Mogę spytać o coś z innej beczki, bracie?"
     },
     "npc.anselm.choice.light-after-back.text": {
       "en": "Wand in the slot. Understood.",
@@ -1301,6 +1521,26 @@
       "en": "A lit window is a welcome sight.",
       "text": "Światło w oknie zawsze cieszy."
     },
+    "npc.anselm.choice.light-out-bye.text": {
+      "en": "Off to the stall, brother.",
+      "text": "Idę na stragan, bracie."
+    },
+    "npc.anselm.choice.light-out-filler-cheeky.reply": {
+      "en": "Then you see better than I do, child.",
+      "text": "To widzisz lepiej niż ja, dziecko."
+    },
+    "npc.anselm.choice.light-out-filler-cheeky.text": {
+      "en": "I can still see my own hand. Barely.",
+      "text": "Widzę jeszcze własną rękę. Ledwo."
+    },
+    "npc.anselm.choice.light-out-other.text": {
+      "en": "What else fills your day, brother?",
+      "text": "Co jeszcze wypełnia ci dzień, bracie?"
+    },
+    "npc.anselm.choice.light-thanks-abbey.text": {
+      "en": "Is anything else missing here?",
+      "text": "Czegoś tu jeszcze brakuje?"
+    },
     "npc.anselm.choice.light-thanks-back.text": {
       "en": "Bright and warm. My pleasure.",
       "text": "Jasno i ciepło. To dla mnie radość."
@@ -1348,6 +1588,42 @@
     "npc.anselm.choice.light-yes-filler-cheeky.text": {
       "en": "Mind you do not trip, brother.",
       "text": "Tylko się nie potknij, bracie."
+    },
+    "npc.anselm.choice.matters-after.text": {
+      "en": "Where do I go from here, brother?",
+      "text": "Dokąd mam iść dalej, bracie?"
+    },
+    "npc.anselm.choice.matters-bones.text": {
+      "en": "What moves under the ruin?",
+      "text": "Co się rusza pod ruiną?"
+    },
+    "npc.anselm.choice.matters-bye.text": {
+      "en": "I leave you in peace, brother.",
+      "text": "Zostawiam cię w spokoju, bracie."
+    },
+    "npc.anselm.choice.matters-chapel.text": {
+      "en": "Whom does the chapel serve?",
+      "text": "Komu służy kaplica?"
+    },
+    "npc.anselm.choice.matters-filler-cheeky.reply": {
+      "en": "It keeps my sermons short, child.",
+      "text": "Dzięki temu moje kazania są krótkie, dziecko."
+    },
+    "npc.anselm.choice.matters-filler-cheeky.text": {
+      "en": "This bench is rather hard.",
+      "text": "Ta ławka jest dość twarda."
+    },
+    "npc.anselm.choice.matters-filler-yes.reply": {
+      "en": "It is always open, child. That is what it is for.",
+      "text": "Zawsze są otwarte, dziecko. Po to tu są."
+    },
+    "npc.anselm.choice.matters-filler-yes.text": {
+      "en": "I am glad the door is open.",
+      "text": "Cieszę się, że drzwi otwarte."
+    },
+    "npc.anselm.choice.matters-work.text": {
+      "en": "Is there a harder task, brother?",
+      "text": "Jest jakieś trudniejsze zadanie, bracie?"
     },
     "npc.anselm.choice.offer-more-2-back.text": {
       "en": "Undercroft, light, goblins. Fine.",
@@ -1469,6 +1745,10 @@
       "en": "Light to your chapel, brother.",
       "text": "Światła w kaplicy, bracie."
     },
+    "npc.anselm.choice.offer-more-crypt-back.text": {
+      "en": "I see.",
+      "text": "Rozumiem."
+    },
     "npc.anselm.choice.offer-more-crypt-bye.text": {
       "en": "Until later, brother.",
       "text": "Do zobaczenia, bracie."
@@ -1488,6 +1768,10 @@
     "npc.anselm.choice.offer-more-crypt-filler-cheeky.text": {
       "en": "Does that iron door squeak?",
       "text": "Te żelazne drzwi skrzypią?"
+    },
+    "npc.anselm.choice.offer-more-crypt.text": {
+      "en": "Where is the way down?",
+      "text": "Którędy się tam schodzi?"
     },
     "npc.anselm.choice.offer-more-filler-ask.reply": {
       "en": "For a chapel this small, child, two is a feast.",
@@ -1525,9 +1809,37 @@
       "en": "Let me ready myself first.",
       "text": "Pozwól mi najpierw się przygotować."
     },
+    "npc.anselm.choice.offer-no-crypt.text": {
+      "en": "Let me ready myself first.",
+      "text": "Najpierw się przygotuję."
+    },
     "npc.anselm.choice.offer-no.text": {
       "en": "Not just now, brother.",
       "text": "Nie teraz, bracie."
+    },
+    "npc.anselm.choice.other-bye.text": {
+      "en": "Peace to this house, brother.",
+      "text": "Pokój temu domowi, bracie."
+    },
+    "npc.anselm.choice.other-chapel.text": {
+      "en": "What does the chapel offer me?",
+      "text": "Co daje mi kaplica?"
+    },
+    "npc.anselm.choice.other-filler-cheeky.reply": {
+      "en": "Only when the wind visits, child. I do not repeat it.",
+      "text": "Tylko gdy zajrzy wiatr, dziecko. Nie powtarzam dalej."
+    },
+    "npc.anselm.choice.other-filler-cheeky.text": {
+      "en": "Do the candles ever gossip?",
+      "text": "Czy świece czasem plotkują?"
+    },
+    "npc.anselm.choice.other-filler-yes.reply": {
+      "en": "Then sit, child. The bench asks for nothing.",
+      "text": "Więc usiądź, dziecko. Ławka o nic nie prosi."
+    },
+    "npc.anselm.choice.other-filler-yes.text": {
+      "en": "It is good to sit here a while.",
+      "text": "Dobrze tu chwilę posiedzieć."
     },
     "npc.anselm.choice.shaft-back.text": {
       "en": "Not yet, brother.",
@@ -1557,9 +1869,37 @@
       "en": "No one should be forgotten.",
       "text": "Nikt nie powinien iść w zapomnienie."
     },
+    "npc.anselm.choice.shaft-out-bones.text": {
+      "en": "Does the barrow sleep, brother?",
+      "text": "Czy kurhan śpi, bracie?"
+    },
+    "npc.anselm.choice.shaft-out-bye.text": {
+      "en": "Back to the shaft, brother.",
+      "text": "Wracam do szybu, bracie."
+    },
+    "npc.anselm.choice.shaft-out-crypt.text": {
+      "en": "What lies under the barrow?",
+      "text": "Co leży pod kurhanem?"
+    },
+    "npc.anselm.choice.shaft-out-filler-cheeky.reply": {
+      "en": "The foreman kept good ones, child. Those are what we need.",
+      "text": "Nadzorca prowadził je dobrze, dziecko. Tych nam trzeba."
+    },
+    "npc.anselm.choice.shaft-out-filler-cheeky.text": {
+      "en": "The goblins keep poor records.",
+      "text": "Gobliny marnie prowadzą rachunki."
+    },
+    "npc.anselm.choice.shaft-out-other.text": {
+      "en": "Do you have a moment, brother?",
+      "text": "Masz chwilę, bracie?"
+    },
     "npc.anselm.choice.shaft-thanks-back.text": {
       "en": "May they rest at last.",
       "text": "Niech wreszcie spoczną w pokoju."
+    },
+    "npc.anselm.choice.shaft-thanks-bones.text": {
+      "en": "Does anyone else lie restless?",
+      "text": "Czy ktoś jeszcze nie zaznał spokoju?"
     },
     "npc.anselm.choice.shaft-thanks-bye.text": {
       "en": "I leave you to your prayers.",
@@ -1609,6 +1949,10 @@
       "en": "Charm and fork. A generous trade.",
       "text": "Amulet i widły. Hojna wymiana."
     },
+    "npc.anselm.choice.thanks-shaft.text": {
+      "en": "Is there more to put right, brother?",
+      "text": "Jest jeszcze coś do naprawienia, bracie?"
+    },
     "npc.anselm.choice.work-back.text": {
       "en": "Another matter, brother.",
       "text": "Inna sprawa, bracie."
@@ -1653,6 +1997,10 @@
       "en": "Who will lay them to rest? Me?",
       "text": "Kto ich ułoży do spoczynku? Ja?"
     },
+    "npc.anselm.choice.work-offer-crypt.text": {
+      "en": "Can the Watch be laid to rest?",
+      "text": "Czy Straż może zaznać spoczynku?"
+    },
     "npc.anselm.choice.work-offer.text": {
       "en": "Shall I fetch light for the dark?",
       "text": "Mam przynieść światło w ciemność?"
@@ -1672,6 +2020,10 @@
     "npc.anselm.node.abbey-after.line": {
       "en": "The psalter lies on the chapel desk, and the brothers read from it each morning.",
       "text": "Psałterz leży na pulpicie w kaplicy, a bracia czytają z niego każdego ranka."
+    },
+    "npc.anselm.node.abbey-out.line": {
+      "en": "I have cleared the desk for the psalter, child. Did the goblins give it up?",
+      "text": "Uprzątnąłem pulpit pod psałterz, dziecko. Oddały go gobliny?"
     },
     "npc.anselm.node.abbey-thanks.line": {
       "en": "The psalter, whole! The brothers who wrote it would bless you; wear these, the cloth is good.",
@@ -1701,6 +2053,10 @@
       "en": "The barrow is quieter, and the dead rest easier.",
       "text": "Kurhan jest cichszy, a umarli spoczywają lżej."
     },
+    "npc.anselm.node.bones-out.line": {
+      "en": "The chapel ground is ready, child. Do the restless ones lie still?",
+      "text": "Ziemia kaplicy czeka, dziecko. Czy niespokojni już leżą cicho?"
+    },
     "npc.anselm.node.bones-thanks.line": {
       "en": "The dust will rest in hallowed ground. Take this cap, child, and my blessing.",
       "text": "Pył spocznie w poświęconej ziemi. Weź tę czapkę, dziecko, i moje błogosławieństwo."
@@ -1712,6 +2068,10 @@
     "npc.anselm.node.bones.line": {
       "en": "Beneath the ruin lies an old barrow, and its dead walk again. I would lay them to rest, but I need what they leave behind.",
       "text": "Pod ruiną leży stary kurhan, a jego umarli znów chodzą. Złożyłbym ich do spoczynku, lecz potrzebuję tego, co po sobie zostawiają."
+    },
+    "npc.anselm.node.chapel-out.line": {
+      "en": "Here you rest, and here you wake if you fall in the wild, child. A fall has its price, so take care.",
+      "text": "Tu odpoczywasz i tu się budzisz, gdy padniesz w głuszy, dziecko. Upadek ma swoją cenę, więc uważaj."
     },
     "npc.anselm.node.chapel.line": {
       "en": "Here you rest, and here you wake if you fall in the wild. A fall costs you, so be careful.",
@@ -1733,17 +2093,49 @@
       "en": "Cheer is welcome down there, child. Bring me five handfuls of bone dust from below the ruin on Watch Hill.",
       "text": "Wesołość jest tam mile widziana, dziecko. Przynieś mi pięć garści kościanego pyłu spod ruiny na Wzgórzu Straży."
     },
+    "npc.anselm.node.cheeky-yes-crypt.line": {
+      "en": "Quiet, child, but not empty. The iron door is in the east wall of the ruin; bring me the captain's signet.",
+      "text": "Cicho, dziecko, ale nie pusto. Żelazne drzwi są we wschodniej ścianie ruiny; przynieś mi sygnet kapitana."
+    },
     "npc.anselm.node.cheeky-yes.line": {
       "en": "The candles noticed, child. Bring me two torches; Helen sells them at her stall on the green.",
       "text": "Świece zauważyły, dziecko. Przynieś mi dwie pochodnie; Helen sprzedaje je na swoim straganie na placu."
+    },
+    "npc.anselm.node.crypt-after.line": {
+      "en": "The crypt is quiet, and the lamps may go out in their own time.",
+      "text": "W krypcie jest cicho, a lampy niech zgasną, kiedy przyjdzie ich czas."
+    },
+    "npc.anselm.node.crypt-out.line": {
+      "en": "I have opened the book at an empty page, child. What news of the captain?",
+      "text": "Otworzyłem księgę na pustej stronie, dziecko. Co z kapitanem?"
+    },
+    "npc.anselm.node.crypt-thanks.line": {
+      "en": "The Watch rests, and its names are in the book. Take these potions and coins, child, with my blessing.",
+      "text": "Straż spoczywa, a jej imiona są już w księdze. Weź te mikstury i monety, dziecko, z moim błogosławieństwem."
+    },
+    "npc.anselm.node.crypt-yes.line": {
+      "en": "The iron door is in the east wall of the ruin on Watch Hill. Bring me the captain's signet, and the Watch shall have its names.",
+      "text": "Żelazne drzwi są we wschodniej ścianie ruiny na Wzgórzu Straży. Przynieś mi sygnet kapitana, a Straż odzyska swoje imiona."
+    },
+    "npc.anselm.node.crypt.line": {
+      "en": "Under the ruin lies a crypt older than the barrow, child. The Watch was laid there with its captain, and he still wears the signet that sealed them.",
+      "text": "Pod ruiną leży krypta starsza niż kurhan, dziecko. Złożono w niej Straż wraz z kapitanem, a on wciąż nosi sygnet, którym ją zapieczętował."
     },
     "npc.anselm.node.hand-in-thanks.line": {
       "en": "A cold shard of old stone. The hill only kept its watch; take this charm, and this old fork of the keepers.",
       "text": "Zimny odłamek starego kamienia. Wzgórze tylko trzymało straż; weź ten amulet i te stare widły stróżów."
     },
+    "npc.anselm.node.hill-out.line": {
+      "en": "I watch the hill from the chapel door each night, child. Have you stood before the warden?",
+      "text": "Co noc patrzę na wzgórze z drzwi kaplicy, dziecko. {g:Stanąłeś|Stanęłaś} już przed strażnikiem?"
+    },
     "npc.anselm.node.light-after.line": {
       "en": "The chapel is bright now. Hold the wand in your quick slot, and it will cost you a little mana.",
       "text": "Kaplica jest teraz jasna. Trzymaj różdżkę pod ręką, a będzie cię kosztować odrobinę many."
+    },
+    "npc.anselm.node.light-out.line": {
+      "en": "The lamps are down to their last oil, child. Have you been to Helen's stall?",
+      "text": "W lampach już resztka oliwy, dziecko. {g:Byłeś|Byłaś} na straganie Helen?"
     },
     "npc.anselm.node.light-thanks.line": {
       "en": "Warm and bright, thank you. Take these coins and this hazel wand, child: it throws a spark of the chapel's own light.",
@@ -1756,6 +2148,10 @@
     "npc.anselm.node.light.line": {
       "en": "The lamps burn low, and the nights are long. A little light would make the chapel kinder.",
       "text": "Lampy palą się nisko, a noce są długie. Odrobina światła uczyniłaby kaplicę milszą."
+    },
+    "npc.anselm.node.matters.line": {
+      "en": "Many things pass through a chapel, child. Which one is on your mind?",
+      "text": "Wiele spraw przechodzi przez kaplicę, dziecko. Która cię zajmuje?"
     },
     "npc.anselm.node.offer-2.line": {
       "en": "Goblins hold the ruin now, child, and I would not ask this lightly.",
@@ -1773,6 +2169,10 @@
       "en": "It is grim work, child, and not for a hasty heart.",
       "text": "To ponura praca, dziecko, nie dla porywczego serca."
     },
+    "npc.anselm.node.offer-crypt.line": {
+      "en": "It is a deep and dark place, child, and its captain is no common foe.",
+      "text": "To miejsce głębokie i ciemne, dziecko, a jego kapitan to nie byle jaki przeciwnik."
+    },
     "npc.anselm.node.offer-more-2.line": {
       "en": "The old abbey in the south-east, child. The psalter lies in the undercroft, so take a light.",
       "text": "Stare opactwo na południowym wschodzie, dziecko. Psałterz leży w jego podziemiach, więc weź światło."
@@ -1789,6 +2189,10 @@
       "en": "Five handfuls of bone dust. The stairs are inside the ruin on Watch Hill.",
       "text": "Pięć garści kościanego pyłu. Schody są w ruinie na Wzgórzu Straży."
     },
+    "npc.anselm.node.offer-more-crypt.line": {
+      "en": "An iron door in the east wall of the ruin on Watch Hill. Bring me the captain's signet, and take a torch to the hall of lamps.",
+      "text": "Żelazne drzwi we wschodniej ścianie ruiny na Wzgórzu Straży. Przynieś mi sygnet kapitana, a do sali lamp weź pochodnię."
+    },
     "npc.anselm.node.offer-more.line": {
       "en": "Two torches, child. Helen sells them at her stall on the green.",
       "text": "Dwie pochodnie, dziecko. Helen sprzedaje je na swoim straganie na placu."
@@ -1796,6 +2200,14 @@
     "npc.anselm.node.offer.line": {
       "en": "Light is a small gift, child, and the chapel has few givers.",
       "text": "Światło to mały dar, dziecko, a kaplica ma mało darczyńców."
+    },
+    "npc.anselm.node.other.line": {
+      "en": "Speak freely, child. The chapel is in no hurry.",
+      "text": "Mów śmiało, dziecko. Kaplica się nie spieszy."
+    },
+    "npc.anselm.node.shaft-out.line": {
+      "en": "I have left a space in the evening prayer, child, for the names of the cutters.",
+      "text": "W wieczornej modlitwie zostawiłem miejsce, dziecko, na imiona kamieniarzy."
     },
     "npc.anselm.node.shaft-thanks.line": {
       "en": "Their names, at last; I will say them at every evening prayer. Take these, child, with my thanks.",
@@ -1812,6 +2224,10 @@
     "npc.anselm.node.work.line": {
       "en": "There may be a task for the ready.",
       "text": "Dla gotowych może znaleźć się zadanie."
+    },
+    "npc.armoured-stranger.choice.bye.text": {
+      "en": "(leave)",
+      "text": "(odejdź)"
     },
     "npc.armoured-stranger.node.scene-1.line": {
       "en": "The boy. Where is he?",
@@ -2085,6 +2501,22 @@
       "en": "Shall I bring you a live one for company?",
       "text": "Przynieść ci jedną żywą do towarzystwa?"
     },
+    "npc.bram.choice.fen-out-bye.text": {
+      "en": "Back to the fen, Bram.",
+      "text": "Wracam na bagno, Bram."
+    },
+    "npc.bram.choice.fen-out-filler-cheeky.reply": {
+      "en": "They may have the left one. It leaks.",
+      "text": "Lewy mogą wziąć. Przecieka."
+    },
+    "npc.bram.choice.fen-out-filler-cheeky.text": {
+      "en": "The adders admire your boots.",
+      "text": "Żmijom podobają się twoje buty."
+    },
+    "npc.bram.choice.fen-out-who.text": {
+      "en": "Who minds this jetty?",
+      "text": "Kto pilnuje tego pomostu?"
+    },
     "npc.bram.choice.first-filler-yes.reply": {
       "en": "Good. My nets have boots enough already.",
       "text": "Dobrze. Butów mam już w sieciach dosyć."
@@ -2217,6 +2649,10 @@
       "en": "Bored no longer. Mind your ankles, and bring me five adder skins from the fen.",
       "text": "Koniec nudy. Uważaj na kostki i przynieś mi pięć żmijowych skór z bagna."
     },
+    "npc.bram.node.fen-out.line": {
+      "en": "The reeds hissed at me again this morning. How do you fare with the adders?",
+      "text": "Trzciny znów syczały na mnie z rana. Jak ci idzie ze żmijami?"
+    },
     "npc.bram.node.hand.line": {
       "en": "The fen creeps closer to my door every spring.",
       "text": "Bagno co wiosnę podpełza bliżej moich drzwi."
@@ -2310,8 +2746,8 @@
       "text": "Chleb? Ja nic nie czuję."
     },
     "npc.dad.choice.bread-market.text": {
-      "en": "How is the market today?",
-      "text": "Jak dziś wygląda targ?"
+      "en": "Is trade any better, Dad?",
+      "text": "Handel idzie choć trochę lepiej, tato?"
     },
     "npc.dad.choice.bread-old-bye.text": {
       "en": "Good day, Dad.",
@@ -2326,8 +2762,8 @@
       "text": "Chleb? Ja nic nie czuję."
     },
     "npc.dad.choice.bread-old-market.text": {
-      "en": "How is the market today?",
-      "text": "Jak dziś wygląda targ?"
+      "en": "Is trade any better, Dad?",
+      "text": "Handel idzie choć trochę lepiej, tato?"
     },
     "npc.dad.choice.bye.text": {
       "en": "Good day, Dad.",
@@ -2370,8 +2806,8 @@
       "text": "Twój magazyn jest w dobrych rękach."
     },
     "npc.dad.choice.joke-ask.text": {
-      "en": "How do I chase them out?",
-      "text": "Jak mam je przegonić?"
+      "en": "Any advice on chasing rats, Dad?",
+      "text": "Masz jakąś radę na szczury, tato?"
     },
     "npc.dad.choice.joke-bye.text": {
       "en": "Going, going.",
@@ -2574,6 +3010,22 @@
       "en": "Do you ever say anything soothing?",
       "text": "Mówisz czasem coś na pocieszenie?"
     },
+    "npc.edda.choice.cairn-out-bye.text": {
+      "en": "Up to the summit, Edda.",
+      "text": "Idę na szczyt, Eddo."
+    },
+    "npc.edda.choice.cairn-out-filler-cheeky.reply": {
+      "en": "And a quick way down. Watch your step.",
+      "text": "Za to w dół szybko. Patrz pod nogi."
+    },
+    "npc.edda.choice.cairn-out-filler-cheeky.text": {
+      "en": "It is a long way up for a chat.",
+      "text": "Daleko tam na pogawędkę."
+    },
+    "npc.edda.choice.cairn-out-mountain.text": {
+      "en": "What is this place up here?",
+      "text": "Co to za miejsce, tu na górze?"
+    },
     "npc.edda.choice.cairn-thanks-back.text": {
       "en": "Vest and coin, gladly taken.",
       "text": "Pikowany kubrak i monety, chętnie biorę."
@@ -2746,6 +3198,22 @@
       "en": "Four warg fangs, still sharp.",
       "text": "Cztery kły wargów, wciąż ostre."
     },
+    "npc.edda.choice.maze-out-bye.text": {
+      "en": "Back into the maze, Edda.",
+      "text": "Wracam do labiryntu, Eddo."
+    },
+    "npc.edda.choice.maze-out-filler-cheeky.reply": {
+      "en": "The maze eats crumbs. Count your turns.",
+      "text": "Labirynt zjada okruszki. Licz zakręty."
+    },
+    "npc.edda.choice.maze-out-filler-cheeky.text": {
+      "en": "I left the maze a few crumbs.",
+      "text": "{g:Zostawiłem|Zostawiłam} w labiryncie okruszki."
+    },
+    "npc.edda.choice.maze-out-mountain.text": {
+      "en": "Is the mountain hollow all through?",
+      "text": "Czy cała góra jest pusta w środku?"
+    },
     "npc.edda.choice.maze-thanks-back.text": {
       "en": "Trousers earned. Gladly.",
       "text": "Spodnie zasłużone. Chętnie."
@@ -2769,6 +3237,10 @@
     "npc.edda.choice.maze-thanks-filler-cheeky.text": {
       "en": "Have these trousers been washed?",
       "text": "Te spodnie były kiedyś prane?"
+    },
+    "npc.edda.choice.maze-thanks-further.text": {
+      "en": "Whom do the horned guards serve?",
+      "text": "Komu służą rogaci strażnicy?"
     },
     "npc.edda.choice.maze-yes-back.text": {
       "en": "Deep stairs, three fragments.",
@@ -2974,6 +3446,22 @@
       "en": "And the dishonest things up here?",
       "text": "A te nieuczciwe rzeczy tutaj?"
     },
+    "npc.edda.choice.warg-out-bye.text": {
+      "en": "Up the slope again, Edda.",
+      "text": "Znów w górę stoku, Eddo."
+    },
+    "npc.edda.choice.warg-out-filler-cheeky.reply": {
+      "en": "Looks do not save goats. Fangs do.",
+      "text": "Wzrok kóz nie uratuje. Kły tak."
+    },
+    "npc.edda.choice.warg-out-filler-cheeky.text": {
+      "en": "The wargs and I exchanged looks.",
+      "text": "Wargowie i ja mierzyliśmy się wzrokiem."
+    },
+    "npc.edda.choice.warg-out-mountain.text": {
+      "en": "What lives on this mountain?",
+      "text": "Co mieszka na tej górze?"
+    },
     "npc.edda.choice.warg-thanks-back.text": {
       "en": "Cap and coin. Fair pay.",
       "text": "Czapka i moneta. Uczciwa zapłata."
@@ -2997,6 +3485,10 @@
     "npc.edda.choice.warg-thanks-filler-cheeky.text": {
       "en": "A cap. Do you fret about my ears?",
       "text": "Czapka. Martwisz się o moje uszy?"
+    },
+    "npc.edda.choice.warg-thanks-more.text": {
+      "en": "Was that the worst of it?",
+      "text": "To już było najgorsze?"
     },
     "npc.edda.choice.warg-yes-back.text": {
       "en": "Four fangs, up the slope.",
@@ -3078,6 +3570,10 @@
       "en": "The crag is quiet for now. Such things grow back, in time.",
       "text": "Turnia jest na razie cicha. Takie rzeczy odrastają, z czasem."
     },
+    "npc.edda.node.cairn-out.line": {
+      "en": "The summit still growls at night. What have you brought down from it?",
+      "text": "Szczyt wciąż warczy po nocach. Co z niego znosisz?"
+    },
     "npc.edda.node.cairn-thanks.line": {
       "en": "The seal, and you walk back down on your own feet. Keep this vest and the coin; you have earned both.",
       "text": "Pieczęć, a ty schodzisz na własnych nogach. Zatrzymaj ten pikowany kubrak i monety; jedno i drugie ci się należy."
@@ -3101,6 +3597,10 @@
     "npc.edda.node.further.line": {
       "en": "The guards serve something that sits at the top of the crag. It wears a cairn of stones for a crown.",
       "text": "Strażnicy służą czemuś, co siedzi na szczycie turni. Zamiast korony nosi kopiec z kamieni."
+    },
+    "npc.edda.node.maze-out.line": {
+      "en": "Still finding your way, I see. And the horned guards?",
+      "text": "Wciąż szukasz drogi, jak widzę. A rogaci strażnicy?"
     },
     "npc.edda.node.maze-thanks.line": {
       "en": "So they are real. These trousers should serve you better than they served me.",
@@ -3145,6 +3645,10 @@
     "npc.edda.node.view-reply.line": {
       "en": "The one honest thing up here. Look, then mind your feet.",
       "text": "Jedyna uczciwa rzecz tutaj. Patrz, a potem pilnuj stóp."
+    },
+    "npc.edda.node.warg-out.line": {
+      "en": "I came up a goat short again this morning. Well, do the wargs still bite?",
+      "text": "Rano znów brakło mi kozy. No i co, wargowie wciąż gryzą?"
     },
     "npc.edda.node.warg-thanks.line": {
       "en": "Sharp and clean. Take this cap, and a little coin.",
@@ -3474,6 +3978,22 @@
       "en": "Five rat tails, counted twice.",
       "text": "Pięć szczurzych ogonów, liczonych dwa razy."
     },
+    "npc.farmer.choice.herbs-out-bye.text": {
+      "en": "Off to the meadow, farmer.",
+      "text": "Ruszam na łąkę, gospodarzu."
+    },
+    "npc.farmer.choice.herbs-out-filler-cheeky.reply": {
+      "en": "Good for you. The little ones still need the healing kind.",
+      "text": "To dobrze. Dzieciom nadal trzeba tych leczniczych."
+    },
+    "npc.farmer.choice.herbs-out-filler-cheeky.text": {
+      "en": "I have met every weed in that meadow.",
+      "text": "Znam już każdy chwast na tej łące."
+    },
+    "npc.farmer.choice.herbs-out-news.text": {
+      "en": "How is the farm, fever aside?",
+      "text": "A jak gospodarstwo, prócz febry?"
+    },
     "npc.farmer.choice.more-back.text": {
       "en": "Another day.",
       "text": "Innym razem."
@@ -3614,6 +4134,22 @@
       "en": "Maybe later, farmer.",
       "text": "Może później, gospodarzu."
     },
+    "npc.farmer.choice.potions-out-bye.text": {
+      "en": "Before the snow, farmer.",
+      "text": "Zdążę przed śniegiem, gospodarzu."
+    },
+    "npc.farmer.choice.potions-out-filler-cheeky.reply": {
+      "en": "Be firm with it. My shelf will not fill itself.",
+      "text": "Nie ustępuj mu. Półka sama się nie napełni."
+    },
+    "npc.farmer.choice.potions-out-filler-cheeky.text": {
+      "en": "The pot and I are still negotiating.",
+      "text": "Garnek i ja wciąż się targujemy."
+    },
+    "npc.farmer.choice.potions-out-news.text": {
+      "en": "Any farm news before the snow?",
+      "text": "Jakieś wieści, zanim spadnie śnieg?"
+    },
     "npc.farmer.choice.rats-back.text": {
       "en": "A grim harvest, that.",
       "text": "Marne to żniwa."
@@ -3633,6 +4169,22 @@
     "npc.farmer.choice.rats-news.text": {
       "en": "What else is going wrong?",
       "text": "Co jeszcze idzie źle?"
+    },
+    "npc.farmer.choice.rats-out-bye.text": {
+      "en": "Back to the barn, then.",
+      "text": "To wracam do stodoły."
+    },
+    "npc.farmer.choice.rats-out-filler-cheeky.reply": {
+      "en": "Keep the regards. I want the tails.",
+      "text": "Pozdrowienia zachowaj. Ja chcę ogonów."
+    },
+    "npc.farmer.choice.rats-out-filler-cheeky.text": {
+      "en": "The rats send their regards.",
+      "text": "Szczury przesyłają pozdrowienia."
+    },
+    "npc.farmer.choice.rats-out-news.text": {
+      "en": "How are the fields this year?",
+      "text": "Jak tam pola w tym roku?"
     },
     "npc.farmer.choice.rats-reply-back.text": {
       "en": "Taxes and rats. Both come back.",
@@ -3669,6 +4221,14 @@
     "npc.farmer.choice.thanks-herbs-back.text": {
       "en": "Sleep easy, then.",
       "text": "Śpij więc spokojnie."
+    },
+    "npc.farmer.choice.thanks-herbs-further.text": {
+      "en": "Am I of any use to the farm?",
+      "text": "Przydaję się w gospodarstwie?"
+    },
+    "npc.farmer.choice.thanks-more.text": {
+      "en": "Anything else I can do here?",
+      "text": "Mogę zrobić coś jeszcze?"
     },
     "npc.farmer.choice.thanks-potions-back.text": {
       "en": "Happy to keep the shelf full.",
@@ -3798,6 +4358,10 @@
       "en": "Fine tails! You have my thanks, and the village's.",
       "text": "Piękne ogony! Masz moje podziękowanie i całej wsi."
     },
+    "npc.farmer.node.herbs-out.line": {
+      "en": "Any luck in the meadow? The little ones are still in bed with the fever.",
+      "text": "Jak poszło na łące? Dzieci wciąż leżą z gorączką."
+    },
     "npc.farmer.node.more.line": {
       "en": "Now that you mention it, aye.",
       "text": "Skoro pytasz, to owszem."
@@ -3829,6 +4393,14 @@
     "npc.farmer.node.offer.line": {
       "en": "The rats have moved into my barn, and somebody has to deal with them.",
       "text": "Szczury wprowadziły się do mojej stodoły i ktoś musi się z nimi rozprawić."
+    },
+    "npc.farmer.node.potions-out.line": {
+      "en": "My shelf is still bare, and the wind smells of snow. How is the brewing?",
+      "text": "Półka wciąż pusta, a wiatr pachnie śniegiem. Jak idzie warzenie?"
+    },
+    "npc.farmer.node.rats-out.line": {
+      "en": "Well, how is my barn? I have my counting fingers ready.",
+      "text": "No i jak moja stodoła? Palce do liczenia mam już w gotowości."
     },
     "npc.farmer.node.rats-reply.line": {
       "en": "Considerate as a reeve, and as hard to be rid of.",
@@ -5679,6 +6251,22 @@
       "en": "You think it will hold? Reassuring.",
       "text": "Tak sądzisz? Pocieszające."
     },
+    "npc.jacob.choice.gate-out-bye.text": {
+      "en": "Back to work, Jacob.",
+      "text": "Wracam do roboty, Jacob."
+    },
+    "npc.jacob.choice.gate-out-filler-cheeky.reply": {
+      "en": "They never are, child. That is why the pick has a point.",
+      "text": "Nigdy nie są, dziecko. Po to kilof ma ostrze."
+    },
+    "npc.jacob.choice.gate-out-filler-cheeky.text": {
+      "en": "The rocks were not very helpful.",
+      "text": "Skały nie były zbyt pomocne."
+    },
+    "npc.jacob.choice.gate-out-other.text": {
+      "en": "Can we talk of other work, Jacob?",
+      "text": "Pomówimy o innej robocie, Jacob?"
+    },
     "npc.jacob.choice.gate-reply-back.text": {
       "en": "Hope and hinges. I can use both.",
       "text": "Nadzieja, zawiasy. Przydadzą się jedno i drugie."
@@ -5802,6 +6390,34 @@
     "npc.jacob.choice.ore.text": {
       "en": "How do I get ore out of rock?",
       "text": "Jak wydobyć rudę ze skały?"
+    },
+    "npc.jacob.choice.other-bye.text": {
+      "en": "That is all, Jacob.",
+      "text": "To wszystko, Jacob."
+    },
+    "npc.jacob.choice.other-filler-cheeky.reply": {
+      "en": "It is iron, child. It complains less than I do.",
+      "text": "Jest z żelaza, dziecko. Skarży się mniej niż ja."
+    },
+    "npc.jacob.choice.other-filler-cheeky.text": {
+      "en": "The anvil looks tired, Jacob.",
+      "text": "Kowadło wygląda na zmęczone, Jacob."
+    },
+    "npc.jacob.choice.other-filler-yes.reply": {
+      "en": "Smoke and honest work, child. It never washes out.",
+      "text": "Dym i uczciwa robota, dziecko. Tego się nie spierze."
+    },
+    "npc.jacob.choice.other-filler-yes.text": {
+      "en": "I like the smell of this forge.",
+      "text": "Lubię zapach tej kuźni."
+    },
+    "npc.jacob.choice.other-merge.text": {
+      "en": "I have two pieces to make into one.",
+      "text": "Mam dwie sztuki do scalenia."
+    },
+    "npc.jacob.choice.other-ore.text": {
+      "en": "Where does good ore hide?",
+      "text": "Gdzie się kryje dobra ruda?"
     },
     "npc.jacob.choice.taught-merging-back.text": {
       "en": "Two, coins, fire. Simple.",
@@ -5979,6 +6595,10 @@
       "en": "Use my forge with three iron ore and two logs in your backpack and an iron shield comes of them. Two equal pieces and coins, and I merge them into one better. I sell blades and maces too, and buy what the hunt leaves.",
       "text": "Użyj mojej kuźni z trzema bryłami rudy żelaza i dwoma kłodami w plecaku, a wyjdzie z nich żelazna tarcza. Dwie równe rzeczy i monety, a scalę je w jedną lepszą. Sprzedaję też ostrza i maczugi, a kupuję, co zostawią łowy."
     },
+    "npc.jacob.node.gate-out.line": {
+      "en": "The gate still groans on its hinges, child. What do you have for me?",
+      "text": "Brama wciąż jęczy na zawiasach, dziecko. Co dla mnie masz?"
+    },
     "npc.jacob.node.gate-reply.line": {
       "en": "Iron does its part, child; the rest is good hinges and hope. It will hold.",
       "text": "Żelazo robi swoje, dziecko; reszta to dobre zawiasy i nadzieja. Wytrzyma."
@@ -6002,6 +6622,10 @@
     "npc.jacob.node.ore.line": {
       "en": "Use an iron ore rock in the quarry and you take ore; the rock grows back in time. Wolves roam there, so go ready.",
       "text": "Użyj skały z rudą żelaza w kamieniołomie, a weźmiesz rudę; skała z czasem odrasta. Grasują tam wilki, więc miej się na baczności."
+    },
+    "npc.jacob.node.other.line": {
+      "en": "The fire is hot, child. What else can I do for you?",
+      "text": "Ogień gorący, dziecko. Co jeszcze mogę zrobić?"
     },
     "npc.jacob.node.taught-merging.line": {
       "en": "Two of a kind, a few coins, and the fire does the rest.",
@@ -6327,6 +6951,22 @@
       "en": "Go on, mother. I am all ears.",
       "text": "Mów dalej, matko. Słucham uważnie."
     },
+    "npc.martha.choice.mend-out-bye.text": {
+      "en": "Back to the meadow, mother.",
+      "text": "Wracam na łąkę, matko."
+    },
+    "npc.martha.choice.mend-out-filler-cheeky.reply": {
+      "en": "Only the one who wears them, dear. Boots go to a cobbler.",
+      "text": "Tylko tego, kto je nosi, kochanie. Z butami idź do szewca."
+    },
+    "npc.martha.choice.mend-out-filler-cheeky.text": {
+      "en": "Will the charm mend my boots as well?",
+      "text": "A buty też mi ten amulet naprawi?"
+    },
+    "npc.martha.choice.mend-out-herbs.text": {
+      "en": "Do the herbs still grow out east?",
+      "text": "Zioła wciąż rosną na wschodzie?"
+    },
     "npc.martha.choice.mend-thanks-back.text": {
       "en": "A charm that mends. Splendid.",
       "text": "Amulet, który leczy. Wspaniale."
@@ -6447,6 +7087,22 @@
       "en": "Later, mother.",
       "text": "Później, matko."
     },
+    "npc.martha.choice.remedy-out-bye.text": {
+      "en": "I will keep at it, mother.",
+      "text": "Działam dalej, matko."
+    },
+    "npc.martha.choice.remedy-out-filler-cheeky.reply": {
+      "en": "Say hello back, dear, and mind the roots.",
+      "text": "Odkłoń się jej, kochanie, i uważaj na korzenie."
+    },
+    "npc.martha.choice.remedy-out-filler-cheeky.text": {
+      "en": "The meadow says hello, mother.",
+      "text": "Łąka się kłania, matko."
+    },
+    "npc.martha.choice.remedy-out-herbs.text": {
+      "en": "Which meadow was it, mother?",
+      "text": "Która to była łąka, matko?"
+    },
     "npc.martha.choice.taught-brewing-back.text": {
       "en": "Patience. I will try it.",
       "text": "Cierpliwość. Spróbuję."
@@ -6506,6 +7162,10 @@
     "npc.martha.choice.thanks-back.text": {
       "en": "The road and I thank you.",
       "text": "Droga i ja dziękujemy."
+    },
+    "npc.martha.choice.thanks-mend.text": {
+      "en": "Can hands heal too, mother?",
+      "text": "Czy ręce też leczą, matko?"
     },
     "npc.martha.choice.work-back.text": {
       "en": "Not at present, mother.",
@@ -6595,6 +7255,10 @@
       "en": "Healing herbs grow in the meadow to the east, and they grow back. Pick only what you need.",
       "text": "Zioła lecznicze rosną na łące na wschodzie i odrastają. Zrywaj tylko tyle, ile trzeba."
     },
+    "npc.martha.node.mend-out.line": {
+      "en": "The thread for your charm is ready, my dear. It only waits for the herbs.",
+      "text": "Nić na twój amulet jest gotowa, kochanie. Czeka tylko na zioła."
+    },
     "npc.martha.node.mend-thanks.line": {
       "en": "Good leaves. Keep the charm in your quick slot and use it when you are hurt; it costs some mana.",
       "text": "Dobre liście. Noś amulet pod ręką i użyj go, gdy zaboli; kosztuje trochę many."
@@ -6622,6 +7286,10 @@
     "npc.martha.node.offer.line": {
       "en": "Frightened folk fall ill, dear, and my shelves are bare of remedies.",
       "text": "Przestraszeni ludzie chorują, kochanie, a moje półki świecą pustką po lekarstwach."
+    },
+    "npc.martha.node.remedy-out.line": {
+      "en": "Sit a moment, dear. What do you have for my remedy so far?",
+      "text": "Usiądź na chwilę, kochanie. Co już masz do mojego lekarstwa?"
     },
     "npc.martha.node.taught-brewing.line": {
       "en": "Three leaves in the pot, and the fire kept low. Patience does the rest.",
@@ -6789,8 +7457,8 @@
       "text": "Pozdrowię go od ciebie."
     },
     "npc.mum.choice.smith.text": {
-      "en": "Where is the smith?",
-      "text": "Gdzie jest kowal?"
+      "en": "How will I know the smith?",
+      "text": "Po czym poznam kowala?"
     },
     "npc.mum.choice.taken-bye.text": {
       "en": "On my way, Mum.",
@@ -7088,6 +7756,18 @@
       "en": "Robbed carts hurt the whole village.",
       "text": "Rabowane wozy szkodzą całej wsi."
     },
+    "npc.nicholas.choice.bounty-out-bye.text": {
+      "en": "Back to the warren, reeve.",
+      "text": "Wracam do nor, wójcie."
+    },
+    "npc.nicholas.choice.bounty-out-house.text": {
+      "en": "Are there houses to be had?",
+      "text": "Są jakieś domy do wzięcia?"
+    },
+    "npc.nicholas.choice.bounty-out-store.text": {
+      "en": "Where do folk keep their goods?",
+      "text": "Gdzie ludzie trzymają swoje rzeczy?"
+    },
     "npc.nicholas.choice.bounty-thanks-back.text": {
       "en": "Pay and shield. A fair count.",
       "text": "Zapłata i tarcza. Rachunek się zgadza."
@@ -7296,9 +7976,25 @@
       "en": "A good record is worth some trouble.",
       "text": "Porządny spis wart jest zachodu."
     },
+    "npc.nicholas.choice.ledger-out-bye.text": {
+      "en": "Back to the mine, reeve.",
+      "text": "Wracam do kopalni, wójcie."
+    },
+    "npc.nicholas.choice.ledger-out-house.text": {
+      "en": "How does one get a house here?",
+      "text": "Jak tu zostać właścicielem domu?"
+    },
+    "npc.nicholas.choice.ledger-out-store.text": {
+      "en": "And the chests in the storehouse?",
+      "text": "A te skrzynie w magazynie?"
+    },
     "npc.nicholas.choice.ledger-thanks-back.text": {
       "en": "Vest gladly taken, reeve.",
       "text": "Kubrak chętnie przyjęty, wójcie."
+    },
+    "npc.nicholas.choice.ledger-thanks-bounty.text": {
+      "en": "What else weighs on the reeve?",
+      "text": "Co jeszcze ciąży wójtowi?"
     },
     "npc.nicholas.choice.ledger-thanks-bye.text": {
       "en": "Dry pages to you, reeve.",
@@ -7488,6 +8184,10 @@
       "en": "The carts roll safer now. They say goblins have dug up into the old abbey far in the east, too.",
       "text": "Wozy jadą teraz bezpieczniej. Podobno gobliny wkopały się też do starego opactwa daleko na wschodzie."
     },
+    "npc.nicholas.node.bounty-out.line": {
+      "en": "Another cart came in half empty, child. How stands the count of ears?",
+      "text": "Kolejny wóz wrócił w połowie pusty, dziecko. Ile uszu już mamy?"
+    },
     "npc.nicholas.node.bounty-thanks.line": {
       "en": "Six ears, counted twice. Take this shield and your pay.",
       "text": "Sześć uszu, policzonych dwa razy. Weź tę tarczę i swoją zapłatę."
@@ -7519,6 +8219,10 @@
     "npc.nicholas.node.inside.line": {
       "en": "A house has a chest to keep things in and a bed to rest in. The rent falls due each month, and a house left unpaid is lost.",
       "text": "W domu jest skrzynia na rzeczy i łóżko do odpoczynku. Czynsz płaci się co miesiąc, a dom bez opłaty przepada."
+    },
+    "npc.nicholas.node.ledger-out.line": {
+      "en": "My new roll has more gaps than names, child. Is there word of the ledger?",
+      "text": "W nowym spisie mam więcej luk niż nazwisk, dziecko. Są wieści o księdze?"
     },
     "npc.nicholas.node.ledger-thanks.line": {
       "en": "My ledger, a little damp but whole. Take this vest, and my thanks.",
@@ -7704,6 +8408,22 @@
       "en": "Venison, fresh from the wood.",
       "text": "Udziec, świeży z lasu."
     },
+    "npc.osric.choice.larder-out-bye.text": {
+      "en": "Back to the deer, softly.",
+      "text": "Wracam do jeleni, po cichu."
+    },
+    "npc.osric.choice.larder-out-filler-cheeky.reply": {
+      "en": "Then eat before the hunt, friend, not after.",
+      "text": "To jedz przed łowami, {g:przyjacielu|przyjaciółko}, nie po nich."
+    },
+    "npc.osric.choice.larder-out-filler-cheeky.text": {
+      "en": "The deer heard my stomach first.",
+      "text": "Jelenie usłyszały najpierw mój brzuch."
+    },
+    "npc.osric.choice.larder-out-stalk.text": {
+      "en": "How do I get closer to a deer?",
+      "text": "Jak podejść bliżej do jelenia?"
+    },
     "npc.osric.choice.offer-more-back.text": {
       "en": "Creep, show, then fetch three. Plain.",
       "text": "Podkraść, pokazać, przynieść trzy. Proste."
@@ -7883,6 +8603,10 @@
     "npc.osric.node.hand-in-thanks.line": {
       "en": "Three fine haunches. Take these coins and this jerkin: dark and soft, a hunter's friend.",
       "text": "Trzy piękne udźce. Weź te monety i ten kaftan: ciemny i miękki, druh łowcy."
+    },
+    "npc.osric.node.larder-out.line": {
+      "en": "Softly, friend. What have the deer left us for the larder?",
+      "text": "Po cichu, {g:przyjacielu|przyjaciółko}. Co jelenie zostawiły nam do spiżarni?"
     },
     "npc.osric.node.offer-more.line": {
       "en": "Three venison in all. Creep up on a deer first and show me its venison; then bring the rest.",
@@ -8124,6 +8848,22 @@
       "en": "Good flour is worth some trouble.",
       "text": "Dobra mąka warta jest zachodu."
     },
+    "npc.ruth.choice.grain-out-bye.text": {
+      "en": "Back to the sacks, Ruth.",
+      "text": "Wracam do worków, Ruth."
+    },
+    "npc.ruth.choice.grain-out-filler-cheeky.reply": {
+      "en": "Good. An unhappy guest leaves sooner.",
+      "text": "Dobrze. Niezadowolony gość szybciej się wynosi."
+    },
+    "npc.ruth.choice.grain-out-filler-cheeky.text": {
+      "en": "Your guests complain of the service.",
+      "text": "Goście skarżą się na obsługę."
+    },
+    "npc.ruth.choice.grain-out-mill.text": {
+      "en": "What is the story of this mill?",
+      "text": "Jaka jest historia tego młyna?"
+    },
     "npc.ruth.choice.grain-thanks-back.text": {
       "en": "Honest bread, honestly earned.",
       "text": "Uczciwy chleb, uczciwie zarobiony."
@@ -8147,6 +8887,10 @@
     "npc.ruth.choice.grain-thanks-filler-cheeky.text": {
       "en": "Only a while? The rats are plotting already.",
       "text": "Tylko na jakiś czas? Szczury już knują."
+    },
+    "npc.ruth.choice.grain-thanks-ridge.text": {
+      "en": "Where do your carts go, Ruth?",
+      "text": "Dokąd jeżdżą twoje wozy, Ruth?"
     },
     "npc.ruth.choice.grain-yes-back.text": {
       "en": "Six tails for a loaf. Agreed.",
@@ -8328,6 +9072,22 @@
       "en": "A road that feeds the mill matters.",
       "text": "Droga, z której żyje młyn, jest ważna."
     },
+    "npc.ruth.choice.ridge-out-bye.text": {
+      "en": "Back up the ridge, Ruth.",
+      "text": "Wracam na grzbiet, Ruth."
+    },
+    "npc.ruth.choice.ridge-out-filler-cheeky.reply": {
+      "en": "Nor have my carters, but at least they do not bite.",
+      "text": "Moi woźnice też nie, ale przynajmniej nie gryzą."
+    },
+    "npc.ruth.choice.ridge-out-filler-cheeky.text": {
+      "en": "The wolves have no manners, Ruth.",
+      "text": "Wilki nie mają manier, Ruth."
+    },
+    "npc.ruth.choice.ridge-out-mill.text": {
+      "en": "Whose grain came to this mill?",
+      "text": "Czyje ziarno tu mielono?"
+    },
     "npc.ruth.choice.ridge-thanks-back.text": {
       "en": "A safe road, a fair reward.",
       "text": "Bezpieczna droga, uczciwa nagroda."
@@ -8408,6 +9168,10 @@
       "en": "The sacks stay full since you came by. My thanks again.",
       "text": "Worki stoją pełne dzięki tobie. Jeszcze raz dziękuję."
     },
+    "npc.ruth.node.grain-out.line": {
+      "en": "I hear the sacks rustle from here, and it is not the wind. How many guests are gone?",
+      "text": "Słyszę stąd szelest worków i to nie wiatr. Ilu gości mniej?"
+    },
     "npc.ruth.node.grain-thanks.line": {
       "en": "Six tails, and the sacks are safe for a while. Here is bread from my own flour.",
       "text": "Sześć ogonów i worki są bezpieczne na jakiś czas. Oto chleb z mojej własnej mąki."
@@ -8443,6 +9207,10 @@
     "npc.ruth.node.ridge-after.line": {
       "en": "The carts roll quietly on the Ridge Way now.",
       "text": "Wozy toczą się teraz cicho po Grzbietowej Drodze."
+    },
+    "npc.ruth.node.ridge-out.line": {
+      "en": "My carter waits with his cap in his hands. Is the Ridge Way safe yet?",
+      "text": "Mój woźnica czeka z czapką w garści. Czy Grzbietowa Droga już bezpieczna?"
     },
     "npc.ruth.node.ridge-thanks.line": {
       "en": "Four pelts, and the carters will drink to you. Take these potions, the road is long.",
@@ -8551,6 +9319,22 @@
     "npc.simon.choice.ask.text": {
       "en": "Those boars will dig no more.",
       "text": "Te dziki już nie będą ryć."
+    },
+    "npc.simon.choice.boars-out-bye.text": {
+      "en": "Back to the boars, Simon.",
+      "text": "Wracam do dzików, Simon."
+    },
+    "npc.simon.choice.boars-out-filler-cheeky.reply": {
+      "en": "And I call it supper, child.",
+      "text": "A ja mówię, że to wieczerza, dziecko."
+    },
+    "npc.simon.choice.boars-out-filler-cheeky.text": {
+      "en": "The boars call it gardening.",
+      "text": "Dziki mówią, że to ogrodnictwo."
+    },
+    "npc.simon.choice.boars-out-firs.text": {
+      "en": "And the firs, how are they cut?",
+      "text": "A jodły, jak się je ścina?"
     },
     "npc.simon.choice.bye.text": {
       "en": "Keep your axe sharp.",
@@ -8704,6 +9488,22 @@
       "en": "A good wedge is worth having.",
       "text": "Dobry klin to jest coś."
     },
+    "npc.simon.choice.claws-out-bye.text": {
+      "en": "Back to the hollow, Simon.",
+      "text": "Wracam do zagłębienia, Simon."
+    },
+    "npc.simon.choice.claws-out-filler-cheeky.reply": {
+      "en": "I am sure they did, child. Tell them I moved.",
+      "text": "Nie wątpię, dziecko. Powiedz im, że się wyprowadziłem."
+    },
+    "npc.simon.choice.claws-out-filler-cheeky.text": {
+      "en": "The bears asked after you.",
+      "text": "Niedźwiedzie pytały o ciebie."
+    },
+    "npc.simon.choice.claws-out-other.text": {
+      "en": "Can we leave the bears a moment?",
+      "text": "Zostawimy na chwilę niedźwiedzie?"
+    },
     "npc.simon.choice.claws-thanks-back.text": {
       "en": "Trousers and thorns. A fair trade.",
       "text": "Spodnie przeciw cierniom. Uczciwa wymiana."
@@ -8727,6 +9527,10 @@
     "npc.simon.choice.claws-thanks-filler-cheeky.text": {
       "en": "Do these trousers keep bears off too?",
       "text": "Te spodnie chronią też przed niedźwiedziami?"
+    },
+    "npc.simon.choice.claws-thanks-hold.text": {
+      "en": "What else draws the bears here?",
+      "text": "Co jeszcze ściąga tu niedźwiedzie?"
     },
     "npc.simon.choice.claws-yes-back.text": {
       "en": "Hut path, hollow, three claws.",
@@ -8804,6 +9608,38 @@
       "en": "Sounds like honest work.",
       "text": "Brzmi jak uczciwa robota."
     },
+    "npc.simon.choice.firs-out-axe.text": {
+      "en": "Could you show me the axe?",
+      "text": "Pokażesz mi, jak używać siekiery?"
+    },
+    "npc.simon.choice.firs-out-bye.text": {
+      "en": "Time to swing an axe, Simon.",
+      "text": "Pora chwycić za siekierę, Simon."
+    },
+    "npc.simon.choice.firs-out-filler-cheeky.reply": {
+      "en": "So would you, child, with all these axes about.",
+      "text": "Przy tylu siekierach każdy by tak wyglądał, dziecko."
+    },
+    "npc.simon.choice.firs-out-filler-cheeky.text": {
+      "en": "The firs look nervous.",
+      "text": "Jodły wyglądają na nerwowe."
+    },
+    "npc.simon.choice.firs-out-filler-yes.reply": {
+      "en": "Start with the crooked ones, child. Nobody misses them.",
+      "text": "Zacznij od krzywych, dziecko. Nikt za nimi nie tęskni."
+    },
+    "npc.simon.choice.firs-out-filler-yes.text": {
+      "en": "I will practise on a small one.",
+      "text": "Poćwiczę na jakiejś małej."
+    },
+    "npc.simon.choice.firs-out-hearths.text": {
+      "en": "Do the hearths want wood, Simon?",
+      "text": "Trzeba drewna na paleniska, Simon?"
+    },
+    "npc.simon.choice.firs-out-logs.text": {
+      "en": "Who needs so much wood?",
+      "text": "Komu potrzeba tyle drewna?"
+    },
     "npc.simon.choice.firs.text": {
       "en": "How do I fell a fir properly?",
       "text": "Jak porządnie ściąć jodłę?"
@@ -8816,13 +9652,29 @@
       "en": "I like the smell of these firs.",
       "text": "Lubię zapach tych jodeł."
     },
+    "npc.simon.choice.hand-in-claws-horn.text": {
+      "en": "And for your wedges, three bear claws.",
+      "text": "I na twoje kliny: trzy pazury."
+    },
     "npc.simon.choice.hand-in-claws.text": {
       "en": "Three bear claws, arms intact.",
       "text": "Trzy niedźwiedzie pazury, a ręce całe."
     },
+    "npc.simon.choice.hand-in-hearths-boars.text": {
+      "en": "And here are your three logs.",
+      "text": "A oto twoje trzy kłody."
+    },
+    "npc.simon.choice.hand-in-hearths-claws.text": {
+      "en": "Also, three logs for the hearths.",
+      "text": "Do tego trzy kłody na paleniska."
+    },
+    "npc.simon.choice.hand-in-hearths-horn.text": {
+      "en": "The hearths first: three dry logs.",
+      "text": "Najpierw paleniska: trzy suche kłody."
+    },
     "npc.simon.choice.hand-in-hearths.text": {
-      "en": "Three logs, cut and carried.",
-      "text": "Trzy kłody, ścięte i przyniesione."
+      "en": "Three logs, and sore shoulders.",
+      "text": "Trzy kłody i obolałe ramiona."
     },
     "npc.simon.choice.hand-in-horn.text": {
       "en": "I have Odo's horn.",
@@ -8932,6 +9784,10 @@
       "en": "Did my logs pass inspection?",
       "text": "Moje kłody przeszły przegląd?"
     },
+    "npc.simon.choice.hearths-thanks-work.text": {
+      "en": "What else goes on in the wood?",
+      "text": "Co jeszcze dzieje się w lesie?"
+    },
     "npc.simon.choice.hearths-yes-back.text": {
       "en": "Three firs, three logs. Starting.",
       "text": "Trzy jodły, trzy kłody. Ruszam."
@@ -9008,6 +9864,50 @@
       "en": "Broken traps make for a long autumn.",
       "text": "Z połamanymi pułapkami jesień się dłuży."
     },
+    "npc.simon.choice.horn-other-bye.text": {
+      "en": "Enough for today, Simon.",
+      "text": "Na dziś wystarczy, Simon."
+    },
+    "npc.simon.choice.horn-other-filler-cheeky.reply": {
+      "en": "They creak, child. Most folk say less.",
+      "text": "Skrzypią, dziecko. Niejeden człowiek mówi mniej."
+    },
+    "npc.simon.choice.horn-other-filler-cheeky.text": {
+      "en": "Do the trees ever answer you?",
+      "text": "Czy drzewa ci czasem odpowiadają?"
+    },
+    "npc.simon.choice.horn-other-filler-yes.reply": {
+      "en": "Resin and rain, child. There is no better.",
+      "text": "Żywica i deszcz, dziecko. Nie ma nic lepszego."
+    },
+    "npc.simon.choice.horn-other-filler-yes.text": {
+      "en": "The wood smells good today.",
+      "text": "Las dziś pięknie pachnie."
+    },
+    "npc.simon.choice.horn-other-firs.text": {
+      "en": "How does one bring down a fir?",
+      "text": "Jak się powala jodłę?"
+    },
+    "npc.simon.choice.horn-out-bye.text": {
+      "en": "Off to Odo's hall, Simon.",
+      "text": "Idę do sali Odo, Simon."
+    },
+    "npc.simon.choice.horn-out-claws.text": {
+      "en": "And what of the bears?",
+      "text": "A co z niedźwiedziami?"
+    },
+    "npc.simon.choice.horn-out-filler-cheeky.reply": {
+      "en": "Every autumn, child, and badly. Bring it, and I may sleep.",
+      "text": "Co jesień, dziecko, i to fałszywie. Przynieś róg, a wreszcie się wyśpię."
+    },
+    "npc.simon.choice.horn-out-filler-cheeky.text": {
+      "en": "Odo blows his own horn, I hear.",
+      "text": "Odo podobno sam sobie trąbi."
+    },
+    "npc.simon.choice.horn-out-other.text": {
+      "en": "May I ask something else, Simon?",
+      "text": "Mogę o coś innego, Simon?"
+    },
     "npc.simon.choice.horn-thanks-back.text": {
       "en": "Glad to help.",
       "text": "Chętnie pomogę."
@@ -9015,6 +9915,10 @@
     "npc.simon.choice.horn-thanks-bye.text": {
       "en": "Keep your axe sharp, Simon.",
       "text": "Niech ci siekiera będzie ostra."
+    },
+    "npc.simon.choice.horn-thanks-claws.text": {
+      "en": "Are any bears left to worry you?",
+      "text": "Martwią cię jeszcze jakieś niedźwiedzie?"
     },
     "npc.simon.choice.horn-thanks-filler-ask.reply": {
       "en": "Put it where no breath will ever find it, child.",
@@ -9079,6 +9983,22 @@
     "npc.simon.choice.logs-filler-yes.text": {
       "en": "So the wood keeps the town going.",
       "text": "Czyli miasto stoi na tym lesie."
+    },
+    "npc.simon.choice.logs-out-bye.text": {
+      "en": "Back to the firs, Simon.",
+      "text": "Wracam do jodeł, Simon."
+    },
+    "npc.simon.choice.logs-out-filler-cheeky.reply": {
+      "en": "They are proud, child. Ask again, with the axe.",
+      "text": "Dumne są, dziecko. Poproś jeszcze raz, siekierą."
+    },
+    "npc.simon.choice.logs-out-filler-cheeky.text": {
+      "en": "The firs refused to lie down.",
+      "text": "Jodły nie chciały się położyć."
+    },
+    "npc.simon.choice.logs-out-other.text": {
+      "en": "May we talk of the wood?",
+      "text": "Pomówimy o lesie?"
     },
     "npc.simon.choice.logs-reply-back.text": {
       "en": "Glad of the axe. Truly.",
@@ -9236,6 +10156,42 @@
       "en": "After I have eaten.",
       "text": "Gdy się posilę."
     },
+    "npc.simon.choice.other-after.text": {
+      "en": "Any word from the village?",
+      "text": "Jakieś wieści ze wsi?"
+    },
+    "npc.simon.choice.other-boars.text": {
+      "en": "Any more work in the wood?",
+      "text": "Jest jeszcze jakaś robota w lesie?"
+    },
+    "npc.simon.choice.other-bye.text": {
+      "en": "No more questions, Simon.",
+      "text": "Nie mam więcej pytań, Simon."
+    },
+    "npc.simon.choice.other-claws.text": {
+      "en": "Do bears trouble you, Simon?",
+      "text": "Niedźwiedzie dają ci się we znaki?"
+    },
+    "npc.simon.choice.other-filler-cheeky.reply": {
+      "en": "It never argues, child. That is rare.",
+      "text": "Nigdy się nie kłóci, dziecko. To rzadka zaleta."
+    },
+    "npc.simon.choice.other-filler-cheeky.text": {
+      "en": "You talk to your axe, I see.",
+      "text": "Widzę, że rozmawiasz z siekierą."
+    },
+    "npc.simon.choice.other-filler-yes.reply": {
+      "en": "It does everyone good, child. Take some home.",
+      "text": "Każdemu dobrze robi, dziecko. Weź trochę do domu."
+    },
+    "npc.simon.choice.other-filler-yes.text": {
+      "en": "The fresh air does me good.",
+      "text": "Świeże powietrze dobrze mi robi."
+    },
+    "npc.simon.choice.other-firs.text": {
+      "en": "What should I know about firs?",
+      "text": "Co warto wiedzieć o jodłach?"
+    },
     "npc.simon.choice.taught-cutting-back.text": {
       "en": "I will practise. Thanks.",
       "text": "Poćwiczę. Dziękuję."
@@ -9263,6 +10219,10 @@
     "npc.simon.choice.thanks-back.text": {
       "en": "Firs safe, boars gone.",
       "text": "Jodły bezpieczne, dziki odeszły."
+    },
+    "npc.simon.choice.thanks-hearths.text": {
+      "en": "Do you need wood as well?",
+      "text": "Drewna też ci trzeba?"
     },
     "npc.simon.choice.work-back.text": {
       "en": "Not at the moment.",
@@ -9328,6 +10288,10 @@
       "en": "Boars from the hill are tearing up my firs. Bring me four of their tusks.",
       "text": "Dziki ze wzgórza rwą mi jodły. Przynieś mi cztery ich kły."
     },
+    "npc.simon.node.boars-out.line": {
+      "en": "My saplings are still losing, child. How goes it with the boars?",
+      "text": "Moje sadzonki wciąż przegrywają, dziecko. Jak tam z dzikami?"
+    },
     "npc.simon.node.cheeky-yes-2.line": {
       "en": "Charm warms no one, child. Three good logs from the firs will.",
       "text": "Urok nikogo nie ogrzeje, dziecko. Trzy dobre kłody z jodeł ogrzeją."
@@ -9348,6 +10312,10 @@
       "en": "The wood is quieter now. The bears will be back, as bears are.",
       "text": "Las jest cichszy. Niedźwiedzie wrócą, taka ich natura."
     },
+    "npc.simon.node.claws-out.line": {
+      "en": "You still have both arms, child, so that is a start. How are the bears?",
+      "text": "Obie ręce masz na miejscu, dziecko, dobry początek. Jak niedźwiedzie?"
+    },
     "npc.simon.node.claws-thanks.line": {
       "en": "Three fine claws. Take these trousers; thorns will not tear them.",
       "text": "Trzy okazałe pazury. Weź te spodnie; ciernie ich nie rozedrą."
@@ -9363,6 +10331,10 @@
     "npc.simon.node.cutting-reply.line": {
       "en": "And aim, child. A good swing is half the work, and the axe does the rest.",
       "text": "I celuj, dziecko. Dobry zamach to pół roboty, resztę zrobi siekiera."
+    },
+    "npc.simon.node.firs-out.line": {
+      "en": "Every fir gives a log, child, and a new one grows in time. What would you know of them?",
+      "text": "Każda jodła daje kłodę, dziecko, a z czasem odrasta. Co chcesz o nich wiedzieć?"
     },
     "npc.simon.node.firs.line": {
       "en": "Use a fir tree and you take a log; the tree grows back in time. The more you cut, the better you cut.",
@@ -9396,6 +10368,14 @@
       "en": "Lord Wystan's toll hold, child, in the meadow east of my cottage. A bear from its knoll breaks my traps every autumn, and Odo's horn is what draws them.",
       "text": "Strażnica celna lorda Wystana, dziecko, na łące na wschód od mojego domku. Niedźwiedź z jej pagórka co jesień niszczy mi pułapki, a przyciąga je róg Odo."
     },
+    "npc.simon.node.horn-other.line": {
+      "en": "Ask away, child. The wood has time.",
+      "text": "Pytaj, dziecko. Las ma czas."
+    },
+    "npc.simon.node.horn-out.line": {
+      "en": "The bears were at my traps again last night, child. What of Odo's horn?",
+      "text": "Niedźwiedzie znów były w nocy przy pułapkach, dziecko. Co z rogiem Odo?"
+    },
     "npc.simon.node.horn-thanks.line": {
       "en": "Odo's horn, at last. Take this for your trouble, child.",
       "text": "Róg Odo, wreszcie. Weź to za fatygę, dziecko."
@@ -9403,6 +10383,10 @@
     "npc.simon.node.horn-yes.line": {
       "en": "Find the ruined arch in the meadow east of my cottage. Odo keeps the horn in his hall, behind a locked door, and the key hangs in the lodge.",
       "text": "Znajdź zrujnowany łuk na łące na wschód od mojego domku. Odo trzyma róg w swojej sali za zamkniętymi drzwiami, a klucz wisi w stróżówce."
+    },
+    "npc.simon.node.logs-out.line": {
+      "en": "The stacks by the hearths are still low, child. How heavy is your load?",
+      "text": "Stosy przy paleniskach wciąż niskie, dziecko. Ciężki masz ładunek?"
     },
     "npc.simon.node.logs-reply.line": {
       "en": "Burns and builds, child. A town without wood meets a cruel winter, so be glad of the axe.",
@@ -9443,6 +10427,10 @@
     "npc.simon.node.offer.line": {
       "en": "Something has been rooting up my saplings, child, and it is not the wind.",
       "text": "Coś ryje mi sadzonki, dziecko, i to nie wiatr."
+    },
+    "npc.simon.node.other.line": {
+      "en": "Go on, child. The axe can rest a moment.",
+      "text": "Mów, dziecko. Siekiera chwilę odpocznie."
     },
     "npc.simon.node.taught-cutting.line": {
       "en": "Low, then across. Let the axe do the work.",
@@ -9636,6 +10624,26 @@
       "en": "A cellar needs looking after.",
       "text": "Piwnicy trzeba doglądać."
     },
+    "npc.thomas.choice.cellar-out-bye.text": {
+      "en": "Down I go again, father.",
+      "text": "Schodzę znowu, ojcze."
+    },
+    "npc.thomas.choice.cellar-out-fight.text": {
+      "en": "How should I fight in the dark?",
+      "text": "Jak walczyć po ciemku?"
+    },
+    "npc.thomas.choice.cellar-out-filler-cheeky.reply": {
+      "en": "The rats would only charge for the view, child.",
+      "text": "Szczury brałyby opłatę za widok, dziecko."
+    },
+    "npc.thomas.choice.cellar-out-filler-cheeky.text": {
+      "en": "That cellar could do with a window.",
+      "text": "Tej piwnicy przydałoby się okno."
+    },
+    "npc.thomas.choice.cellar-out-granary.text": {
+      "en": "And the granary, father?",
+      "text": "A co ze spichlerzem, ojcze?"
+    },
     "npc.thomas.choice.cellar-thanks-back.text": {
       "en": "Torches kept. Cellar quiet.",
       "text": "Pochodnie wzięte. W piwnicy cisza."
@@ -9787,6 +10795,22 @@
     "npc.thomas.choice.first-filler-yes.text": {
       "en": "You are looking well, father.",
       "text": "Dobrze wyglądasz, ojcze."
+    },
+    "npc.thomas.choice.granary-out-bye.text": {
+      "en": "To the granary, father.",
+      "text": "Idę do spichlerza, ojcze."
+    },
+    "npc.thomas.choice.granary-out-fight.text": {
+      "en": "Any advice on fighting rats, father?",
+      "text": "Jak się bić ze szczurami, ojcze?"
+    },
+    "npc.thomas.choice.granary-out-filler-cheeky.reply": {
+      "en": "They always do, child. The answer is still no.",
+      "text": "Zawsze proszą, dziecko. Odpowiedź wciąż brzmi: nie."
+    },
+    "npc.thomas.choice.granary-out-filler-cheeky.text": {
+      "en": "The rats have asked for more grain.",
+      "text": "Szczury prosiły o więcej ziarna."
     },
     "npc.thomas.choice.hand-in-cellar.text": {
       "en": "Six burrow tails, as asked.",
@@ -9960,6 +10984,10 @@
       "en": "Glad to be the rats' problem.",
       "text": "Z chęcią będę zmorą szczurów."
     },
+    "npc.thomas.choice.thanks-cellar.text": {
+      "en": "What else gnaws at you, father?",
+      "text": "Co jeszcze cię gryzie, ojcze?"
+    },
     "npc.thomas.choice.work-back.text": {
       "en": "Not at present.",
       "text": "Teraz nie."
@@ -10020,6 +11048,10 @@
       "en": "The cellar is quiet. There are deeper holes on this island, though.",
       "text": "W piwnicy cisza. Na tej wyspie są jednak głębsze nory."
     },
+    "npc.thomas.node.cellar-out.line": {
+      "en": "All well, child? That cellar has been on my mind.",
+      "text": "Wszystko w porządku, dziecko? Ciągle myślę o tej piwnicy."
+    },
     "npc.thomas.node.cellar-thanks.line": {
       "en": "Six tails, and the cellar is quiet again. Keep these torches, you will need them below.",
       "text": "Sześć ogonów i w piwnicy znów cisza. Weź te pochodnie, przydadzą ci się na dole."
@@ -10047,6 +11079,10 @@
     "npc.thomas.node.fight.line": {
       "en": "Walk up to the beast and strike until it falls. Back away and eat or drink when it bites hard.",
       "text": "Podejdź do bestii i bij, aż padnie. Cofnij się i jedz lub pij, gdy gryzie mocno."
+    },
+    "npc.thomas.node.granary-out.line": {
+      "en": "How does the granary sound, child? I have cleared a corner of the table for counting.",
+      "text": "Jak tam w spichlerzu, dziecko? Zrobiłem na stole miejsce do liczenia."
     },
     "npc.thomas.node.hand-in-thanks.line": {
       "en": "That is a fair count. The beasts are fleeing something in the north, I fear.",
@@ -10427,8 +11463,8 @@
       "text": "Oto on. Naprawisz go?"
     },
     "npc.tutorial-smith.choice.knife-joke.text": {
-      "en": "Fire, soot and noise. Truly restful.",
-      "text": "Ogień, sadza i hałas. Istny wypoczynek."
+      "en": "A quiet little place you keep, smith.",
+      "text": "Zaciszne miejsce tu masz, kowalu."
     },
     "npc.tutorial-smith.choice.knife-old-back.text": {
       "en": "Later, smith.",
@@ -10443,8 +11479,8 @@
       "text": "Jak on się wyszczerbił?"
     },
     "npc.tutorial-smith.choice.knife-old-joke.text": {
-      "en": "Fire, soot and noise. Truly restful.",
-      "text": "Ogień, sadza i hałas. Istny wypoczynek."
+      "en": "A quiet little place you keep, smith.",
+      "text": "Zaciszne miejsce tu masz, kowalu."
     },
     "npc.tutorial-smith.line": {
       "en": "Mind the sparks. Bring me a chipped blade or a bent nail, and I will see what the fire can do.",
@@ -10460,7 +11496,7 @@
     },
     "npc.tutorial-smith.node.joke-reply.line": {
       "en": "Restful, aye. Wait until I light the second fire.",
-      "text": "Wypoczynek, owszem. Poczekaj, aż rozpalę drugi ogień."
+      "text": "Zaciszne, owszem. Poczekaj, aż rozpalę drugi ogień."
     },
     "npc.tutorial-smith.node.knife-done.line": {
       "en": "There. Sharper than the day it was forged. Back to your mother with it; the fee is her thanks.",
@@ -10542,6 +11578,26 @@
     "npc.victor.choice.chart-filler-yes.text": {
       "en": "A father's chart is worth keeping.",
       "text": "Mapa po ojcu to cenna rzecz."
+    },
+    "npc.victor.choice.chart-out-bye.text": {
+      "en": "The search goes on, Victor.",
+      "text": "Szukam dalej, Victor."
+    },
+    "npc.victor.choice.chart-out-filler-cheeky.reply": {
+      "en": "When the keel is sound and you are level 8, child. Not a tide sooner.",
+      "text": "Gdy stępka będzie zdrowa, a ty osiągniesz poziom 8, dziecko. Ani przypływu wcześniej."
+    },
+    "npc.victor.choice.chart-out-filler-cheeky.text": {
+      "en": "And when do we sail, captain?",
+      "text": "A kiedy wypływamy, kapitanie?"
+    },
+    "npc.victor.choice.chart-out-ready.text": {
+      "en": "How is the keel of your boat?",
+      "text": "Jak tam stępka twojej łodzi?"
+    },
+    "npc.victor.choice.chart-out-tale.text": {
+      "en": "A sea tale while I rest?",
+      "text": "Opowiesz coś o morzu, póki odpoczywam?"
     },
     "npc.victor.choice.chart-thanks-back.text": {
       "en": "Fair winds on that chart, Victor.",
@@ -10798,6 +11854,10 @@
     "npc.victor.node.chart-after.line": {
       "en": "The chart lies flat on my knee, and I read it every evening.",
       "text": "Mapa leży płasko na moim kolanie i czytam ją co wieczór."
+    },
+    "npc.victor.node.chart-out.line": {
+      "en": "My table is swept and waiting, child. How many pieces of the chart do you have?",
+      "text": "Stół zamieciony i czeka, dziecko. Ile kawałków mapy już masz?"
     },
     "npc.victor.node.chart-thanks.line": {
       "en": "The three pieces fit. No fog will turn me round now; take my old cap and a few coins.",
