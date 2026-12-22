@@ -3137,44 +3137,21 @@
       "id": "mum",
       "name": "Mum",
       "look": { "body": "woman", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["K","J","E","r"], "sleeve": ["X","i","N","A"], "belt": ["z","y","Y","H"], "legs": ["v","w","W","x"], "hair": ["w","W","x","k"] } },
-      "line": "Up at last, dear! Your soup is going cold, and you stare as if you had never seen your own house.",
+      "line": "Up at last, dear! You stare as if you had never seen your own house. Would you take my chipped knife to the smith?",
       "choices": [
         { "id": "where", "text": "Mum, where am I?", "effect": "say", "tone": "ask", "next": "where" },
-        { "id": "help", "text": "Can I help with anything?", "effect": "say", "tone": "ask", "next": "help" },
-        { "id": "hungry", "text": "I'm starving, and my head hurts.", "effect": "say", "tone": "yes", "next": "soup", "requires": [{ "type": "quest", "quest": "mums-knife", "state": "active" }, { "type": "quest", "quest": "smith-knife", "state": "none" }] },
+        { "id": "ask-knife", "text": "I will take your knife to the smith.", "effect": "quest-start", "tone": "yes", "next": "ask-yes", "quest": "mums-knife", "requires": [{ "type": "level", "min": 1 }, { "type": "quest", "quest": "mums-knife", "state": "none" }] },
         { "id": "bye", "text": "Later, Mum.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
           "id": "where",
-          "line": "At home, dear. The stove there, the table here. Did yesterday's wedding muddle you that much?",
+          "line": "At home, dear. Did yesterday's wedding muddle you that much? You walk with the arrow keys or WASD, or the pad under your thumb.",
           "choices": [
-            { "id": "walk", "text": "How do I get around?", "effect": "say", "tone": "ask", "next": "walk" },
-            { "id": "smith", "text": "Where is the smith?", "effect": "say", "tone": "ask", "next": "smith" },
             { "id": "who", "text": "And who are you to me?", "effect": "say", "tone": "ask", "next": "who" },
-            { "id": "where-back", "text": "Enough questions.", "effect": "say", "tone": "no" }
-          ]
-        },
-        {
-          "id": "walk",
-          "line": "On your feet, dear. Arrow keys or WASD, and on a touch screen the pad under your thumb.",
-          "choices": [
             { "id": "walk-joke", "text": "Feet. What a clever invention.", "effect": "say", "tone": "cheeky", "next": "walk-joke" },
-            { "id": "walk-back", "text": "Understood, Mum.", "effect": "say", "tone": "no", "next": "where" }
-          ]
-        },
-        {
-          "id": "walk-joke",
-          "line": "Cheap, too, and you were born with a pair. Use them, dear.",
-          "choices": [
-            { "id": "walk-joke-back", "text": "Consider them used.", "effect": "say", "tone": "yes", "next": "walk" }
-          ]
-        },
-        {
-          "id": "smith",
-          "line": "At the end of the path, where the smoke rises. You cannot miss him, he is loud.",
-          "choices": [
-            { "id": "smith-back", "text": "Smoke and noise. Easy enough.", "effect": "say", "tone": "yes", "next": "where" }
+            { "id": "where-more", "text": "One more thing, Mum.", "effect": "say", "tone": "yes" },
+            { "id": "where-back", "text": "Enough questions.", "effect": "end", "tone": "no" }
           ]
         },
         {
@@ -3182,54 +3159,90 @@
           "line": "Your mother, dear. Your father trades at the market, and I see to it that you eat.",
           "choices": [
             { "id": "who-joke", "text": "Mother, market, soup. A tidy household.", "effect": "say", "tone": "cheeky", "next": "who-joke" },
-            { "id": "who-back", "text": "I see. Thank you.", "effect": "say", "tone": "no", "next": "where" }
+            { "id": "who-more", "text": "Another question, Mum.", "effect": "say", "tone": "yes" },
+            { "id": "who-back", "text": "I see. Thank you.", "effect": "end", "tone": "no" }
+          ]
+        },
+        {
+          "id": "walk-joke",
+          "line": "Cheap, too, and you were born with a pair. Use them, dear.",
+          "choices": [
+            { "id": "walk-joke-more", "text": "Noted. One more thing.", "effect": "say", "tone": "yes" },
+            { "id": "walk-joke-back", "text": "Consider them used.", "effect": "end", "tone": "no" }
           ]
         },
         {
           "id": "who-joke",
-          "line": "Tidy until you wake, dear. Now eat before the soup turns to glue.",
+          "line": "Tidy until you wake, dear. Keep it so, and mind your manners at table.",
           "choices": [
-            { "id": "who-joke-back", "text": "So I shall.", "effect": "say", "tone": "yes", "next": "who" }
-          ]
-        },
-        {
-          "id": "soup",
-          "line": "Your soup's on the table, dear. Sit and eat.",
-          "choices": [
-            { "id": "soup-back", "text": "Spoon first, questions later.", "effect": "say", "tone": "yes" }
-          ]
-        },
-        {
-          "id": "help",
-          "line": "Help? Always, dear. The smith mends what a kitchen breaks, like my chipped knife.",
-          "choices": [
-            { "id": "ask-knife", "text": "I will take your knife to the smith.", "effect": "quest-start", "tone": "yes", "next": "ask-yes", "quest": "mums-knife", "requires": [{ "type": "level", "min": 1 }, { "type": "quest", "quest": "mums-knife", "state": "none" }] },
-            { "id": "hand-in", "text": "Your knife, mended. Here it is.", "effect": "quest-done", "tone": "yes", "quest": "mums-knife", "next": "thanks", "requires": [{ "type": "quest", "quest": "mums-knife", "state": "active" }] },
-            { "id": "help-more", "text": "Anything else?", "effect": "say", "tone": "ask", "next": "more", "requires": [{ "type": "quest", "quest": "mums-knife", "state": "done" }] },
-            { "id": "help-back", "text": "Never mind, Mum.", "effect": "say", "tone": "no" }
+            { "id": "who-joke-back", "text": "So I shall.", "effect": "end", "tone": "no" }
           ]
         },
         {
           "id": "ask-yes",
-          "line": "Good child. The knife is on the counter. The smith is at the path's end, by the smoke. Bring it back whole, and there is bread for Dad.",
+          "line": "Good child. The knife is in the kitchen chest, the smith at the end of the path. Bring it back whole, and there is bread for your father.",
           "choices": [
             { "id": "ask-yes-back", "text": "Whole, I promise.", "effect": "end", "tone": "no" }
+          ]
+        },
+        {
+          "id": "taken",
+          "line": "The knife is in the kitchen chest, dear, and the smith is at the end of the path.",
+          "choices": [
+            { "id": "smith", "text": "Where is the smith?", "effect": "say", "tone": "ask", "next": "smith" },
+            { "id": "taken-bye", "text": "On my way, Mum.", "effect": "end", "tone": "no" }
+          ]
+        },
+        {
+          "id": "smith",
+          "line": "At the end of the path, where the smoke rises. You cannot miss him, he is loud.",
+          "choices": [
+            { "id": "smith-back", "text": "Smoke and noise. Easy enough.", "effect": "end", "tone": "no" }
+          ]
+        },
+        {
+          "id": "ready",
+          "line": "Is that my knife? Let me see it, dear.",
+          "choices": [
+            { "id": "hand-in", "text": "Your knife, mended. Here it is.", "effect": "quest-done", "tone": "yes", "next": "thanks", "quest": "mums-knife", "requires": [{ "type": "quest", "quest": "mums-knife", "state": "active" }, { "type": "quest", "quest": "smith-knife", "state": "done" }] },
+            { "id": "ready-bye", "text": "In a moment, Mum.", "effect": "end", "tone": "no" }
           ]
         },
         {
           "id": "thanks",
           "line": "Whole again, and sharp! Here, the loaf for your father. Take it to his stall on the square, dear.",
           "choices": [
-            { "id": "thanks-back", "text": "On my way, Mum.", "effect": "say", "tone": "yes" }
+            { "id": "thanks-back", "text": "On my way, Mum.", "effect": "end", "tone": "no" }
           ]
         },
         {
           "id": "more",
-          "line": "Only the loaf for your father, dear. He is at his stall on the square, and he does not like to wait.",
+          "line": "The loaf, dear! Your father is at his stall on the square, and he does not like to wait.",
           "choices": [
-            { "id": "more-back", "text": "To the square, then.", "effect": "say", "tone": "yes" }
+            { "id": "more-back", "text": "To the square, then.", "effect": "end", "tone": "no" }
+          ]
+        },
+        {
+          "id": "rats",
+          "line": "Your father's storehouse, dear? Mind your toes in there, and be home for supper.",
+          "choices": [
+            { "id": "rats-bye", "text": "I will mind them, Mum.", "effect": "end", "tone": "no" }
+          ]
+        },
+        {
+          "id": "wake",
+          "line": "And wash, dear. I am not scrubbing that again.",
+          "choices": [
+            { "id": "wake-bye", "text": "I am up, Mum.", "effect": "end", "tone": "no" }
           ]
         }
+      ],
+      "openings": [
+        { "node": "ready", "requires": [{ "type": "quest", "quest": "mums-knife", "state": "active" }, { "type": "quest", "quest": "smith-knife", "state": "done" }] },
+        { "node": "taken", "requires": [{ "type": "quest", "quest": "mums-knife", "state": "active" }] },
+        { "node": "more", "requires": [{ "type": "quest", "quest": "mums-knife", "state": "done" }, { "type": "quest", "quest": "dads-loaf", "state": "none" }] },
+        { "node": "more", "requires": [{ "type": "quest", "quest": "mums-knife", "state": "done" }, { "type": "quest", "quest": "dads-loaf", "state": "active" }] },
+        { "node": "rats", "requires": [{ "type": "quest", "quest": "dads-loaf", "state": "done" }] }
       ]
     },
     {
@@ -3238,42 +3251,47 @@
       "look": { "body": "man", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["w","W","x","k"], "sleeve": ["S","m","M","k"], "belt": ["S","m","M","k"], "legs": ["m","M","k","k"], "hair": ["u","U","x","k"] } },
       "line": "Mind the sparks. Bring me a chipped blade or a bent nail, and I will see what the fire can do.",
       "choices": [
-        { "id": "knife", "text": "Can you mend a chipped knife?", "effect": "say", "tone": "ask", "next": "knife" },
         { "id": "joke", "text": "Fire, soot and noise. Truly restful.", "effect": "say", "tone": "cheeky", "next": "joke-reply" },
         { "id": "bye", "text": "Good day, smith.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
           "id": "knife",
-          "line": "A chipped knife, is it? Let me see what the iron says.",
+          "line": "Your mother's knife, is it? Chipped, I hear. Let me see what the iron says.",
           "choices": [
-            { "id": "knife-start", "text": "Can you fix this?", "effect": "quest-start", "tone": "yes", "next": "knife-yes", "quest": "smith-knife", "requires": [{ "type": "level", "min": 1 }, { "type": "quest", "quest": "smith-knife", "state": "none" }] },
-            { "id": "knife-hand-in", "text": "Here it is.", "effect": "quest-done", "tone": "yes", "quest": "smith-knife", "next": "knife-done", "requires": [{ "type": "quest", "quest": "smith-knife", "state": "active" }] },
-            { "id": "knife-back", "text": "Never mind.", "effect": "say", "tone": "no" }
-          ]
-        },
-        {
-          "id": "knife-yes",
-          "line": "Aye, a chipped edge is quick work. Hand it over, and stand clear of the sparks.",
-          "choices": [
-            { "id": "knife-yes-hand-in", "text": "Here it is.", "effect": "quest-done", "tone": "yes", "quest": "smith-knife", "next": "knife-done", "requires": [{ "type": "quest", "quest": "smith-knife", "state": "active" }] },
-            { "id": "knife-yes-back", "text": "One moment.", "effect": "say", "tone": "no" }
+            { "id": "knife-joke", "text": "Fire, soot and noise. Truly restful.", "effect": "say", "tone": "cheeky", "next": "joke-reply" },
+            { "id": "knife-hand-in", "text": "Here it is. Can you mend it?", "effect": "quest-done", "tone": "yes", "next": "knife-done", "quest": "smith-knife", "requires": [{ "type": "quest", "quest": "mums-knife", "state": "active" }, { "type": "quest", "quest": "smith-knife", "state": "none" }] },
+            { "id": "knife-hand-in-old", "text": "Here is the knife.", "effect": "quest-done", "tone": "yes", "next": "knife-done", "quest": "smith-knife", "requires": [{ "type": "quest", "quest": "smith-knife", "state": "active" }] },
+            { "id": "knife-back", "text": "Later, smith.", "effect": "end", "tone": "no" }
           ]
         },
         {
           "id": "knife-done",
           "line": "There. Sharper than the day it was forged. Back to your mother with it; the fee is her thanks.",
           "choices": [
-            { "id": "knife-done-back", "text": "Mum will be glad.", "effect": "say", "tone": "yes" }
+            { "id": "knife-done-back", "text": "Mum will be glad.", "effect": "end", "tone": "no" }
           ]
         },
         {
           "id": "joke-reply",
           "line": "Restful, aye. Wait until I light the second fire.",
           "choices": [
-            { "id": "joke-back", "text": "I will wait outside.", "effect": "say", "tone": "yes" }
+            { "id": "joke-more", "text": "Back to business, then.", "effect": "say", "tone": "yes" },
+            { "id": "joke-back", "text": "I will wait outside.", "effect": "end", "tone": "no" }
+          ]
+        },
+        {
+          "id": "done",
+          "line": "Back again? That edge will outlast us both. Mind your fingers with it.",
+          "choices": [
+            { "id": "done-bye", "text": "Good day, smith.", "effect": "end", "tone": "no" }
           ]
         }
+      ],
+      "openings": [
+        { "node": "knife", "requires": [{ "type": "quest", "quest": "mums-knife", "state": "active" }, { "type": "quest", "quest": "smith-knife", "state": "none" }] },
+        { "node": "knife", "requires": [{ "type": "quest", "quest": "smith-knife", "state": "active" }] },
+        { "node": "done", "requires": [{ "type": "quest", "quest": "smith-knife", "state": "done" }] }
       ]
     },
     {
@@ -3283,8 +3301,6 @@
       "line": "There you are, child! The market is slow today, and my feet are tired.",
       "choices": [
         { "id": "market", "text": "How is the market today?", "effect": "say", "tone": "ask", "next": "market" },
-        { "id": "loaf", "text": "Mum sent bread for you.", "effect": "say", "tone": "ask", "next": "market", "requires": [{ "type": "quest", "quest": "dads-loaf", "state": "none" }] },
-        { "id": "work", "text": "Any work for me, Dad?", "effect": "say", "tone": "ask", "next": "store", "requires": [{ "type": "quest", "quest": "dads-loaf", "state": "done" }] },
         { "id": "bye", "text": "Good day, Dad.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
@@ -3292,43 +3308,57 @@
           "id": "market",
           "line": "Slow as honey in winter. Folk count each copper twice before they spend it.",
           "choices": [
-            { "id": "loaf-start", "text": "Mum sent this loaf for you.", "effect": "quest-start", "tone": "yes", "next": "loaf-yes", "quest": "dads-loaf", "requires": [{ "type": "level", "min": 1 }, { "type": "quest", "quest": "dads-loaf", "state": "none" }] },
-            { "id": "loaf-hand-in", "text": "Here is your loaf.", "effect": "quest-done", "tone": "yes", "quest": "dads-loaf", "next": "loaf-done", "requires": [{ "type": "quest", "quest": "dads-loaf", "state": "active" }] },
-            { "id": "market-field", "text": "Any work for me, Dad?", "effect": "say", "tone": "ask", "next": "store", "requires": [{ "type": "quest", "quest": "dads-loaf", "state": "done" }] },
-            { "id": "market-back", "text": "Good luck, Dad.", "effect": "say", "tone": "no" }
+            { "id": "market-more", "text": "One more thing, Dad.", "effect": "say", "tone": "yes" },
+            { "id": "market-back", "text": "Good luck, Dad.", "effect": "end", "tone": "no" }
           ]
         },
         {
-          "id": "loaf-yes",
-          "line": "Did she, now? Hand it here, I have not eaten since dawn.",
+          "id": "bread",
+          "line": "There you are, child! Is that bread I smell? Did your mother send something?",
           "choices": [
-            { "id": "loaf-yes-hand-in", "text": "Here you are.", "effect": "quest-done", "tone": "yes", "quest": "dads-loaf", "next": "loaf-done", "requires": [{ "type": "quest", "quest": "dads-loaf", "state": "active" }] },
-            { "id": "loaf-yes-back", "text": "One moment.", "effect": "say", "tone": "no" }
+            { "id": "bread-market", "text": "How is the market today?", "effect": "say", "tone": "ask", "next": "market" },
+            { "id": "loaf-hand-in", "text": "Mum sent this loaf for you.", "effect": "quest-done", "tone": "yes", "next": "loaf-done", "quest": "dads-loaf", "requires": [{ "type": "quest", "quest": "mums-knife", "state": "done" }, { "type": "quest", "quest": "dads-loaf", "state": "none" }] },
+            { "id": "loaf-hand-in-old", "text": "Here is the loaf.", "effect": "quest-done", "tone": "yes", "next": "loaf-done", "quest": "dads-loaf", "requires": [{ "type": "quest", "quest": "dads-loaf", "state": "active" }] },
+            { "id": "bread-bye", "text": "Good day, Dad.", "effect": "end", "tone": "no" }
           ]
         },
         {
           "id": "loaf-done",
-          "line": "Still warm! My old storehouse, far south down the lane, has rats in the flour. Would you chase them out for me?",
+          "line": "Still warm! Thank you, child. Now a job for you: rats in my storehouse, far south down the lane. Chase them out for me.",
           "choices": [
-            { "id": "loaf-done-ask", "text": "What do I need to do?", "effect": "say", "tone": "ask", "next": "store" },
-            { "id": "loaf-done-back", "text": "The rats have been warned.", "effect": "say", "tone": "yes" }
+            { "id": "loaf-done-ask", "text": "How do I chase them out?", "effect": "say", "tone": "ask", "next": "store" },
+            { "id": "loaf-done-joke", "text": "Bread in, rats out. A fair trade.", "effect": "say", "tone": "cheeky", "next": "joke" },
+            { "id": "loaf-done-back", "text": "Consider them chased.", "effect": "end", "tone": "no" }
+          ]
+        },
+        {
+          "id": "joke",
+          "line": "Fair as any trade on this square, child. Now go, before they start on the sacks.",
+          "choices": [
+            { "id": "joke-ask", "text": "How do I chase them out?", "effect": "say", "tone": "ask", "next": "store" },
+            { "id": "joke-bye", "text": "Going, going.", "effect": "end", "tone": "no" }
           ]
         },
         {
           "id": "store",
-          "line": "Follow the lane south to the storehouse. The pitchfork is by its door. Chase the rats out, then fork the hay to the wall.",
+          "line": "The pitchfork is by the storehouse door. Hold it, drive the rats out, fork the hay to the wall. Rest on the hay after, if you are tired.",
           "choices": [
-            { "id": "store-rest", "text": "And then?", "effect": "say", "tone": "ask", "next": "rest" },
-            { "id": "store-back", "text": "On my way, Dad.", "effect": "say", "tone": "yes" }
+            { "id": "store-back", "text": "On my way, Dad.", "effect": "end", "tone": "no" }
           ]
         },
         {
-          "id": "rest",
-          "line": "Then rest on the hay if you are tired. Supper is at home tonight, child.",
+          "id": "job",
+          "line": "Back again, child? The storehouse is far south down the lane, and the pitchfork is by its door.",
           "choices": [
-            { "id": "rest-back", "text": "Rats, hay, rest. Simple.", "effect": "say", "tone": "yes" }
+            { "id": "work", "text": "Remind me what to do.", "effect": "say", "tone": "ask", "next": "store" },
+            { "id": "job-bye", "text": "Going, Dad.", "effect": "end", "tone": "no" }
           ]
         }
+      ],
+      "openings": [
+        { "node": "bread", "requires": [{ "type": "quest", "quest": "mums-knife", "state": "done" }, { "type": "quest", "quest": "dads-loaf", "state": "none" }] },
+        { "node": "bread", "requires": [{ "type": "quest", "quest": "dads-loaf", "state": "active" }] },
+        { "node": "job", "requires": [{ "type": "quest", "quest": "dads-loaf", "state": "done" }] }
       ]
     },
     {
@@ -3347,14 +3377,16 @@
           "id": "across",
           "line": "A bigger village with a temple and a market. Safe, I hope. Our island has burned.",
           "choices": [
-            { "id": "across-back", "text": "Then let us not wait.", "effect": "say", "tone": "yes" }
+            { "id": "across-back", "text": "I see.", "effect": "say", "tone": "yes" },
+            { "id": "across-bye", "text": "Give me a moment.", "effect": "end", "tone": "no" }
           ]
         },
         {
           "id": "joke-reply",
           "line": "Hush. Sound carries over water, and soldiers have ears.",
           "choices": [
-            { "id": "joke-back", "text": "Then I will say nothing.", "effect": "say", "tone": "yes" }
+            { "id": "joke-back", "text": "Then I will whisper.", "effect": "say", "tone": "yes" },
+            { "id": "joke-bye", "text": "Give me a moment.", "effect": "end", "tone": "no" }
           ]
         }
       ]
@@ -3372,7 +3404,7 @@
         {
           "id": "news",
           "line": "Every spring it brings something new to the shore. Mostly weeds.",
-          "choices": [{ "id": "back", "text": "Thanks.", "effect": "say", "tone": "yes" }]
+          "choices": [{ "id": "back", "text": "Thanks.", "effect": "end", "tone": "no" }]
         }
       ]
     },
@@ -3389,7 +3421,7 @@
         {
           "id": "news",
           "line": "The ferryman rows to the big island. I stay with my own water.",
-          "choices": [{ "id": "back", "text": "Thanks.", "effect": "say", "tone": "yes" }]
+          "choices": [{ "id": "back", "text": "Thanks.", "effect": "end", "tone": "no" }]
         }
       ]
     },
@@ -3406,7 +3438,7 @@
         {
           "id": "news",
           "line": "Flour, water, patience. Mostly patience.",
-          "choices": [{ "id": "back", "text": "Thanks.", "effect": "say", "tone": "yes" }]
+          "choices": [{ "id": "back", "text": "Thanks.", "effect": "end", "tone": "no" }]
         }
       ]
     },
@@ -3423,7 +3455,7 @@
         {
           "id": "news",
           "line": "Berries by the thicket are free, if you can get past the thorns.",
-          "choices": [{ "id": "back", "text": "Thanks.", "effect": "say", "tone": "yes" }]
+          "choices": [{ "id": "back", "text": "Thanks.", "effect": "end", "tone": "no" }]
         }
       ]
     },
@@ -3440,7 +3472,7 @@
         {
           "id": "news",
           "line": "The roads here are short. I make up for it by complaining.",
-          "choices": [{ "id": "back", "text": "Thanks.", "effect": "say", "tone": "yes" }]
+          "choices": [{ "id": "back", "text": "Thanks.", "effect": "end", "tone": "no" }]
         }
       ]
     },
@@ -3456,9 +3488,17 @@
       "nodes": [
         {
           "id": "news",
-          "line": "The old storehouse down the south lane has rats in the flour. I keep well away.",
-          "choices": [{ "id": "back", "text": "Thanks.", "effect": "say", "tone": "yes" }]
+          "line": "Nothing new. Turnips grow, and I watch them do it.",
+          "choices": [{ "id": "back", "text": "I will let you watch.", "effect": "end", "tone": "no" }]
+        },
+        {
+          "id": "rats",
+          "line": "Off to the storehouse? That is where the rats got at the flour. I keep well away.",
+          "choices": [{ "id": "rats-bye", "text": "Wish me luck.", "effect": "end", "tone": "no" }]
         }
+      ],
+      "openings": [
+        { "node": "rats", "requires": [{ "type": "quest", "quest": "dads-loaf", "state": "done" }] }
       ]
     },
     {
@@ -3474,7 +3514,7 @@
         {
           "id": "news",
           "line": "The fish are sulking and the wind is lazy. I rest my oars, and so should you.",
-          "choices": [{ "id": "back", "text": "Thanks.", "effect": "say", "tone": "yes" }]
+          "choices": [{ "id": "back", "text": "Thanks.", "effect": "end", "tone": "no" }]
         }
       ]
     },
@@ -3485,7 +3525,6 @@
       "line": "Down, down! The dock burned, but my boat is safe. Keep your voice low.",
       "choices": [
         { "id": "where", "text": "Where is the boat?", "effect": "say", "tone": "ask", "next": "where" },
-        { "id": "soldier", "text": "What about the soldier?", "effect": "say", "tone": "ask", "next": "soldier" },
         { "id": "bye", "text": "I will go and find it.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
@@ -3493,14 +3532,15 @@
           "id": "where",
           "line": "In the little cove just south of the dock, behind the bushes. There is a gap in them. Look for it.",
           "choices": [
-            { "id": "where-back", "text": "Behind the bushes. Got it.", "effect": "say", "tone": "yes" }
+            { "id": "soldier", "text": "What about the soldier?", "effect": "say", "tone": "ask", "next": "soldier" },
+            { "id": "where-back", "text": "Behind the bushes. Got it.", "effect": "end", "tone": "no" }
           ]
         },
         {
           "id": "soldier",
           "line": "One soldier stands on the beach, in the narrow neck. You must put him down first. I will wait in the boat.",
           "choices": [
-            { "id": "soldier-back", "text": "I will deal with him.", "effect": "say", "tone": "yes" }
+            { "id": "soldier-back", "text": "I will deal with him.", "effect": "end", "tone": "no" }
           ]
         }
       ]
@@ -3511,24 +3551,25 @@
       "look": { "body": "man", "parts": ["plain-shirt", "plain-trousers", "plain-boots"], "colours": { "shirt": ["E", "r", "R", "I"], "legs": ["S", "m", "M", "k"], "belt": ["z", "y", "Y", "H"], "hair": ["y", "Q", "I", "k"] } },
       "line": "Get down! Soldiers are everywhere, and they kill on sight. Hide behind this cart!",
       "choices": [
-        { "id": "who", "text": "Who are they?", "effect": "say", "tone": "ask", "next": "who" },
         { "id": "past", "text": "How do I get past them?", "effect": "say", "tone": "ask", "next": "past" },
         { "id": "bye", "text": "I will keep low.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
-          "id": "who",
-          "line": "I do not know. They burned the village and kill anyone they see. Stay out of sight.",
-          "choices": [
-            { "id": "who-back", "text": "Then I will hide.", "effect": "say", "tone": "yes" }
-          ]
-        },
-        {
           "id": "past",
           "line": "Sneak. Soldiers have sharp eyes, but a quiet step slips by. I will teach you, free.",
           "choices": [
+            { "id": "who", "text": "Who are they?", "effect": "say", "tone": "ask", "next": "who" },
             { "id": "teach-sneaking", "text": "Teach me to sneak.", "effect": "teach", "tone": "yes", "lesson": "sneaking", "price": 0, "next": "taught-sneaking" },
-            { "id": "past-back", "text": "Not now.", "effect": "say", "tone": "no" }
+            { "id": "past-back", "text": "I will manage alone.", "effect": "end", "tone": "no" }
+          ]
+        },
+        {
+          "id": "who",
+          "line": "I do not know. They burned the village and kill anyone they see. Stay out of sight.",
+          "choices": [
+            { "id": "who-more", "text": "And how do I get past?", "effect": "say", "tone": "ask", "next": "past" },
+            { "id": "who-back", "text": "Then I will hide.", "effect": "end", "tone": "no" }
           ]
         },
         {
@@ -3537,7 +3578,17 @@
           "choices": [
             { "id": "taught-bye", "text": "Behind them. Understood.", "effect": "end", "tone": "no" }
           ]
+        },
+        {
+          "id": "taught",
+          "line": "Still here? Keep low, and keep behind them.",
+          "choices": [
+            { "id": "taught-go", "text": "Going. Stay hidden, Cob.", "effect": "end", "tone": "no" }
+          ]
         }
+      ],
+      "openings": [
+        { "node": "taught", "requires": [{ "type": "lesson", "lesson": "sneaking" }] }
       ]
     },
     {
@@ -3554,7 +3605,7 @@
           "id": "guards",
           "line": "I saw two from the window. Keep behind them and be quiet.",
           "choices": [
-            { "id": "guards-back", "text": "Thank you.", "effect": "say", "tone": "yes" }
+            { "id": "guards-back", "text": "Thank you.", "effect": "end", "tone": "no" }
           ]
         }
       ]
@@ -3582,7 +3633,15 @@
           "id": "what",
           "line": "The village burned. I hid in the storehouse and have not dared to leave. Go home, but go carefully.",
           "choices": [
-            { "id": "what-back", "text": "I will be careful.", "effect": "say", "tone": "yes" }
+            { "id": "what-back", "text": "I will be careful.", "effect": "end", "tone": "no" }
+          ]
+        },
+        {
+          "id": "wake",
+          "line": "You came in half dead and dropped on the hay. Go carefully this time.",
+          "choices": [
+            { "id": "wake-what", "text": "What happened here?", "effect": "say", "tone": "ask", "next": "what" },
+            { "id": "wake-bye", "text": "I will go home, carefully.", "effect": "end", "tone": "no" }
           ]
         }
       ]

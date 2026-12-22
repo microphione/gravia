@@ -893,70 +893,70 @@
       "en": "The roads here are short. I make up for it by complaining.",
       "text": "Drogi tu są krótkie. Nadrabiam narzekaniem."
     },
+    "npc.dad.choice.bread-bye.text": {
+      "en": "Good day, Dad.",
+      "text": "Dobrego dnia, Tato."
+    },
+    "npc.dad.choice.bread-market.text": {
+      "en": "How is the market today?",
+      "text": "Jak dziś wygląda targ?"
+    },
     "npc.dad.choice.bye.text": {
       "en": "Good day, Dad.",
       "text": "Dobrego dnia, Tato."
     },
+    "npc.dad.choice.job-bye.text": {
+      "en": "Going, Dad.",
+      "text": "Idę, tato."
+    },
+    "npc.dad.choice.joke-ask.text": {
+      "en": "How do I chase them out?",
+      "text": "Jak mam je przegonić?"
+    },
+    "npc.dad.choice.joke-bye.text": {
+      "en": "Going, going.",
+      "text": "Już idę, już."
+    },
     "npc.dad.choice.loaf-done-ask.text": {
-      "en": "What do I need to do?",
-      "text": "Co mam zrobić?",
-      "draft": true
+      "en": "How do I chase them out?",
+      "text": "Jak mam je przegonić?"
     },
     "npc.dad.choice.loaf-done-back.text": {
-      "en": "The rats have been warned.",
-      "text": "Szczury zostały ostrzeżone."
+      "en": "Consider them chased.",
+      "text": "Uznaj je za przegonione."
+    },
+    "npc.dad.choice.loaf-done-joke.text": {
+      "en": "Bread in, rats out. A fair trade.",
+      "text": "Chleb za szczury. Uczciwa wymiana."
+    },
+    "npc.dad.choice.loaf-hand-in-old.text": {
+      "en": "Here is the loaf.",
+      "text": "Oto bochen."
     },
     "npc.dad.choice.loaf-hand-in.text": {
-      "en": "Here is your loaf.",
-      "text": "Oto twój bochen."
-    },
-    "npc.dad.choice.loaf-start.text": {
       "en": "Mum sent this loaf for you.",
       "text": "Mama przysłała ci ten bochen."
-    },
-    "npc.dad.choice.loaf-yes-back.text": {
-      "en": "One moment.",
-      "text": "Daj mi chwilę."
-    },
-    "npc.dad.choice.loaf-yes-hand-in.text": {
-      "en": "Here you are.",
-      "text": "Proszę."
-    },
-    "npc.dad.choice.loaf.text": {
-      "en": "Mum sent bread for you.",
-      "text": "Mama przysłała ci chleb."
     },
     "npc.dad.choice.market-back.text": {
       "en": "Good luck, Dad.",
       "text": "Powodzenia, Tato."
     },
-    "npc.dad.choice.market-field.text": {
-      "en": "Any work for me, Dad?",
-      "text": "Masz dla mnie jakąś pracę, Tato?"
+    "npc.dad.choice.market-more.text": {
+      "en": "One more thing, Dad.",
+      "text": "Jeszcze jedno, Tato."
     },
     "npc.dad.choice.market.text": {
       "en": "How is the market today?",
       "text": "Jak dziś wygląda targ?"
-    },
-    "npc.dad.choice.rest-back.text": {
-      "en": "Rats, hay, rest. Simple.",
-      "text": "Szczury, siano, odpoczynek. Proste.",
-      "draft": true
     },
     "npc.dad.choice.store-back.text": {
       "en": "On my way, Dad.",
       "text": "Już idę, tato.",
       "draft": true
     },
-    "npc.dad.choice.store-rest.text": {
-      "en": "And then?",
-      "text": "A potem?",
-      "draft": true
-    },
     "npc.dad.choice.work.text": {
-      "en": "Any work for me, Dad?",
-      "text": "Masz dla mnie jakąś robotę, tato?",
-      "draft": true
+      "en": "Remind me what to do.",
+      "text": "Przypomnij mi, co mam zrobić."
     },
     "npc.dad.line": {
       "en": "There you are, child! The market is slow today, and my feet are tired.",
@@ -966,28 +966,29 @@
       "en": "Dad",
       "text": "Tata"
     },
-    "npc.dad.node.loaf-done.line": {
-      "en": "Still warm! My old storehouse, far south down the lane, has rats in the flour. Would you chase them out for me?",
-      "text": "Jeszcze ciepły! W moim starym magazynie, daleko na południu drogi, szczury grasują w mące. Przegonisz je dla mnie?",
-      "draft": true
+    "npc.dad.node.bread.line": {
+      "en": "There you are, child! Is that bread I smell? Did your mother send something?",
+      "text": "Oto i ty, dziecko! Czy to chleb tak pachnie? Mama coś przysłała?"
     },
-    "npc.dad.node.loaf-yes.line": {
-      "en": "Did she, now? Hand it here, I have not eaten since dawn.",
-      "text": "Doprawdy? Podaj go tutaj, nic nie jadłem od świtu."
+    "npc.dad.node.job.line": {
+      "en": "Back again, child? The storehouse is far south down the lane, and the pitchfork is by its door.",
+      "text": "Znowu tu, dziecko? Magazyn jest daleko na południu drogi, a widły stoją przy jego drzwiach."
+    },
+    "npc.dad.node.joke.line": {
+      "en": "Fair as any trade on this square, child. Now go, before they start on the sacks.",
+      "text": "Uczciwa jak każda na tym placu, dziecko. A teraz idź, zanim zabiorą się za worki."
+    },
+    "npc.dad.node.loaf-done.line": {
+      "en": "Still warm! Thank you, child. Now a job for you: rats in my storehouse, far south down the lane. Chase them out for me.",
+      "text": "Jeszcze ciepły! Dziękuję, dziecko. A teraz robota dla ciebie: szczury w moim magazynie, daleko na południu drogi. Przegoń je."
     },
     "npc.dad.node.market.line": {
       "en": "Slow as honey in winter. Folk count each copper twice before they spend it.",
       "text": "Wolno jak miód zimą. Ludzie liczą każdego miedziaka dwa razy, zanim go wydadzą."
     },
-    "npc.dad.node.rest.line": {
-      "en": "Then rest on the hay if you are tired. Supper is at home tonight, child.",
-      "text": "Potem odpocznij na sianie, jeśli braknie ci sił. Kolacja dziś w domu, dziecko.",
-      "draft": true
-    },
     "npc.dad.node.store.line": {
-      "en": "Follow the lane south to the storehouse. The pitchfork is by its door. Chase the rats out, then fork the hay to the wall.",
-      "text": "Idź drogą na południe do magazynu. Widły stoją przy drzwiach. Przegoń szczury, potem zgarnij siano do ściany.",
-      "draft": true
+      "en": "The pitchfork is by the storehouse door. Hold it, drive the rats out, fork the hay to the wall. Rest on the hay after, if you are tired.",
+      "text": "Widły stoją przy drzwiach magazynu. Weź je, przegoń szczury, zgarnij siano pod ścianę. Potem odpocznij na sianie, jeśli braknie ci sił."
     },
     "npc.edda.choice.after-cairn.text": {
       "en": "How is the crag without its crown?",
@@ -1555,9 +1556,8 @@
       "draft": true
     },
     "npc.farmhand-hiding.choice.past-back.text": {
-      "en": "Not now.",
-      "text": "Nie teraz.",
-      "draft": true
+      "en": "I will manage alone.",
+      "text": "Poradzę sobie {g:sam|sama}."
     },
     "npc.farmhand-hiding.choice.past.text": {
       "en": "How do I get past them?",
@@ -1569,6 +1569,10 @@
       "text": "Za plecami. Rozumiem.",
       "draft": true
     },
+    "npc.farmhand-hiding.choice.taught-go.text": {
+      "en": "Going. Stay hidden, Cob.",
+      "text": "Idę. Chowaj się, Cob."
+    },
     "npc.farmhand-hiding.choice.teach-sneaking.text": {
       "en": "Teach me to sneak.",
       "text": "Naucz mnie się skradać.",
@@ -1578,6 +1582,10 @@
       "en": "Then I will hide.",
       "text": "To się schowam.",
       "draft": true
+    },
+    "npc.farmhand-hiding.choice.who-more.text": {
+      "en": "And how do I get past?",
+      "text": "A jak ich minąć?"
     },
     "npc.farmhand-hiding.choice.who.text": {
       "en": "Who are they?",
@@ -1604,6 +1612,10 @@
       "text": "Wciśnij C albo dotknij przycisku skradania. Idź za strażnikami, czekaj, gdzie patrzą, i przechodź za ich plecami.",
       "draft": true
     },
+    "npc.farmhand-hiding.node.taught.line": {
+      "en": "Still here? Keep low, and keep behind them.",
+      "text": "Jeszcze tu? Trzymaj się nisko i za ich plecami."
+    },
     "npc.farmhand-hiding.node.who.line": {
       "en": "I do not know. They burned the village and kill anyone they see. Stay out of sight.",
       "text": "Nie wiem. Spalili wieś i zabijają każdego, kogo zobaczą. Nie pokazuj się.",
@@ -1613,6 +1625,14 @@
       "en": "I will go home, carefully.",
       "text": "Pójdę do domu, ostrożnie.",
       "draft": true
+    },
+    "npc.farmhand-waker.choice.wake-bye.text": {
+      "en": "I will go home, carefully.",
+      "text": "Pójdę do domu, ostrożnie."
+    },
+    "npc.farmhand-waker.choice.wake-what.text": {
+      "en": "What happened here?",
+      "text": "Co się tu stało?"
     },
     "npc.farmhand-waker.choice.what-back.text": {
       "en": "I will be careful.",
@@ -1634,6 +1654,10 @@
       "text": "Hobb",
       "draft": true
     },
+    "npc.farmhand-waker.node.wake.line": {
+      "en": "You came in half dead and dropped on the hay. Go carefully this time.",
+      "text": "{g:Wpadłeś|Wpadłaś} tu ledwo {g:żywy|żywa} i {g:padłeś|padłaś} na siano. Tym razem idź ostrożnie."
+    },
     "npc.farmhand-waker.node.what.line": {
       "en": "The village burned. I hid in the storehouse and have not dared to leave. Go home, but go carefully.",
       "text": "Wieś spłonęła. Schowałem się w magazynie i nie śmiem wyjść. Idź do domu, ale ostrożnie.",
@@ -1644,12 +1668,16 @@
       "text": "Co nowego?"
     },
     "npc.farmhand.choice.back.text": {
-      "en": "Thanks.",
-      "text": "Dzięki."
+      "en": "I will let you watch.",
+      "text": "Nie będę przeszkadzać."
     },
     "npc.farmhand.choice.bye.text": {
       "en": "Good day.",
       "text": "Dobrego dnia."
+    },
+    "npc.farmhand.choice.rats-bye.text": {
+      "en": "Wish me luck.",
+      "text": "Trzymaj kciuki."
     },
     "npc.farmhand.line": {
       "en": "Dad's turnips are the best on the island. Also the only ones.",
@@ -1660,9 +1688,12 @@
       "text": "Cob"
     },
     "npc.farmhand.node.news.line": {
-      "en": "The old storehouse down the south lane has rats in the flour. I keep well away.",
-      "text": "W starym magazynie przy południowej drodze szczury siedzą w mące. Ja trzymam się z daleka.",
-      "draft": true
+      "en": "Nothing new. Turnips grow, and I watch them do it.",
+      "text": "Nic nowego. Rzepa rośnie, a ja patrzę, jak rośnie."
+    },
+    "npc.farmhand.node.rats.line": {
+      "en": "Off to the storehouse? That is where the rats got at the flour. I keep well away.",
+      "text": "Idziesz do magazynu? Tam szczury dobrały się do mąki. Ja trzymam się z daleka."
     },
     "npc.ferryman-hiding.choice.bye.text": {
       "en": "I will go and find it.",
@@ -2737,25 +2768,17 @@
       "en": "Your knife, mended. Here it is.",
       "text": "Twój nóż, naprawiony. Oto on."
     },
-    "npc.mum.choice.help-back.text": {
-      "en": "Never mind, Mum.",
-      "text": "Nieważne, Mamo."
-    },
-    "npc.mum.choice.help-more.text": {
-      "en": "Anything else?",
-      "text": "Coś jeszcze?"
-    },
-    "npc.mum.choice.help.text": {
-      "en": "Can I help with anything?",
-      "text": "Mogę w czymś pomóc?"
-    },
-    "npc.mum.choice.hungry.text": {
-      "en": "I'm starving, and my head hurts.",
-      "text": "Umieram z głodu, a głowa mnie boli."
-    },
     "npc.mum.choice.more-back.text": {
       "en": "To the square, then.",
       "text": "Zatem na plac."
+    },
+    "npc.mum.choice.rats-bye.text": {
+      "en": "I will mind them, Mum.",
+      "text": "Będę uważać, Mamo."
+    },
+    "npc.mum.choice.ready-bye.text": {
+      "en": "In a moment, Mum.",
+      "text": "Za chwilę, Mamo."
     },
     "npc.mum.choice.smith-back.text": {
       "en": "Smoke and noise. Easy enough.",
@@ -2765,33 +2788,37 @@
       "en": "Where is the smith?",
       "text": "Gdzie jest kowal?"
     },
-    "npc.mum.choice.soup-back.text": {
-      "en": "Spoon first, questions later.",
-      "text": "Najpierw łyżka, pytania potem."
+    "npc.mum.choice.taken-bye.text": {
+      "en": "On my way, Mum.",
+      "text": "Już idę, Mamo."
     },
     "npc.mum.choice.thanks-back.text": {
       "en": "On my way, Mum.",
       "text": "Już idę, Mamo."
     },
-    "npc.mum.choice.walk-back.text": {
-      "en": "Understood, Mum.",
-      "text": "Rozumiem, Mamo."
+    "npc.mum.choice.wake-bye.text": {
+      "en": "I am up, Mum.",
+      "text": "Już wstaję, Mamo."
     },
     "npc.mum.choice.walk-joke-back.text": {
       "en": "Consider them used.",
       "text": "Uznaj je za użyte."
     },
+    "npc.mum.choice.walk-joke-more.text": {
+      "en": "Noted. One more thing.",
+      "text": "Przyjęte. Jeszcze jedno."
+    },
     "npc.mum.choice.walk-joke.text": {
       "en": "Feet. What a clever invention.",
       "text": "Nogi. Cóż za sprytny wynalazek."
     },
-    "npc.mum.choice.walk.text": {
-      "en": "How do I get around?",
-      "text": "Jak się poruszać?"
-    },
     "npc.mum.choice.where-back.text": {
       "en": "Enough questions.",
       "text": "Dość pytań."
+    },
+    "npc.mum.choice.where-more.text": {
+      "en": "One more thing, Mum.",
+      "text": "Jeszcze jedno, Mamo."
     },
     "npc.mum.choice.where.text": {
       "en": "Mum, where am I?",
@@ -2803,65 +2830,71 @@
     },
     "npc.mum.choice.who-joke-back.text": {
       "en": "So I shall.",
-      "text": "Już jem."
+      "text": "Tak zrobię."
     },
     "npc.mum.choice.who-joke.text": {
       "en": "Mother, market, soup. A tidy household.",
       "text": "Matka, targ, zupa. Porządny dom."
+    },
+    "npc.mum.choice.who-more.text": {
+      "en": "Another question, Mum.",
+      "text": "Mam jeszcze pytanie, Mamo."
     },
     "npc.mum.choice.who.text": {
       "en": "And who are you to me?",
       "text": "A kim ty dla mnie jesteś?"
     },
     "npc.mum.line": {
-      "en": "Up at last, dear! Your soup is going cold, and you stare as if you had never seen your own house.",
-      "text": "Nareszcie na nogach, kochanie! Zupa stygnie, a ty patrzysz, jakbyś własnego domu nie {g:widział|widziała}."
+      "en": "Up at last, dear! You stare as if you had never seen your own house. Would you take my chipped knife to the smith?",
+      "text": "Nareszcie, kochanie! Patrzysz, jakbyś własnego domu nie {g:widział|widziała}. Zaniesiesz kowalowi mój wyszczerbiony nóż?"
     },
     "npc.mum.name": {
       "en": "Mum",
       "text": "Mama"
     },
     "npc.mum.node.ask-yes.line": {
-      "en": "Good child. The knife is on the counter. The smith is at the path's end, by the smoke. Bring it back whole, and there is bread for Dad.",
-      "text": "Dobre dziecko. Nóż leży na ladzie. Kowal jest na końcu ścieżki, przy dymie. Przynieś go całego, a dostaniesz chleb dla taty.",
-      "draft": true
-    },
-    "npc.mum.node.help.line": {
-      "en": "Help? Always, dear. The smith mends what a kitchen breaks, like my chipped knife.",
-      "text": "Pomóc? Zawsze, kochanie. Kowal naprawia to, co kuchnia psuje, jak mój wyszczerbiony nóż.",
-      "draft": true
+      "en": "Good child. The knife is in the kitchen chest, the smith at the end of the path. Bring it back whole, and there is bread for your father.",
+      "text": "Dobre dziecko. Nóż leży w kuchennej skrzyni, kowal jest na końcu ścieżki. Przynieś go całego, a dostaniesz chleb dla taty."
     },
     "npc.mum.node.more.line": {
-      "en": "Only the loaf for your father, dear. He is at his stall on the square, and he does not like to wait.",
-      "text": "Tylko bochen dla ojca, kochanie. Stoi na straganie na placu i nie lubi czekać."
+      "en": "The loaf, dear! Your father is at his stall on the square, and he does not like to wait.",
+      "text": "Bochen, kochanie! Ojciec stoi na straganie na placu i nie lubi czekać."
+    },
+    "npc.mum.node.rats.line": {
+      "en": "Your father's storehouse, dear? Mind your toes in there, and be home for supper.",
+      "text": "Magazyn ojca, kochanie? Uważaj tam na palce i wróć na kolację."
+    },
+    "npc.mum.node.ready.line": {
+      "en": "Is that my knife? Let me see it, dear.",
+      "text": "Czy to mój nóż? Pokaż, kochanie."
     },
     "npc.mum.node.smith.line": {
       "en": "At the end of the path, where the smoke rises. You cannot miss him, he is loud.",
       "text": "Na końcu ścieżki, gdzie wznosi się dym. Nie sposób go przeoczyć, jest głośny."
     },
-    "npc.mum.node.soup.line": {
-      "en": "Your soup's on the table, dear. Sit and eat.",
-      "text": "Twoja zupa stoi na stole, kochanie. Siadaj i jedz."
+    "npc.mum.node.taken.line": {
+      "en": "The knife is in the kitchen chest, dear, and the smith is at the end of the path.",
+      "text": "Nóż leży w kuchennej skrzyni, kochanie, a kowal jest na końcu ścieżki."
     },
     "npc.mum.node.thanks.line": {
       "en": "Whole again, and sharp! Here, the loaf for your father. Take it to his stall on the square, dear.",
       "text": "Znów cały i ostry! Masz, bochen dla ojca. Zanieś mu go na jego stragan na placu, kochanie."
     },
+    "npc.mum.node.wake.line": {
+      "en": "And wash, dear. I am not scrubbing that again.",
+      "text": "I umyj się, kochanie. Drugi raz tego nie szoruję."
+    },
     "npc.mum.node.walk-joke.line": {
       "en": "Cheap, too, and you were born with a pair. Use them, dear.",
       "text": "Do tego tanie, a ty {g:urodziłeś|urodziłaś} się z parą. Używaj ich, kochanie."
     },
-    "npc.mum.node.walk.line": {
-      "en": "On your feet, dear. Arrow keys or WASD, and on a touch screen the pad under your thumb.",
-      "text": "Na nogi, kochanie. Strzałki albo WASD, a na ekranie dotykowym pad pod kciukiem."
-    },
     "npc.mum.node.where.line": {
-      "en": "At home, dear. The stove there, the table here. Did yesterday's wedding muddle you that much?",
-      "text": "W domu, kochanie. Tam piec, tu stół. Aż tak zamąciło ci w głowie wczorajsze wesele?"
+      "en": "At home, dear. Did yesterday's wedding muddle you that much? You walk with the arrow keys or WASD, or the pad under your thumb.",
+      "text": "W domu, kochanie. Aż tak zamąciło ci w głowie wczorajsze wesele? Chodzisz strzałkami albo WASD, a na ekranie dotykowym padem pod kciukiem."
     },
     "npc.mum.node.who-joke.line": {
-      "en": "Tidy until you wake, dear. Now eat before the soup turns to glue.",
-      "text": "Porządny, dopóki nie wstaniesz, kochanie. A teraz jedz, zanim zupa zmieni się w klej."
+      "en": "Tidy until you wake, dear. Keep it so, and mind your manners at table.",
+      "text": "Porządny, dopóki nie wstaniesz, kochanie. Niech tak zostanie, i pamiętaj o manierach przy stole."
     },
     "npc.mum.node.who.line": {
       "en": "Your mother, dear. Your father trades at the market, and I see to it that you eat.",
@@ -4212,9 +4245,12 @@
       "text": "Ludzie siedzą w domach, gdy nocą wyją wilki."
     },
     "npc.tutorial-ferryman.choice.across-back.text": {
-      "en": "Then let us not wait.",
-      "text": "Więc nie zwlekajmy.",
-      "draft": true
+      "en": "I see.",
+      "text": "Rozumiem."
+    },
+    "npc.tutorial-ferryman.choice.across-bye.text": {
+      "en": "Give me a moment.",
+      "text": "Daj mi chwilę."
     },
     "npc.tutorial-ferryman.choice.across.text": {
       "en": "What waits in Linden?",
@@ -4231,9 +4267,12 @@
       "draft": true
     },
     "npc.tutorial-ferryman.choice.joke-back.text": {
-      "en": "Then I will say nothing.",
-      "text": "To nic nie powiem.",
-      "draft": true
+      "en": "Then I will whisper.",
+      "text": "To będę szeptać."
+    },
+    "npc.tutorial-ferryman.choice.joke-bye.text": {
+      "en": "Give me a moment.",
+      "text": "Daj mi chwilę."
     },
     "npc.tutorial-ferryman.choice.joke.text": {
       "en": "Quite a night for a boat ride.",
@@ -4261,43 +4300,43 @@
     },
     "npc.tutorial-smith.choice.bye.text": {
       "en": "Good day, smith.",
-      "text": "Dzień dobry, kowalu."
+      "text": "Do widzenia, kowalu."
+    },
+    "npc.tutorial-smith.choice.done-bye.text": {
+      "en": "Good day, smith.",
+      "text": "Do widzenia, kowalu."
     },
     "npc.tutorial-smith.choice.joke-back.text": {
       "en": "I will wait outside.",
       "text": "Poczekam na zewnątrz."
+    },
+    "npc.tutorial-smith.choice.joke-more.text": {
+      "en": "Back to business, then.",
+      "text": "Wróćmy do rzeczy."
     },
     "npc.tutorial-smith.choice.joke.text": {
       "en": "Fire, soot and noise. Truly restful.",
       "text": "Ogień, sadza i hałas. Istny wypoczynek."
     },
     "npc.tutorial-smith.choice.knife-back.text": {
-      "en": "Never mind.",
-      "text": "Nieważne."
+      "en": "Later, smith.",
+      "text": "Później, kowalu."
     },
     "npc.tutorial-smith.choice.knife-done-back.text": {
       "en": "Mum will be glad.",
       "text": "Matka się ucieszy."
     },
+    "npc.tutorial-smith.choice.knife-hand-in-old.text": {
+      "en": "Here is the knife.",
+      "text": "Oto nóż."
+    },
     "npc.tutorial-smith.choice.knife-hand-in.text": {
-      "en": "Here it is.",
-      "text": "Oto on."
+      "en": "Here it is. Can you mend it?",
+      "text": "Oto on. Naprawisz go?"
     },
-    "npc.tutorial-smith.choice.knife-start.text": {
-      "en": "Can you fix this?",
-      "text": "Potrafisz to naprawić?"
-    },
-    "npc.tutorial-smith.choice.knife-yes-back.text": {
-      "en": "One moment.",
-      "text": "Chwileczkę."
-    },
-    "npc.tutorial-smith.choice.knife-yes-hand-in.text": {
-      "en": "Here it is.",
-      "text": "Oto on."
-    },
-    "npc.tutorial-smith.choice.knife.text": {
-      "en": "Can you mend a chipped knife?",
-      "text": "Naprawisz wyszczerbiony nóż?"
+    "npc.tutorial-smith.choice.knife-joke.text": {
+      "en": "Fire, soot and noise. Truly restful.",
+      "text": "Ogień, sadza i hałas. Istny wypoczynek."
     },
     "npc.tutorial-smith.line": {
       "en": "Mind the sparks. Bring me a chipped blade or a bent nail, and I will see what the fire can do.",
@@ -4306,6 +4345,10 @@
     "npc.tutorial-smith.name": {
       "en": "Smith",
       "text": "Kowal"
+    },
+    "npc.tutorial-smith.node.done.line": {
+      "en": "Back again? That edge will outlast us both. Mind your fingers with it.",
+      "text": "Znowu ty? To ostrze przeżyje nas obu. Uważaj z nim na palce."
     },
     "npc.tutorial-smith.node.joke-reply.line": {
       "en": "Restful, aye. Wait until I light the second fire.",
@@ -4316,13 +4359,9 @@
       "text": "Gotowe. Ostrzejszy niż w dniu, gdy go wykuto. Wracaj z nim do matki; zapłatą jest jej wdzięczność.",
       "draft": true
     },
-    "npc.tutorial-smith.node.knife-yes.line": {
-      "en": "Aye, a chipped edge is quick work. Hand it over, and stand clear of the sparks.",
-      "text": "Owszem, wyszczerbione ostrze to szybka robota. Podaj je i odsuń się od iskier."
-    },
     "npc.tutorial-smith.node.knife.line": {
-      "en": "A chipped knife, is it? Let me see what the iron says.",
-      "text": "Wyszczerbiony nóż, tak? Zobaczmy, co powie żelazo."
+      "en": "Your mother's knife, is it? Chipped, I hear. Let me see what the iron says.",
+      "text": "Nóż twojej matki, tak? Podobno wyszczerbiony. Zobaczmy, co powie żelazo."
     },
     "npc.victor.choice.after-chart.text": {
       "en": "And the chart, how does it read?",

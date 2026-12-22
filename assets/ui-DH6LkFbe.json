@@ -1649,6 +1649,10 @@
       "en": "Give {want}. Reward: {reward}.",
       "text": "Oddaj {want}. Nagroda: {reward}."
     },
+    "talk.quest-give-bare": {
+      "en": "Give {want}.",
+      "text": "Oddaj {want}."
+    },
     "talk.quest-need": {
       "en": "You need {want}; you have {have}.",
       "text": "Potrzebujesz: {want}; masz: {have}."
@@ -1656,6 +1660,10 @@
     "talk.quest-next": {
       "en": "Now bring me {want}. Reward: {reward}.",
       "text": "Teraz przynieś mi {want}. Nagroda: {reward}."
+    },
+    "talk.quest-next-bare": {
+      "en": "Now bring me {want}.",
+      "text": "Teraz przynieś mi {want}."
     },
     "talk.quest-reward": {
       "en": "Reward: {reward}.",
@@ -1669,9 +1677,17 @@
       "en": "Bring me {want}. Reward: {reward}.",
       "text": "Przynieś mi {want}. Nagroda: {reward}."
     },
+    "talk.quest-start-bare": {
+      "en": "Bring me {want}.",
+      "text": "Przynieś mi {want}."
+    },
     "talk.quest-start-staged": {
       "en": "First show me {first}. Then bring me {want}. Reward: {reward}.",
       "text": "Najpierw pokaż mi {first}. Potem przynieś mi {want}. Nagroda: {reward}."
+    },
+    "talk.quest-start-staged-bare": {
+      "en": "First show me {first}. Then bring me {want}.",
+      "text": "Najpierw pokaż mi {first}. Potem przynieś mi {want}."
     },
     "talk.reward-learn": {
       "en": "you learn {lessons}",
