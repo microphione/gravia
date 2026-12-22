@@ -1,13 +1,13 @@
 {
   "format": 3,
-  "rev": 67,
-  "savedAt": "2026-12-22T02:49:38.953Z",
+  "rev": 68,
+  "savedAt": "2026-12-22T06:30:18.786Z",
   "by": "script",
   "files": {
-    "maps/test.json": "8f825d1a6797599734fbca78b63d338e2e41c4ec6b1d77301a883e31a74e5508",
+    "maps/test.json": "d74071251c4a63938558979e866ed2f317d60e34c6f53f99fa7346237db6c169",
     "tiles.json": "478e1cb727f09ea1c06fdd384631e7ffb7b065e6f6671c07f2db63bf67a1bd82",
-    "monsters.json": "0d3872c60303625ef73fb85e7484ea1b0586680fd4f251d54b8a8e8f77908674",
-    "npcs.json": "54c7dfe9ad53b35d091a6c5c2b6c761717950c3429dfca0658934398c78bdf8a",
+    "monsters.json": "6e75e55d63cc82dcdc9aa635a69ce6ca93d95e3c8b5647c4e2810cbee142eaa0",
+    "npcs.json": "b26ded47361bae7c979ab20ebf2a0c8522f076e83da9ea0901ea2cae61ec98d6",
     "quests.json": "2f8abd948b4cb1152b29bb416ec46ac1747575a7e4b192305e6e18721cdf25fb"
   }
 }

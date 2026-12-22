@@ -3617,6 +3617,23 @@
       "line": "...",
       "choices": [
         { "id": "bye", "text": "(leave)", "effect": "end", "tone": "no" }
+      ],
+      "nodes": [
+        {
+          "id": "scene-1",
+          "line": "The boy. Where is he?",
+          "choices": []
+        },
+        {
+          "id": "scene-2",
+          "line": "Silent? Then you are of no use.",
+          "choices": []
+        },
+        {
+          "id": "scene-3",
+          "line": "Your turn. Where is the boy?",
+          "choices": []
+        }
       ]
     },
     {

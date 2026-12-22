@@ -172,8 +172,8 @@
       "text": "Stuknij plecak i przeciągnij spodnie."
     },
     "tutorial.escape.guide": {
-      "en": "Sneak to the burned dock. Find the ferryman.",
-      "text": "Skradaj się do pomostu. Znajdź przewoźnika.",
+      "en": "Sneak (C) behind a guard, click, step: 150%.",
+      "text": "Skradaj się (C) za strażnikiem, klik, krok.",
       "draft": true
     },
     "tutorial.escape.remind": {
@@ -202,8 +202,8 @@
       "draft": true
     },
     "tutorial.keepsake.guide": {
-      "en": "He is gone. Go in. Take the medallion.",
-      "text": "Poszedł. Wejdź. Weź medalion.",
+      "en": "Soldiers outside. Take the medallion first.",
+      "text": "Na zewnątrz żołnierze. Weź medalion.",
       "draft": true
     },
     "tutorial.keepsake.remind": {

@@ -701,6 +701,18 @@
       "en": "There may be a task for the ready.",
       "text": "Dla gotowych może znaleźć się zadanie."
     },
+    "npc.armoured-stranger.node.scene-1.line": {
+      "en": "The boy. Where is he?",
+      "text": "Chłopak. Gdzie on jest?"
+    },
+    "npc.armoured-stranger.node.scene-2.line": {
+      "en": "Silent? Then you are of no use.",
+      "text": "Milczysz? To na nic mi się nie przydasz."
+    },
+    "npc.armoured-stranger.node.scene-3.line": {
+      "en": "Your turn. Where is the boy?",
+      "text": "Teraz ty. Gdzie jest chłopak?"
+    },
     "npc.baker.choice.ask.text": {
       "en": "Anything new?",
       "text": "Co nowego?"

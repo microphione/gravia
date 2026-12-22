@@ -405,10 +405,10 @@
     {
       "id": "night-soldier",
       "name": "Night soldier",
-      "health": 60,
+      "health": 100,
       "speed": 71,
       "body": 192,
-      "damage": { "min": 5, "max": 9 },
+      "damage": { "min": 8, "max": 13 },
       "attackIntervalMs": 2000,
       "critChance": 10,
       "pushesParcels": false,
