@@ -1,13 +1,14 @@
 {
   "format": 3,
-  "rev": 74,
-  "savedAt": "2026-12-23T10:22:55.038Z",
-  "by": "mapmaker",
+  "rev": 75,
+  "savedAt": "2026-12-23T14:01:36.527Z",
+  "by": "script",
+  "note": "Wesele: goscie i resztki po biesiadzie (T-495)",
   "files": {
-    "maps/test.json": "ff8fa6b086fb2573a1f5a8b0acd4b8c25262f39fae01e3f8fcfd4a3d70c5b539",
-    "tiles.json": "478e1cb727f09ea1c06fdd384631e7ffb7b065e6f6671c07f2db63bf67a1bd82",
+    "maps/test.json": "cc6c699fec9a10323f9c74cea85a305472e24ec6ea3dbdcc26fa02fb085bf0eb",
+    "tiles.json": "9df7260e377e07c3c320774c05f7c443cc117823f76294b82a2a2889378c43a3",
     "monsters.json": "6e75e55d63cc82dcdc9aa635a69ce6ca93d95e3c8b5647c4e2810cbee142eaa0",
-    "npcs.json": "4b2a63270dba54718e7db75012cafada771e407bb47fde9e6a2dbb2897ab2e0b",
+    "npcs.json": "ed0659a94dbac7bc18f17f359a924a0cd949dc9cfbfe60214bb56226bcc9cb33",
     "quests.json": "2f8abd948b4cb1152b29bb416ec46ac1747575a7e4b192305e6e18721cdf25fb"
   }
 }
