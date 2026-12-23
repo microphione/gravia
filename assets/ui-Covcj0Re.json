@@ -2521,6 +2521,18 @@
       "en": "Skills",
       "text": "Postać"
     },
+    "ui.intro.head": {
+      "en": "Your head is splitting. Somebody is calling you.",
+      "text": "Głowa ci pęka. Ktoś cię woła."
+    },
+    "ui.intro.way-home": {
+      "en": "You remember the music. You do not remember the way home.",
+      "text": "Pamiętasz muzykę. Drogi do domu już nie."
+    },
+    "ui.intro.wedding": {
+      "en": "Yesterday there was a wedding. The whole village danced until dawn.",
+      "text": "Wczoraj było wesele. Cała wieś tańczyła do świtu."
+    },
     "ui.item.arm": {
       "en": "arm {armour}",
       "text": "pancerz {armour}"
