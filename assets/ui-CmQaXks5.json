@@ -809,6 +809,10 @@
       "en": "Some pictures did not load. Reload the page.",
       "text": "Część obrazków się nie wczytała. Odśwież stronę."
     },
+    "note.burning": {
+      "en": "You are burning. Step out of the fire.",
+      "text": "Płoniesz. Wyjdź z ognia."
+    },
     "note.chests-dropped#few": {
       "en": "{count} chest(s) no longer fit the changed map.",
       "text": "{count} skrzynie nie pasują już do zmienionej mapy."
@@ -1860,6 +1864,14 @@
     "status.battle-title": {
       "en": "In battle",
       "text": "W bitwie"
+    },
+    "status.burning-text": {
+      "en": "Fire takes 2 life every 2 seconds. It goes out by itself.",
+      "text": "Ogień zabiera 2 życia co 2 sekundy. Sam zgaśnie."
+    },
+    "status.burning-title": {
+      "en": "Burning",
+      "text": "Podpalenie"
     },
     "status.fed-text": {
       "en": "you deal 10 % more damage.",
