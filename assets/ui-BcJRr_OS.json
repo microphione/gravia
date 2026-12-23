@@ -821,6 +821,10 @@
       "en": "The guide has gone home. Come back after 8:00.",
       "text": "Stróż domu poszedł już do siebie. Wróć po 8:00."
     },
+    "note.language-failed": {
+      "en": "The language could not be loaded. Try again.",
+      "text": "Nie udało się wczytać języka. Spróbuj jeszcze raz."
+    },
     "note.locked": {
       "en": "It is locked.",
       "text": "Zamknięte na klucz."
@@ -835,18 +839,15 @@
     },
     "note.map-new-unusable": {
       "en": "A new map (version {rev}) could not be used.",
-      "text": "Nie można użyć nowej mapy (wersja {rev}).",
-      "draft": true
+      "text": "Nie udało się użyć nowej mapy (wersja {rev})."
     },
     "note.map-updated": {
       "en": "The map was updated. Reloading in 5 s.",
-      "text": "Mapa została zaktualizowana. Przeładowanie za 5 s.",
-      "draft": true
+      "text": "Mapa została zaktualizowana. Strona odświeży się za 5 s."
     },
     "note.outfit-worn": {
       "en": "Wearing {name}.",
-      "text": "Nosisz strój: {name}.",
-      "draft": true
+      "text": "Nosisz strój: {name}."
     },
     "note.respawn": {
       "en": "You will wake up here.",
@@ -1038,8 +1039,7 @@
     },
     "note.world-refresh": {
       "en": "The world refreshes in one minute.",
-      "text": "Świat odświeży się za minutę.",
-      "draft": true
+      "text": "Świat odświeży się za minutę."
     },
     "offline.dropped": {
       "en": "Backpack full, lost: {lost}.",
@@ -1196,6 +1196,374 @@
     "route.way": {
       "en": "No way there.",
       "text": "Nie ma tam drogi."
+    },
+    "rule.agent-keeps-place": {
+      "en": "The house list or the agent keeps that place.",
+      "text": "To miejsce zajmuje lista domu albo zarządca."
+    },
+    "rule.already-best": {
+      "en": "Already the best.",
+      "text": "Lepsze już nie będzie."
+    },
+    "rule.ask-handyman": {
+      "en": "Ask the handyman to send the worker to your house first.",
+      "text": "Najpierw poproś majstra, by przysłał budowniczego do twojego domu."
+    },
+    "rule.bad-merge": {
+      "en": "Not a valid merge.",
+      "text": "Tego nie da się połączyć."
+    },
+    "rule.bad-trade": {
+      "en": "Not a valid trade.",
+      "text": "Nieprawidłowa transakcja."
+    },
+    "rule.bed-cannot-stand": {
+      "en": "The bed cannot stand there.",
+      "text": "Łóżko nie może tam stać."
+    },
+    "rule.bed-in-way": {
+      "en": "A bed is in the way.",
+      "text": "Przeszkadza łóżko."
+    },
+    "rule.bed-there-already": {
+      "en": "The bed is there already.",
+      "text": "Łóżko już tam stoi."
+    },
+    "rule.body-there": {
+      "en": "Someone is standing there.",
+      "text": "Ktoś tam stoi."
+    },
+    "rule.chest-in-way": {
+      "en": "A chest is in the way.",
+      "text": "Przeszkadza skrzynia."
+    },
+    "rule.clear-at": {
+      "en": "Something is in the way at ({x}, {y}) on level {level}; clear it first.",
+      "text": "Coś przeszkadza w miejscu ({x}, {y}) na poziomie {level}; najpierw to usuń."
+    },
+    "rule.come-back": {
+      "en": "Come back when you reach level {level}. I will have a task for you then.",
+      "text": "Wróć, gdy osiągniesz poziom {level}. Wtedy znajdzie się dla ciebie zadanie."
+    },
+    "rule.corpse-in-house": {
+      "en": "A corpse still lies in the house.",
+      "text": "W domu wciąż leżą zwłoki."
+    },
+    "rule.depot-full#few": {
+      "en": "The depot has no room for {count} more stacks.",
+      "text": "W depozycie nie ma miejsca na jeszcze {count} stosy."
+    },
+    "rule.depot-full#many": {
+      "en": "The depot has no room for {count} more stacks.",
+      "text": "W depozycie nie ma miejsca na jeszcze {count} stosów."
+    },
+    "rule.depot-full#one": {
+      "en": "The depot has no room for {count} more stack.",
+      "text": "W depozycie nie ma miejsca na jeszcze {count} stos."
+    },
+    "rule.depot-full#other": {
+      "en": "The depot has no room for {count} more stacks.",
+      "text": "W depozycie nie ma miejsca na jeszcze {count} stosu."
+    },
+    "rule.floor-clear-at": {
+      "en": "Something is on that floor at ({x}, {y}) on level {level}; clear it first.",
+      "text": "Na tym piętrze coś zawadza w miejscu ({x}, {y}) na poziomie {level}; najpierw to usuń."
+    },
+    "rule.floors-all-above": {
+      "en": "The house has all the floors above it can have.",
+      "text": "Dom ma już wszystkie możliwe piętra nad parterem."
+    },
+    "rule.floors-all-below": {
+      "en": "The house has all the floors below it can have.",
+      "text": "Dom ma już wszystkie możliwe piętra pod parterem."
+    },
+    "rule.food-fed": {
+      "en": "+{minutes} min",
+      "text": "+{minutes} min"
+    },
+    "rule.food-full": {
+      "en": "Full for {minutes} min",
+      "text": "Sytość na {minutes} min"
+    },
+    "rule.food-heal": {
+      "en": "+{life} life",
+      "text": "+{life} życia"
+    },
+    "rule.food-raw": {
+      "en": "Raw: poisons for {seconds} s",
+      "text": "Na surowo: truje przez {seconds} s"
+    },
+    "rule.furniture-off-stairs": {
+      "en": "Move the furniture off the place of the stairs first.",
+      "text": "Najpierw zabierz meble z miejsca na schody."
+    },
+    "rule.furniture-there": {
+      "en": "Furniture stands or belongs there.",
+      "text": "Tam stoją meble albo jest tam dla nich miejsce."
+    },
+    "rule.house-bound": {
+      "en": "A house-bound item cannot be sold.",
+      "text": "Przedmiotu przypisanego do domu nie można sprzedać."
+    },
+    "rule.in-front-of-door": {
+      "en": "That is in front of a door.",
+      "text": "To miejsce przed drzwiami."
+    },
+    "rule.in-the-way": {
+      "en": "Something is in the way.",
+      "text": "Coś przeszkadza."
+    },
+    "rule.inside-only": {
+      "en": "Only the inside of the house can be changed.",
+      "text": "Zmieniać można tylko wnętrze domu."
+    },
+    "rule.item-there": {
+      "en": "Something lies there.",
+      "text": "Coś tam leży."
+    },
+    "rule.know-already": {
+      "en": "You already know this.",
+      "text": "Już to umiesz."
+    },
+    "rule.landing-there": {
+      "en": "A way up or down lands there.",
+      "text": "Tam kończy się przejście z góry lub z dołu."
+    },
+    "rule.levels-run-out-down": {
+      "en": "The levels run out: the house cannot get another storey below (no level {level}).",
+      "text": "Zabrakło poziomów: pod domem nie da się dobudować kolejnego piętra (brak poziomu {level})."
+    },
+    "rule.levels-run-out-up": {
+      "en": "The levels run out: the house cannot get another storey above (no level {level}).",
+      "text": "Zabrakło poziomów: nad domem nie da się dobudować kolejnego piętra (brak poziomu {level})."
+    },
+    "rule.list-there": {
+      "en": "The house list is there.",
+      "text": "Tam jest lista domu."
+    },
+    "rule.map-problem": {
+      "en": "The tile types file has no {piece}.",
+      "text": "W pliku typów pól brakuje: {piece}."
+    },
+    "rule.merge-no-room": {
+      "en": "No room.",
+      "text": "Brak miejsca."
+    },
+    "rule.merging-unknown": {
+      "en": "You have not learned merging.",
+      "text": "Nie umiesz jeszcze łączyć."
+    },
+    "rule.need-coins": {
+      "en": "You need {price} gold coins.",
+      "text": "Potrzebujesz {price} złota."
+    },
+    "rule.need-two": {
+      "en": "Need two.",
+      "text": "Potrzebne są dwie sztuki."
+    },
+    "rule.need-zloty": {
+      "en": "You need {price} zloty.",
+      "text": "Potrzebujesz {price} zł."
+    },
+    "rule.no-bed-there": {
+      "en": "There is no bed of your house there.",
+      "text": "Nie ma tam łóżka z twojego domu."
+    },
+    "rule.no-bought-floor-of-kind": {
+      "en": "The house has no floor of that kind to remove.",
+      "text": "W domu nie ma takiego piętra do usunięcia."
+    },
+    "rule.no-coins": {
+      "en": "Not enough coins.",
+      "text": "Za mało monet."
+    },
+    "rule.no-door": {
+      "en": "The house has no door.",
+      "text": "Dom nie ma drzwi."
+    },
+    "rule.no-floor": {
+      "en": "There is no floor to build on.",
+      "text": "Nie ma podłogi, na której można budować."
+    },
+    "rule.no-floor-for-stairs": {
+      "en": "There is no floor to put stairs on.",
+      "text": "Nie ma podłogi, na której można postawić schody."
+    },
+    "rule.no-plain-floor": {
+      "en": "Level {level} of the house has no plain floor to copy.",
+      "text": "Na poziomie {level} domu nie ma zwykłej podłogi do skopiowania."
+    },
+    "rule.no-room": {
+      "en": "There is no room in the backpack.",
+      "text": "W plecaku nie ma miejsca."
+    },
+    "rule.no-room-for-stairs": {
+      "en": "There is no room to step on or off the stairs.",
+      "text": "Nie ma miejsca, by wejść na schody lub z nich zejść."
+    },
+    "rule.no-room-for-worker": {
+      "en": "There is no room for him in your house.",
+      "text": "W twoim domu nie ma dla niego miejsca."
+    },
+    "rule.no-stairs-to-move": {
+      "en": "Your house has no bought floor, so no stairs to move.",
+      "text": "Twój dom nie ma dokupionego piętra, więc nie ma schodów do przeniesienia."
+    },
+    "rule.no-such-choice": {
+      "en": "That NPC has no such choice.",
+      "text": "Ta postać nie ma takiej odpowiedzi."
+    },
+    "rule.no-tile-for-stairs": {
+      "en": "There is no tile in the house where stairs between level {lower} and level {upper} could stand.",
+      "text": "W domu nie ma pola, na którym mogłyby stanąć schody między poziomami {lower} i {upper}."
+    },
+    "rule.no-wall-to-copy": {
+      "en": "The house has no wall to copy.",
+      "text": "W domu nie ma ściany do skopiowania."
+    },
+    "rule.not-a-storey": {
+      "en": "That level is not a storey of the house.",
+      "text": "Na tym poziomie dom nie ma piętra."
+    },
+    "rule.not-bought-stairs": {
+      "en": "Those are not stairs you bought.",
+      "text": "To nie są kupione przez ciebie schody."
+    },
+    "rule.not-for-sale": {
+      "en": "This house is not for sale.",
+      "text": "Ten dom nie jest na sprzedaż."
+    },
+    "rule.not-fresh": {
+      "en": "It is no longer fresh.",
+      "text": "To już nie jest świeże."
+    },
+    "rule.not-giver": {
+      "en": "This NPC does not give that quest.",
+      "text": "Ta postać nie daje tego zadania."
+    },
+    "rule.not-quest-choice": {
+      "en": "Not a quest choice.",
+      "text": "Ta odpowiedź nie dotyczy zadania."
+    },
+    "rule.not-teaching": {
+      "en": "Not a teaching.",
+      "text": "To nie jest nauka."
+    },
+    "rule.not-that-many": {
+      "en": "You do not have that many.",
+      "text": "Nie masz tyle."
+    },
+    "rule.not-your-house": {
+      "en": "This is not your house.",
+      "text": "To nie twój dom."
+    },
+    "rule.only-built": {
+      "en": "Only a piece you built can be removed.",
+      "text": "Usunąć można tylko to, co {g:zbudowałeś|zbudowałaś}."
+    },
+    "rule.piece-there": {
+      "en": "That piece is there already.",
+      "text": "Ten element już tam jest."
+    },
+    "rule.quest-inactive": {
+      "en": "The quest is not active.",
+      "text": "To zadanie nie jest w toku."
+    },
+    "rule.quest-started": {
+      "en": "The quest is already started.",
+      "text": "To zadanie jest już rozpoczęte."
+    },
+    "rule.quest-want": {
+      "en": "You do not have what is asked.",
+      "text": "Nie masz tego, o co proszono."
+    },
+    "rule.requirements": {
+      "en": "The requirements are not met.",
+      "text": "Nie spełniasz wymagań."
+    },
+    "rule.roof-cannot-move": {
+      "en": "The levels run out: the roof of the house cannot move up (no level {level}).",
+      "text": "Zabrakło poziomów: dachu domu nie da się podnieść (brak poziomu {level})."
+    },
+    "rule.slot-empty": {
+      "en": "That slot is empty.",
+      "text": "To miejsce jest puste."
+    },
+    "rule.someone-inside": {
+      "en": "Someone else is still inside.",
+      "text": "W środku wciąż jest ktoś inny."
+    },
+    "rule.stairs-in-way": {
+      "en": "Stairs are in the way.",
+      "text": "Przeszkadzają schody."
+    },
+    "rule.stairs-inside-only": {
+      "en": "Stairs stand inside the house only.",
+      "text": "Schody mogą stać tylko wewnątrz domu."
+    },
+    "rule.stairs-level": {
+      "en": "The stairs do not reach that level.",
+      "text": "Schody nie sięgają tego poziomu."
+    },
+    "rule.stairs-there-already": {
+      "en": "The stairs are there already.",
+      "text": "Schody już tam są."
+    },
+    "rule.story-level": {
+      "en": "Your level is too low for this story.",
+      "text": "Twój poziom jest za niski na tę historię."
+    },
+    "rule.straight-wall": {
+      "en": "A door or window needs a straight wall.",
+      "text": "Drzwi i okna wymagają prostej ściany."
+    },
+    "rule.too-heavy": {
+      "en": "It is too heavy.",
+      "text": "To jest za ciężkie."
+    },
+    "rule.too-many-storeys-down": {
+      "en": "A house has at most {max} storeys below the ground floor; it has {have} and {asked} more were asked for.",
+      "text": "Limit pięter pod parterem: {max}. Dom ma: {have}, zamówione dodatkowo: {asked}."
+    },
+    "rule.too-many-storeys-up": {
+      "en": "A house has at most {max} storeys above the ground floor; it has {have} and {asked} more were asked for.",
+      "text": "Limit pięter nad parterem: {max}. Dom ma: {have}, zamówione dodatkowo: {asked}."
+    },
+    "rule.trader-no-buy": {
+      "en": "The trader does not buy that.",
+      "text": "Kupiec tego nie kupuje."
+    },
+    "rule.trader-no-sell": {
+      "en": "The trader does not sell that.",
+      "text": "Kupiec tego nie sprzedaje."
+    },
+    "rule.trader-purse": {
+      "en": "The trader cannot pay that much.",
+      "text": "Kupca nie stać na taką sumę."
+    },
+    "rule.wall-cuts-stairs": {
+      "en": "A wall you built would cut the new stairs off; take it down first.",
+      "text": "Zbudowana przez ciebie ściana odcięłaby nowe schody; najpierw ją rozbierz."
+    },
+    "rule.way-blocked": {
+      "en": "The way is blocked.",
+      "text": "Droga jest zablokowana."
+    },
+    "rule.worker-away": {
+      "en": "The worker is not here.",
+      "text": "Budowniczego tu nie ma."
+    },
+    "rule.worker-there": {
+      "en": "The worker is already at your house.",
+      "text": "Budowniczy jest już w twoim domu."
+    },
+    "rule.would-close-opening": {
+      "en": "That would close a door or window of the house.",
+      "text": "To zamurowałoby drzwi lub okno domu."
+    },
+    "rule.would-shut-off": {
+      "en": "That would shut a part of the house off.",
+      "text": "To odcięłoby część domu."
     },
     "shop.ask": {
       "en": "{name}, please.",
@@ -1549,6 +1917,54 @@
       "en": "Not enough diamonds. Tap Get diamonds.",
       "text": "Za mało diamentów. Dotknij Zdobądź diamenty."
     },
+    "store.service-bad-name": {
+      "en": "That name is not allowed. Nothing was charged.",
+      "text": "To imię jest niedozwolone. Nic nie pobrano."
+    },
+    "store.service-cancelled": {
+      "en": "Cancelled. Nothing was charged.",
+      "text": "Anulowano. Nic nie pobrano."
+    },
+    "store.service-done-gender": {
+      "en": "Your gender is changed.",
+      "text": "Twoja płeć została zmieniona."
+    },
+    "store.service-done-name": {
+      "en": "Your name is changed.",
+      "text": "Twoje imię zostało zmienione."
+    },
+    "store.service-error": {
+      "en": "The change could not be made. Nothing was charged.",
+      "text": "Nie udało się wprowadzić zmiany. Nic nie pobrano."
+    },
+    "store.service-gender": {
+      "en": "Change gender",
+      "text": "Zmiana płci"
+    },
+    "store.service-lost": {
+      "en": "The connection broke. Your balance shows whether the change was made.",
+      "text": "Połączenie zostało przerwane. Saldo pokaże, czy zmiana została wprowadzona."
+    },
+    "store.service-name": {
+      "en": "Change name",
+      "text": "Zmiana imienia"
+    },
+    "store.service-same-gender": {
+      "en": "That is your current gender. Nothing was charged.",
+      "text": "To twoja obecna płeć. Nic nie pobrano."
+    },
+    "store.service-same-name": {
+      "en": "That is your current name. Nothing was charged.",
+      "text": "To twoje obecne imię. Nic nie pobrano."
+    },
+    "store.service-taken": {
+      "en": "That name is taken. Nothing was charged.",
+      "text": "To imię jest zajęte. Nic nie pobrano."
+    },
+    "store.service-unknown": {
+      "en": "That service is not for sale.",
+      "text": "Tej usługi nie ma na sprzedaż."
+    },
     "store.test-banner": {
       "en": "TEST MODE: nothing is charged",
       "text": "TRYB TESTOWY: nic nie jest pobierane"
@@ -1697,6 +2113,14 @@
       "en": "{faction} standing {amount}",
       "text": "pozycja ({faction}) {amount}"
     },
+    "talk.tutorial-left": {
+      "en": "Not yet. First finish {quests}.",
+      "text": "Jeszcze nie. Najpierw dokończ: {quests}."
+    },
+    "talk.visit-house": {
+      "en": "{text}, {house}.",
+      "text": "{text}, {house}."
+    },
     "trade.bought": {
       "en": "Bought {count} {name}.",
       "text": "Kupiono {count} {name}."
@@ -1807,53 +2231,43 @@
     },
     "ui.boot.failed": {
       "en": "The game could not start: {reason}",
-      "text": "Nie udało się uruchomić gry: {reason}",
-      "draft": true
+      "text": "Nie udało się uruchomić gry: {reason}"
     },
     "ui.boot.items-unusable": {
       "en": "The items file cannot be used:",
-      "text": "Nie można użyć pliku przedmiotów:",
-      "draft": true
+      "text": "Nie można użyć pliku przedmiotów:"
     },
     "ui.boot.loading": {
       "en": "Loading",
-      "text": "Wczytywanie",
-      "draft": true
+      "text": "Wczytywanie"
     },
     "ui.boot.map-unusable": {
       "en": "The map from the map maker cannot be played:",
-      "text": "Nie można grać na mapie z edytora map:",
-      "draft": true
+      "text": "Nie można grać na mapie z edytora map:"
     },
     "ui.boot.monsters-unusable": {
       "en": "The monsters from the map maker cannot be used:",
-      "text": "Nie można użyć potworów z edytora map:",
-      "draft": true
+      "text": "Nie można użyć potworów z edytora map:"
     },
     "ui.boot.preview-late": {
       "en": "No map came from the map maker. Open this page with the \"Open in the game\" button of the map maker, or reload the map maker tab and press it again.",
-      "text": "Z edytora map nie przyszła żadna mapa. Otwórz tę stronę przyciskiem \"Open in the game\" w edytorze map albo odśwież kartę edytora map i naciśnij go jeszcze raz.",
-      "draft": true
+      "text": "Z edytora map nie przyszła żadna mapa. Otwórz tę stronę przyciskiem \"Open in the game\" w edytorze map albo odśwież kartę edytora map i naciśnij go jeszcze raz."
     },
     "ui.boot.preview-no-opener": {
       "en": "This page shows a map from the map maker: open it with \"Open in the game\" there.",
-      "text": "Ta strona pokazuje mapę z edytora map: otwórz ją przyciskiem \"Open in the game\" w edytorze.",
-      "draft": true
+      "text": "Ta strona pokazuje mapę z edytora map: otwórz ją przyciskiem \"Open in the game\" w edytorze."
     },
     "ui.boot.preview-waiting": {
       "en": "Waiting for the map from the map maker…",
-      "text": "Czekam na mapę z edytora map…",
-      "draft": true
+      "text": "Czekam na mapę z edytora map…"
     },
     "ui.boot.rotate": {
       "en": "Rotate your phone",
-      "text": "Obróć telefon",
-      "draft": true
+      "text": "Obróć telefon"
     },
     "ui.boot.skulls-unusable": {
       "en": "The skulls file cannot be used:",
-      "text": "Nie można użyć pliku czaszek:",
-      "draft": true
+      "text": "Nie można użyć pliku czaszek:"
     },
     "ui.chat.all": {
       "en": "All",
@@ -2235,6 +2649,30 @@
       "en": "Map",
       "text": "Mapa"
     },
+    "ui.name.cancel": {
+      "en": "Cancel",
+      "text": "Anuluj"
+    },
+    "ui.name.change": {
+      "en": "Change",
+      "text": "Zmień"
+    },
+    "ui.name.cost#few": {
+      "en": "Costs {count} diamonds. Nothing is charged until you confirm.",
+      "text": "Koszt: {count} diamenty. Nic nie zostanie pobrane bez twojego potwierdzenia."
+    },
+    "ui.name.cost#many": {
+      "en": "Costs {count} diamonds. Nothing is charged until you confirm.",
+      "text": "Koszt: {count} diamentów. Nic nie zostanie pobrane bez twojego potwierdzenia."
+    },
+    "ui.name.cost#one": {
+      "en": "Costs {count} diamond. Nothing is charged until you confirm.",
+      "text": "Koszt: {count} diament. Nic nie zostanie pobrane bez twojego potwierdzenia."
+    },
+    "ui.name.cost#other": {
+      "en": "Costs {count} diamonds. Nothing is charged until you confirm.",
+      "text": "Koszt: {count} diamentu. Nic nie zostanie pobrane bez twojego potwierdzenia."
+    },
     "ui.name.field": {
       "en": "Name",
       "text": "Imię"
@@ -2282,6 +2720,22 @@
     "ui.name.title-gender": {
       "en": "Choose your character",
       "text": "Wybierz swoją postać"
+    },
+    "ui.name.title-gender-change": {
+      "en": "Change your gender",
+      "text": "Zmień płeć"
+    },
+    "ui.name.title-name-change": {
+      "en": "Change your name",
+      "text": "Zmień imię"
+    },
+    "ui.name.unchanged-gender": {
+      "en": "That is your gender already. Choose the other one.",
+      "text": "Masz już tę płeć. Wybierz drugą."
+    },
+    "ui.name.unchanged-name": {
+      "en": "That is your name already. Type a new one.",
+      "text": "Masz już to imię. Wpisz nowe."
     },
     "ui.name.woman": {
       "en": "Woman",
@@ -2409,8 +2863,7 @@
     },
     "ui.settings.language": {
       "en": "Language: {name}",
-      "text": "Język: {name}",
-      "draft": true
+      "text": "Język: {name}"
     },
     "ui.settings.reset-character": {
       "en": "Reset character",
@@ -2576,6 +3029,10 @@
       "en": "Need {count} more: tap Get diamonds.",
       "text": "Brakuje jeszcze {count}: dotknij Zdobądź diamenty."
     },
+    "ui.store.need-more-short": {
+      "en": "Need {count} more",
+      "text": "Brakuje {count}"
+    },
     "ui.store.outfits": {
       "en": "Outfits",
       "text": "Stroje"
@@ -2635,6 +3092,14 @@
     "ui.store.price#other": {
       "en": "{count} diamonds",
       "text": "{count} diamentu"
+    },
+    "ui.store.services": {
+      "en": "Services",
+      "text": "Usługi"
+    },
+    "ui.store.services-help": {
+      "en": "You choose in the next window. Nothing is charged until you confirm.",
+      "text": "Wybierzesz w następnym oknie. Nic nie zostanie pobrane bez twojego potwierdzenia."
     },
     "ui.store.title": {
       "en": "Store",

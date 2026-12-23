@@ -2229,6 +2229,14 @@
       "en": "(leave)",
       "text": "(odejdź)"
     },
+    "npc.armoured-stranger.line": {
+      "en": "...",
+      "text": "..."
+    },
+    "npc.armoured-stranger.name": {
+      "en": "Stranger",
+      "text": "Nieznajomy"
+    },
     "npc.armoured-stranger.node.scene-1.line": {
       "en": "The boy. Where is he?",
       "text": "Chłopak. Gdzie on jest?"
@@ -2887,8 +2895,7 @@
     },
     "npc.dad.choice.store-back.text": {
       "en": "On my way, Dad.",
-      "text": "Już idę, tato.",
-      "draft": true
+      "text": "Już idę, tato."
     },
     "npc.dad.choice.store-filler-ask.reply": {
       "en": "So the floor dries, child, and the rats lose their beds.",
@@ -4420,8 +4427,7 @@
     },
     "npc.farmhand-hiding.choice.bye.text": {
       "en": "I will keep low.",
-      "text": "Będę się trzymać nisko.",
-      "draft": true
+      "text": "Będę się trzymać nisko."
     },
     "npc.farmhand-hiding.choice.first-filler-cheeky.reply": {
       "en": "It will have to be. Pull your elbows in and breathe quieter.",
@@ -4453,13 +4459,11 @@
     },
     "npc.farmhand-hiding.choice.past.text": {
       "en": "How do I get past them?",
-      "text": "Jak ich minąć?",
-      "draft": true
+      "text": "Jak ich minąć?"
     },
     "npc.farmhand-hiding.choice.taught-bye.text": {
       "en": "Behind them. Understood.",
-      "text": "Za plecami. Rozumiem.",
-      "draft": true
+      "text": "Za ich plecami. Rozumiem."
     },
     "npc.farmhand-hiding.choice.taught-filler-ask.reply": {
       "en": "Me? I have hidden from my own chores for years. I will manage.",
@@ -4515,13 +4519,11 @@
     },
     "npc.farmhand-hiding.choice.teach-sneaking.text": {
       "en": "Teach me to sneak.",
-      "text": "Naucz mnie się skradać.",
-      "draft": true
+      "text": "Naucz mnie się skradać."
     },
     "npc.farmhand-hiding.choice.who-back.text": {
       "en": "Then I will hide.",
-      "text": "To się schowam.",
-      "draft": true
+      "text": "To się schowam."
     },
     "npc.farmhand-hiding.choice.who-filler-cheeky.reply": {
       "en": "Jokes later. Now keep your head down.",
@@ -4545,28 +4547,23 @@
     },
     "npc.farmhand-hiding.choice.who.text": {
       "en": "Who are they?",
-      "text": "Kim oni są?",
-      "draft": true
+      "text": "Kim oni są?"
     },
     "npc.farmhand-hiding.line": {
       "en": "Get down! Soldiers are everywhere, and they kill on sight. Hide behind this cart!",
-      "text": "Padnij! Żołnierze są wszędzie i zabijają na widok. Chowaj się za wozem!",
-      "draft": true
+      "text": "Padnij! Wszędzie żołnierze i zabijają bez pytania. Schowaj się za tym wozem!"
     },
     "npc.farmhand-hiding.name": {
       "en": "Cob",
-      "text": "Cob",
-      "draft": true
+      "text": "Cob"
     },
     "npc.farmhand-hiding.node.past.line": {
       "en": "Sneak. Soldiers have sharp eyes, but a quiet step slips by. I will teach you, free.",
-      "text": "Skradaj się. Żołnierze mają bystre oczy, ale cichy krok się prześlizgnie. Nauczę cię za darmo.",
-      "draft": true
+      "text": "Skradaj się. Żołnierze mają bystry wzrok, ale kto stąpa cicho, ten się przemknie. Nauczę cię, za darmo."
     },
     "npc.farmhand-hiding.node.taught-sneaking.line": {
       "en": "Press C, or tap the sneak button. Keep behind the guards, wait where they look, then pass behind them.",
-      "text": "Wciśnij C albo dotknij przycisku skradania. Idź za strażnikami, czekaj, gdzie patrzą, i przechodź za ich plecami.",
-      "draft": true
+      "text": "Wciśnij C albo stuknij przycisk skradania. Trzymaj się za strażnikami, czekaj, aż spojrzą gdzie indziej, i przemykaj za ich plecami."
     },
     "npc.farmhand-hiding.node.taught.line": {
       "en": "Still here? Keep low, and keep behind them.",
@@ -4574,13 +4571,11 @@
     },
     "npc.farmhand-hiding.node.who.line": {
       "en": "I do not know. They burned the village and kill anyone they see. Stay out of sight.",
-      "text": "Nie wiem. Spalili wieś i zabijają każdego, kogo zobaczą. Nie pokazuj się.",
-      "draft": true
+      "text": "Nie wiem. Spalili wieś i zabijają każdego, kogo zobaczą. Nie pokazuj się."
     },
     "npc.farmhand-waker.choice.bye.text": {
       "en": "I will go home, carefully.",
-      "text": "Pójdę do domu, ostrożnie.",
-      "draft": true
+      "text": "Pójdę do domu, ostrożnie."
     },
     "npc.farmhand-waker.choice.first-filler-cheeky.reply": {
       "en": "Brave is for soldiers. I prefer breathing.",
@@ -4624,8 +4619,7 @@
     },
     "npc.farmhand-waker.choice.what-back.text": {
       "en": "I will be careful.",
-      "text": "Będę uważać.",
-      "draft": true
+      "text": "Będę uważać."
     },
     "npc.farmhand-waker.choice.what-filler-ask.reply": {
       "en": "Some ran for the dock. I do not know who made it.",
@@ -4653,18 +4647,15 @@
     },
     "npc.farmhand-waker.choice.what.text": {
       "en": "What happened here?",
-      "text": "Co się tu stało?",
-      "draft": true
+      "text": "Co się tu stało?"
     },
     "npc.farmhand-waker.line": {
       "en": "Shh! Keep your voice down. Soldiers are out there.",
-      "text": "Ćśś! Ciszej. Na zewnątrz są żołnierze.",
-      "draft": true
+      "text": "Ćśś! Ciszej. Na zewnątrz są żołnierze."
     },
     "npc.farmhand-waker.name": {
       "en": "Hobb",
-      "text": "Hobb",
-      "draft": true
+      "text": "Hobb"
     },
     "npc.farmhand-waker.node.wake.line": {
       "en": "You came in half dead and dropped on the hay. Go carefully this time.",
@@ -4672,8 +4663,7 @@
     },
     "npc.farmhand-waker.node.what.line": {
       "en": "The village burned. I hid in the storehouse and have not dared to leave. Go home, but go carefully.",
-      "text": "Wieś spłonęła. Schowałem się w magazynie i nie śmiem wyjść. Idź do domu, ale ostrożnie.",
-      "draft": true
+      "text": "Wieś spłonęła. Schowałem się w magazynie i do tej pory nie odważyłem się wyjść. Idź do domu, ale ostrożnie."
     },
     "npc.farmhand.choice.ask.text": {
       "en": "Anything new?",
@@ -4773,8 +4763,7 @@
     },
     "npc.ferryman-hiding.choice.bye.text": {
       "en": "I will go and find it.",
-      "text": "Pójdę ją znaleźć.",
-      "draft": true
+      "text": "Pójdę jej poszukać."
     },
     "npc.ferryman-hiding.choice.first-filler-cheeky.reply": {
       "en": "Half is more than most got tonight.",
@@ -4794,8 +4783,7 @@
     },
     "npc.ferryman-hiding.choice.soldier-back.text": {
       "en": "I will deal with him.",
-      "text": "Poradzę sobie z nim.",
-      "draft": true
+      "text": "Poradzę sobie z nim."
     },
     "npc.ferryman-hiding.choice.soldier-filler-ask.reply": {
       "en": "Alone, but armed. Do not let him call for help.",
@@ -4823,13 +4811,11 @@
     },
     "npc.ferryman-hiding.choice.soldier.text": {
       "en": "What about the soldier?",
-      "text": "A co z żołnierzem?",
-      "draft": true
+      "text": "A co z żołnierzem?"
     },
     "npc.ferryman-hiding.choice.where-back.text": {
       "en": "Behind the bushes. Got it.",
-      "text": "Za krzakami. Jasne.",
-      "draft": true
+      "text": "Za krzakami. Jasne."
     },
     "npc.ferryman-hiding.choice.where-filler-cheeky.reply": {
       "en": "Secret enough that the soldiers missed it. So far.",
@@ -4849,38 +4835,35 @@
     },
     "npc.ferryman-hiding.choice.where.text": {
       "en": "Where is the boat?",
-      "text": "Gdzie jest łódź?",
-      "draft": true
+      "text": "Gdzie jest łódź?"
     },
     "npc.ferryman-hiding.line": {
       "en": "Down, down! The dock burned, but my boat is safe. Keep your voice low.",
-      "text": "Nisko, nisko! Przystań spłonęła, ale łódź jest cała. Mów cicho.",
-      "draft": true
+      "text": "Padnij, padnij! Przystań spłonęła, ale moja łódź jest cała. Mów cicho."
+    },
+    "npc.ferryman-hiding.name": {
+      "en": "Ferryman",
+      "text": "Przewoźnik"
     },
     "npc.ferryman-hiding.node.soldier.line": {
       "en": "One soldier stands on the beach, in the narrow neck. You must put him down first. I will wait in the boat.",
-      "text": "Na plaży, w wąskim przesmyku, stoi żołnierz. Musisz go najpierw powalić. Poczekam w łodzi.",
-      "draft": true
+      "text": "Na plaży, w wąskim przesmyku, stoi żołnierz. Musisz go najpierw powalić. Poczekam w łodzi."
     },
     "npc.ferryman-hiding.node.where.line": {
       "en": "In the little cove just south of the dock, behind the bushes. There is a gap in them. Look for it.",
-      "text": "W małej zatoczce tuż na południe od przystani, za krzakami. Jest w nich przejście. Wypatrz je.",
-      "draft": true
+      "text": "W małej zatoczce tuż na południe od przystani, za krzakami. Jest w nich przejście. Wypatrz je."
     },
     "npc.ferryman-villager.choice.ask.text": {
       "en": "Anything new?",
-      "text": "Co słychać nowego?",
-      "draft": true
+      "text": "Co nowego?"
     },
     "npc.ferryman-villager.choice.back.text": {
       "en": "Thanks.",
-      "text": "Dziękuję.",
-      "draft": true
+      "text": "Dzięki."
     },
     "npc.ferryman-villager.choice.bye.text": {
       "en": "Good day.",
-      "text": "Dobrego dnia.",
-      "draft": true
+      "text": "Dobrego dnia."
     },
     "npc.ferryman-villager.choice.first-filler-cheeky.reply": {
       "en": "Only if you do it properly. No fidgeting.",
@@ -4924,18 +4907,15 @@
     },
     "npc.ferryman-villager.line": {
       "en": "Fine day for the water, and for doing nothing at all. The fish agree with me.",
-      "text": "Piękny dzień na wodę i na nicnierobienie. Ryby się ze mną zgadzają.",
-      "draft": true
+      "text": "Piękny dzień na wodę i na nicnierobienie. Ryby się ze mną zgadzają."
     },
     "npc.ferryman-villager.name": {
       "en": "Ferryman",
-      "text": "Przewoźnik",
-      "draft": true
+      "text": "Przewoźnik"
     },
     "npc.ferryman-villager.node.news.line": {
       "en": "The fish are sulking and the wind is lazy. I rest my oars, and so should you.",
-      "text": "Ryby się boczą, a wiatr leniwy. Odkładam wiosła na bok. Ty też odpocznij.",
-      "draft": true
+      "text": "Ryby się boczą, a wiatr się leni. Odkładam wiosła i tobie też radzę odpocząć."
     },
     "npc.ferryman.choice.bye.text": {
       "en": "Not yet. The water will keep.",
@@ -5099,13 +5079,11 @@
     },
     "npc.granny-hiding.choice.ask.text": {
       "en": "How many guards?",
-      "text": "Ilu strażników?",
-      "draft": true
+      "text": "Ilu strażników?"
     },
     "npc.granny-hiding.choice.bye.text": {
       "en": "Thank you, Granny. Stay hidden.",
-      "text": "Dziękuję, babciu. Ukryj się dobrze.",
-      "draft": true
+      "text": "Dziękuję, babciu. Nie wychylaj się."
     },
     "npc.granny-hiding.choice.first-filler-cheeky.reply": {
       "en": "I am a granny, child. Soldiers never look twice at a granny.",
@@ -5125,8 +5103,7 @@
     },
     "npc.granny-hiding.choice.guards-back.text": {
       "en": "Thank you.",
-      "text": "Dziękuję.",
-      "draft": true
+      "text": "Dziękuję."
     },
     "npc.granny-hiding.choice.guards-filler-ask.reply": {
       "en": "Two I saw. The dark hides the rest, child.",
@@ -5154,18 +5131,15 @@
     },
     "npc.granny-hiding.line": {
       "en": "Hush, child. The ferryman ran for the dock: east along the high street, then down the thicket path. Guards stand on the way.",
-      "text": "Cicho, dziecko. Przewoźnik pobiegł do przystani: na wschód główną ulicą, potem ścieżką przez zarośla. Po drodze stoją strażnicy.",
-      "draft": true
+      "text": "Cicho, dziecko. Przewoźnik pobiegł do przystani: na wschód główną ulicą, potem ścieżką przez zarośla. Po drodze stoją strażnicy."
     },
     "npc.granny-hiding.name": {
       "en": "Granny Wren",
-      "text": "Babcia Wren",
-      "draft": true
+      "text": "Babcia Wren"
     },
     "npc.granny-hiding.node.guards.line": {
       "en": "I saw two from the window. Keep behind them and be quiet.",
-      "text": "Z okna widziałam dwóch. Trzymaj się za nimi i bądź cicho.",
-      "draft": true
+      "text": "Z okna widziałam dwóch. Trzymaj się za ich plecami i bądź cicho."
     },
     "npc.granny.choice.ask.text": {
       "en": "Anything new?",
@@ -7305,8 +7279,7 @@
     },
     "npc.mum.choice.ask-knife.text": {
       "en": "I will take your knife to the smith.",
-      "text": "Zaniosę twój nóż kowalowi.",
-      "draft": true
+      "text": "Zaniosę twój nóż kowalowi."
     },
     "npc.mum.choice.ask-yes-back.text": {
       "en": "Whole, I promise.",
@@ -11278,8 +11251,7 @@
     },
     "npc.tutorial-ferryman.choice.across.text": {
       "en": "What waits in Linden?",
-      "text": "Co czeka w Linden?",
-      "draft": true
+      "text": "Co mnie czeka w Linden?"
     },
     "npc.tutorial-ferryman.choice.bye.text": {
       "en": "A moment more.",
@@ -11287,8 +11259,7 @@
     },
     "npc.tutorial-ferryman.choice.go.text": {
       "en": "Take me across.",
-      "text": "Przewieź mnie.",
-      "draft": true
+      "text": "Przewieź mnie."
     },
     "npc.tutorial-ferryman.choice.joke-back.text": {
       "en": "Then I will whisper.",
@@ -11316,13 +11287,11 @@
     },
     "npc.tutorial-ferryman.choice.joke.text": {
       "en": "Quite a night for a boat ride.",
-      "text": "Niezła noc na przejażdżkę łodzią.",
-      "draft": true
+      "text": "Niezła noc na przejażdżkę łodzią."
     },
     "npc.tutorial-ferryman.line": {
       "en": "The boat is hidden and the soldier is down. Shall I row you across to Linden?",
-      "text": "Łódź ukryta, żołnierz leży. Przewiozę cię do Linden?",
-      "draft": true
+      "text": "Łódź ukryta, żołnierz leży. Mam cię przewieźć do Linden?"
     },
     "npc.tutorial-ferryman.name": {
       "en": "Ferryman",
@@ -11330,13 +11299,11 @@
     },
     "npc.tutorial-ferryman.node.across.line": {
       "en": "A bigger village with a temple and a market. Safe, I hope. Our island has burned.",
-      "text": "Większa wieś ze świątynią i targiem. Mam nadzieję, że bezpieczna. Nasza wyspa spłonęła.",
-      "draft": true
+      "text": "Większa wieś ze świątynią i targiem. Mam nadzieję, że bezpieczna. Nasza wyspa spłonęła."
     },
     "npc.tutorial-ferryman.node.joke-reply.line": {
       "en": "Hush. Sound carries over water, and soldiers have ears.",
-      "text": "Cicho. Dźwięk niesie się po wodzie, a żołnierze mają uszy.",
-      "draft": true
+      "text": "Cicho. Dźwięk niesie się po wodzie, a żołnierze mają uszy."
     },
     "npc.tutorial-smith.choice.bye.text": {
       "en": "Good day, smith.",
@@ -11500,8 +11467,7 @@
     },
     "npc.tutorial-smith.node.knife-done.line": {
       "en": "There. Sharper than the day it was forged. Back to your mother with it; the fee is her thanks.",
-      "text": "Gotowe. Ostrzejszy niż w dniu, gdy go wykuto. Wracaj z nim do matki; zapłatą jest jej wdzięczność.",
-      "draft": true
+      "text": "Gotowe. Ostrzejszy niż w dniu, gdy go wykuto. Wracaj z nim do matki; zapłatą jest jej wdzięczność."
     },
     "npc.tutorial-smith.node.knife-old.line": {
       "en": "Your mother's knife, is it? Chipped, I hear. Let me see what the iron says.",

@@ -111,53 +111,43 @@
     },
     "tutorial.back-to-mum.guide": {
       "en": "Give Mum the knife. Tap her or press E.",
-      "text": "Daj mamie nóż. Dotknij jej lub wciśnij E.",
-      "draft": true
+      "text": "Daj mamie nóż. Dotknij jej lub wciśnij E."
     },
     "tutorial.back-to-mum.remind": {
       "en": "You were to bring me the knife.",
-      "text": "{g:Miałeś|Miałaś} mi przynieść nóż.",
-      "draft": true
+      "text": "{g:Miałeś|Miałaś} mi przynieść nóż."
     },
     "tutorial.back-to-mum.touchGuide": {
       "en": "Give Mum the knife. Tap her.",
-      "text": "Daj mamie nóż. Dotknij jej.",
-      "draft": true
+      "text": "Daj mamie nóż. Dotknij jej."
     },
     "tutorial.boat.guide": {
       "en": "Beat the guard on the beach. Reach the boat.",
-      "text": "Pokonaj strażnika na plaży. Dojdź do łodzi.",
-      "draft": true
+      "text": "Pokonaj strażnika na plaży. Dojdź do łodzi."
     },
     "tutorial.boat.remind": {
       "en": "You were to get to the boat in the cove.",
-      "text": "{g:Miałeś|Miałaś} dojść do łodzi w zatoczce.",
-      "draft": true
+      "text": "{g:Miałeś|Miałaś} dojść do łodzi w zatoczce."
     },
     "tutorial.dad-walk.guide": {
       "en": "Follow the arrow to Dad's stall.",
-      "text": "Idź za strzałką do straganu taty.",
-      "draft": true
+      "text": "Idź za strzałką do straganu taty."
     },
     "tutorial.dad-walk.remind": {
       "en": "You were to take the loaf to Dad.",
-      "text": "{g:Miałeś|Miałaś} zanieść bochen tacie.",
-      "draft": true
+      "text": "{g:Miałeś|Miałaś} zanieść bochen tacie."
     },
     "tutorial.dad.guide": {
       "en": "Give Dad the loaf. Tap him or press E.",
-      "text": "Daj tacie bochen. Dotknij go lub wciśnij E.",
-      "draft": true
+      "text": "Daj tacie bochen. Dotknij go lub wciśnij E."
     },
     "tutorial.dad.remind": {
       "en": "You were to take the loaf to Dad.",
-      "text": "{g:Miałeś|Miałaś} zanieść bochen tacie.",
-      "draft": true
+      "text": "{g:Miałeś|Miałaś} zanieść bochen tacie."
     },
     "tutorial.dad.touchGuide": {
       "en": "Give Dad the loaf. Tap him.",
-      "text": "Daj tacie bochen. Dotknij go.",
-      "draft": true
+      "text": "Daj tacie bochen. Dotknij go."
     },
     "tutorial.downstairs.guide": {
       "en": "Go downstairs. Something smells good.",
@@ -281,8 +271,7 @@
     },
     "tutorial.escape.remind": {
       "en": "You were to find the ferryman at the burned dock.",
-      "text": "{g:Miałeś|Miałaś} znaleźć przewoźnika przy spalonym pomoście.",
-      "draft": true
+      "text": "{g:Miałeś|Miałaś} znaleźć przewoźnika przy spalonym pomoście."
     },
     "tutorial.escape.touchGuide": {
       "en": "Sneak again, past the soldiers to the dock.",
@@ -290,33 +279,27 @@
     },
     "tutorial.ferryman.guide": {
       "en": "Talk to the man in the bushes.",
-      "text": "Pogadaj z człowiekiem w krzakach.",
-      "draft": true
+      "text": "Pogadaj z człowiekiem w krzakach."
     },
     "tutorial.ferryman.remind": {
       "en": "You were to talk to the man in the bushes.",
-      "text": "{g:Miałeś|Miałaś} pogadać z człowiekiem w krzakach.",
-      "draft": true
+      "text": "{g:Miałeś|Miałaś} pogadać z człowiekiem w krzakach."
     },
     "tutorial.hay.guide": {
       "en": "Fork in hand: push the hay to the wall.",
-      "text": "Z widłami w ręku: zgarnij siano do ściany.",
-      "draft": true
+      "text": "Z widłami w ręku: zgarnij siano do ściany."
     },
     "tutorial.hay.remind": {
       "en": "You were to fork the hay over in the storehouse. Dad will be cross.",
-      "text": "{g:Miałeś|Miałaś} iść to siano w magazynie przerzucić. Ojciec będzie zły.",
-      "draft": true
+      "text": "{g:Miałeś|Miałaś} przerzucić siano w magazynie. Ojciec będzie zły."
     },
     "tutorial.keepsake.guide": {
       "en": "Soldiers outside. Take the medallion first.",
-      "text": "Na zewnątrz żołnierze. Weź medalion.",
-      "draft": true
+      "text": "Żołnierze na zewnątrz. Najpierw weź medalion."
     },
     "tutorial.keepsake.remind": {
       "en": "You were to take Mum's medallion.",
-      "text": "{g:Miałeś|Miałaś} wziąć medalion mamy.",
-      "draft": true
+      "text": "{g:Miałeś|Miałaś} wziąć medalion mamy."
     },
     "tutorial.knife-tile.guide": {
       "en": "Walk onto the marked tile by the chest.",
@@ -344,103 +327,83 @@
     },
     "tutorial.leave.guide": {
       "en": "Talk to the ferryman. Leave the island.",
-      "text": "Pogadaj z przewoźnikiem. Opuść wyspę.",
-      "draft": true
+      "text": "Pogadaj z przewoźnikiem. Opuść wyspę."
     },
     "tutorial.leave.remind": {
       "en": "You were to leave the island by boat.",
-      "text": "{g:Miałeś|Miałaś} opuścić wyspę łodzią.",
-      "draft": true
+      "text": "{g:Miałeś|Miałaś} opuścić wyspę łodzią."
     },
     "tutorial.mum-walk.guide": {
       "en": "Follow the arrow home to Mum.",
-      "text": "Idź za strzałką do domu, do mamy.",
-      "draft": true
+      "text": "Idź za strzałką do domu, do mamy."
     },
     "tutorial.mum-walk.remind": {
       "en": "You were to bring me the knife.",
-      "text": "{g:Miałeś|Miałaś} mi przynieść nóż.",
-      "draft": true
+      "text": "{g:Miałeś|Miałaś} mi przynieść nóż."
     },
     "tutorial.nap.guide": {
       "en": "Tired. Lie down on the hay and rest.",
-      "text": "Padasz z nóg. Połóż się na sianie.",
-      "draft": true
+      "text": "Padasz z nóg. Połóż się na sianie."
     },
     "tutorial.nap.remind": {
       "en": "You were to rest on the hay in the storehouse.",
-      "text": "{g:Miałeś|Miałaś} odpocząć na sianie w magazynie.",
-      "draft": true
+      "text": "{g:Miałeś|Miałaś} odpocząć na sianie w magazynie."
     },
     "tutorial.night-home.guide": {
       "en": "Sneak (C) past the guards. Go home.",
-      "text": "Skradaj się (C) obok strażników. Idź do domu.",
-      "draft": true
+      "text": "Skradaj się (C) obok strażników. Idź do domu."
     },
     "tutorial.night-home.remind": {
       "en": "You were to sneak past the guards and go home.",
-      "text": "{g:Miałeś|Miałaś} się przekraść obok strażników i iść do domu.",
-      "draft": true
+      "text": "{g:Miałeś|Miałaś} się przekraść obok strażników i iść do domu."
     },
     "tutorial.night-wake.guide": {
       "en": "Night. Smoke over the village. Go home.",
-      "text": "Noc. Dym nad wioską. Idź do domu.",
-      "draft": true
+      "text": "Noc. Dym nad wioską. Idź do domu."
     },
     "tutorial.night-wake.remind": {
       "en": "The village is burning. You were to go home.",
-      "text": "Wioska płonie. {g:Miałeś|Miałaś} iść do domu.",
-      "draft": true
+      "text": "Wioska płonie. {g:Miałeś|Miałaś} iść do domu."
     },
     "tutorial.pitchfork.guide": {
       "en": "Pick up the pitchfork by the barn door.",
-      "text": "Weź widły sprzed drzwi stodoły.",
-      "draft": true
+      "text": "Weź widły sprzed drzwi stodoły."
     },
     "tutorial.pitchfork.remind": {
       "en": "You were to chase the rats out of the storehouse. Dad will be cross.",
-      "text": "{g:Miałeś|Miałaś} przegonić szczury z magazynu. Ojciec będzie zły.",
-      "draft": true
+      "text": "{g:Miałeś|Miałaś} przegonić szczury z magazynu. Ojciec będzie zły."
     },
     "tutorial.rats.guide": {
       "en": "Hold the pitchfork. Go in, kill the rats.",
-      "text": "Weź widły. Wejdź i zabij szczury.",
-      "draft": true
+      "text": "Weź widły. Wejdź i zabij szczury."
     },
     "tutorial.rats.remind": {
       "en": "You were to chase the rats out of the storehouse. Dad will be cross.",
-      "text": "{g:Miałeś|Miałaś} przegonić szczury z magazynu. Ojciec będzie zły.",
-      "draft": true
+      "text": "{g:Miałeś|Miałaś} przegonić szczury z magazynu. Ojciec będzie zły."
     },
     "tutorial.smith-walk.guide": {
       "en": "Follow the arrow to the smithy.",
-      "text": "Idź za strzałką do kuźni.",
-      "draft": true
+      "text": "Idź za strzałką do kuźni."
     },
     "tutorial.smith-walk.remind": {
       "en": "You were to take the knife to the smith. I am waiting.",
-      "text": "{g:Miałeś|Miałaś} zanieść nóż kowalowi. Czekam.",
-      "draft": true
+      "text": "{g:Miałeś|Miałaś} zanieść nóż kowalowi. Czekam."
     },
     "tutorial.smith.guide": {
       "en": "Ask the smith to mend the knife.",
-      "text": "Poproś kowala o naprawę noża.",
-      "draft": true
+      "text": "Poproś kowala o naprawę noża."
     },
     "tutorial.smith.remind": {
       "en": "You were to take the knife to the smith. I am waiting.",
-      "text": "{g:Miałeś|Miałaś} zanieść nóż kowalowi. Czekam.",
-      "draft": true
+      "text": "{g:Miałeś|Miałaś} zanieść nóż kowalowi. Czekam."
     },
     "tutorial.to-store.guide": {
       "en": "Follow the lane south to the storehouse.",
-      "text": "Idź drogą na południe do magazynu.",
-      "draft": true
+      "text": "Idź drogą na południe do magazynu."
     },
     "tutorial.to-store.remind": {
       "en": "You were to chase the rats out of the storehouse. Dad will be cross.",
-      "text": "{g:Miałeś|Miałaś} przegonić szczury z magazynu. Ojciec będzie zły.",
-      "draft": true
+      "text": "{g:Miałeś|Miałaś} przegonić szczury z magazynu. Ojciec będzie zły."
     },
     "tutorial.trousers.guide": {
       "en": "Drag the trousers from the floor to a slot.",
@@ -456,43 +419,35 @@
     },
     "tutorial.warning.guide": {
       "en": "Someone hides by the cart. Talk to him.",
-      "text": "Ktoś kryje się przy wozie. Pogadaj z nim.",
-      "draft": true
+      "text": "Ktoś kryje się przy wozie. Pogadaj z nim."
     },
     "tutorial.warning.remind": {
       "en": "Someone hides by the cart. Talk to him.",
-      "text": "Ktoś kryje się przy wozie. Pogadaj z nim.",
-      "draft": true
+      "text": "Ktoś kryje się przy wozie. Pogadaj z nim."
     },
     "tutorial.witness-dad.guide": {
       "en": "Stay hidden. Watch. Do not move.",
-      "text": "Ukryj się. Patrz. Nie ruszaj się.",
-      "draft": true
+      "text": "Siedź w ukryciu. Patrz. Nie ruszaj się."
     },
     "tutorial.witness-dad.remind": {
       "en": "You were to watch from the window, hidden.",
-      "text": "{g:Miałeś|Miałaś} patrzeć z okna, ukryt{g:y|a}.",
-      "draft": true
+      "text": "{g:Miałeś|Miałaś} patrzeć z ukrycia przez okno."
     },
     "tutorial.witness-mum.guide": {
       "en": "Stay hidden. Watch. Do not move.",
-      "text": "Ukryj się. Patrz. Nie ruszaj się.",
-      "draft": true
+      "text": "Siedź w ukryciu. Patrz. Nie ruszaj się."
     },
     "tutorial.witness-mum.remind": {
       "en": "You were to watch from the window, hidden.",
-      "text": "{g:Miałeś|Miałaś} patrzeć z okna, ukryt{g:y|a}.",
-      "draft": true
+      "text": "{g:Miałeś|Miałaś} patrzeć z ukrycia przez okno."
     },
     "tutorial.witness.guide": {
       "en": "Stay hidden. Watch. Do not move.",
-      "text": "Ukryj się. Patrz. Nie ruszaj się.",
-      "draft": true
+      "text": "Siedź w ukryciu. Patrz. Nie ruszaj się."
     },
     "tutorial.witness.remind": {
       "en": "You were to watch from the window, hidden.",
-      "text": "{g:Miałeś|Miałaś} patrzeć z okna, ukryt{g:y|a}.",
-      "draft": true
+      "text": "{g:Miałeś|Miałaś} patrzeć z ukrycia przez okno."
     }
   }
 }
