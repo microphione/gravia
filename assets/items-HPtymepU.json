@@ -309,6 +309,18 @@
       "en": "Zloty",
       "text": "Złoty"
     },
+    "item.gold-coin.name#one": {
+      "en": "Zloty",
+      "text": "sztuka złota"
+    },
+    "item.gold-coin.name#few": {
+      "en": "Zloty",
+      "text": "sztuki złota"
+    },
+    "item.gold-coin.name#many": {
+      "en": "Zloty",
+      "text": "sztuk złota"
+    },
     "item.grey-fang.name": {
       "en": "Grey fang",
       "text": "Szary kieł"

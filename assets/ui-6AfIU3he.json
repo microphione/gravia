@@ -305,14 +305,6 @@
       "en": "{percent} % experience",
       "text": "{percent} % doświadczenia"
     },
-    "daily.title-bring": {
-      "en": "Bring {count} {what}",
-      "text": "Przynieś: {count} {what}"
-    },
-    "daily.title-kill": {
-      "en": "Kill {count} {what}",
-      "text": "Zabij: {count} {what}"
-    },
     "death.died": {
       "en": "You died.",
       "text": "{g:Zginąłeś|Zginęłaś}."
@@ -817,13 +809,37 @@
       "en": "Some pictures did not load. Reload the page.",
       "text": "Część obrazków się nie wczytała. Odśwież stronę."
     },
+    "note.chests-dropped#few": {
+      "en": "{count} chest(s) no longer fit the changed map.",
+      "text": "{count} skrzynie nie pasują już do zmienionej mapy."
+    },
+    "note.chests-dropped#many": {
+      "en": "{count} chest(s) no longer fit the changed map.",
+      "text": "{count} skrzyń nie pasuje już do zmienionej mapy."
+    },
+    "note.chests-dropped#one": {
+      "en": "{count} chest(s) no longer fit the changed map.",
+      "text": "{count} skrzynia nie pasuje już do zmienionej mapy."
+    },
+    "note.chests-dropped#other": {
+      "en": "{count} chest(s) no longer fit the changed map.",
+      "text": "{count} skrzyni nie pasuje już do zmienionej mapy."
+    },
     "note.guide-gone": {
       "en": "The guide has gone home. Come back after 8:00.",
       "text": "Stróż domu poszedł już do siebie. Wróć po 8:00."
     },
+    "note.house-lost": {
+      "en": "Your house was lost: the rent was not paid. Its items are in your depot.",
+      "text": "Twój dom przepadł: czynsz nie został opłacony. Rzeczy z domu są w twoim depozycie."
+    },
     "note.language-failed": {
       "en": "The language could not be loaded. Try again.",
       "text": "Nie udało się wczytać języka. Spróbuj jeszcze raz."
+    },
+    "note.live-fallback": {
+      "en": "Playing the built-in map: the live map could not be loaded. Progress is not saved until it loads.",
+      "text": "Grasz na mapie wbudowanej w grę, bo nie udało się wczytać aktualnej. Postęp nie zapisze się, dopóki aktualna mapa się nie wczyta."
     },
     "note.locked": {
       "en": "It is locked.",
@@ -852,6 +868,10 @@
     "note.respawn": {
       "en": "You will wake up here.",
       "text": "Obudzisz się tutaj."
+    },
+    "note.server-not-yet": {
+      "en": "Not on the server yet.",
+      "text": "Tego jeszcze nie ma na serwerze."
     },
     "note.shove-ammo": {
       "en": "Out of pebbles.",
@@ -1057,9 +1077,21 @@
       "en": "While you were away: {parts}.",
       "text": "Podczas twojej nieobecności: {parts}."
     },
-    "offline.tries": {
+    "offline.tries#few": {
+      "en": "{count} {skill} tries",
+      "text": "{count} próby ({skill})"
+    },
+    "offline.tries#many": {
       "en": "{count} {skill} tries",
       "text": "{count} prób ({skill})"
+    },
+    "offline.tries#one": {
+      "en": "{count} {skill} try",
+      "text": "{count} próba ({skill})"
+    },
+    "offline.tries#other": {
+      "en": "{count} {skill} tries",
+      "text": "{count} próby ({skill})"
     },
     "parcel.address": {
       "en": "{name}, {town}",
@@ -2236,6 +2268,14 @@
     "ui.boot.items-unusable": {
       "en": "The items file cannot be used:",
       "text": "Nie można użyć pliku przedmiotów:"
+    },
+    "ui.boot.left-minutes": {
+      "en": "about {minutes} min left",
+      "text": "zostało około {minutes} min"
+    },
+    "ui.boot.left-seconds": {
+      "en": "about {seconds} s left",
+      "text": "zostało około {seconds} s"
     },
     "ui.boot.loading": {
       "en": "Loading",
