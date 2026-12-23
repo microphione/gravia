@@ -30,7 +30,7 @@
           "line": "There is always work on a farm.",
           "choices": [
             { "id": "work-offer", "text": "What needs doing? Me, I suppose.", "effect": "say", "tone": "ask", "next": "offer", "requires": [{ "type": "quest", "quest": "rat-tails", "state": "none" }] },
-            { "id": "more-work", "text": "More work? I live here now, apparently.", "effect": "say", "tone": "ask", "next": "more", "requires": [{ "type": "quest", "quest": "rat-tails", "state": "done" }] },
+            { "id": "more-work", "text": "More work? I live here now, apparently.", "effect": "say", "tone": "ask", "next": "more", "requires": [{ "type": "quest", "quest": "farmer-potions", "state": "none" }, { "type": "quest", "quest": "rat-tails", "state": "done" }] },
             { "id": "work-back", "text": "Forget I asked.", "effect": "say", "tone": "no" },
             { "id": "work-filler-ask", "text": "Any advice about the barn?", "effect": "say", "tone": "ask", "reply": "Watch the sacks. Where there is grain, there is a tail not far off." },
             { "id": "work-filler-cheeky", "text": "Does a farm ever take a holiday?", "effect": "say", "tone": "cheeky", "reply": "Show me a cow that keeps holidays and I will join her." },
@@ -58,7 +58,7 @@
             { "id": "further-back", "text": "I will pass, thanks.", "effect": "say", "tone": "no" },
             { "id": "further-filler-ask", "text": "What makes a fine hand, then?", "effect": "say", "tone": "ask", "reply": "One that turns up, does the job and wipes its boots after." },
             { "id": "further-filler-cheeky", "text": "Fine enough to have your chair?", "effect": "say", "tone": "cheeky", "reply": "Nobody has my chair. Not even my own boots get near it." },
-            { "id": "further-filler-yes", "text": "I will do it.", "effect": "say", "tone": "yes", "reply": "I know you will. That is why I say it." }
+            { "id": "further-filler-yes", "text": "It is good to hear that.", "effect": "say", "tone": "yes", "reply": "Do not let it turn your head. There is still mud to walk through." }
           ]
         },
         {
@@ -311,7 +311,7 @@
         },
         {
           "id": "news",
-          "line": "The barley is up, but the rats are fat this year.",
+          "line": "The barley is up, and barley makes for fat rats. It is so every year.",
           "choices": [
             { "id": "rats", "text": "Fat rats? Do tell.", "effect": "say", "tone": "ask", "next": "rats" },
             { "id": "weather", "text": "And the weather? Any mercy?", "effect": "say", "tone": "ask", "next": "weather" },
@@ -408,6 +408,36 @@
             { "id": "potions-out-filler-cheeky", "text": "The pot and I are still negotiating.", "effect": "say", "tone": "cheeky", "reply": "Be firm with it. My shelf will not fill itself." },
             { "id": "potions-out-bye", "text": "Before the snow, farmer.", "effect": "end", "tone": "no" }
           ]
+        },
+        {
+          "id": "done-potions",
+          "line": "Two potions on my shelf, thanks to you. Let the snow come.",
+          "choices": [
+            { "id": "done-potions-chat", "text": "What news before the snow?", "effect": "say", "tone": "ask", "next": "news" },
+            { "id": "done-potions-work", "text": "Is the farm short of hands?", "effect": "say", "tone": "ask", "next": "work" },
+            { "id": "done-potions-filler-yes", "text": "Your shelf looks happy.", "effect": "say", "tone": "yes", "reply": "Happier than in a long while. Keep a potion for yourself, too." },
+            { "id": "done-potions-bye", "text": "Good day, farmer.", "effect": "end", "tone": "no" }
+          ]
+        },
+        {
+          "id": "done-herbs",
+          "line": "The little ones are up and noisy again, thanks to your herbs. Now my shelf wants looking at.",
+          "choices": [
+            { "id": "done-herbs-chat", "text": "How is the farm, now they are well?", "effect": "say", "tone": "ask", "next": "news" },
+            { "id": "done-herbs-work", "text": "Something else wants doing?", "effect": "say", "tone": "ask", "next": "work" },
+            { "id": "done-herbs-filler-yes", "text": "They sound lively from here.", "effect": "say", "tone": "yes", "reply": "Lively is the word. Herbs grow back in the meadow, if fever returns." },
+            { "id": "done-herbs-bye", "text": "Good day, farmer.", "effect": "end", "tone": "no" }
+          ]
+        },
+        {
+          "id": "done-rats",
+          "line": "My barn is quieter since your five tails. A farm always has one more job, mind.",
+          "choices": [
+            { "id": "done-rats-chat", "text": "Anything new since the rats?", "effect": "say", "tone": "ask", "next": "news" },
+            { "id": "done-rats-work", "text": "What is the next job, then?", "effect": "say", "tone": "ask", "next": "work" },
+            { "id": "done-rats-filler-yes", "text": "Your barn looks in good shape.", "effect": "say", "tone": "yes", "reply": "She stands. The sacks are whole, and that is a fine change." },
+            { "id": "done-rats-bye", "text": "Good day, farmer.", "effect": "end", "tone": "no" }
+          ]
         }
       ],
       "openings": [
@@ -427,6 +457,24 @@
           "node": "potions-out",
           "requires": [
             { "type": "quest", "quest": "farmer-potions", "state": "active" }
+          ]
+        },
+        {
+          "node": "done-potions",
+          "requires": [
+            { "type": "quest", "quest": "farmer-potions", "state": "done" }
+          ]
+        },
+        {
+          "node": "done-herbs",
+          "requires": [
+            { "type": "quest", "quest": "herb-bundle", "state": "done" }
+          ]
+        },
+        {
+          "node": "done-rats",
+          "requires": [
+            { "type": "quest", "quest": "rat-tails", "state": "done" }
           ]
         }
       ]
@@ -771,10 +819,9 @@
       "nodes": [
         {
           "id": "cellar",
-          "line": "The old root cellar in the south-west is overrun with burrow rats, and it is dark down there. Someone must thin them.",
+          "line": "The old root cellar in the south-west is dark, and burrow rats love it. It takes a steady hand to keep them down.",
           "choices": [
             { "id": "work-offer-2", "text": "Let me guess who goes down.", "effect": "say", "tone": "ask", "next": "offer-2", "requires": [{ "type": "quest", "quest": "granary-rats", "state": "done" }, { "type": "quest", "quest": "cellar-rats", "state": "none" }] },
-            { "id": "after-cellar", "text": "How fares the cellar now?", "effect": "say", "tone": "ask", "next": "cellar-after", "requires": [{ "type": "quest", "quest": "cellar-rats", "state": "done" }] },
             { "id": "cellar-back", "text": "Perhaps later.", "effect": "say", "tone": "no" },
             { "id": "cellar-filler-ask", "text": "Any advice for the dark down there?", "effect": "say", "tone": "ask", "reply": "Keep your torch up and know where the stairs are, child." },
             { "id": "cellar-filler-cheeky", "text": "Did it ever hold roots at all?", "effect": "say", "tone": "cheeky", "reply": "Turnips, once. The rats have kindly spared us the trouble of them." },
@@ -878,7 +925,7 @@
             { "id": "work-offer", "text": "What needs doing, father?", "effect": "say", "tone": "ask", "next": "offer", "requires": [{ "type": "quest", "quest": "granary-rats", "state": "none" }] },
             { "id": "after", "text": "How goes the granary?", "effect": "say", "tone": "ask", "next": "after", "requires": [{ "type": "quest", "quest": "granary-rats", "state": "done" }] },
             { "id": "work-back", "text": "Not at present.", "effect": "say", "tone": "no" },
-            { "id": "work-filler-ask", "text": "Any word on the granary rats?", "effect": "say", "tone": "ask", "reply": "Bold as ever. Go in quietly and keep your feet under you." },
+            { "id": "work-filler-ask", "text": "Any advice about rats?", "effect": "say", "tone": "ask", "reply": "Go in quietly, child, and keep your feet under you." },
             { "id": "work-filler-cheeky", "text": "Is there ever a quiet day here?", "effect": "say", "tone": "cheeky", "reply": "The day there is, I shall lie down in the straw from shock." },
             { "id": "work-filler-yes", "text": "Idle hands would not last here.", "effect": "say", "tone": "yes", "reply": "They would not, child. Someone would give them a bucket by noon." }
           ]
@@ -968,10 +1015,11 @@
         },
         {
           "id": "after",
-          "line": "They keep coming down from the north. Something is wrong up there.",
+          "line": "Rats and worse wander down from the north, child. I keep one eye up there.",
           "choices": [
-            { "id": "after-ruth", "text": "Who else is drowning in rats?", "effect": "say", "tone": "ask", "next": "ruth", "requires": [{ "type": "quest", "quest": "granary-rats", "state": "done" }] },
+            { "id": "after-ruth", "text": "Who else is drowning in rats?", "effect": "say", "tone": "ask", "next": "ruth", "requires": [{ "type": "quest", "quest": "grain-thieves", "state": "none" }, { "type": "quest", "quest": "granary-rats", "state": "done" }] },
             { "id": "after-back", "text": "I shall keep watch north.", "effect": "say", "tone": "no" },
+            { "id": "after-filler-ask", "text": "Does the wind bring any news, father?", "effect": "say", "tone": "ask", "reply": "Only the smell of wet fields, child. I can live with that." },
             { "id": "after-filler-cheeky", "text": "Maybe they just like your cooking.", "effect": "say", "tone": "cheeky", "reply": "Then they are the first, child, and I am not flattered." },
             { "id": "after-filler-yes", "text": "I trust your nose for trouble.", "effect": "say", "tone": "yes", "reply": "It has had long practice, child. You gave it plenty." }
           ]
@@ -1045,6 +1093,26 @@
             { "id": "cellar-out-filler-cheeky", "text": "That cellar could do with a window.", "effect": "say", "tone": "cheeky", "reply": "The rats would only charge for the view, child." },
             { "id": "cellar-out-bye", "text": "Down I go again, father.", "effect": "end", "tone": "no" }
           ]
+        },
+        {
+          "id": "done-cellar",
+          "line": "Not a squeak from below since your visit to the cellar, child. Even my broom has had a rest.",
+          "choices": [
+            { "id": "done-cellar-fight", "text": "Remind me how to stay alive.", "effect": "say", "tone": "ask", "next": "fight" },
+            { "id": "done-cellar-work", "text": "Is there work on the farm today?", "effect": "say", "tone": "ask", "next": "work" },
+            { "id": "done-cellar-cellar", "text": "Is the cellar staying quiet?", "effect": "say", "tone": "ask", "next": "cellar-after" },
+            { "id": "done-cellar-bye", "text": "Until later, father.", "effect": "end", "tone": "no" }
+          ]
+        },
+        {
+          "id": "done-granary",
+          "line": "The granary is quiet, child, and I have counted the sacks twice. The root cellar is next on my mind.",
+          "choices": [
+            { "id": "done-granary-fight", "text": "Any more fighting advice, father?", "effect": "say", "tone": "ask", "next": "fight" },
+            { "id": "done-granary-work", "text": "What else is there to do?", "effect": "say", "tone": "ask", "next": "work" },
+            { "id": "done-granary-cellar", "text": "What troubles you down there?", "effect": "say", "tone": "ask", "next": "cellar", "requires": [{ "type": "quest", "quest": "granary-rats", "state": "done" }] },
+            { "id": "done-granary-bye", "text": "Until later, father.", "effect": "end", "tone": "no" }
+          ]
         }
       ],
       "openings": [
@@ -1058,6 +1126,18 @@
           "node": "cellar-out",
           "requires": [
             { "type": "quest", "quest": "cellar-rats", "state": "active" }
+          ]
+        },
+        {
+          "node": "done-cellar",
+          "requires": [
+            { "type": "quest", "quest": "cellar-rats", "state": "done" }
+          ]
+        },
+        {
+          "node": "done-granary",
+          "requires": [
+            { "type": "quest", "quest": "granary-rats", "state": "done" }
           ]
         }
       ]
@@ -1153,7 +1233,7 @@
         },
         {
           "id": "work",
-          "line": "I may need a hand when the time is right.",
+          "line": "A healer’s shelves are never full for long, my dear.",
           "choices": [
             { "id": "work-offer", "text": "What troubles the shelves, mother?", "effect": "say", "tone": "ask", "next": "offer", "requires": [{ "type": "quest", "quest": "granary-rats", "state": "done" }, { "type": "quest", "quest": "mothers-remedy", "state": "none" }] },
             {
@@ -1269,10 +1349,10 @@
         },
         {
           "id": "after",
-          "line": "They say something on Watch Hill has stirred. I do not like it.",
+          "line": "Folk talk of Watch Hill while I measure their remedies, my dear. I listen and keep my shelves full.",
           "choices": [
             { "id": "after-back", "text": "Then I will keep my eyes open.", "effect": "say", "tone": "yes" },
-            { "id": "after-filler-ask", "text": "Who says so, mother?", "effect": "say", "tone": "ask", "reply": "The folk who come for remedies. They talk while I measure." },
+            { "id": "after-filler-ask", "text": "What do they say, mother?", "effect": "say", "tone": "ask", "reply": "That the nights are long up there, dear. They talk while I measure." },
             { "id": "after-filler-cheeky", "text": "Maybe it only rolled over in its sleep.", "effect": "say", "tone": "cheeky", "reply": "May it be so, dear. I have slept worse than it has of late." },
             { "id": "after-bye", "text": "Keep safe, mother.", "effect": "end", "tone": "no" }
           ]
@@ -1291,7 +1371,8 @@
                 { "type": "quest", "quest": "hands-that-mend", "state": "done" }
               ]
             },
-            { "id": "mend-back", "text": "The mending can wait, mother.", "effect": "say", "tone": "no" },
+            { "id": "mend-back", "text": "The mending can wait, mother.", "effect": "say", "tone": "no", "requires": [{ "type": "quest", "quest": "hands-that-mend", "state": "none" }] },
+            { "id": "mend-done-back", "text": "Thank you for the lesson, mother.", "effect": "say", "tone": "no", "requires": [{ "type": "quest", "quest": "hands-that-mend", "state": "done" }] },
             { "id": "mend-filler-ask", "text": "Does the old way hurt at all?", "effect": "say", "tone": "ask", "reply": "Not a bit. It is the waiting before it that hurts." },
             { "id": "mend-filler-cheeky", "text": "With the hands? Mine mostly carry things.", "effect": "say", "tone": "cheeky", "reply": "Then they are in practice, dear. Care has to be carried too." },
             { "id": "mend-filler-yes", "text": "Go on, mother. I am all ears.", "effect": "say", "tone": "yes", "reply": "Sit close, then, dear. It is a quiet craft and asks for steady fingers." }
@@ -1411,6 +1492,28 @@
             { "id": "mend-out-filler-cheeky", "text": "Will the charm mend my boots as well?", "effect": "say", "tone": "cheeky", "reply": "Only the one who wears them, dear. Boots go to a cobbler." },
             { "id": "mend-out-bye", "text": "Back to the meadow, mother.", "effect": "end", "tone": "no" }
           ]
+        },
+        {
+          "id": "done-mend",
+          "line": "Keep that charm close, my dear. Should it go astray, ask me about healing and I will sell you another.",
+          "choices": [
+            { "id": "done-mend-herbs", "text": "Is the meadow still generous?", "effect": "say", "tone": "ask", "next": "herbs" },
+            { "id": "done-mend-work", "text": "How goes the healing, mother?", "effect": "say", "tone": "ask", "next": "work" },
+            { "id": "done-mend-mend", "text": "About healing with the hands...", "effect": "say", "tone": "ask", "next": "mend", "requires": [{ "type": "level", "min": 7 }, { "type": "quest", "quest": "mothers-remedy", "state": "done" }] },
+            { "id": "done-mend-filler-yes", "text": "The kettle smells good.", "effect": "say", "tone": "yes", "reply": "Mint and patience, dear. Sit before it cools." },
+            { "id": "done-mend-bye", "text": "Good health, mother.", "effect": "end", "tone": "no" }
+          ]
+        },
+        {
+          "id": "done-remedy",
+          "line": "Your remedy stands on my shelf, and folk sleep the better for it, my dear. There is more to healing than a pot.",
+          "choices": [
+            { "id": "done-remedy-herbs", "text": "Which herbs should I look for?", "effect": "say", "tone": "ask", "next": "herbs" },
+            { "id": "done-remedy-work", "text": "Is your shelf filling up, mother?", "effect": "say", "tone": "ask", "next": "work" },
+            { "id": "done-remedy-mend", "text": "What more is there to healing?", "effect": "say", "tone": "ask", "next": "mend", "requires": [{ "type": "level", "min": 7 }, { "type": "quest", "quest": "mothers-remedy", "state": "done" }] },
+            { "id": "done-remedy-filler-yes", "text": "It is warm in here.", "effect": "say", "tone": "yes", "reply": "The fire stays in for whoever knocks, dear." },
+            { "id": "done-remedy-bye", "text": "Good health, mother.", "effect": "end", "tone": "no" }
+          ]
         }
       ],
       "shop": {
@@ -1430,6 +1533,18 @@
           "node": "mend-out",
           "requires": [
             { "type": "quest", "quest": "hands-that-mend", "state": "active" }
+          ]
+        },
+        {
+          "node": "done-mend",
+          "requires": [
+            { "type": "quest", "quest": "hands-that-mend", "state": "done" }
+          ]
+        },
+        {
+          "node": "done-remedy",
+          "requires": [
+            { "type": "quest", "quest": "mothers-remedy", "state": "done" }
           ]
         }
       ]
@@ -1574,11 +1689,12 @@
         },
         {
           "id": "chart",
-          "line": "A boat is no use without a chart, and mine was my father's. It lies torn in pieces.",
+          "line": "A boat is no use without a chart, and mine was my father’s. It was torn in three once.",
           "choices": [
             { "id": "work-offer", "text": "Could I find the pieces for you?", "effect": "say", "tone": "ask", "next": "offer", "requires": [{ "type": "quest", "quest": "grain-thieves", "state": "done" }, { "type": "quest", "quest": "torn-chart", "state": "none" }] },
             { "id": "after-chart", "text": "And the chart, how does it read?", "effect": "say", "tone": "ask", "next": "chart-after", "requires": [{ "type": "quest", "quest": "torn-chart", "state": "done" }] },
-            { "id": "chart-back", "text": "Another time, Victor.", "effect": "say", "tone": "no" },
+            { "id": "chart-back", "text": "Another time, Victor.", "effect": "say", "tone": "no", "requires": [{ "type": "quest", "quest": "torn-chart", "state": "none" }] },
+            { "id": "chart-done-back", "text": "Keep the chart dry, Victor.", "effect": "say", "tone": "no", "requires": [{ "type": "quest", "quest": "torn-chart", "state": "done" }] },
             { "id": "chart-filler-ask", "text": "Could you not steer from memory?", "effect": "say", "tone": "ask", "reply": "Memory shifts like sand, child. Ink stays put." },
             { "id": "chart-filler-cheeky", "text": "Can your nose not find the way?", "effect": "say", "tone": "cheeky", "reply": "My nose finds supper, child. It does not find channels." },
             { "id": "chart-filler-yes", "text": "A father's chart is worth keeping.", "effect": "say", "tone": "yes", "reply": "Worth more to me than any new one, child." }
@@ -1704,6 +1820,17 @@
             { "id": "chart-out-filler-cheeky", "text": "And when do we sail, captain?", "effect": "say", "tone": "cheeky", "reply": "When the keel is sound and you are level 8, child. Not a tide sooner." },
             { "id": "chart-out-bye", "text": "The search goes on, Victor.", "effect": "end", "tone": "no" }
           ]
+        },
+        {
+          "id": "done-chart",
+          "line": "The chart lies whole on my knee, child, thanks to your legs. Now only the keel keeps me ashore.",
+          "choices": [
+            { "id": "done-chart-sea", "text": "Could the boat take me one day?", "effect": "say", "tone": "ask", "next": "sea" },
+            { "id": "done-chart-ready", "text": "Shall we look at that boat?", "effect": "say", "tone": "ask", "next": "mend", "requires": [{ "type": "level", "min": 8 }] },
+            { "id": "done-chart-tale", "text": "A tale to go with the chart?", "effect": "say", "tone": "ask", "next": "tale" },
+            { "id": "done-chart-filler-yes", "text": "The chart looks fine.", "effect": "say", "tone": "yes", "reply": "Like new, near enough. Father would be pleased." },
+            { "id": "done-chart-bye", "text": "Fair winds, Victor.", "effect": "end", "tone": "no" }
+          ]
         }
       ],
       "openings": [
@@ -1711,6 +1838,12 @@
           "node": "chart-out",
           "requires": [
             { "type": "quest", "quest": "torn-chart", "state": "active" }
+          ]
+        },
+        {
+          "node": "done-chart",
+          "requires": [
+            { "type": "quest", "quest": "torn-chart", "state": "done" }
           ]
         }
       ]
@@ -1730,11 +1863,12 @@
       "nodes": [
         {
           "id": "silk",
-          "line": "My loom is hungry for silk. The cave spiders in the Old Mine spin the finest there is.",
+          "line": "A loom is never full, child. The cave spiders in the Old Mine spin the finest silk there is.",
           "choices": [
             { "id": "work-offer-2", "text": "Shall I fetch some silk for you?", "effect": "say", "tone": "ask", "next": "offer-2", "requires": [{ "type": "quest", "quest": "winter-jerkin", "state": "done" }, { "type": "quest", "quest": "silk-for-the-loom", "state": "none" }] },
             { "id": "after-silk", "text": "How is the new cloth coming?", "effect": "say", "tone": "ask", "next": "silk-after", "requires": [{ "type": "quest", "quest": "silk-for-the-loom", "state": "done" }] },
-            { "id": "silk-back", "text": "Silk can wait, Agnes.", "effect": "say", "tone": "no" },
+            { "id": "silk-back", "text": "Silk can wait, Agnes.", "effect": "say", "tone": "no", "requires": [{ "type": "quest", "quest": "silk-for-the-loom", "state": "none" }] },
+            { "id": "silk-done-back", "text": "May the loom serve you well.", "effect": "say", "tone": "no", "requires": [{ "type": "quest", "quest": "silk-for-the-loom", "state": "done" }] },
             { "id": "silk-filler-ask", "text": "What makes cave silk so fine?", "effect": "say", "tone": "ask", "reply": "The dark, I believe, child. It is spun there with nobody to hurry it." },
             { "id": "silk-filler-cheeky", "text": "Quite an appetite for a piece of furniture.", "effect": "say", "tone": "cheeky", "reply": "It is a loom, child, not furniture. Say such things softly near it." },
             { "id": "silk-filler-yes", "text": "I trust your eye for a thread.", "effect": "say", "tone": "yes", "reply": "You may, though my fingers judge it sooner than my eyes." }
@@ -1937,7 +2071,7 @@
         },
         {
           "id": "after",
-          "line": "The wind off Watch Hill is cold and strange.",
+          "line": "The wind off Watch Hill can turn cold and strange, child. I keep my needles busy.",
           "choices": [
             { "id": "after-back", "text": "A strange wind. I will bundle up.", "effect": "say", "tone": "yes" },
             { "id": "after-filler-ask", "text": "What is so strange about it, Agnes?", "effect": "say", "tone": "ask", "reply": "It blows when it should not, child, and it brings something I cannot name." },
@@ -1985,6 +2119,26 @@
             { "id": "silk-out-filler-cheeky", "text": "The spiders drive a hard bargain.", "effect": "say", "tone": "cheeky", "reply": "Then bargain harder, child, and from a distance." },
             { "id": "silk-out-bye", "text": "Back to the spiders, Agnes.", "effect": "end", "tone": "no" }
           ]
+        },
+        {
+          "id": "done-silk",
+          "line": "Your silk is on my loom, child, and the cloth comes out fine. Bear and hare hides I still buy, if you bring them.",
+          "choices": [
+            { "id": "done-silk-skin", "text": "May we talk about pelts?", "effect": "say", "tone": "ask", "next": "skin" },
+            { "id": "done-silk-work", "text": "Anything for the needle today?", "effect": "say", "tone": "ask", "next": "work" },
+            { "id": "done-silk-silk", "text": "And the silk, does it please you?", "effect": "say", "tone": "ask", "next": "silk" },
+            { "id": "done-silk-bye", "text": "Mind the loom. Farewell.", "effect": "end", "tone": "no" }
+          ]
+        },
+        {
+          "id": "done-jerkin",
+          "line": "That jerkin is sound work, child, and your hands know the craft now. My loom is there whenever you want another.",
+          "choices": [
+            { "id": "done-jerkin-skin", "text": "How do I make the most of a hide?", "effect": "say", "tone": "ask", "next": "skin" },
+            { "id": "done-jerkin-work", "text": "Is there more to sew?", "effect": "say", "tone": "ask", "next": "work" },
+            { "id": "done-jerkin-silk", "text": "What does your loom long for?", "effect": "say", "tone": "ask", "next": "silk", "requires": [{ "type": "quest", "quest": "winter-jerkin", "state": "done" }] },
+            { "id": "done-jerkin-bye", "text": "Mind the loom. Farewell.", "effect": "end", "tone": "no" }
+          ]
         }
       ],
       "shop": {
@@ -2008,6 +2162,18 @@
           "node": "silk-out",
           "requires": [
             { "type": "quest", "quest": "silk-for-the-loom", "state": "active" }
+          ]
+        },
+        {
+          "node": "done-silk",
+          "requires": [
+            { "type": "quest", "quest": "silk-for-the-loom", "state": "done" }
+          ]
+        },
+        {
+          "node": "done-jerkin",
+          "requires": [
+            { "type": "quest", "quest": "winter-jerkin", "state": "done" }
           ]
         }
       ]
@@ -2086,7 +2252,7 @@
       "nodes": [
         {
           "id": "claws",
-          "line": "Bears have denned in a hollow under the north-west edge of the wood, and they grow bold. I split my logs with wedges made of their claws.",
+          "line": "Bears den in a hollow under the north-west edge of the wood. I split my logs with wedges made of their claws.",
           "choices": [
             { "id": "work-offer-3", "text": "How bad are these bears?", "effect": "say", "tone": "ask", "next": "offer-3", "requires": [{ "type": "quest", "quest": "boars-in-the-wood", "state": "done" }, { "type": "quest", "quest": "claws-for-simon", "state": "none" }] },
             { "id": "after-claws", "text": "How are the bears now?", "effect": "say", "tone": "ask", "next": "claws-after", "requires": [{ "type": "quest", "quest": "claws-for-simon", "state": "done" }] },
@@ -2187,7 +2353,8 @@
           "choices": [
             { "id": "work-offer-2", "text": "What do the hearths need?", "effect": "say", "tone": "ask", "next": "offer-2", "requires": [{ "type": "quest", "quest": "winter-jerkin", "state": "done" }, { "type": "quest", "quest": "logs-for-the-hearths", "state": "none" }] },
             { "id": "after-hearths", "text": "Are the hearths warm yet?", "effect": "say", "tone": "ask", "next": "hearths-after", "requires": [{ "type": "quest", "quest": "logs-for-the-hearths", "state": "done" }] },
-            { "id": "hearths-back", "text": "Not just now.", "effect": "say", "tone": "no" },
+            { "id": "hearths-back", "text": "Not just now.", "effect": "say", "tone": "no", "requires": [{ "type": "quest", "quest": "logs-for-the-hearths", "state": "none" }] },
+            { "id": "hearths-done-back", "text": "Warm evenings to you, Simon.", "effect": "say", "tone": "no", "requires": [{ "type": "quest", "quest": "logs-for-the-hearths", "state": "done" }] },
             { "id": "hearths-filler-ask", "text": "Which hearth burns the most, Simon?", "effect": "say", "tone": "ask", "reply": "Whichever has the most little ones sat around it, child." },
             { "id": "hearths-filler-cheeky", "text": "Have the hearths ever said they were full?", "effect": "say", "tone": "cheeky", "reply": "Not once, child. Greedy things, every one." },
             { "id": "hearths-filler-yes", "text": "Nobody should sit cold in winter.", "effect": "say", "tone": "yes", "reply": "Just so, child. That is why the axe never rests for long." }
@@ -2412,7 +2579,7 @@
         },
         {
           "id": "after",
-          "line": "Jacob is worried about the old gate. Go and see him.",
+          "line": "Jacob knows what the village lacks, child. Ask at his forge.",
           "choices": [
             { "id": "after-hold", "text": "What of the ruined toll hold?", "effect": "say", "tone": "ask", "next": "hold" },
             { "id": "after-back", "text": "I see.", "effect": "say", "tone": "no" },
@@ -2422,7 +2589,7 @@
         },
         {
           "id": "hold",
-          "line": "Lord Wystan's toll hold, child, in the meadow east of my cottage. A bear from its knoll breaks my traps every autumn, and Odo's horn is what draws them.",
+          "line": "Lord Wystan’s toll hold, child, in the meadow east of my cottage. Bears were kept there once, and I set my traps near it.",
           "choices": [
             { "id": "work-offer-4", "text": "Can I quiet the bears?", "effect": "say", "tone": "ask", "next": "offer-4", "requires": [{ "type": "quest", "quest": "bones-under-the-hill", "state": "done" }, { "type": "quest", "quest": "the-bearwards-horn", "state": "none" }] },
             { "id": "after-horn", "text": "About Odo's horn...", "effect": "say", "tone": "ask", "next": "hold-after", "requires": [{ "type": "quest", "quest": "the-bearwards-horn", "state": "done" }] },
@@ -2444,7 +2611,7 @@
         },
         {
           "id": "offer-more-4",
-          "line": "Bring me his horn, child. The ruined arch stands in the meadow east of my cottage; take a torch down, and mind the sentries.",
+          "line": "Bring me his horn from below the ruined arch east of my cottage, child. Take a torch, but stow it where the hold has its own: sentries spot a carried light sooner.",
           "choices": [
             { "id": "offer-more-4-back", "text": "I see.", "effect": "say", "tone": "yes", "next": "offer-4" },
             { "id": "offer-more-4-filler-ask", "text": "Why do the sentries still stand guard?", "effect": "say", "tone": "ask", "reply": "Nobody has told them to stop, child. Or nobody has dared." },
@@ -2454,7 +2621,7 @@
         },
         {
           "id": "cheeky-yes-4",
-          "line": "Knock softly, child; the sentries wake to a light. Bring me his horn from the hall below the arch east of my cottage.",
+          "line": "Knock softly, child, and mind your torch: the sentries spot a carried light sooner. Bring me his horn from the hall below the arch east of my cottage.",
           "choices": [
             { "id": "cheeky-yes-4-back", "text": "I will see to it.", "effect": "say", "tone": "yes" },
             { "id": "cheeky-yes-4-filler-ask", "text": "Have you been down there, Simon?", "effect": "say", "tone": "ask", "reply": "As far as the top step, child. That was plenty." },
@@ -2721,6 +2888,46 @@
             { "id": "firs-out-filler-yes", "text": "I will practise on a small one.", "effect": "say", "tone": "yes", "reply": "Start with the crooked ones, child. Nobody misses them." },
             { "id": "firs-out-bye", "text": "Time to swing an axe, Simon.", "effect": "end", "tone": "no" }
           ]
+        },
+        {
+          "id": "done-claws",
+          "line": "Your three claws split my logs clean, child. Go well fed if you meet a bear again.",
+          "choices": [
+            { "id": "done-claws-firs", "text": "Which fir should fall today?", "effect": "say", "tone": "ask", "next": "firs" },
+            { "id": "done-claws-work", "text": "Does the wood need anything?", "effect": "say", "tone": "ask", "next": "work" },
+            { "id": "done-claws-claws", "text": "How do the new wedges hold?", "effect": "say", "tone": "ask", "next": "claws" },
+            { "id": "done-claws-bye", "text": "Keep your axe sharp.", "effect": "end", "tone": "no" }
+          ]
+        },
+        {
+          "id": "done-horn",
+          "line": "No horn calls the bears to my traps now, child, and that is your doing. The dens under the wood are another matter.",
+          "choices": [
+            { "id": "done-horn-firs", "text": "Tell me more about the firs.", "effect": "say", "tone": "ask", "next": "firs" },
+            { "id": "done-horn-work", "text": "How is the wood treating you?", "effect": "say", "tone": "ask", "next": "work" },
+            { "id": "done-horn-claws", "text": "What of the bears under the wood?", "effect": "say", "tone": "ask", "next": "claws" },
+            { "id": "done-horn-bye", "text": "Keep your axe sharp.", "effect": "end", "tone": "no" }
+          ]
+        },
+        {
+          "id": "done-boars",
+          "line": "My saplings stand straight since your boar hunt, child. The bears are the next worry, once you feel sturdy.",
+          "choices": [
+            { "id": "done-boars-firs", "text": "How are the firs coming along?", "effect": "say", "tone": "ask", "next": "firs" },
+            { "id": "done-boars-work", "text": "Any other trouble in the wood?", "effect": "say", "tone": "ask", "next": "work" },
+            { "id": "done-boars-claws", "text": "Tell me about these bears.", "effect": "say", "tone": "ask", "next": "claws", "requires": [{ "type": "quest", "quest": "boars-in-the-wood", "state": "done" }] },
+            { "id": "done-boars-bye", "text": "Keep your axe sharp.", "effect": "end", "tone": "no" }
+          ]
+        },
+        {
+          "id": "done-logs",
+          "line": "Your logs are warming a hearth in town, child. Keep your axe sharp; the firs grow back.",
+          "choices": [
+            { "id": "done-logs-firs", "text": "May we talk about firs?", "effect": "say", "tone": "ask", "next": "firs" },
+            { "id": "done-logs-work", "text": "What else wants doing here?", "effect": "say", "tone": "ask", "next": "work" },
+            { "id": "done-logs-filler-yes", "text": "The hearths will be glad.", "effect": "say", "tone": "yes", "reply": "So will the little ones sat round them, child." },
+            { "id": "done-logs-bye", "text": "Keep your axe sharp.", "effect": "end", "tone": "no" }
+          ]
         }
       ],
       "openings": [
@@ -2746,6 +2953,30 @@
           "node": "logs-out",
           "requires": [
             { "type": "quest", "quest": "logs-for-the-hearths", "state": "active" }
+          ]
+        },
+        {
+          "node": "done-claws",
+          "requires": [
+            { "type": "quest", "quest": "claws-for-simon", "state": "done" }
+          ]
+        },
+        {
+          "node": "done-horn",
+          "requires": [
+            { "type": "quest", "quest": "the-bearwards-horn", "state": "done" }
+          ]
+        },
+        {
+          "node": "done-boars",
+          "requires": [
+            { "type": "quest", "quest": "boars-in-the-wood", "state": "done" }
+          ]
+        },
+        {
+          "node": "done-logs",
+          "requires": [
+            { "type": "quest", "quest": "logs-for-the-hearths", "state": "done" }
           ]
         }
       ]
@@ -2950,7 +3181,7 @@
         },
         {
           "id": "after",
-          "line": "The gate will hold, I think. Brother Anselm is worried about the ruin.",
+          "line": "The gate will hold, I think. Brother Anselm keeps an eye on the old ruin.",
           "choices": [
             { "id": "gate-cheeky", "text": "You think it will hold? Reassuring.", "effect": "say", "tone": "cheeky", "next": "gate-reply" },
             { "id": "after-back", "text": "Then I will see the brother.", "effect": "say", "tone": "no" },
@@ -3007,6 +3238,17 @@
             { "id": "other-filler-yes", "text": "I like the smell of this forge.", "effect": "say", "tone": "yes", "reply": "Smoke and honest work, child. It never washes out." },
             { "id": "other-bye", "text": "That is all, Jacob.", "effect": "end", "tone": "no" }
           ]
+        },
+        {
+          "id": "done-gate",
+          "line": "The gate holds, child, and your shield iron is in it. Two of a kind and a few coins, and my fire is yours.",
+          "choices": [
+            { "id": "done-gate-ore", "text": "Tell me again about the ore.", "effect": "say", "tone": "ask", "next": "ore" },
+            { "id": "done-gate-work", "text": "How stands the forge?", "effect": "say", "tone": "ask", "next": "work" },
+            { "id": "done-gate-merge", "text": "Two into one, if you please.", "effect": "merge", "tone": "yes", "requires": [{ "type": "lesson", "lesson": "merging" }] },
+            { "id": "done-gate-filler-yes", "text": "The gate looks stout.", "effect": "say", "tone": "yes", "reply": "Stout enough, child. I check the hinges every week." },
+            { "id": "done-gate-bye", "text": "Mind the sparks. Farewell.", "effect": "end", "tone": "no" }
+          ]
         }
       ],
       "smith": { "feePercent": 50 },
@@ -3031,6 +3273,12 @@
           "requires": [
             { "type": "quest", "quest": "iron-for-the-gate", "state": "active" }
           ]
+        },
+        {
+          "node": "done-gate",
+          "requires": [
+            { "type": "quest", "quest": "iron-for-the-gate", "state": "done" }
+          ]
         }
       ]
     },
@@ -3048,7 +3296,7 @@
       "nodes": [
         {
           "id": "ledger",
-          "line": "My old rent ledger was lost in the Old Mine under the quarry, and the roll cannot be mended without it. It lies in a chest at the far end, they say.",
+          "line": "My old rent ledger went missing in the Old Mine under the quarry, child. A roll is only as good as its books.",
           "choices": [
             { "id": "work-offer", "text": "Shall I go and fetch it?", "effect": "say", "tone": "ask", "next": "offer", "requires": [{ "type": "quest", "quest": "reeve-ledger", "state": "none" }] },
             { "id": "more-ledger", "text": "More errands? I am getting practised.", "effect": "say", "tone": "ask", "next": "bounty", "requires": [{ "type": "quest", "quest": "reeve-ledger", "state": "done" }] },
@@ -3121,10 +3369,9 @@
         },
         {
           "id": "bounty",
-          "line": "Goblins have dug in beyond the mine, and they rob the carts. The reeve pays for their ears.",
+          "line": "Goblins dig in beyond the mine and rob the carts when they can. The reeve counts them by their ears.",
           "choices": [
             { "id": "work-offer-2", "text": "Is there coin for goblin ears?", "effect": "say", "tone": "ask", "next": "offer-2", "requires": [{ "type": "quest", "quest": "reeve-ledger", "state": "done" }, { "type": "quest", "quest": "goblin-bounty", "state": "none" }] },
-            { "id": "after-bounty", "text": "How are the carts faring?", "effect": "say", "tone": "ask", "next": "bounty-after", "requires": [{ "type": "quest", "quest": "goblin-bounty", "state": "done" }] },
             { "id": "bounty-back", "text": "Not for me, reeve.", "effect": "say", "tone": "no" },
             { "id": "bounty-filler-ask", "text": "What do they take from the carts?", "effect": "say", "tone": "ask", "reply": "Whatever is not tied down, child, and some of what is." },
             { "id": "bounty-filler-cheeky", "text": "Why ears? Would a polite note not do?", "effect": "say", "tone": "cheeky", "reply": "I cannot count a promise. Ears I can count." },
@@ -3280,6 +3527,26 @@
             { "id": "bounty-out-store", "text": "Where do folk keep their goods?", "effect": "say", "tone": "ask", "next": "store" },
             { "id": "bounty-out-bye", "text": "Back to the warren, reeve.", "effect": "end", "tone": "no" }
           ]
+        },
+        {
+          "id": "done-bounty",
+          "line": "The carts arrive full now, child, and your six ears are in my book. A roof of your own is worth a thought, if you have the gold.",
+          "choices": [
+            { "id": "done-bounty-house", "text": "How would I get a roof of my own?", "effect": "say", "tone": "ask", "next": "house" },
+            { "id": "done-bounty-store", "text": "Where may I leave my goods?", "effect": "say", "tone": "ask", "next": "store" },
+            { "id": "done-bounty-ledger", "text": "How fares the reeve’s book?", "effect": "say", "tone": "ask", "next": "bounty-after" },
+            { "id": "done-bounty-bye", "text": "Good day, reeve.", "effect": "end", "tone": "no" }
+          ]
+        },
+        {
+          "id": "done-ledger",
+          "line": "My roll is whole again, child, with your damp ledger drying by the window. Goblins are the next thing on my page.",
+          "choices": [
+            { "id": "done-ledger-house", "text": "May I ask about houses?", "effect": "say", "tone": "ask", "next": "house" },
+            { "id": "done-ledger-store", "text": "Tell me about the storehouse.", "effect": "say", "tone": "ask", "next": "store" },
+            { "id": "done-ledger-ledger", "text": "What else is in your book?", "effect": "say", "tone": "ask", "next": "bounty" },
+            { "id": "done-ledger-bye", "text": "Good day, reeve.", "effect": "end", "tone": "no" }
+          ]
         }
       ],
       "openings": [
@@ -3293,6 +3560,18 @@
           "node": "bounty-out",
           "requires": [
             { "type": "quest", "quest": "goblin-bounty", "state": "active" }
+          ]
+        },
+        {
+          "node": "done-bounty",
+          "requires": [
+            { "type": "quest", "quest": "goblin-bounty", "state": "done" }
+          ]
+        },
+        {
+          "node": "done-ledger",
+          "requires": [
+            { "type": "quest", "quest": "reeve-ledger", "state": "done" }
           ]
         }
       ]
@@ -3312,11 +3591,12 @@
       "nodes": [
         {
           "id": "bones",
-          "line": "Beneath the ruin lies an old barrow, and its dead walk again. I would lay them to rest, but I need what they leave behind.",
+          "line": "Beneath the ruin lies an old barrow, child, where the dead sleep badly. What they leave behind belongs in hallowed ground.",
           "choices": [
             { "id": "work-offer-5", "text": "Who will lay them to rest? Me?", "effect": "say", "tone": "ask", "next": "offer-5", "requires": [{ "type": "quest", "quest": "the-hill-wakes", "state": "done" }, { "type": "quest", "quest": "bones-under-the-hill", "state": "none" }] },
             { "id": "after-bones", "text": "Is the barrow quiet now?", "effect": "say", "tone": "ask", "next": "bones-after", "requires": [{ "type": "quest", "quest": "bones-under-the-hill", "state": "done" }] },
-            { "id": "bones-back", "text": "Not yet, brother.", "effect": "say", "tone": "no" },
+            { "id": "bones-back", "text": "Not yet, brother.", "effect": "say", "tone": "no", "requires": [{ "type": "quest", "quest": "bones-under-the-hill", "state": "none" }] },
+            { "id": "bones-done-back", "text": "Peace to the barrow, brother.", "effect": "say", "tone": "no", "requires": [{ "type": "quest", "quest": "bones-under-the-hill", "state": "done" }] },
             { "id": "bones-filler-ask", "text": "Do they trouble your sleep, brother?", "effect": "say", "tone": "ask", "reply": "Less than my own knees, child. But my prayers have grown longer." },
             { "id": "bones-filler-cheeky", "text": "Do your barrow folk never sleep in?", "effect": "say", "tone": "cheeky", "reply": "Not as soundly as I would like, child." },
             { "id": "bones-filler-yes", "text": "A barrow is no place to go walking.", "effect": "say", "tone": "yes", "reply": "Quite so, child. The dead should not be walking there either." }
@@ -3395,12 +3675,13 @@
         },
         {
           "id": "crypt",
-          "line": "Under the ruin lies a crypt older than the barrow, child. The Watch was laid there with its captain, and he still wears the signet that sealed them.",
+          "line": "Under the ruin lies a crypt older than the barrow, child. The Watch was laid there with its captain, who would not part with the signet that sealed them.",
           "choices": [
             { "id": "work-offer-crypt", "text": "Can the Watch be laid to rest?", "effect": "say", "tone": "ask", "next": "offer-crypt", "requires": [{ "type": "quest", "quest": "the-captains-signet", "state": "none" }] },
             { "id": "after-crypt", "text": "Is the crypt quiet now?", "effect": "say", "tone": "ask", "next": "crypt-after", "requires": [{ "type": "quest", "quest": "the-captains-signet", "state": "done" }] },
-            { "id": "crypt-back", "text": "Not yet, brother.", "effect": "say", "tone": "no" },
-            { "id": "crypt-filler-ask", "text": "Why does he hold on to it, brother?", "effect": "say", "tone": "ask", "reply": "He sealed his own Watch with it, child. A man does not set that down lightly." },
+            { "id": "crypt-back", "text": "Not yet, brother.", "effect": "say", "tone": "no", "requires": [{ "type": "quest", "quest": "the-captains-signet", "state": "none" }] },
+            { "id": "crypt-done-back", "text": "May the Watch rest well.", "effect": "say", "tone": "no", "requires": [{ "type": "quest", "quest": "the-captains-signet", "state": "done" }] },
+            { "id": "crypt-filler-ask", "text": "Why would he not part with it?", "effect": "say", "tone": "ask", "reply": "He sealed his own Watch with it, child. A man does not set that down lightly." },
             { "id": "crypt-filler-cheeky", "text": "Did that captain never take a day off?", "effect": "say", "tone": "cheeky", "reply": "Not one, child, so far as I know. His men could not ask for more." },
             { "id": "crypt-filler-yes", "text": "The Watch deserves to be remembered.", "effect": "say", "tone": "yes", "reply": "So it does, child. A name kept is a small light kept burning." }
           ]
@@ -3481,8 +3762,8 @@
           "line": "Here you rest, and here you wake if you fall in the wild. A fall costs you, so be careful.",
           "choices": [
             { "id": "chapel-sell", "text": "Will you buy what the dead leave?", "effect": "trade", "tone": "yes" },
-            { "id": "chapel-dim", "text": "Why is it so dim in here, brother?", "effect": "say", "tone": "ask", "next": "light", "requires": [{ "type": "level", "min": 5 }] },
-            { "id": "chapel-abbey", "text": "Has the chapel misplaced a book?", "effect": "say", "tone": "ask", "next": "abbey", "requires": [{ "type": "quest", "quest": "wolves-on-the-ridge", "state": "done" }] },
+            { "id": "chapel-dim", "text": "Why does a chapel need so much light, brother?", "effect": "say", "tone": "ask", "next": "light", "requires": [{ "type": "level", "min": 5 }] },
+            { "id": "chapel-abbey", "text": "What is the story of the chapel’s first book?", "effect": "say", "tone": "ask", "next": "abbey", "requires": [{ "type": "quest", "quest": "wolves-on-the-ridge", "state": "done" }] },
             { "id": "chapel-back", "text": "Peace, brother, and thanks.", "effect": "say", "tone": "no" },
             { "id": "chapel-filler-ask", "text": "Do you ever leave the chapel, brother?", "effect": "say", "tone": "ask", "reply": "Rarely, child. Someone should be here when a traveller wakes." },
             { "id": "chapel-filler-cheeky", "text": "Do I at least wake to a soft pillow?", "effect": "say", "tone": "cheeky", "reply": "You wake to a stone floor and my good wishes, child." }
@@ -3490,11 +3771,12 @@
         },
         {
           "id": "light",
-          "line": "The lamps burn low, and the nights are long. A little light would make the chapel kinder.",
+          "line": "The nights are long, child, and a chapel drinks light. Every flame is welcome here.",
           "choices": [
             { "id": "work-offer", "text": "Shall I fetch light for the dark?", "effect": "say", "tone": "ask", "next": "offer", "requires": [{ "type": "quest", "quest": "a-light-for-the-chapel", "state": "none" }] },
             { "id": "after-light", "text": "How is the chapel light now?", "effect": "say", "tone": "ask", "next": "light-after", "requires": [{ "type": "quest", "quest": "a-light-for-the-chapel", "state": "done" }] },
-            { "id": "light-back", "text": "Not this time, brother.", "effect": "say", "tone": "no" },
+            { "id": "light-back", "text": "Not this time, brother.", "effect": "say", "tone": "no", "requires": [{ "type": "quest", "quest": "a-light-for-the-chapel", "state": "none" }] },
+            { "id": "light-done-back", "text": "May your lamps stay lit, brother.", "effect": "say", "tone": "no", "requires": [{ "type": "quest", "quest": "a-light-for-the-chapel", "state": "done" }] },
             { "id": "light-filler-ask", "text": "Which corner is darkest, brother?", "effect": "say", "tone": "ask", "reply": "The one where I read, child. There I lean on memory." },
             { "id": "light-filler-cheeky", "text": "Have you tried going to bed earlier?", "effect": "say", "tone": "cheeky", "reply": "And miss the best hours for prayer, child? Never." },
             { "id": "light-filler-yes", "text": "A lit window is a welcome sight.", "effect": "say", "tone": "yes", "reply": "It tells a tired traveller that someone is home, child." }
@@ -3574,11 +3856,12 @@
         },
         {
           "id": "abbey",
-          "line": "The first book of our chapel was left behind when the old abbey fell. I have longed to read it again.",
+          "line": "Our chapel’s first book was left behind when the old abbey fell, child. A book like that is worth a long road.",
           "choices": [
             { "id": "work-offer-2", "text": "Can I fetch the book back?", "effect": "say", "tone": "ask", "next": "offer-2", "requires": [{ "type": "quest", "quest": "wolves-on-the-ridge", "state": "done" }, { "type": "quest", "quest": "abbey-book", "state": "none" }] },
             { "id": "after-abbey", "text": "Is the psalter at home again?", "effect": "say", "tone": "ask", "next": "abbey-after", "requires": [{ "type": "quest", "quest": "abbey-book", "state": "done" }] },
-            { "id": "abbey-back", "text": "Another time, brother.", "effect": "say", "tone": "no" },
+            { "id": "abbey-back", "text": "Another time, brother.", "effect": "say", "tone": "no", "requires": [{ "type": "quest", "quest": "abbey-book", "state": "none" }] },
+            { "id": "abbey-done-back", "text": "Enjoy the reading, brother.", "effect": "say", "tone": "no", "requires": [{ "type": "quest", "quest": "abbey-book", "state": "done" }] },
             { "id": "abbey-filler-ask", "text": "What does the book look like, brother?", "effect": "say", "tone": "ask", "reply": "Thick and brown, child, its corners worn soft by many thumbs." },
             { "id": "abbey-filler-cheeky", "text": "A whole book, left behind? Careless.", "effect": "say", "tone": "cheeky", "reply": "They left in a great hurry, child. Even the soup stayed." },
             { "id": "abbey-filler-yes", "text": "A book like that belongs in a chapel.", "effect": "say", "tone": "yes", "reply": "So it does, child, among people who will read it aloud." }
@@ -3750,10 +4033,11 @@
         },
         {
           "id": "shaft",
-          "line": "The cutters drowned in the Candle Shaft under the Quarry's east rim, and goblins hold it now. The foreman's tally board keeps their names, and I have never said them aloud.",
+          "line": "The cutters drowned in the Candle Shaft under the Quarry’s east rim, and goblins moved in after them. A name should never be lost.",
           "choices": [
             { "id": "work-offer-4", "text": "Can I bring them peace, brother?", "effect": "say", "tone": "ask", "next": "offer-4", "requires": [{ "type": "quest", "quest": "the-hill-wakes", "state": "done" }, { "type": "quest", "quest": "the-last-count", "state": "none" }] },
-            { "id": "shaft-back", "text": "Not yet, brother.", "effect": "say", "tone": "no" },
+            { "id": "shaft-back", "text": "Not yet, brother.", "effect": "say", "tone": "no", "requires": [{ "type": "quest", "quest": "the-last-count", "state": "none" }] },
+            { "id": "shaft-done-back", "text": "Their names are kept, brother.", "effect": "say", "tone": "no", "requires": [{ "type": "quest", "quest": "the-last-count", "state": "done" }] },
             { "id": "shaft-filler-ask", "text": "Did you know any of the cutters?", "effect": "say", "tone": "ask", "reply": "Not one, child. That is no reason to forget them." },
             { "id": "shaft-filler-cheeky", "text": "You know a lot for a man who stays in.", "effect": "say", "tone": "cheeky", "reply": "People talk to a brother, child. I mostly listen." },
             { "id": "shaft-filler-yes", "text": "No one should be forgotten.", "effect": "say", "tone": "yes", "reply": "Amen to that, child. Not lords, and not men who cut stone." }
@@ -4146,6 +4430,67 @@
             { "id": "chapel-out-sell", "text": "Do you buy what I find out there?", "effect": "trade", "tone": "yes" },
             { "id": "chapel-out-bye", "text": "I will take care, brother.", "effect": "end", "tone": "no" }
           ]
+        },
+        {
+          "id": "done-signet",
+          "line": "The Watch has its names and its rest, child, and you brought both about. Come and sit; the chapel is yours too.",
+          "choices": [
+            { "id": "done-signet-chapel", "text": "What does a quiet chapel do now?", "effect": "say", "tone": "ask", "next": "chapel" },
+            { "id": "done-signet-work", "text": "Is any errand left, brother?", "effect": "say", "tone": "ask", "next": "work", "requires": [{ "type": "quest", "quest": "the-last-count", "state": "none" }] },
+            { "id": "done-signet-bones", "text": "Is all well under the hill?", "effect": "say", "tone": "ask", "next": "crypt-after" },
+            { "id": "done-signet-filler-yes", "text": "The chapel feels calm.", "effect": "say", "tone": "yes", "reply": "So it does, child. Calm is a good thing to come back to." },
+            { "id": "done-signet-bye", "text": "Peace be with you, brother.", "effect": "end", "tone": "no" }
+          ]
+        },
+        {
+          "id": "done-bones",
+          "line": "The dust lies in hallowed ground, child, and the barrow is quieter. Something older lies below it; ask when the time is right.",
+          "choices": [
+            { "id": "done-bones-chapel", "text": "May I rest here a while, brother?", "effect": "say", "tone": "ask", "next": "chapel" },
+            { "id": "done-bones-work", "text": "What else troubles your prayers?", "effect": "say", "tone": "ask", "next": "work" },
+            { "id": "done-bones-bones", "text": "What lies beyond the barrow?", "effect": "say", "tone": "ask", "next": "crypt" },
+            { "id": "done-bones-bye", "text": "Peace be with you, brother.", "effect": "end", "tone": "no" }
+          ]
+        },
+        {
+          "id": "done-count",
+          "line": "I say the cutters’ names each evening now, child, from the board you brought. The barrow under the ruin still wants a prayer.",
+          "choices": [
+            { "id": "done-count-chapel", "text": "Is the evening prayer longer now?", "effect": "say", "tone": "ask", "next": "chapel" },
+            { "id": "done-count-work", "text": "How else may I help the chapel?", "effect": "say", "tone": "ask", "next": "work" },
+            { "id": "done-count-bones", "text": "Tell me of the barrow, brother.", "effect": "say", "tone": "ask", "next": "bones" },
+            { "id": "done-count-bye", "text": "Peace be with you, brother.", "effect": "end", "tone": "no" }
+          ]
+        },
+        {
+          "id": "done-hill",
+          "line": "I sleep easier since your shard of the warden, child. Others under this island still wait for a prayer.",
+          "choices": [
+            { "id": "done-hill-chapel", "text": "What does the chapel give a traveller?", "effect": "say", "tone": "ask", "next": "chapel" },
+            { "id": "done-hill-work", "text": "Is the hill still on your mind?", "effect": "say", "tone": "ask", "next": "work" },
+            { "id": "done-hill-bones", "text": "Who still waits down there?", "effect": "say", "tone": "ask", "next": "bones", "requires": [{ "type": "quest", "quest": "the-hill-wakes", "state": "done" }] },
+            { "id": "done-hill-bye", "text": "Peace be with you, brother.", "effect": "end", "tone": "no" }
+          ]
+        },
+        {
+          "id": "done-abbey",
+          "line": "The psalter lies open on my desk, child, thanks to your walk to the abbey. Rest here whenever the road tires you.",
+          "choices": [
+            { "id": "done-abbey-chapel", "text": "Who may rest in the chapel?", "effect": "say", "tone": "ask", "next": "chapel" },
+            { "id": "done-abbey-work", "text": "Anything besides books, brother?", "effect": "say", "tone": "ask", "next": "work" },
+            { "id": "done-abbey-filler-yes", "text": "The desk suits the book.", "effect": "say", "tone": "yes", "reply": "It was made for it, child, or near enough." },
+            { "id": "done-abbey-bye", "text": "Peace be with you, brother.", "effect": "end", "tone": "no" }
+          ]
+        },
+        {
+          "id": "done-light",
+          "line": "Your two torches burn by my desk, child, and I read without squinting. Mind the wand; its sparks cost a little mana.",
+          "choices": [
+            { "id": "done-light-chapel", "text": "What is this quiet place for?", "effect": "say", "tone": "ask", "next": "chapel" },
+            { "id": "done-light-work", "text": "Is there more to carry for you?", "effect": "say", "tone": "ask", "next": "work" },
+            { "id": "done-light-filler-yes", "text": "The flames look cheerful.", "effect": "say", "tone": "yes", "reply": "They do, child, and so does my reading." },
+            { "id": "done-light-bye", "text": "Peace be with you, brother.", "effect": "end", "tone": "no" }
+          ]
         }
       ],
       "shop": {
@@ -4190,6 +4535,42 @@
           "node": "light-out",
           "requires": [
             { "type": "quest", "quest": "a-light-for-the-chapel", "state": "active" }
+          ]
+        },
+        {
+          "node": "done-signet",
+          "requires": [
+            { "type": "quest", "quest": "the-captains-signet", "state": "done" }
+          ]
+        },
+        {
+          "node": "done-bones",
+          "requires": [
+            { "type": "quest", "quest": "bones-under-the-hill", "state": "done" }
+          ]
+        },
+        {
+          "node": "done-count",
+          "requires": [
+            { "type": "quest", "quest": "the-last-count", "state": "done" }
+          ]
+        },
+        {
+          "node": "done-hill",
+          "requires": [
+            { "type": "quest", "quest": "the-hill-wakes", "state": "done" }
+          ]
+        },
+        {
+          "node": "done-abbey",
+          "requires": [
+            { "type": "quest", "quest": "abbey-book", "state": "done" }
+          ]
+        },
+        {
+          "node": "done-light",
+          "requires": [
+            { "type": "quest", "quest": "a-light-for-the-chapel", "state": "done" }
           ]
         }
       ]
@@ -4423,7 +4804,6 @@
           "line": "The guards serve something that sits at the top of the crag. It wears a cairn of stones for a crown.",
           "choices": [
             { "id": "work-offer-3", "text": "What wears a cairn for a crown?", "effect": "say", "tone": "ask", "next": "offer-3", "requires": [{ "type": "quest", "quest": "the-maze", "state": "done" }, { "type": "quest", "quest": "cairn-lord", "state": "none" }] },
-            { "id": "after-cairn", "text": "How is the crag without its crown?", "effect": "say", "tone": "ask", "next": "cairn-after", "requires": [{ "type": "quest", "quest": "cairn-lord", "state": "done" }] },
             { "id": "further-back", "text": "Let me breathe first.", "effect": "say", "tone": "no" },
             { "id": "further-filler-ask", "text": "How should I face the climb?", "effect": "say", "tone": "ask", "reply": "Rested and fed. And know your way back before you need it." },
             { "id": "further-filler-cheeky", "text": "You do tell a cheerful tale.", "effect": "say", "tone": "cheeky", "reply": "It is the only sort the crag has. I did not choose it." },
@@ -4573,6 +4953,36 @@
             { "id": "cairn-out-filler-cheeky", "text": "It is a long way up for a chat.", "effect": "say", "tone": "cheeky", "reply": "And a quick way down. Watch your step." },
             { "id": "cairn-out-bye", "text": "Up to the summit, Edda.", "effect": "end", "tone": "no" }
           ]
+        },
+        {
+          "id": "done-cairn",
+          "line": "The seal sits by my door, and I sleep through the wind. Stay rested up here; the crag never quite sleeps.",
+          "choices": [
+            { "id": "done-cairn-mountain", "text": "How does the crag feel now?", "effect": "say", "tone": "ask", "next": "cairn-after" },
+            { "id": "done-cairn-work", "text": "What still lives up on the crag?", "effect": "say", "tone": "ask", "next": "mountain" },
+            { "id": "done-cairn-filler-yes", "text": "I am fond of this view.", "effect": "say", "tone": "yes", "reply": "Sit long enough and the goats will count you in." },
+            { "id": "done-cairn-bye", "text": "Back to your goats, then.", "effect": "end", "tone": "no" }
+          ]
+        },
+        {
+          "id": "done-maze",
+          "line": "So the horned guards are real, and your legs brought you back. Whatever they serve sits higher, at the top of the crag.",
+          "choices": [
+            { "id": "done-maze-mountain", "text": "What sits at the top of the crag?", "effect": "say", "tone": "ask", "next": "further" },
+            { "id": "done-maze-work", "text": "Do you still need my arm?", "effect": "say", "tone": "ask", "next": "work" },
+            { "id": "done-maze-filler-yes", "text": "That was a deep place.", "effect": "say", "tone": "yes", "reply": "Deep enough. Eat something before the next climb." },
+            { "id": "done-maze-bye", "text": "Back to your goats, then.", "effect": "end", "tone": "no" }
+          ]
+        },
+        {
+          "id": "done-warg",
+          "line": "Not a goat short this morning, thanks to your four fangs. If you want harder work, ask me; the isle has worse.",
+          "choices": [
+            { "id": "done-warg-mountain", "text": "What else prowls this mountain?", "effect": "say", "tone": "ask", "next": "mountain" },
+            { "id": "done-warg-work", "text": "What is the harder work?", "effect": "say", "tone": "ask", "next": "work" },
+            { "id": "done-warg-filler-yes", "text": "Your goats look calm.", "effect": "say", "tone": "yes", "reply": "For goats. One of them is eyeing your pack." },
+            { "id": "done-warg-bye", "text": "Back to your goats, then.", "effect": "end", "tone": "no" }
+          ]
         }
       ],
       "openings": [
@@ -4592,6 +5002,24 @@
           "node": "cairn-out",
           "requires": [
             { "type": "quest", "quest": "cairn-lord", "state": "active" }
+          ]
+        },
+        {
+          "node": "done-cairn",
+          "requires": [
+            { "type": "quest", "quest": "cairn-lord", "state": "done" }
+          ]
+        },
+        {
+          "node": "done-maze",
+          "requires": [
+            { "type": "quest", "quest": "the-maze", "state": "done" }
+          ]
+        },
+        {
+          "node": "done-warg",
+          "requires": [
+            { "type": "quest", "quest": "warg-trail", "state": "done" }
           ]
         }
       ]
@@ -4695,7 +5123,7 @@
         },
         {
           "id": "work",
-          "line": "My larder is bare, and the deer keep out of reach.",
+          "line": "A larder empties faster than a hunter fills it, friend.",
           "choices": [
             { "id": "work-offer", "text": "Shall I stock your larder?", "effect": "say", "tone": "ask", "next": "offer", "requires": [{ "type": "quest", "quest": "iron-for-the-gate", "state": "done" }, { "type": "quest", "quest": "venison-for-the-larder", "state": "none" }] },
             {
@@ -4802,6 +5230,26 @@
             { "id": "larder-out-filler-cheeky", "text": "The deer heard my stomach first.", "effect": "say", "tone": "cheeky", "reply": "Then eat before the hunt, friend, not after." },
             { "id": "larder-out-bye", "text": "Back to the deer, softly.", "effect": "end", "tone": "no" }
           ]
+        },
+        {
+          "id": "done-larder",
+          "line": "A full larder, friend, and your venison did it. Dark clothes and slow feet, and the wood is yours.",
+          "choices": [
+            { "id": "done-larder-stalk", "text": "Remind me how to stay unseen.", "effect": "say", "tone": "ask", "next": "stalk" },
+            { "id": "done-larder-work", "text": "Is the larder still full?", "effect": "say", "tone": "ask", "next": "work" },
+            {
+              "id": "done-larder-trade",
+              "text": "Let me see those slings again.",
+              "effect": "trade",
+              "tone": "yes",
+              "requires": [
+                { "type": "level", "min": 6 },
+                { "type": "quest", "quest": "venison-for-the-larder", "state": "done" }
+              ]
+            },
+            { "id": "done-larder-filler-yes", "text": "The wood is hushed today.", "effect": "say", "tone": "yes", "reply": "Keep it so, friend. Talk softer." },
+            { "id": "done-larder-bye", "text": "Softly now. Farewell.", "effect": "end", "tone": "no" }
+          ]
         }
       ],
       "shop": {
@@ -4816,6 +5264,12 @@
           "node": "larder-out",
           "requires": [
             { "type": "quest", "quest": "venison-for-the-larder", "state": "active" }
+          ]
+        },
+        {
+          "node": "done-larder",
+          "requires": [
+            { "type": "quest", "quest": "venison-for-the-larder", "state": "done" }
           ]
         }
       ]
@@ -4848,7 +5302,6 @@
           "line": "Flour does not keep when the rats find the sacks.",
           "choices": [
             { "id": "work-offer", "text": "Shall I guard the sacks?", "effect": "say", "tone": "ask", "next": "offer", "requires": [{ "type": "quest", "quest": "granary-rats", "state": "done" }, { "type": "quest", "quest": "grain-thieves", "state": "none" }] },
-            { "id": "after-grain", "text": "Any more thieves in the sacks?", "effect": "say", "tone": "ask", "next": "grain-after", "requires": [{ "type": "quest", "quest": "grain-thieves", "state": "done" }] },
             { "id": "grain-back", "text": "Not now, Ruth.", "effect": "say", "tone": "no" },
             { "id": "grain-filler-ask", "text": "How do the rats get at the sacks?", "effect": "say", "tone": "ask", "reply": "Through the cloth, mostly, and through any hole I have not found." },
             { "id": "grain-filler-cheeky", "text": "Do the rats at least knead the dough?", "effect": "say", "tone": "cheeky", "reply": "If they did, I might let them stay. They only help themselves." },
@@ -4932,7 +5385,6 @@
           "line": "The Ridge Way runs north of the meadows, and my carts must use it.",
           "choices": [
             { "id": "work-offer-2", "text": "What is wrong with the Ridge Way?", "effect": "say", "tone": "ask", "next": "offer-2", "requires": [{ "type": "quest", "quest": "grain-thieves", "state": "done" }, { "type": "quest", "quest": "winter-jerkin", "state": "done" }, { "type": "quest", "quest": "wolves-on-the-ridge", "state": "none" }] },
-            { "id": "after-ridge", "text": "How are the carts faring?", "effect": "say", "tone": "ask", "next": "ridge-after", "requires": [{ "type": "quest", "quest": "wolves-on-the-ridge", "state": "done" }] },
             { "id": "ridge-back", "text": "The ridge can wait, Ruth.", "effect": "say", "tone": "no" },
             { "id": "ridge-filler-ask", "text": "Where do your carts go that way?", "effect": "say", "tone": "ask", "reply": "Where the buyers are. Flour will not sell itself at home." },
             { "id": "ridge-filler-cheeky", "text": "Could your carts not simply fly over?", "effect": "say", "tone": "cheeky", "reply": "The day they sprout wings. Until then they have wheels." },
@@ -5038,6 +5490,26 @@
             { "id": "ridge-out-filler-cheeky", "text": "The wolves have no manners, Ruth.", "effect": "say", "tone": "cheeky", "reply": "Nor have my carters, but at least they do not bite." },
             { "id": "ridge-out-bye", "text": "Back up the ridge, Ruth.", "effect": "end", "tone": "no" }
           ]
+        },
+        {
+          "id": "done-wolves",
+          "line": "The carts roll down the Ridge Way without a tooth in sight. The carters drink to you, and so would I, if the flour let me.",
+          "choices": [
+            { "id": "done-wolves-mill", "text": "Is the mill still grinding?", "effect": "say", "tone": "ask", "next": "mill" },
+            { "id": "done-wolves-grain", "text": "How are the sacks, Ruth?", "effect": "say", "tone": "ask", "next": "grain-after" },
+            { "id": "done-wolves-ridge", "text": "How is the Ridge Way now?", "effect": "say", "tone": "ask", "next": "ridge-after" },
+            { "id": "done-wolves-bye", "text": "Farewell. Floury as ever.", "effect": "end", "tone": "no" }
+          ]
+        },
+        {
+          "id": "done-grain",
+          "line": "The sacks stand whole since your visit, and I bake without cursing. The Ridge Way has troubles of its own, if you care to ask.",
+          "choices": [
+            { "id": "done-grain-mill", "text": "What is there to see at the mill?", "effect": "say", "tone": "ask", "next": "mill" },
+            { "id": "done-grain-grain", "text": "Is the flour safe now?", "effect": "say", "tone": "ask", "next": "grain-after" },
+            { "id": "done-grain-ridge", "text": "What sort of troubles?", "effect": "say", "tone": "ask", "next": "ridge", "requires": [{ "type": "quest", "quest": "grain-thieves", "state": "done" }] },
+            { "id": "done-grain-bye", "text": "Farewell. Floury as ever.", "effect": "end", "tone": "no" }
+          ]
         }
       ],
       "openings": [
@@ -5051,6 +5523,18 @@
           "node": "ridge-out",
           "requires": [
             { "type": "quest", "quest": "wolves-on-the-ridge", "state": "active" }
+          ]
+        },
+        {
+          "node": "done-wolves",
+          "requires": [
+            { "type": "quest", "quest": "wolves-on-the-ridge", "state": "done" }
+          ]
+        },
+        {
+          "node": "done-grain",
+          "requires": [
+            { "type": "quest", "quest": "grain-thieves", "state": "done" }
           ]
         }
       ]
@@ -5168,6 +5652,16 @@
             { "id": "fen-out-filler-cheeky", "text": "The adders admire your boots.", "effect": "say", "tone": "cheeky", "reply": "They may have the left one. It leaks." },
             { "id": "fen-out-bye", "text": "Back to the fen, Bram.", "effect": "end", "tone": "no" }
           ]
+        },
+        {
+          "id": "done-adders",
+          "line": "Not a hiss by my nets since your five skins, aye. The planks to the islet creak, but they hold.",
+          "choices": [
+            { "id": "done-adders-who", "text": "Still minding the nets, Bram?", "effect": "say", "tone": "ask", "next": "who" },
+            { "id": "done-adders-hand", "text": "Anything else in need of mending?", "effect": "say", "tone": "ask", "next": "hand" },
+            { "id": "done-adders-filler-yes", "text": "It is peaceful by the water.", "effect": "say", "tone": "yes", "reply": "Aye. I can sit with my boots off again." },
+            { "id": "done-adders-bye", "text": "Mind the nets, Bram.", "effect": "end", "tone": "no" }
+          ]
         }
       ],
       "openings": [
@@ -5175,6 +5669,12 @@
           "node": "fen-out",
           "requires": [
             { "type": "quest", "quest": "snakes-in-the-reeds", "state": "active" }
+          ]
+        },
+        {
+          "node": "done-adders",
+          "requires": [
+            { "type": "quest", "quest": "snakes-in-the-reeds", "state": "done" }
           ]
         }
       ]
