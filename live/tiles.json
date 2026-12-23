@@ -386,7 +386,7 @@
     { "id": 397, "name": "dead-villager-c", "image": "dead-villager-c", "layer": 1, "blocks": false, "flat": true },
     { "id": 398, "name": "dead-mum", "image": "dead-mum", "layer": 1, "blocks": false, "flat": true },
     { "id": 399, "name": "dead-dad", "image": "dead-dad", "layer": 1, "blocks": false, "flat": true },
-    { "id": 400, "name": "flame", "image": "flame", "layer": 1, "blocks": false, "glow": 3, "flat": true },
+    { "id": 400, "name": "flame", "image": "flame", "layer": 1, "blocks": false, "glow": 2, "flat": true, "fire": "low" },
     { "id": 401, "name": "hay-bundle", "image": "hay-bundle", "layer": 1, "blocks": true, "movable": true, "pushTool": "old-pitchfork", "raises": 1 },
     { "id": 402, "name": "hay-bed", "image": "hay-bed", "layer": 1, "blocks": true, "movable": true, "passable": true, "raises": 1, "sittable": "south" },
     { "id": 403, "name": "flame-high", "image": "flame-high", "layer": 3, "blocks": false, "glow": 3 },
@@ -395,6 +395,8 @@
     { "id": 406, "name": "feast-keg", "image": "feast-keg", "layer": 1, "blocks": true, "raises": 1, "burned": 368 },
     { "id": 407, "name": "feast-mugs", "image": "feast-mugs", "layer": 1, "blocks": false, "flat": true },
     { "id": 408, "name": "feast-garland", "image": "feast-garland", "layer": 3, "blocks": false, "burned": 403 },
-    { "id": 409, "name": "band-drum", "image": "band-drum", "layer": 1, "blocks": true, "raises": 1, "burned": 386 }
+    { "id": 409, "name": "band-drum", "image": "band-drum", "layer": 1, "blocks": true, "raises": 1, "burned": 386 },
+    { "id": 410, "name": "embers", "image": "fire-embers", "layer": 1, "blocks": false, "flat": true, "fire": "embers" },
+    { "id": 411, "name": "great-fire", "image": "flame-high", "layer": 1, "blocks": false, "glow": 3, "flat": true, "fire": "high" }
   ]
 }
