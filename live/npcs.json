@@ -58,7 +58,7 @@
             { "id": "further-back", "text": "I will pass, thanks.", "effect": "say", "tone": "no" },
             { "id": "further-filler-ask", "text": "What makes a fine hand, then?", "effect": "say", "tone": "ask", "reply": "One that turns up, does the job and wipes its boots after." },
             { "id": "further-filler-cheeky", "text": "Fine enough to have your chair?", "effect": "say", "tone": "cheeky", "reply": "Nobody has my chair. Not even my own boots get near it." },
-            { "id": "further-filler-yes", "text": "It is good to hear that.", "effect": "say", "tone": "yes", "reply": "Do not let it turn your head. There is still mud to walk through." }
+            { "id": "further-filler-yes", "text": "I will do it.", "effect": "say", "tone": "yes" }
           ]
         },
         {
