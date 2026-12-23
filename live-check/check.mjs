@@ -4066,15 +4066,18 @@ function wn(e, t, n, r) {
 	let i = [...t, ["look"]];
 	q(e, [
 		"body",
+		"picture",
 		"parts",
 		"colours"
 	], i, r), e.body !== "man" && e.body !== "woman" && r.push(S("npc-look-body", void 0, ...t));
-	let a = e.parts;
-	if (a !== void 0) {
-		if (!Array.isArray(a)) r.push(S("npc-look-parts", void 0, ...t));
+	let a = e.picture;
+	a !== void 0 && (typeof a != "string" || a === "") && r.push(S("npc-look-picture", void 0, ...t));
+	let o = e.parts;
+	if (o !== void 0) {
+		if (!Array.isArray(o)) r.push(S("npc-look-parts", void 0, ...t));
 		else {
 			let e = /* @__PURE__ */ new Set();
-			for (let i of a) {
+			for (let i of o) {
 				if (e.has(i)) r.push(S("npc-look-part-twice", { part: String(i) }, ...t));
 				else if (typeof i != "string" || !ht.includes(i)) {
 					let e = typeof i == "string" && n?.items.some((e) => e.id === i) === !0;
@@ -4084,12 +4087,12 @@ function wn(e, t, n, r) {
 			}
 		}
 	}
-	let o = e.colours;
-	if (o !== void 0) {
-		if (!K(o)) r.push(S("npc-look-colours-object", void 0, ...t));
+	let s = e.colours;
+	if (s !== void 0) {
+		if (!K(s)) r.push(S("npc-look-colours-object", void 0, ...t));
 		else {
-			q(o, pt, [...i, ["look-colours"]], r);
-			for (let [e, n] of Object.entries(o)) !pt.some((t) => t === e) || Array.isArray(n) && n.length === 4 && n.every((e) => typeof e == "string" && /^[A-Za-z]$/.test(e)) || r.push(S("npc-look-colour", { material: e }, ...t));
+			q(s, pt, [...i, ["look-colours"]], r);
+			for (let [e, n] of Object.entries(s)) !pt.some((t) => t === e) || Array.isArray(n) && n.length === 4 && n.every((e) => typeof e == "string" && /^[A-Za-z]$/.test(e)) || r.push(S("npc-look-colour", { material: e }, ...t));
 		}
 	}
 }
@@ -4323,6 +4326,7 @@ var En = 1e5, Dn = {
 	"npc-shop-margin": "{at}: the item \"{item}\" must sell to the player for more than the NPC pays for it.",
 	"npc-look-object": "{at}: the look must be an object.",
 	"npc-look-body": "{at}: the look needs a \"body\" of \"man\" or \"woman\".",
+	"npc-look-picture": "{at}: the look \"picture\" must be a text that is not empty.",
 	"npc-look-parts": "{at}: the look \"parts\" must be a list.",
 	"npc-look-part-twice": "{at}: the look part \"{part}\" is listed more than once.",
 	"npc-look-part-equipment": "{at}: the look part \"{part}\" is equipment, which an NPC never wears.",

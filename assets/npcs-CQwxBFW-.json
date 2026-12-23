@@ -3902,12 +3902,12 @@
       "text": "Na tyle zręczne, by dostać twój fotel?"
     },
     "npc.farmer.choice.further-filler-yes.reply": {
-      "en": "Do not let it turn your head. There is still mud to walk through.",
-      "text": "Tylko niech ci to nie uderzy do głowy. Błoto wciąż czeka."
+      "en": "I know you will. That is why I say it.",
+      "text": "Wiem, że zrobisz. Dlatego to mówię."
     },
     "npc.farmer.choice.further-filler-yes.text": {
-      "en": "It is good to hear that.",
-      "text": "Miło to słyszeć."
+      "en": "I will do it.",
+      "text": "Zrobię to."
     },
     "npc.farmer.choice.further-work.text": {
       "en": "And after the herbs? Locusts?",
@@ -5260,6 +5260,114 @@
     "npc.greta.node.sit-cheeky-reply.line": {
       "en": "Not the cheese. It has been through enough already.",
       "text": "Nie na serze. Dość już przeszedł."
+    },
+    "npc.guest-otto.choice.bye.text": {
+      "en": "I will let you sleep.",
+      "text": "Śpij dalej."
+    },
+    "npc.guest-otto.choice.first-filler-ask.reply": {
+      "en": "Mmm... play it slower, fiddler... zzz.",
+      "text": "Mmm... wolniej graj, grajku... chrrr."
+    },
+    "npc.guest-otto.choice.first-filler-ask.text": {
+      "en": "Otto, are you all right?",
+      "text": "Otto, wszystko w porządku?"
+    },
+    "npc.guest-otto.choice.first-filler-cheeky.reply": {
+      "en": "Zzz... find your own ditch... zzz.",
+      "text": "Chrrr... poszukaj sobie własnego rowu... chrrr."
+    },
+    "npc.guest-otto.choice.first-filler-cheeky.text": {
+      "en": "Nice bed. Is there room for one more?",
+      "text": "Wygodne łóżko. Jest jeszcze miejsce?"
+    },
+    "npc.guest-otto.choice.first-filler-yes.reply": {
+      "en": "Zzz... lovely wedding... who got married?...",
+      "text": "Chrrr... piękne wesele... a kto się żenił?..."
+    },
+    "npc.guest-otto.choice.first-filler-yes.text": {
+      "en": "Sleep it off, Otto.",
+      "text": "Wyśpij się, Otto."
+    },
+    "npc.guest-otto.line": {
+      "en": "Zzz... one more dance... no, the cow goes first... zzz.",
+      "text": "Chrrr... jeszcze jeden taniec... nie, najpierw krowa... chrrr."
+    },
+    "npc.guest-otto.name": {
+      "en": "Otto",
+      "text": "Otto"
+    },
+    "npc.guest-rolf.choice.bye.text": {
+      "en": "Rest your fingers.",
+      "text": "Daj palcom odpocząć."
+    },
+    "npc.guest-rolf.choice.first-filler-ask.reply": {
+      "en": "Three broken benches and one broken string. I remember none better.",
+      "text": "Trzy połamane ławy i jedna zerwana struna. Lepszego nie pamiętam."
+    },
+    "npc.guest-rolf.choice.first-filler-ask.text": {
+      "en": "Was it a good wedding?",
+      "text": "Udane było wesele?"
+    },
+    "npc.guest-rolf.choice.first-filler-cheeky.reply": {
+      "en": "The whole barn did. We moved the tables, to be safe.",
+      "text": "Cała stodoła. Dla bezpieczeństwa odsunęliśmy stoły."
+    },
+    "npc.guest-rolf.choice.first-filler-cheeky.text": {
+      "en": "Did anybody see me dance?",
+      "text": "Widział ktoś mój taniec?"
+    },
+    "npc.guest-rolf.choice.first-filler-yes.reply": {
+      "en": "You asked for the same song nine times. So I hope so.",
+      "text": "Ta sama piosenka szła na twoją prośbę dziewięć razy, więc mam nadzieję."
+    },
+    "npc.guest-rolf.choice.first-filler-yes.text": {
+      "en": "You played beautifully.",
+      "text": "Pięknie grałeś."
+    },
+    "npc.guest-rolf.line": {
+      "en": "We played until dawn. I stopped, but my fingers have not noticed.",
+      "text": "Graliśmy do świtu. Ja przestałem, ale palce jeszcze o tym nie wiedzą."
+    },
+    "npc.guest-rolf.name": {
+      "en": "Rolf",
+      "text": "Rolf"
+    },
+    "npc.guest-tilda.choice.bye.text": {
+      "en": "I will leave you in peace.",
+      "text": "Zostawiam cię w spokoju."
+    },
+    "npc.guest-tilda.choice.first-filler-ask.reply": {
+      "en": "The whole village is. Look into the barn by the south lane, if you can stand the smell.",
+      "text": "Cała wieś jest po weselu. Zajrzyj do stodoły przy drodze na południe, jeśli zniesiesz ten zapach."
+    },
+    "npc.guest-tilda.choice.first-filler-ask.text": {
+      "en": "Are you back from the wedding too?",
+      "text": "Też po weselu?"
+    },
+    "npc.guest-tilda.choice.first-filler-cheeky.reply": {
+      "en": "Sing, and I jump into the well.",
+      "text": "Zaśpiewaj, a wskoczę do studni."
+    },
+    "npc.guest-tilda.choice.first-filler-cheeky.text": {
+      "en": "I could sing you something soft.",
+      "text": "Mogę zaśpiewać coś cichego."
+    },
+    "npc.guest-tilda.choice.first-filler-yes.reply": {
+      "en": "Then we are family. Drink water and speak to nobody.",
+      "text": "To jesteśmy rodziną. Pij wodę i z nikim nie gadaj."
+    },
+    "npc.guest-tilda.choice.first-filler-yes.text": {
+      "en": "My head is splitting too.",
+      "text": "Mnie też pęka głowa."
+    },
+    "npc.guest-tilda.line": {
+      "en": "Shh. Not so loud. Even the well is spinning.",
+      "text": "Ciii. Nie tak głośno. Nawet studnia się kręci."
+    },
+    "npc.guest-tilda.name": {
+      "en": "Tilda",
+      "text": "Tilda"
     },
     "npc.handyman.choice.bye.text": {
       "en": "Not now.",

@@ -58,7 +58,7 @@
             { "id": "further-back", "text": "I will pass, thanks.", "effect": "say", "tone": "no" },
             { "id": "further-filler-ask", "text": "What makes a fine hand, then?", "effect": "say", "tone": "ask", "reply": "One that turns up, does the job and wipes its boots after." },
             { "id": "further-filler-cheeky", "text": "Fine enough to have your chair?", "effect": "say", "tone": "cheeky", "reply": "Nobody has my chair. Not even my own boots get near it." },
-            { "id": "further-filler-yes", "text": "It is good to hear that.", "effect": "say", "tone": "yes", "reply": "Do not let it turn your head. There is still mud to walk through." }
+            { "id": "further-filler-yes", "text": "I will do it.", "effect": "say", "tone": "yes", "reply": "I know you will. That is why I say it." }
           ]
         },
         {
@@ -5904,6 +5904,42 @@
             { "id": "wake-bye", "text": "I will go home, carefully.", "effect": "end", "tone": "no" }
           ]
         }
+      ]
+    },
+    {
+      "id": "guest-otto",
+      "name": "Otto",
+      "look": { "body": "man", "picture": "guest-asleep" },
+      "line": "Zzz... one more dance... no, the cow goes first... zzz.",
+      "choices": [
+        { "id": "first-filler-ask", "text": "Otto, are you all right?", "effect": "say", "tone": "ask", "reply": "Mmm... play it slower, fiddler... zzz." },
+        { "id": "first-filler-cheeky", "text": "Nice bed. Is there room for one more?", "effect": "say", "tone": "cheeky", "reply": "Zzz... find your own ditch... zzz." },
+        { "id": "first-filler-yes", "text": "Sleep it off, Otto.", "effect": "say", "tone": "yes", "reply": "Zzz... lovely wedding... who got married?..." },
+        { "id": "bye", "text": "I will let you sleep.", "effect": "end", "tone": "no" }
+      ]
+    },
+    {
+      "id": "guest-tilda",
+      "name": "Tilda",
+      "look": { "body": "woman", "parts": ["plain-shirt", "plain-trousers", "plain-boots"], "colours": { "shirt": ["c", "b", "B", "C"], "sleeve": ["X", "i", "N", "A"], "legs": ["v", "w", "W", "x"], "hair": ["y", "Y", "H", "x"] } },
+      "line": "Shh. Not so loud. Even the well is spinning.",
+      "choices": [
+        { "id": "first-filler-ask", "text": "Are you back from the wedding too?", "effect": "say", "tone": "ask", "reply": "The whole village is. Look into the barn by the south lane, if you can stand the smell." },
+        { "id": "first-filler-cheeky", "text": "I could sing you something soft.", "effect": "say", "tone": "cheeky", "reply": "Sing, and I jump into the well." },
+        { "id": "first-filler-yes", "text": "My head is splitting too.", "effect": "say", "tone": "yes", "reply": "Then we are family. Drink water and speak to nobody." },
+        { "id": "bye", "text": "I will leave you in peace.", "effect": "end", "tone": "no" }
+      ]
+    },
+    {
+      "id": "guest-rolf",
+      "name": "Rolf",
+      "look": { "body": "man", "parts": ["plain-shirt", "plain-trousers", "plain-boots"], "colours": { "shirt": ["E", "r", "R", "I"], "sleeve": ["X", "i", "N", "A"], "legs": ["m", "M", "k", "k"], "hair": ["w", "W", "x", "k"] } },
+      "line": "We played until dawn. I stopped, but my fingers have not noticed.",
+      "choices": [
+        { "id": "first-filler-ask", "text": "Was it a good wedding?", "effect": "say", "tone": "ask", "reply": "Three broken benches and one broken string. I remember none better." },
+        { "id": "first-filler-cheeky", "text": "Did anybody see me dance?", "effect": "say", "tone": "cheeky", "reply": "The whole barn did. We moved the tables, to be safe." },
+        { "id": "first-filler-yes", "text": "You played beautifully.", "effect": "say", "tone": "yes", "reply": "You asked for the same song nine times. So I hope so." },
+        { "id": "bye", "text": "Rest your fingers.", "effect": "end", "tone": "no" }
       ]
     }
   ]
