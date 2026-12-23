@@ -2425,6 +2425,10 @@
       "en": "You are dead",
       "text": "Nie żyjesz"
     },
+    "ui.death.unconscious": {
+      "en": "You are unconscious",
+      "text": "Jesteś {g:nieprzytomny|nieprzytomna}"
+    },
     "ui.editor.done": {
       "en": "Done",
       "text": "Gotowe"
