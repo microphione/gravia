@@ -397,6 +397,9 @@
     { "id": 408, "name": "feast-garland", "image": "feast-garland", "layer": 3, "blocks": false, "burned": 403 },
     { "id": 409, "name": "band-drum", "image": "band-drum", "layer": 1, "blocks": true, "raises": 1, "burned": 386 },
     { "id": 410, "name": "embers", "image": "fire-embers", "layer": 1, "blocks": false, "flat": true, "fire": "embers" },
-    { "id": 411, "name": "great-fire", "image": "flame-high", "layer": 1, "blocks": false, "glow": 3, "flat": true, "fire": "high" }
+    { "id": 411, "name": "great-fire", "image": "flame-high", "layer": 1, "blocks": false, "glow": 3, "flat": true, "fire": "high" },
+    { "id": 412, "name": "burned-house-door-h-barred", "image": "burned-house-door-h-barred", "layer": 1, "blocks": true, "barred": true },
+    { "id": 413, "name": "window-barred-h", "image": "house-window-h-closed", "layer": 1, "blocks": true, "opens": "window", "openImage": "house-window-h-closed", "barred": true },
+    { "id": 414, "name": "window-barred-v", "image": "house-window-v-closed", "layer": 1, "blocks": true, "opens": "window", "openImage": "house-window-v-closed", "barred": true }
   ]
 }

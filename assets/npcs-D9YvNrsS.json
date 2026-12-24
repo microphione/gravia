@@ -5848,6 +5848,26 @@
             { "id": "wake-filler-yes", "text": "I will wash, I promise.", "effect": "say", "tone": "yes", "reply": "Good. And open a window while you are at it." },
             { "id": "wake-bye", "text": "I am up, Mum.", "effect": "end", "tone": "no" }
           ]
+        },
+        {
+          "id": "scene-1",
+          "line": "The child is not here.",
+          "choices": []
+        },
+        {
+          "id": "scene-2",
+          "line": "What have you done? He never hurt a soul.",
+          "choices": []
+        },
+        {
+          "id": "scene-3",
+          "line": "My dear, take my medallion. Find a boat.",
+          "choices": []
+        },
+        {
+          "id": "scene-4",
+          "line": "Run, my dear. Do not look back. I love you.",
+          "choices": []
         }
       ],
       "openings": [
@@ -6008,6 +6028,16 @@
             { "id": "job-filler-yes", "text": "Your storehouse is in good hands.", "effect": "say", "tone": "yes", "reply": "Two of them, and one pitchfork. Mind both, child." },
             { "id": "job-bye", "text": "Going, Dad.", "effect": "end", "tone": "no" }
           ]
+        },
+        {
+          "id": "scene-1",
+          "line": "Get out of my house.",
+          "choices": []
+        },
+        {
+          "id": "scene-2",
+          "line": "Never. We will not give you our child.",
+          "choices": []
         }
       ],
       "openings": [
@@ -6357,17 +6387,32 @@
       "nodes": [
         {
           "id": "scene-1",
-          "line": "The boy. Where is he?",
+          "line": "You know why I am here.",
           "choices": []
         },
         {
           "id": "scene-2",
-          "line": "Silent? Then you are of no use.",
+          "line": "Your child. Where?",
           "choices": []
         },
         {
           "id": "scene-3",
-          "line": "Your turn. Where is the boy?",
+          "line": "Give me the child, and you both live.",
+          "choices": []
+        },
+        {
+          "id": "scene-4",
+          "line": "Then you are of no use to me.",
+          "choices": []
+        },
+        {
+          "id": "scene-5",
+          "line": "He cannot hear you.",
+          "choices": []
+        },
+        {
+          "id": "scene-6",
+          "line": "Watch the shore. The child is close.",
           "choices": []
         }
       ]

@@ -2438,16 +2438,28 @@
       "text": "Nieznajomy"
     },
     "npc.armoured-stranger.node.scene-1.line": {
-      "en": "The boy. Where is he?",
-      "text": "Chłopak. Gdzie on jest?"
+      "en": "You know why I am here.",
+      "text": "Wiecie, po co przyszedłem."
     },
     "npc.armoured-stranger.node.scene-2.line": {
-      "en": "Silent? Then you are of no use.",
-      "text": "Milczysz? To na nic mi się nie przydasz."
+      "en": "Your child. Where?",
+      "text": "Wasze dziecko. Gdzie jest?"
     },
     "npc.armoured-stranger.node.scene-3.line": {
-      "en": "Your turn. Where is the boy?",
-      "text": "Teraz ty. Gdzie jest chłopak?"
+      "en": "Give me the child, and you both live.",
+      "text": "Oddajcie dziecko, a oboje przeżyjecie."
+    },
+    "npc.armoured-stranger.node.scene-4.line": {
+      "en": "Then you are of no use to me.",
+      "text": "Skoro tak, na nic mi się nie przydasz."
+    },
+    "npc.armoured-stranger.node.scene-5.line": {
+      "en": "He cannot hear you.",
+      "text": "On cię już nie słyszy."
+    },
+    "npc.armoured-stranger.node.scene-6.line": {
+      "en": "Watch the shore. The child is close.",
+      "text": "Pilnujcie brzegu. Dziecko jest blisko."
     },
     "npc.baker.choice.ask.text": {
       "en": "Anything new?",
@@ -3180,6 +3192,14 @@
     "npc.dad.node.market.line": {
       "en": "Slow as honey in winter. Folk count each copper twice before they spend it.",
       "text": "Wolno jak miód zimą. Ludzie liczą każdego miedziaka dwa razy, zanim go wydadzą."
+    },
+    "npc.dad.node.scene-1.line": {
+      "en": "Get out of my house.",
+      "text": "Wynoś się z mojego domu."
+    },
+    "npc.dad.node.scene-2.line": {
+      "en": "Never. We will not give you our child.",
+      "text": "Nigdy. Dziecka ci nie wydamy."
     },
     "npc.dad.node.store.line": {
       "en": "The pitchfork is by the storehouse door. Hold it, drive the rats out, fork the hay to the wall. Rest on the hay after, if you are tired.",
@@ -8184,6 +8204,22 @@
     "npc.mum.node.ready.line": {
       "en": "Is that my knife? Let me see it, dear.",
       "text": "Czy to mój nóż? Pokaż, kochanie."
+    },
+    "npc.mum.node.scene-1.line": {
+      "en": "The child is not here.",
+      "text": "Dziecka tu nie ma."
+    },
+    "npc.mum.node.scene-2.line": {
+      "en": "What have you done? He never hurt a soul.",
+      "text": "Coś ty zrobił? On nikomu nie zawinił."
+    },
+    "npc.mum.node.scene-3.line": {
+      "en": "My dear, take my medallion. Find a boat.",
+      "text": "Kochanie, weź mój medalion. Znajdź łódź."
+    },
+    "npc.mum.node.scene-4.line": {
+      "en": "Run, my dear. Do not look back. I love you.",
+      "text": "Uciekaj, kochanie. Nie oglądaj się. Kocham cię."
     },
     "npc.mum.node.smith.line": {
       "en": "At the end of the path, where the smoke rises. You cannot miss him, he is loud.",

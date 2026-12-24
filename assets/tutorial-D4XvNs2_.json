@@ -10,28 +10,40 @@
       "text": "Cofnij się. Wraca na swój posterunek."
     },
     "tutorial.ambush-aim.guide": {
-      "en": "Stay low. Click the soldier.",
-      "text": "Nie prostuj się. Kliknij żołnierza."
+      "en": "Now click the soldier to mark him.",
+      "text": "Teraz kliknij żołnierza, żeby go zaznaczyć."
     },
     "tutorial.ambush-aim.remind": {
       "en": "You were to strike the soldier from behind.",
       "text": "{g:Miałeś|Miałaś} uderzyć żołnierza od tyłu."
     },
     "tutorial.ambush-aim.touchGuide": {
-      "en": "Stay low. Tap the soldier.",
-      "text": "Nie prostuj się. Stuknij żołnierza."
+      "en": "Now tap the soldier to mark him.",
+      "text": "Teraz stuknij żołnierza, żeby go zaznaczyć."
     },
     "tutorial.ambush-aim.upright.guide": {
-      "en": "Press C to sneak.",
-      "text": "Wciśnij C, by się skradać."
+      "en": "Sneak again: press C.",
+      "text": "Skradaj się znowu: wciśnij C."
     },
     "tutorial.ambush-aim.upright.touchGuide": {
-      "en": "Tap the sneak button.",
-      "text": "Stuknij przycisk skradania."
+      "en": "Sneak again: tap the sneak button.",
+      "text": "Znów się skradaj: stuknij przycisk."
     },
     "tutorial.ambush-sneak.awake.guide": {
       "en": "He saw you. Get away, then sneak back.",
       "text": "Zauważył cię. Odejdź i wróć po cichu."
+    },
+    "tutorial.ambush-sneak.closed.guide": {
+      "en": "Press E, then 1: open the window.",
+      "text": "Wciśnij E, potem 1: otworzysz okno."
+    },
+    "tutorial.ambush-sneak.closed.touchGuide": {
+      "en": "Tap the star button, then Open.",
+      "text": "Stuknij gwiazdkę, potem Otwórz."
+    },
+    "tutorial.ambush-sneak.far.guide": {
+      "en": "Climb back out. Go to the marked tile.",
+      "text": "Czas wyjść. Stań na zaznaczonym polu."
     },
     "tutorial.ambush-sneak.gone.guide": {
       "en": "Step back. He returns to his post.",
@@ -41,13 +53,45 @@
       "en": "Press C to sneak.",
       "text": "Wciśnij C, by się skradać."
     },
+    "tutorial.ambush-sneak.idle.guide": {
+      "en": "Face the window: E, 1. Then E, 2.",
+      "text": "Twarzą do okna: E, 1. Potem E, 2."
+    },
+    "tutorial.ambush-sneak.idle.touchGuide": {
+      "en": "Star, then Open. Star again, then Climb.",
+      "text": "Gwiazdka i Otwórz. Potem znów: Przejdź."
+    },
+    "tutorial.ambush-sneak.open.guide": {
+      "en": "Press E, then 2: climb out.",
+      "text": "Wciśnij E, potem 2: wyjdziesz przez okno."
+    },
+    "tutorial.ambush-sneak.open.touchGuide": {
+      "en": "Tap the star button, then Climb.",
+      "text": "Stuknij gwiazdkę, potem Przejdź."
+    },
     "tutorial.ambush-sneak.remind": {
       "en": "You were to strike the soldier from behind.",
       "text": "{g:Miałeś|Miałaś} uderzyć żołnierza od tyłu."
     },
+    "tutorial.ambush-sneak.shuttered.guide": {
+      "en": "Press E to take the shutters off.",
+      "text": "Wciśnij E, żeby odsłonić okno."
+    },
+    "tutorial.ambush-sneak.shuttered.touchGuide": {
+      "en": "Tap the star button, then Unshutter.",
+      "text": "Stuknij gwiazdkę, potem Odsłoń."
+    },
     "tutorial.ambush-sneak.touchGuide": {
       "en": "Tap the sneak button.",
       "text": "Stuknij przycisk skradania."
+    },
+    "tutorial.ambush-sneak.turn.guide": {
+      "en": "Turn to face the window.",
+      "text": "Obróć się twarzą do okna."
+    },
+    "tutorial.ambush-sneak.upstairs.guide": {
+      "en": "Go downstairs to the window.",
+      "text": "Zejdź na dół, do okna."
     },
     "tutorial.ambush-strike.awake.guide": {
       "en": "He saw you. Get away, then sneak back.",
@@ -58,32 +102,44 @@
       "text": "Cofnij się. Wraca na swój posterunek."
     },
     "tutorial.ambush-strike.guide": {
-      "en": "Step up behind him: you strike his back.",
-      "text": "Podejdź od tyłu: uderzysz go w plecy."
+      "en": "Sneak up to him: a critical hit!",
+      "text": "Skradaj się do niego: cios krytyczny!"
     },
     "tutorial.ambush-strike.remind": {
       "en": "You were to strike the soldier from behind.",
       "text": "{g:Miałeś|Miałaś} uderzyć żołnierza od tyłu."
     },
     "tutorial.ambush-strike.unaimed.guide": {
-      "en": "Click the soldier first.",
-      "text": "Najpierw kliknij żołnierza."
+      "en": "He is not marked. Click him again.",
+      "text": "Nie jest zaznaczony. Kliknij go znowu."
     },
     "tutorial.ambush-strike.unaimed.touchGuide": {
-      "en": "Tap the soldier first.",
-      "text": "Najpierw stuknij żołnierza."
+      "en": "He is not marked. Tap him again.",
+      "text": "Nie jest zaznaczony. Stuknij go znowu."
     },
     "tutorial.ambush-strike.upright.guide": {
-      "en": "Press C to sneak.",
-      "text": "Wciśnij C, by się skradać."
+      "en": "Sneak again: press C.",
+      "text": "Skradaj się znowu: wciśnij C."
     },
     "tutorial.ambush-strike.upright.touchGuide": {
-      "en": "Tap the sneak button.",
-      "text": "Stuknij przycisk skradania."
+      "en": "Sneak again: tap the sneak button.",
+      "text": "Znów się skradaj: stuknij przycisk."
     },
     "tutorial.ambush-walk.awake.guide": {
       "en": "He saw you. Get away, then sneak back.",
       "text": "Zauważył cię. Odejdź i wróć po cichu."
+    },
+    "tutorial.ambush-walk.closed.guide": {
+      "en": "Press E, then 1: open the window.",
+      "text": "Wciśnij E, potem 1: otworzysz okno."
+    },
+    "tutorial.ambush-walk.closed.touchGuide": {
+      "en": "Tap the star button, then Open.",
+      "text": "Stuknij gwiazdkę, potem Otwórz."
+    },
+    "tutorial.ambush-walk.far.guide": {
+      "en": "Climb back out. Go to the marked tile.",
+      "text": "Czas wyjść. Stań na zaznaczonym polu."
     },
     "tutorial.ambush-walk.gone.guide": {
       "en": "Step back. He returns to his post.",
@@ -93,17 +149,49 @@
       "en": "Sneak to the marked tile behind the soldier.",
       "text": "Skradaj się na zaznaczone pole za żołnierzem."
     },
+    "tutorial.ambush-walk.idle.guide": {
+      "en": "Face the window: E, 1. Then E, 2.",
+      "text": "Twarzą do okna: E, 1. Potem E, 2."
+    },
+    "tutorial.ambush-walk.idle.touchGuide": {
+      "en": "Star, then Open. Star again, then Climb.",
+      "text": "Gwiazdka i Otwórz. Potem znów: Przejdź."
+    },
+    "tutorial.ambush-walk.open.guide": {
+      "en": "Press E, then 2: climb out.",
+      "text": "Wciśnij E, potem 2: wyjdziesz przez okno."
+    },
+    "tutorial.ambush-walk.open.touchGuide": {
+      "en": "Tap the star button, then Climb.",
+      "text": "Stuknij gwiazdkę, potem Przejdź."
+    },
     "tutorial.ambush-walk.remind": {
       "en": "You were to strike the soldier from behind.",
       "text": "{g:Miałeś|Miałaś} uderzyć żołnierza od tyłu."
     },
+    "tutorial.ambush-walk.shuttered.guide": {
+      "en": "Press E to take the shutters off.",
+      "text": "Wciśnij E, żeby odsłonić okno."
+    },
+    "tutorial.ambush-walk.shuttered.touchGuide": {
+      "en": "Tap the star button, then Unshutter.",
+      "text": "Stuknij gwiazdkę, potem Odsłoń."
+    },
+    "tutorial.ambush-walk.turn.guide": {
+      "en": "Turn to face the window.",
+      "text": "Obróć się twarzą do okna."
+    },
     "tutorial.ambush-walk.upright.guide": {
-      "en": "Press C to sneak.",
-      "text": "Wciśnij C, by się skradać."
+      "en": "Sneak again: press C.",
+      "text": "Skradaj się znowu: wciśnij C."
     },
     "tutorial.ambush-walk.upright.touchGuide": {
-      "en": "Tap the sneak button.",
-      "text": "Stuknij przycisk skradania."
+      "en": "Sneak again: tap the sneak button.",
+      "text": "Znów się skradaj: stuknij przycisk."
+    },
+    "tutorial.ambush-walk.upstairs.guide": {
+      "en": "Go downstairs to the window.",
+      "text": "Zejdź na dół, do okna."
     },
     "tutorial.ask-mum.guide": {
       "en": "Talk to Mum. She has a task for you.",
@@ -293,13 +381,57 @@
       "en": "You were to fork the hay over in the storehouse. Dad will be cross.",
       "text": "{g:Miałeś|Miałaś} przerzucić siano w magazynie. Ojciec będzie zły."
     },
+    "tutorial.keepsake.closed.guide": {
+      "en": "Press E, then 1: open the window.",
+      "text": "Wciśnij E, potem 1: otworzysz okno."
+    },
+    "tutorial.keepsake.closed.touchGuide": {
+      "en": "Tap the star button, then Open.",
+      "text": "Stuknij gwiazdkę, potem Otwórz."
+    },
+    "tutorial.keepsake.far.guide": {
+      "en": "The door is barred. Go to the marked tile.",
+      "text": "Drzwi zaryglowane. Stań na zaznaczonym polu."
+    },
     "tutorial.keepsake.guide": {
-      "en": "Soldiers outside. Take the medallion first.",
-      "text": "Żołnierze na zewnątrz. Najpierw weź medalion."
+      "en": "Take Mum's medallion.",
+      "text": "Weź medalion mamy."
+    },
+    "tutorial.keepsake.idle.guide": {
+      "en": "Face the window: E, 1. Then E, 2.",
+      "text": "Twarzą do okna: E, 1. Potem E, 2."
+    },
+    "tutorial.keepsake.idle.touchGuide": {
+      "en": "Star, then Open. Star again, then Climb.",
+      "text": "Gwiazdka i Otwórz. Potem znów: Przejdź."
+    },
+    "tutorial.keepsake.open.guide": {
+      "en": "Press E, then 2: climb through.",
+      "text": "Wciśnij E, potem 2: przejdziesz przez okno."
+    },
+    "tutorial.keepsake.open.touchGuide": {
+      "en": "Tap the star button, then Climb.",
+      "text": "Stuknij gwiazdkę, potem Przejdź."
     },
     "tutorial.keepsake.remind": {
       "en": "You were to take Mum's medallion.",
       "text": "{g:Miałeś|Miałaś} wziąć medalion mamy."
+    },
+    "tutorial.keepsake.shuttered.guide": {
+      "en": "Press E to take the shutters off.",
+      "text": "Wciśnij E, żeby odsłonić okno."
+    },
+    "tutorial.keepsake.shuttered.touchGuide": {
+      "en": "Tap the star button, then Unshutter.",
+      "text": "Stuknij gwiazdkę, potem Odsłoń."
+    },
+    "tutorial.keepsake.turn.guide": {
+      "en": "Turn to face the window.",
+      "text": "Obróć się twarzą do okna."
+    },
+    "tutorial.keepsake.upstairs.guide": {
+      "en": "Go downstairs to the kitchen.",
+      "text": "Zejdź na dół, do kuchni."
     },
     "tutorial.knife-tile.guide": {
       "en": "Walk onto the marked tile by the chest.",
@@ -350,12 +482,32 @@
       "text": "{g:Miałeś|Miałaś} odpocząć na sianie w magazynie."
     },
     "tutorial.night-home.guide": {
-      "en": "Sneak (C) past the guards. Go home.",
-      "text": "Skradaj się (C) obok strażników. Idź do domu."
+      "en": "Sneak (C) to the marked window.",
+      "text": "Skradaj się (C) do zaznaczonego okna."
+    },
+    "tutorial.night-home.idle.guide": {
+      "en": "Press up to look in through the window.",
+      "text": "Wciśnij w górę, żeby zajrzeć przez okno."
+    },
+    "tutorial.night-home.idle.touchGuide": {
+      "en": "Push the stick up to look in the window.",
+      "text": "Wychyl gałkę w górę, by zajrzeć do okna."
     },
     "tutorial.night-home.remind": {
       "en": "You were to sneak past the guards and go home.",
       "text": "{g:Miałeś|Miałaś} się przekraść obok strażników i iść do domu."
+    },
+    "tutorial.night-home.touchGuide": {
+      "en": "Sneak to the marked window.",
+      "text": "Skradaj się do zaznaczonego okna."
+    },
+    "tutorial.night-home.turn.guide": {
+      "en": "Turn to the window: press up.",
+      "text": "Obróć się do okna: wciśnij w górę."
+    },
+    "tutorial.night-home.turn.touchGuide": {
+      "en": "Turn to the window: push the stick up.",
+      "text": "Obróć się do okna: wychyl gałkę w górę."
     },
     "tutorial.night-wake.guide": {
       "en": "Night. Smoke over the village. Go home.",

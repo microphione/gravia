@@ -1656,7 +1656,7 @@ function _e(e, t, n) {
 			return;
 		}
 		let o = e.id, s = R(o) ? ["tile-type", o] : ["tile-entry", i];
-		V(e, /* @__PURE__ */ "id.name.image.layer.blocks.opens.openImage.swing.container.bed.herb.pickedImage.workplace.node.depot.gate.stall.mailbox.walkCost.movable.item.pushTool.joined.turnsTo.quest.shutImage.torch.outImage.passable.raises.sittable.flat.glow.burned.fire".split("."), [s], t);
+		V(e, /* @__PURE__ */ "id.name.image.layer.blocks.opens.openImage.swing.container.bed.herb.pickedImage.workplace.node.depot.gate.stall.mailbox.walkCost.movable.item.pushTool.joined.turnsTo.quest.shutImage.torch.outImage.passable.raises.sittable.flat.glow.burned.fire.barred".split("."), [s], t);
 		let c = !0;
 		!R(o) || o < 1 ? (t.push(w("tile-id", void 0, s)), c = !1) : a.has(o) ? (t.push(w("id-repeated", void 0, s)), c = !1) : a.add(o);
 		let l = e.layer;
@@ -1795,8 +1795,19 @@ function _e(e, t, n) {
 		}, s)), c = !1);
 		let se = e.fire;
 		se !== void 0 && (ne.includes(se) ? (l !== 1 || u !== !1) && (t.push(w("tile-fire-layer", void 0, s)), c = !1) : (t.push(w("tile-fire", void 0, s)), c = !1));
-		let ce = e.burned;
-		ce !== void 0 && (!R(ce) || ce < 1 ? (t.push(w("tile-burned-id", void 0, s)), c = !1) : [
+		let ce = e.barred;
+		ce !== void 0 && (ce === !0 ? l === 1 ? u === !0 ? (Object.keys(e).some((e) => ![
+			"id",
+			"name",
+			"image",
+			"layer",
+			"blocks",
+			"barred",
+			"opens",
+			"openImage"
+		].includes(e)) || d !== void 0 && d !== "window") && (t.push(w("tile-barred-roles", void 0, s)), c = !1) : (t.push(w("tile-barred-blocks", void 0, s)), c = !1) : (t.push(w("tile-barred-layer", void 0, s)), c = !1) : (t.push(w("tile-true-when-present", { field: "barred" }, s)), c = !1));
+		let le = e.burned;
+		le !== void 0 && (!R(le) || le < 1 ? (t.push(w("tile-burned-id", void 0, s)), c = !1) : [
 			E,
 			p,
 			d,
@@ -4521,6 +4532,9 @@ var kn = 1e5, An = {
 	"tile-flat-roles": "{at}: a flat tile type cannot be movable, raise or be joined.",
 	"tile-fire": "{at}: \"fire\" must be \"embers\", \"low\" or \"high\".",
 	"tile-fire-layer": "{at}: a fire tile type must be on layer 1 and not block.",
+	"tile-barred-layer": "{at}: a barred tile type must be on layer 1.",
+	"tile-barred-blocks": "{at}: a barred tile type must block.",
+	"tile-barred-roles": "{at}: a barred tile type has no other role: only \"opens\": \"window\" with its \"openImage\" goes with it, without shutters or a swing.",
 	"tile-turns-missing": "{at}: \"turnsTo\" names tile type {to}, which does not exist.",
 	"tile-turns-twice": "{at}: it is the next facing of tile type {first} and of tile type {second}.",
 	"tile-turns-open": "{at}: its \"turnsTo\" chain does not come back to it; it ends at tile type {end}, which has no \"turnsTo\".",
