@@ -1314,6 +1314,11 @@ var S = {
 	low: 10,
 	high: 20
 };
+({
+	embers: 0,
+	low: 8,
+	high: 12
+}).high;
 function C(e) {
 	return e?.fire !== void 0 && S[e.fire] > 0;
 }

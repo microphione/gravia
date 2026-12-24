@@ -1870,8 +1870,8 @@
       "text": "W bitwie"
     },
     "status.burning-text": {
-      "en": "Fire takes 2 life every 2 seconds. It goes out by itself.",
-      "text": "Ogień zabiera 2 życia co 2 sekundy. Sam zgaśnie."
+      "en": "Fire takes 10 life every 2 seconds. It goes out by itself.",
+      "text": "Ogień zabiera 10 życia co 2 sekundy. Sam zgaśnie."
     },
     "status.burning-title": {
       "en": "Burning",
