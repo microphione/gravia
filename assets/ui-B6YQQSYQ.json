@@ -2565,6 +2565,34 @@
       "en": "Moving {name}",
       "text": "Przenosisz: {name}"
     },
+    "ui.hud.held-attack": {
+      "en": "{name}: attack",
+      "text": "{name}: atakuj"
+    },
+    "ui.hud.held-eat": {
+      "en": "{name}: eat",
+      "text": "{name}: zjedz"
+    },
+    "ui.hud.held-drink": {
+      "en": "{name}: drink",
+      "text": "{name}: wypij"
+    },
+    "ui.hud.held-light": {
+      "en": "{name}: gives light; you hit with your fist",
+      "text": "{name}: świeci; uderzasz pięścią"
+    },
+    "ui.hud.held-tame": {
+      "en": "{name}: tame an animal",
+      "text": "{name}: oswój zwierzę"
+    },
+    "ui.hud.held-heal": {
+      "en": "{name}: heal yourself",
+      "text": "{name}: ulecz się"
+    },
+    "ui.hud.held-open": {
+      "en": "{name}: open",
+      "text": "{name}: otwórz"
+    },
     "ui.hud.quests": {
       "en": "Quests",
       "text": "Zadania"
