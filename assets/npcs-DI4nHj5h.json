@@ -2219,7 +2219,8 @@
           { "item": "small-mana-potion", "price": 15 },
           { "item": "torch", "price": 12 },
           { "item": "oak-club", "price": 90 },
-          { "item": "ash-pitchfork", "price": 180 }
+          { "item": "ash-pitchfork", "price": 180 },
+          { "item": "taming-bell", "price": 30 }
         ],
         "buys": [
           { "item": "rat-tail", "price": 1 },
