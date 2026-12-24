@@ -2961,6 +2961,14 @@
       "en": "Edit layout",
       "text": "Edytuj układ"
     },
+    "ui.settings.hints-off": {
+      "en": "Hints: off",
+      "text": "Podpowiedzi: wył."
+    },
+    "ui.settings.hints-on": {
+      "en": "Hints: on",
+      "text": "Podpowiedzi: wł."
+    },
     "ui.settings.language": {
       "en": "Language: {name}",
       "text": "Język: {name}"
