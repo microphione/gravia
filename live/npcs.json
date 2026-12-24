@@ -6427,12 +6427,12 @@
         { "id": "what", "text": "What happened here?", "effect": "say", "tone": "ask", "next": "what" },
         { "id": "first-filler-cheeky", "text": "Hiding in a storehouse? Very brave.", "effect": "say", "tone": "cheeky", "reply": "Brave is for soldiers. I prefer breathing." },
         { "id": "first-filler-yes", "text": "I will keep my voice down.", "effect": "say", "tone": "yes", "reply": "Good. Even the hay rustles too loud tonight." },
-        { "id": "bye", "text": "I will go home, carefully.", "effect": "end", "tone": "no" }
+        { "id": "bye", "text": "I will be careful out there.", "effect": "end", "tone": "no" }
       ],
       "nodes": [
         {
           "id": "what",
-          "line": "The village burned. I hid in the storehouse and have not dared to leave. Go home, but go carefully.",
+          "line": "The village burned. I hid in the storehouse and have not dared to leave. If you go out there, go carefully.",
           "choices": [
             { "id": "what-filler-ask", "text": "Did anyone else get away?", "effect": "say", "tone": "ask", "reply": "Some ran for the dock. I do not know who made it." },
             { "id": "what-filler-cheeky", "text": "And I slept through all of it.", "effect": "say", "tone": "cheeky", "reply": "You snored through it. I nearly gave us away to stop you." },
@@ -6447,7 +6447,7 @@
             { "id": "wake-what", "text": "What happened here?", "effect": "say", "tone": "ask", "next": "what" },
             { "id": "wake-filler-cheeky", "text": "The hay was very comfortable.", "effect": "say", "tone": "cheeky", "reply": "Do not get used to it. Soldiers know about hay too." },
             { "id": "wake-filler-yes", "text": "Next time I will duck.", "effect": "say", "tone": "yes", "reply": "Duck sooner, then. And lower." },
-            { "id": "wake-bye", "text": "I will go home, carefully.", "effect": "end", "tone": "no" }
+            { "id": "wake-bye", "text": "I will be careful out there.", "effect": "end", "tone": "no" }
           ]
         }
       ]

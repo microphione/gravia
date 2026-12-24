@@ -733,7 +733,7 @@
     { "steps": ["wake", "trousers", "dress", "equip", "dress-all", "downstairs", "eat", "eat-sit", "eat-look", "ask-mum", "knife-tile", "knife", "smith-walk", "smith", "mum-walk", "back-to-mum", "dad-walk", "dad", "to-store", "pitchfork", "rats", "hay", "nap"], "npcs": [520, 521, 522, 524, 525, 526, 527, 528, 529, 530, 539, 540, 541], "homes": [{ "x": 306, "y": 56, "level": 8 }, { "x": 306, "y": 58, "level": 8 }, { "x": 307, "y": 57, "level": 8 }] },
     { "steps": ["night-wake", "warning", "night-home", "witness", "witness-dad", "witness-mum", "keepsake", "ambush-sneak", "ambush-walk", "ambush-aim", "ambush-strike", "escape", "ferryman"], "npcs": [531] },
     { "steps": ["leave"], "npcs": [532] },
-    { "steps": ["night-wake", "warning", "night-home", "witness", "witness-dad", "witness-mum", "keepsake", "ambush-sneak", "ambush-walk", "ambush-aim", "ambush-strike", "escape", "ferryman", "boat", "leave"], "npcs": [533, 534, 535], "homes": [{ "x": 310, "y": 31, "level": 8 }, { "x": 307, "y": 26, "level": 8 }, { "x": 317, "y": 20, "level": 8 }, { "x": 329, "y": 32, "level": 8 }, { "x": 306, "y": 23, "level": 8 }, { "x": 314, "y": 30, "level": 8 }, { "x": 327, "y": 35, "level": 8 }] },
+    { "steps": ["night-wake", "warning", "night-home", "witness", "witness-dad", "witness-mum", "keepsake", "ambush-sneak", "ambush-walk", "ambush-aim", "ambush-strike", "escape", "ferryman", "boat", "leave"], "npcs": [533, 534, 535], "homes": [{ "x": 310, "y": 31, "level": 8 }, { "x": 307, "y": 26, "level": 8 }, { "x": 317, "y": 20, "level": 8 }, { "x": 306, "y": 23, "level": 8 }, { "x": 315, "y": 28, "level": 8 }] },
     { "steps": ["night-wake", "warning", "night-home", "witness", "witness-dad", "witness-mum", "keepsake", "ambush-sneak", "ambush-walk", "ambush-aim", "ambush-strike", "escape", "ferryman", "boat"], "homes": [{ "x": 328, "y": 45, "level": 8 }] },
     { "steps": ["night-wake", "warning", "night-home", "witness"], "npcs": [537] },
     { "steps": ["night-wake", "warning", "night-home", "witness", "witness-dad"], "npcs": [536] },
@@ -741,7 +741,8 @@
   ],
   "wake": [
     { "steps": ["smith-walk", "smith", "mum-walk", "back-to-mum", "dad-walk", "dad", "to-store", "pitchfork", "rats", "hay", "nap"], "arrival": "tutorial-home", "by": "mum" },
-    { "steps": ["night-wake", "warning", "night-home", "witness", "witness-dad", "witness-mum", "keepsake", "ambush-sneak", "ambush-walk", "ambush-aim", "ambush-strike", "escape", "ferryman", "boat", "leave"], "arrival": "tutorial-nap", "by": "farmhand", "first": "night-wake", "forget": ["parents-medallion"] }
+    { "steps": ["night-home", "witness", "witness-dad", "witness-mum"], "arrival": "tutorial-nap", "by": "farmhand", "first": "night-home" },
+    { "steps": ["night-wake", "warning", "keepsake", "ambush-sneak", "ambush-walk", "ambush-aim", "ambush-strike", "escape", "ferryman", "boat", "leave"], "arrival": "tutorial-nap", "by": "farmhand" }
   ],
   "ambush": { "steps": ["ambush-sneak", "ambush-walk", "ambush-aim", "ambush-strike"], "home": { "x": 306, "y": 23, "level": 8 }, "percent": 75 }
 }

@@ -4958,8 +4958,8 @@
       "text": "Nie wiem. Spalili wieś i zabijają każdego, kogo zobaczą. Nie pokazuj się."
     },
     "npc.farmhand-waker.choice.bye.text": {
-      "en": "I will go home, carefully.",
-      "text": "Pójdę do domu, ostrożnie."
+      "en": "I will be careful out there.",
+      "text": "Będę na siebie uważać."
     },
     "npc.farmhand-waker.choice.first-filler-cheeky.reply": {
       "en": "Brave is for soldiers. I prefer breathing.",
@@ -4978,8 +4978,8 @@
       "text": "Będę mówić cicho."
     },
     "npc.farmhand-waker.choice.wake-bye.text": {
-      "en": "I will go home, carefully.",
-      "text": "Pójdę do domu, ostrożnie."
+      "en": "I will be careful out there.",
+      "text": "Będę na siebie uważać."
     },
     "npc.farmhand-waker.choice.wake-filler-cheeky.reply": {
       "en": "Do not get used to it. Soldiers know about hay too.",
@@ -5046,8 +5046,8 @@
       "text": "{g:Wpadłeś|Wpadłaś} tu ledwo {g:żywy|żywa} i {g:padłeś|padłaś} na siano. Tym razem idź ostrożnie."
     },
     "npc.farmhand-waker.node.what.line": {
-      "en": "The village burned. I hid in the storehouse and have not dared to leave. Go home, but go carefully.",
-      "text": "Wieś spłonęła. Schowałem się w magazynie i do tej pory nie odważyłem się wyjść. Idź do domu, ale ostrożnie."
+      "en": "The village burned. I hid in the storehouse and have not dared to leave. If you go out there, go carefully.",
+      "text": "Wieś spłonęła. Schowałem się w magazynie i do tej pory nie odważyłem się wyjść. Jeśli tam wychodzisz, idź ostrożnie."
     },
     "npc.farmhand.choice.ask.text": {
       "en": "Anything new?",
