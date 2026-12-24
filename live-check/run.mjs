@@ -2,7 +2,8 @@
 // .github/workflows/live-save.yml. Publish copies this file as live-check/run.mjs next to the check bundle check.mjs
 // (apps/client/src/live/live-check-entry.ts) and build.json, so a save is judged by the rules of the published build.
 // It writes only two job outputs: `verdict` (a fixed word) and `sha` (64 hex). Node built-ins only.
-// A save of format 2 holds only the files that changed: the others are read from live/ of the page (T-250, card A).
+// A save of format 2 holds only the files that changed: the others are read from live/ of the page (T-250, card A). Every save
+// is also held against that copy: a sent file must replace the opened one, and no id a saved character holds may go (plan item 1.28).
 // A split save (T-301, docs/designs/t301-split-save.md) is judged once, in the run of its last part (a comment): the
 // owner's part comments are read with the job token (GH_TOKEN, Issues read only), the one call this script makes.
 import { appendFileSync, readFileSync } from 'node:fs';
@@ -78,13 +79,13 @@ export async function judge(event, now, { fetchFn = fetch, token = process.env.G
     return { verdict: 'oldbuild', reason: `the save names build ${decoded.payload.build}, the page is build ${build}` };
   }
   const copy = {};
-  for (const path of check.LIVE_FILES) {
-    if (decoded.payload.files[path] === undefined) copy[path] = readCopy(path);
-  }
+  for (const path of check.LIVE_FILES) copy[path] = readCopy(path);
   const complete = await check.completeLivePayload(decoded.payload, copy);
   if (!complete.ok) return complete;
   const content = check.checkLivePayload(complete, check.known);
   if (!content.ok) return content;
+  const kept = await check.checkAgainstCopy(decoded.payload, complete.files, copy);
+  if (!kept.ok) return kept;
   return { verdict: 'ok', reason: 'the save may be written', sha };
 }
 

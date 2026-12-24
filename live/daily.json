@@ -1,0 +1,29 @@
+{
+  "format": 1,
+  "tasks": [
+    {
+      "id": "kill-rats",
+      "text": "Hunt 5 rats.",
+      "kind": "kill",
+      "monster": "rat",
+      "count": 5,
+      "reward": { "items": [{ "item": "gold-coin", "count": 10 }], "xpPercent": 5 }
+    },
+    {
+      "id": "bring-rat-tails",
+      "text": "Bring 3 rat tails.",
+      "kind": "bring",
+      "item": "rat-tail",
+      "count": 3,
+      "reward": { "items": [{ "item": "gold-coin", "count": 10 }], "xpPercent": 5 }
+    },
+    {
+      "id": "kill-grey-rats",
+      "text": "Hunt 3 grey rats.",
+      "kind": "kill",
+      "monster": "grey-rat",
+      "count": 3,
+      "reward": { "items": [{ "item": "gold-coin", "count": 10 }], "xpPercent": 5 }
+    }
+  ]
+}

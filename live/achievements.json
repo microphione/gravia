@@ -1,0 +1,105 @@
+{
+  "format": 1,
+  "outfits": [
+    {
+      "id": "default",
+      "name": "Plain clothes",
+      "colours": { "shirt": ["E", "r", "R", "I"], "sleeve": ["X", "i", "N", "A"], "legs": ["o", "u", "U", "x"], "belt": ["W", "x", "k", "k"], "boots": ["w", "W", "x", "k"], "hair": ["v", "w", "W", "x"] }
+    },
+    {
+      "id": "ratcatcher",
+      "name": "Ratcatcher",
+      "colours": { "shirt": ["o", "u", "U", "U"], "sleeve": ["u", "U", "x", "x"], "legs": ["u", "U", "x", "x"], "belt": ["x", "x", "k", "k"], "boots": ["w", "W", "x", "x"], "hair": ["V", "v", "w", "W"] }
+    },
+    {
+      "id": "exterminator",
+      "name": "Exterminator",
+      "colours": { "shirt": ["E", "r", "R", "R"], "sleeve": ["r", "R", "I", "I"], "legs": ["w", "W", "x", "x"], "belt": ["z", "y", "Y", "Y"], "boots": ["w", "W", "x", "x"], "hair": ["w", "W", "x", "x"] }
+    },
+    {
+      "id": "veteran",
+      "name": "Veteran",
+      "colours": { "shirt": ["h", "g", "G", "G"], "sleeve": ["g", "G", "a", "a"], "legs": ["w", "W", "x", "x"], "belt": ["z", "y", "Y", "H"], "boots": ["W", "x", "x", "x"], "hair": ["T", "S", "m", "M"] }
+    },
+    {
+      "id": "finder",
+      "name": "Treasure finder",
+      "colours": { "shirt": ["z", "y", "Y", "H"], "sleeve": ["y", "Y", "H", "H"], "legs": ["c", "b", "B", "C"], "belt": ["x", "x", "k", "k"], "boots": ["w", "W", "x", "x"], "hair": ["w", "W", "x", "x"] }
+    },
+    {
+      "id": "revenant",
+      "name": "Revenant",
+      "colours": { "shirt": ["s", "S", "m", "M"], "sleeve": ["S", "m", "M", "M"], "legs": ["m", "M", "d", "d"], "belt": ["E", "r", "R", "I"], "boots": ["S", "m", "M", "M"], "hair": ["T", "t", "s", "S"] }
+    },
+    {
+      "id": "duellist",
+      "name": "Duellist",
+      "colours": { "shirt": ["E", "r", "R", "I"], "sleeve": ["r", "R", "I", "I"], "legs": ["c", "b", "B", "C"], "belt": ["z", "y", "Y", "Y"], "boots": ["S", "m", "M", "M"], "hair": ["V", "Q", "x", "x"] }
+    }
+  ],
+  "achievements": [
+    {
+      "id": "first-rat",
+      "name": "Pest Control",
+      "description": "Kill your first rat.",
+      "condition": {
+        "type": "kills",
+        "monster": "rat",
+        "min": 1
+      },
+      "outfit": "ratcatcher"
+    },
+    {
+      "id": "rat-plague",
+      "name": "Rat Plague",
+      "description": "Kill fifty rats.",
+      "condition": {
+        "type": "kills",
+        "monster": "rat",
+        "min": 50
+      },
+      "outfit": "exterminator"
+    },
+    {
+      "id": "level-8",
+      "name": "Seasoned",
+      "description": "Reach level 8.",
+      "condition": {
+        "type": "level",
+        "min": 8
+      },
+      "outfit": "veteran"
+    },
+    {
+      "id": "first-chest",
+      "name": "Finders Keepers",
+      "description": "Open your first chest.",
+      "condition": {
+        "type": "chests",
+        "min": 1
+      },
+      "outfit": "finder"
+    },
+    {
+      "id": "first-death",
+      "name": "Back From the Dead",
+      "description": "Die once and get up again.",
+      "condition": {
+        "type": "deaths",
+        "min": 1
+      },
+      "outfit": "revenant"
+    },
+    {
+      "id": "melee-20",
+      "name": "Steady Blade",
+      "description": "Train your Brawling skill to 20.",
+      "condition": {
+        "type": "skill",
+        "skill": "fist",
+        "min": 20
+      },
+      "outfit": "duellist"
+    }
+  ]
+}

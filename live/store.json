@@ -1,0 +1,18 @@
+{
+  "format": 1,
+  "packs": [
+    { "id": "handful", "name": "Handful", "diamonds": 100, "bonusPercent": 0, "eurCents": 99, "plnGrosze": 499 },
+    { "id": "pouch", "name": "Pouch", "diamonds": 600, "bonusPercent": 20, "eurCents": 499, "plnGrosze": 2199 },
+    { "id": "chest", "name": "Chest", "diamonds": 1400, "bonusPercent": 40, "eurCents": 999, "plnGrosze": 4299 },
+    { "id": "hoard", "name": "Hoard", "diamonds": 3200, "bonusPercent": 60, "eurCents": 1999, "plnGrosze": 8499 }
+  ],
+  "outfits": [
+    {
+      "id": "dusk-courier",
+      "name": "Dusk Courier",
+      "colours": { "shirt": ["K", "J", "d", "M"], "sleeve": ["J", "d", "M", "M"], "legs": ["s", "S", "m", "M"], "belt": ["N", "A", "D", "m"], "boots": ["S", "m", "M", "M"], "hair": ["t", "s", "S", "m"] }
+    }
+  ],
+  "offers": [{ "outfit": "dusk-courier", "price": 600, "category": "outfits" }],
+  "services": [{ "id": "gender", "price": 600 }, { "id": "name", "price": 600 }]
+}

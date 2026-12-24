@@ -1,13 +1,18 @@
 {
-  "format": 3,
-  "rev": 80,
-  "savedAt": "2026-12-24T17:05:55.723Z",
+  "format": 4,
+  "rev": 81,
+  "savedAt": "2026-12-24T18:39:38.666Z",
   "by": "script",
   "files": {
     "maps/test.json": "6d9dc8fa41fa08a5fc28f541af4ad863027ba1db3eceb0de3333fab486862d09",
     "tiles.json": "408527f6d9208cee0759c8a13e8209aabf37c500a237dd63cf9786d7679ae378",
     "monsters.json": "445b19f5a480823cad9c66b800688d9f8ec82775954a2fa11bced41aa5f7984f",
     "npcs.json": "17015c277df9cc98d93cebb6012e3ef198e574913d8de2e213d3438de2c910a6",
-    "quests.json": "2f8abd948b4cb1152b29bb416ec46ac1747575a7e4b192305e6e18721cdf25fb"
+    "quests.json": "2f8abd948b4cb1152b29bb416ec46ac1747575a7e4b192305e6e18721cdf25fb",
+    "items.json": "b1c6a9d0fbfd96f418d5667080aba0245ab5fc396b1a1ef4034153a4164349a1",
+    "achievements.json": "8fa0bff2ad038b5979c354961c904ca3ab3f4adab4d633366da930ad80a01216",
+    "daily.json": "968cddc1468129bf71669381320ee448905c61e9df0447051f5cbdb9bf0082bb",
+    "store.json": "f4db24746bcd160843c0ed473baab5be81b4b270684d61be228c3dbfe641fd61",
+    "professions.json": "8a0ca28202446d64a634f5eb2d1ab243f27655206139fbb835d032f81fd03693"
   }
 }

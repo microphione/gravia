@@ -1,0 +1,87 @@
+{
+  "format": 1,
+  "skills": {
+    "fist": { "first": 50, "start": 10 },
+    "blade": { "first": 50, "start": 10 },
+    "blunt": { "first": 50, "start": 10 },
+    "polearm": { "first": 50, "start": 10 },
+    "distance": { "first": 50, "start": 10 },
+    "shield": { "first": 50, "start": 10 },
+    "magic": { "first": 100, "start": 0 },
+    "healing": { "first": 100, "start": 0 }
+  },
+  "professions": [
+    {
+      "id": "warrior",
+      "critChance": 20,
+      "health": { "base": 100, "perLevel": 20 },
+      "mana": { "base": 20, "perLevel": 5 },
+      "capacity": { "base": 45000, "perLevel": 2500 },
+      "classSkills": ["blade","blunt"],
+      "skills": {
+        "fist": { "percent": 15 },
+        "blade": { "percent": 10 },
+        "blunt": { "percent": 10 },
+        "polearm": { "percent": 20 },
+        "distance": { "percent": 50 },
+        "shield": { "percent": 10 },
+        "magic": { "percent": 40 },
+        "healing": { "percent": 40 }
+      }
+    },
+    {
+      "id": "rogue",
+      "critChance": 20,
+      "health": { "base": 90, "perLevel": 10 },
+      "mana": { "base": 30, "perLevel": 10 },
+      "capacity": { "base": 40000, "perLevel": 2000 },
+      "classSkills": ["blade","distance"],
+      "skills": {
+        "fist": { "percent": 20 },
+        "blade": { "percent": 10 },
+        "blunt": { "percent": 20 },
+        "polearm": { "percent": 30 },
+        "distance": { "percent": 10 },
+        "shield": { "percent": 20 },
+        "magic": { "percent": 25 },
+        "healing": { "percent": 25 }
+      }
+    },
+    {
+      "id": "mage",
+      "critChance": 20,
+      "health": { "base": 70, "perLevel": 5 },
+      "mana": { "base": 60, "perLevel": 20 },
+      "capacity": { "base": 30000, "perLevel": 1000 },
+      "classSkills": ["magic","healing"],
+      "skills": {
+        "fist": { "percent": 50 },
+        "blade": { "percent": 100 },
+        "blunt": { "percent": 100 },
+        "polearm": { "percent": 100 },
+        "distance": { "percent": 100 },
+        "shield": { "percent": 50 },
+        "magic": { "percent": 10 },
+        "healing": { "percent": 10 }
+      }
+    },
+    {
+      "id": "villager",
+      "critChance": 20,
+      "health": { "base": 100, "perLevel": 15 },
+      "mana": { "base": 20, "perLevel": 5 },
+      "capacity": { "base": 45000, "perLevel": 3500 },
+      "classSkills": ["fist","polearm"],
+      "skills": {
+        "fist": { "percent": 5 },
+        "blade": { "percent": 40 },
+        "blunt": { "percent": 40 },
+        "polearm": { "percent": 10 },
+        "distance": { "percent": 100 },
+        "shield": { "percent": 10 },
+        "magic": { "percent": 100 },
+        "healing": { "percent": 100 }
+      }
+    }
+  ]
+}
