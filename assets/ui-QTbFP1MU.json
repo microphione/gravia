@@ -2593,6 +2593,30 @@
       "en": "{name}: open",
       "text": "{name}: otwórz"
     },
+    "ui.hud.lesson-title": {
+      "en": "The lit slot is the item in your hand.",
+      "text": "Podświetlone pole to rzecz w Twojej ręce."
+    },
+    "ui.hud.lesson-key": {
+      "en": "F uses it:",
+      "text": "Klawisz F jej używa:"
+    },
+    "ui.hud.lesson-button": {
+      "en": "The big button uses it:",
+      "text": "Duży przycisk jej używa:"
+    },
+    "ui.hud.lesson-strike": {
+      "en": "strike",
+      "text": "bijesz"
+    },
+    "ui.hud.lesson-eat": {
+      "en": "eat",
+      "text": "zjadasz"
+    },
+    "ui.hud.lesson-drink": {
+      "en": "drink",
+      "text": "wypijasz"
+    },
     "ui.hud.quests": {
       "en": "Quests",
       "text": "Zadania"

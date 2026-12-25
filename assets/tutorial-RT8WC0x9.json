@@ -377,9 +377,33 @@
       "en": "Fork in hand: push the hay to the wall.",
       "text": "Z widłami w ręku: zgarnij siano do ściany."
     },
+    "tutorial.hay.old-pitchfork.fetch.guide": {
+      "en": "Move the pitchfork from your bag to the bar.",
+      "text": "Przełóż widły z torby na pasek."
+    },
+    "tutorial.hay.old-pitchfork.wear.guide": {
+      "en": "Another slot is lit. Click the pitchfork.",
+      "text": "Świeci inne pole. Kliknij widły na pasku."
+    },
+    "tutorial.hay.old-pitchfork.wear.touchGuide": {
+      "en": "Another slot is lit. Tap the pitchfork.",
+      "text": "Świeci inne pole. Stuknij widły na pasku."
+    },
     "tutorial.hay.remind": {
       "en": "You were to fork the hay over in the storehouse. Dad will be cross.",
       "text": "{g:Miałeś|Miałaś} przerzucić siano w magazynie. Ojciec będzie zły."
+    },
+    "tutorial.hay.small-health-potion.fetch.guide": {
+      "en": "Hurt? Move the potion from bag to bar.",
+      "text": "Ranny? Przełóż miksturę z torby na pasek."
+    },
+    "tutorial.hay.small-health-potion.wear.guide": {
+      "en": "Hurt? Click the potion, then press F.",
+      "text": "Ranny? Kliknij miksturę i wciśnij F."
+    },
+    "tutorial.hay.small-health-potion.wear.touchGuide": {
+      "en": "Hurt? Tap the potion, then the big button.",
+      "text": "Ranny? Stuknij miksturę i duży przycisk."
     },
     "tutorial.keepsake.closed.guide": {
       "en": "Press E, then 1: open the window.",
@@ -529,9 +553,33 @@
       "en": "Hold the pitchfork. Go in, kill the rats.",
       "text": "Weź widły. Wejdź i zabij szczury."
     },
+    "tutorial.rats.old-pitchfork.fetch.guide": {
+      "en": "Move the pitchfork from your bag to the bar.",
+      "text": "Przełóż widły z torby na pasek."
+    },
+    "tutorial.rats.old-pitchfork.wear.guide": {
+      "en": "Another slot is lit. Click the pitchfork.",
+      "text": "Świeci inne pole. Kliknij widły na pasku."
+    },
+    "tutorial.rats.old-pitchfork.wear.touchGuide": {
+      "en": "Another slot is lit. Tap the pitchfork.",
+      "text": "Świeci inne pole. Stuknij widły na pasku."
+    },
     "tutorial.rats.remind": {
       "en": "You were to chase the rats out of the storehouse. Dad will be cross.",
       "text": "{g:Miałeś|Miałaś} przegonić szczury z magazynu. Ojciec będzie zły."
+    },
+    "tutorial.rats.small-health-potion.fetch.guide": {
+      "en": "Hurt? Move the potion from bag to bar.",
+      "text": "Ranny? Przełóż miksturę z torby na pasek."
+    },
+    "tutorial.rats.small-health-potion.wear.guide": {
+      "en": "Hurt? Click the potion, then press F.",
+      "text": "Ranny? Kliknij miksturę i wciśnij F."
+    },
+    "tutorial.rats.small-health-potion.wear.touchGuide": {
+      "en": "Hurt? Tap the potion, then the big button.",
+      "text": "Ranny? Stuknij miksturę i duży przycisk."
     },
     "tutorial.smith-walk.guide": {
       "en": "Follow the arrow to the smithy.",
