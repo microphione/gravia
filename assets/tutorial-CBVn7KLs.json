@@ -541,6 +541,14 @@
       "en": "The village is burning. You were to go home.",
       "text": "Wioska płonie. {g:Miałeś|Miałaś} iść do domu."
     },
+    "tutorial.night-wake.torch.fetch.guide": {
+      "en": "Dark out. Take the torch by the hay.",
+      "text": "Ciemno. Weź pochodnię leżącą przy sianie."
+    },
+    "tutorial.night-wake.torch.wear.guide": {
+      "en": "Put the torch in your shield slot for light.",
+      "text": "Załóż pochodnię w miejsce tarczy: da światło."
+    },
     "tutorial.pitchfork.guide": {
       "en": "Pick up the pitchfork by the storehouse door.",
       "text": "Weź widły sprzed drzwi magazynu."
