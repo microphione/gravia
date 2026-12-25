@@ -3735,13 +3735,8 @@ function Nr(e, t, n) {
 	return r;
 }
 d.indexOf("amulet"), m(12e4, 20);
-// ../../packages/shared/src/professions.ts
-var Pr = [
-	"warrior",
-	"rogue",
-	"mage",
-	"villager"
-];
+// ../../packages/shared/src/daily.ts
+var Pr = /^[a-z0-9-]+$/;
 function Fr(e) {
 	return typeof e == "object" && !!e && !Array.isArray(e);
 }
@@ -3749,163 +3744,121 @@ function Ir(e) {
 	return typeof e == "number" && Number.isInteger(e);
 }
 function Lr(e, t, n, r) {
-	for (let i of Object.keys(e)) t.includes(i) || r.push(N("key-unknown", { key: i }, ...n));
+	for (let i of Object.keys(e)) t.includes(i) || r.push(`${n}: the key "${i}" is not part of the format.`);
 }
 function Rr(e, t, n, r, i, a) {
 	let o = e[t];
-	(!Ir(o) || o < n || o > r) && a.push(N("profession-range", {
-		field: t,
-		min: n,
-		max: r
-	}, ...i));
+	(!Ir(o) || o < n || o > r) && a.push(`${i}: "${t}" must be a whole number from ${n} to ${r}.`);
 }
 function zr(e, t, n, r) {
-	let i = e[t];
-	if (!Fr(i)) {
-		r.push(N("profession-gain-object", { field: t }, ...n));
-		return;
-	}
-	let a = [...n, ["profession-group", t]];
-	Lr(i, ["base", "perLevel"], a, r), Rr(i, "base", 1, 1e5, a, r), Rr(i, "perLevel", 0, 1e4, a, r);
-}
-function Br() {
-	return {
-		list: M.slice(0, -1).join(", "),
-		last: M[M.length - 1]
-	};
-}
-function Vr(e, t) {
-	if (!Fr(e)) t.push(N("profession-file-skills-object", Br()));
-	else {
-		Lr(e, M, [["professions-file"], ["professions-section", "skills"]], t);
-		for (let n of M) {
-			let r = e[n], i = [["skill-constant", n]];
-			Fr(r) ? (Lr(r, ["first", "start"], i, t), Rr(r, "first", 1, 1e4, i, t), Rr(r, "start", 0, 99, i, t)) : t.push(N("profession-constant-object", void 0, ...i));
-		}
-	}
-}
-function Hr(e, t, n) {
-	let r = e.classSkills;
-	if (!Array.isArray(r) || r.length !== 2) n.push(N("profession-class-skills-list", { field: "classSkills" }, ...t));
-	else {
-		for (let e of r) M.some((t) => t === e) || n.push(N("profession-class-skill-unknown", {
-			field: "classSkills",
-			name: String(e)
-		}, ...t));
-		r[0] === r[1] && n.push(N("profession-class-skills-same", { field: "classSkills" }, ...t));
-	}
-}
-function Ur(e, t, n, r, i) {
-	let a = e[t], o = [...r, ["skill", t]];
-	if (!Fr(a)) {
-		i.push(N("profession-skill-object", void 0, ...o));
-		return;
-	}
-	Lr(a, ["percent", "cap"], o, i), Rr(a, "percent", 0, 1e3, o, i);
-	let { cap: s } = a;
-	s !== void 0 && (!Ir(s) || s > 100 || Ir(n) && s <= n) && i.push(N("profession-cap", {
-		field: "cap",
-		max: 100
-	}, ...o));
-}
-function Wr(e) {
-	let t = [];
-	if (!Fr(e)) return [N("profession-file-not-object")];
-	Lr(e, [
-		"format",
-		"skills",
-		"professions"
-	], [["professions-file"]], t), e.format !== 1 && t.push(N("profession-format"));
-	let n = e.skills;
-	Vr(n, t);
-	let r = e.professions;
-	if (!Array.isArray(r)) return t.push(N("profession-list")), t;
-	let i = /* @__PURE__ */ new Set();
-	r.forEach((e, r) => {
+	Lr(e, ["items", "xpPercent"], `${t} reward`, r), e.xpPercent !== void 0 && Rr(e, "xpPercent", 1, 100, `${t} reward`, r);
+	let i = e.items;
+	i !== void 0 && (Array.isArray(i) ? i.forEach((e, i) => {
+		let a = `${t} reward item ${i}`;
 		if (!Fr(e)) {
-			t.push(N("profession-entry-not-object", { index: r }));
+			r.push(`${a} is not an object.`);
 			return;
 		}
-		let a = e.id, o = [typeof a == "string" ? ["profession", a] : ["profession-entry", r]];
+		Lr(e, ["item", "count"], a, r);
+		let o = e.item;
+		typeof o != "string" || !Pr.test(o) ? r.push(`${a}: "item" must be a non-empty id.`) : n !== void 0 && !n.includes(o) && r.push(`${a}: the item "${o}" does not exist.`), Rr(e, "count", 1, 100, a, r);
+	}) : r.push(`${t} reward: "items" must be a list of { "item", "count" }.`));
+}
+function Br(e, t, n, r) {
+	let i = [];
+	if (!Fr(e)) return ["The daily file is not an object."];
+	Lr(e, ["format", "tasks"], "The daily file", i), e.format !== 1 && i.push("The daily file must have format 1.");
+	let a = e.tasks;
+	if (!Array.isArray(a) || a.length === 0) return i.push("The daily file must have a non-empty \"tasks\" list."), i;
+	a.every((e) => Fr(e) && e.retired === !0) && i.push("The daily file must keep at least one task that is not retired.");
+	let o = [];
+	return a.forEach((e, a) => {
+		let s = `Daily task ${a}`;
+		if (!Fr(e)) {
+			i.push(`${s} is not an object.`);
+			return;
+		}
 		Lr(e, [
 			"id",
-			"health",
-			"mana",
-			"capacity",
-			"classSkills",
-			"skills",
-			"critChance"
-		], o, t), typeof a != "string" || !/^[a-z0-9-]+$/.test(a) ? t.push(N("id-format", void 0, ...o)) : i.has(a) ? t.push(N("id-repeated", void 0, ...o)) : i.add(a), zr(e, "health", o, t), zr(e, "mana", o, t), zr(e, "capacity", o, t), e.critChance !== void 0 && Rr(e, "critChance", 0, 100, o, t), Hr(e, o, t);
-		let s = e.skills;
-		if (!Fr(s)) t.push(N("profession-skills-object", {
-			field: "skills",
-			...Br()
-		}, ...o));
+			"text",
+			"kind",
+			"monster",
+			"item",
+			"count",
+			"reward",
+			"retired"
+		], s, i), e.retired !== void 0 && e.retired !== !0 && i.push(`${s}: "retired" must be true or absent.`);
+		let c = e.id;
+		typeof c != "string" || !Pr.test(c) ? i.push(`${s}: "id" must be a non-empty string of lower case letters, digits and hyphens.`) : o.includes(c) ? i.push(`${s}: the id "${c}" is used more than once.`) : o.push(c), (typeof e.text != "string" || e.text.length === 0) && i.push(`${s}: "text" must be a non-empty string.`), Rr(e, "count", 1, 100, s, i);
+		let l = e.kind;
+		if (l !== "kill" && l !== "bring") i.push(`${s}: "kind" must be "kill" or "bring".`);
 		else {
-			Lr(s, M, [...o, ["profession-group", "skills"]], t);
-			for (let e of M) {
-				let r = Fr(n) ? n[e] : void 0;
-				Ur(s, e, Fr(r) ? r.start : void 0, o, t);
+			let a = l === "kill" ? "monster" : "item", o = l === "kill" ? "item" : "monster", c = e[a];
+			if (typeof c != "string" || !Pr.test(c)) i.push(`${s}: a "${l}" task needs "${a}" as a non-empty id.`);
+			else {
+				let e = l === "kill" ? t : n;
+				e !== void 0 && !e.includes(c) ? i.push(`${s}: the ${a} "${c}" does not exist.`) : l === "bring" && r?.includes(c) === !0 && i.push(`${s}: the item "${c}" is a container (an item with slots) and cannot be handed in.`);
 			}
+			e[o] !== void 0 && i.push(`${s}: a "${l}" task must not have "${o}".`);
 		}
-	});
-	for (let e of Pr) i.has(e) || t.push(N("profession-required", { id: e }));
-	return t;
+		let u = e.reward;
+		Fr(u) ? zr(u, s, n, i) : i.push(`${s}: "reward" must be an object.`);
+	}), i;
 }
 // ../../packages/shared/src/store.ts
-var Gr = 1e6, Kr = ["outfits"], qr = ["gender", "name"];
-function Jr(e) {
+var Vr = 1e6, Hr = ["outfits"], Ur = ["gender", "name"];
+function Wr(e) {
 	return typeof e == "object" && !!e && !Array.isArray(e);
 }
-function Yr(e, t, n = 2 ** 53 - 1) {
+function Gr(e, t, n = 2 ** 53 - 1) {
 	return typeof e == "number" && Number.isInteger(e) && e >= t && e <= n;
 }
-function Xr(e) {
+function Kr(e) {
 	return typeof e == "string" && /^[a-z0-9-]+$/.test(e);
 }
-function Zr(e, t, n, r) {
+function qr(e, t, n, r) {
 	for (let i of Object.keys(e)) t.includes(i) || r.push(`${n}: the key "${i}" is not part of the format.`);
 }
-function Qr(e, t, n, r) {
-	if (!Jr(e)) {
+function Jr(e, t, n, r) {
+	if (!Wr(e)) {
 		r.push(`Pack entry ${t} is not an object.`);
 		return;
 	}
 	let i = e.id, a = typeof i == "string" ? `pack "${i}"` : `pack entry ${t}`;
-	Zr(e, [
+	qr(e, [
 		"id",
 		"name",
 		"diamonds",
 		"bonusPercent",
 		"eurCents",
 		"plnGrosze"
-	], a, r), Xr(i) ? n.has(i) ? r.push(`${a}: the id is used more than once.`) : n.add(i) : r.push(`${a}: the id must be a non-empty string of lower case letters, digits and hyphens.`), (typeof e.name != "string" || e.name.trim() === "") && r.push(`${a}: "name" must be a non-empty string.`), Yr(e.diamonds, 1, 1e6) || r.push(`${a}: "diamonds" must be a whole number from 1 to ${Gr}.`), Yr(e.bonusPercent, 0) || r.push(`${a}: "bonusPercent" must be a whole number of 0 or more.`);
-	for (let t of ["eurCents", "plnGrosze"]) Yr(e[t], 1) || r.push(`${a}: "${t}" must be a whole number of at least 1.`);
+	], a, r), Kr(i) ? n.has(i) ? r.push(`${a}: the id is used more than once.`) : n.add(i) : r.push(`${a}: the id must be a non-empty string of lower case letters, digits and hyphens.`), (typeof e.name != "string" || e.name.trim() === "") && r.push(`${a}: "name" must be a non-empty string.`), Gr(e.diamonds, 1, 1e6) || r.push(`${a}: "diamonds" must be a whole number from 1 to ${Vr}.`), Gr(e.bonusPercent, 0) || r.push(`${a}: "bonusPercent" must be a whole number of 0 or more.`);
+	for (let t of ["eurCents", "plnGrosze"]) Gr(e[t], 1) || r.push(`${a}: "${t}" must be a whole number of at least 1.`);
 }
-function $r(e, t, n, r, i) {
-	if (!Jr(e)) {
+function Yr(e, t, n, r, i) {
+	if (!Wr(e)) {
 		i.push(`Offer entry ${t} is not an object.`);
 		return;
 	}
 	let a = e.outfit, o = typeof a == "string" ? `offer "${a}"` : `offer entry ${t}`;
-	Zr(e, [
+	qr(e, [
 		"outfit",
 		"price",
 		"category"
-	], o, i), typeof a != "string" || !r.has(a) ? i.push(`${o}: "outfit" must be the id of an outfit of the file.`) : n.has(a) ? i.push(`${o}: the outfit is offered more than once.`) : n.add(a), Yr(e.price, 1) || i.push(`${o}: "price" must be a whole number of at least 1.`), Kr.includes(e.category) || i.push(`${o}: "category" must be one of ${Kr.join(", ")}.`);
+	], o, i), typeof a != "string" || !r.has(a) ? i.push(`${o}: "outfit" must be the id of an outfit of the file.`) : n.has(a) ? i.push(`${o}: the outfit is offered more than once.`) : n.add(a), Gr(e.price, 1) || i.push(`${o}: "price" must be a whole number of at least 1.`), Hr.includes(e.category) || i.push(`${o}: "category" must be one of ${Hr.join(", ")}.`);
 }
-function ei(e, t, n, r) {
-	if (!Jr(e)) {
+function Xr(e, t, n, r) {
+	if (!Wr(e)) {
 		r.push(`Service entry ${t} is not an object.`);
 		return;
 	}
 	let i = e.id, a = typeof i == "string" ? `service "${i}"` : `service entry ${t}`;
-	Zr(e, ["id", "price"], a, r), typeof i != "string" || !qr.includes(i) ? r.push(`${a}: "id" must be one of ${qr.join(", ")}.`) : n.has(i) ? r.push(`${a}: the id is used more than once.`) : n.add(i), Yr(e.price, 1) || r.push(`${a}: "price" must be a whole number of at least 1.`);
+	qr(e, ["id", "price"], a, r), typeof i != "string" || !Ur.includes(i) ? r.push(`${a}: "id" must be one of ${Ur.join(", ")}.`) : n.has(i) ? r.push(`${a}: the id is used more than once.`) : n.add(i), Gr(e.price, 1) || r.push(`${a}: "price" must be a whole number of at least 1.`);
 }
-function ti(e, t) {
-	if (!Jr(e)) return ["The store file is not an object."];
+function Zr(e, t) {
+	if (!Wr(e)) return ["The store file is not an object."];
 	let n = [];
-	Zr(e, [
+	qr(e, [
 		"format",
 		"packs",
 		"outfits",
@@ -3920,90 +3873,137 @@ function ti(e, t) {
 	]) Array.isArray(t) || n.push(`The store file must have a "${e}" list.`);
 	if (!Array.isArray(r) || !Array.isArray(i) || !Array.isArray(a)) return n;
 	let o = /* @__PURE__ */ new Set();
-	r.forEach((e, t) => Qr(e, t, o, n));
+	r.forEach((e, t) => Jr(e, t, o, n));
 	let s = new Set(t.outfits.map((e) => e.id));
 	i.forEach((e, t) => hn(e, t, s, n));
-	let c = new Set(i.flatMap((e) => Jr(e) && typeof e.id == "string" ? [e.id] : [])), l = /* @__PURE__ */ new Set();
-	a.forEach((e, t) => $r(e, t, l, c, n));
+	let c = new Set(i.flatMap((e) => Wr(e) && typeof e.id == "string" ? [e.id] : [])), l = /* @__PURE__ */ new Set();
+	a.forEach((e, t) => Yr(e, t, l, c, n));
 	let u = e.services;
 	if (u !== void 0) {
 		if (!Array.isArray(u)) n.push("The store file \"services\" must be a list.");
 		else {
 			let e = /* @__PURE__ */ new Set();
-			u.forEach((t, r) => ei(t, r, e, n));
+			u.forEach((t, r) => Xr(t, r, e, n));
 		}
 	}
 	return n;
 }
-// ../../packages/shared/src/daily.ts
-var ni = /^[a-z0-9-]+$/;
-function ri(e) {
+// ../../packages/shared/src/professions.ts
+var Qr = [
+	"warrior",
+	"rogue",
+	"mage",
+	"villager"
+];
+function $r(e) {
 	return typeof e == "object" && !!e && !Array.isArray(e);
 }
-function ii(e) {
+function ei(e) {
 	return typeof e == "number" && Number.isInteger(e);
 }
-function ai(e, t, n, r) {
-	for (let i of Object.keys(e)) t.includes(i) || r.push(`${n}: the key "${i}" is not part of the format.`);
+function ti(e, t, n, r) {
+	for (let i of Object.keys(e)) t.includes(i) || r.push(N("key-unknown", { key: i }, ...n));
 }
-function oi(e, t, n, r, i, a) {
+function ni(e, t, n, r, i, a) {
 	let o = e[t];
-	(!ii(o) || o < n || o > r) && a.push(`${i}: "${t}" must be a whole number from ${n} to ${r}.`);
+	(!ei(o) || o < n || o > r) && a.push(N("profession-range", {
+		field: t,
+		min: n,
+		max: r
+	}, ...i));
 }
-function si(e, t, n, r) {
-	ai(e, ["items", "xpPercent"], `${t} reward`, r), e.xpPercent !== void 0 && oi(e, "xpPercent", 1, 100, `${t} reward`, r);
-	let i = e.items;
-	i !== void 0 && (Array.isArray(i) ? i.forEach((e, i) => {
-		let a = `${t} reward item ${i}`;
-		if (!ri(e)) {
-			r.push(`${a} is not an object.`);
+function ri(e, t, n, r) {
+	let i = e[t];
+	if (!$r(i)) {
+		r.push(N("profession-gain-object", { field: t }, ...n));
+		return;
+	}
+	let a = [...n, ["profession-group", t]];
+	ti(i, ["base", "perLevel"], a, r), ni(i, "base", 1, 1e5, a, r), ni(i, "perLevel", 0, 1e4, a, r);
+}
+function ii() {
+	return {
+		list: M.slice(0, -1).join(", "),
+		last: M[M.length - 1]
+	};
+}
+function ai(e, t) {
+	if (!$r(e)) t.push(N("profession-file-skills-object", ii()));
+	else {
+		ti(e, M, [["professions-file"], ["professions-section", "skills"]], t);
+		for (let n of M) {
+			let r = e[n], i = [["skill-constant", n]];
+			$r(r) ? (ti(r, ["first", "start"], i, t), ni(r, "first", 1, 1e4, i, t), ni(r, "start", 0, 99, i, t)) : t.push(N("profession-constant-object", void 0, ...i));
+		}
+	}
+}
+function oi(e, t, n) {
+	let r = e.classSkills;
+	if (!Array.isArray(r) || r.length !== 2) n.push(N("profession-class-skills-list", { field: "classSkills" }, ...t));
+	else {
+		for (let e of r) M.some((t) => t === e) || n.push(N("profession-class-skill-unknown", {
+			field: "classSkills",
+			name: String(e)
+		}, ...t));
+		r[0] === r[1] && n.push(N("profession-class-skills-same", { field: "classSkills" }, ...t));
+	}
+}
+function si(e, t, n, r, i) {
+	let a = e[t], o = [...r, ["skill", t]];
+	if (!$r(a)) {
+		i.push(N("profession-skill-object", void 0, ...o));
+		return;
+	}
+	ti(a, ["percent", "cap"], o, i), ni(a, "percent", 0, 1e3, o, i);
+	let { cap: s } = a;
+	s !== void 0 && (!ei(s) || s > 100 || ei(n) && s <= n) && i.push(N("profession-cap", {
+		field: "cap",
+		max: 100
+	}, ...o));
+}
+function ci(e) {
+	let t = [];
+	if (!$r(e)) return [N("profession-file-not-object")];
+	ti(e, [
+		"format",
+		"skills",
+		"professions"
+	], [["professions-file"]], t), e.format !== 1 && t.push(N("profession-format"));
+	let n = e.skills;
+	ai(n, t);
+	let r = e.professions;
+	if (!Array.isArray(r)) return t.push(N("profession-list")), t;
+	let i = /* @__PURE__ */ new Set();
+	r.forEach((e, r) => {
+		if (!$r(e)) {
+			t.push(N("profession-entry-not-object", { index: r }));
 			return;
 		}
-		ai(e, ["item", "count"], a, r);
-		let o = e.item;
-		typeof o != "string" || !ni.test(o) ? r.push(`${a}: "item" must be a non-empty id.`) : n !== void 0 && !n.includes(o) && r.push(`${a}: the item "${o}" does not exist.`), oi(e, "count", 1, 100, a, r);
-	}) : r.push(`${t} reward: "items" must be a list of { "item", "count" }.`));
-}
-function ci(e, t, n, r) {
-	let i = [];
-	if (!ri(e)) return ["The daily file is not an object."];
-	ai(e, ["format", "tasks"], "The daily file", i), e.format !== 1 && i.push("The daily file must have format 1.");
-	let a = e.tasks;
-	if (!Array.isArray(a) || a.length === 0) return i.push("The daily file must have a non-empty \"tasks\" list."), i;
-	a.every((e) => ri(e) && e.retired === !0) && i.push("The daily file must keep at least one task that is not retired.");
-	let o = [];
-	return a.forEach((e, a) => {
-		let s = `Daily task ${a}`;
-		if (!ri(e)) {
-			i.push(`${s} is not an object.`);
-			return;
-		}
-		ai(e, [
+		let a = e.id, o = [typeof a == "string" ? ["profession", a] : ["profession-entry", r]];
+		ti(e, [
 			"id",
-			"text",
-			"kind",
-			"monster",
-			"item",
-			"count",
-			"reward",
-			"retired"
-		], s, i), e.retired !== void 0 && e.retired !== !0 && i.push(`${s}: "retired" must be true or absent.`);
-		let c = e.id;
-		typeof c != "string" || !ni.test(c) ? i.push(`${s}: "id" must be a non-empty string of lower case letters, digits and hyphens.`) : o.includes(c) ? i.push(`${s}: the id "${c}" is used more than once.`) : o.push(c), (typeof e.text != "string" || e.text.length === 0) && i.push(`${s}: "text" must be a non-empty string.`), oi(e, "count", 1, 100, s, i);
-		let l = e.kind;
-		if (l !== "kill" && l !== "bring") i.push(`${s}: "kind" must be "kill" or "bring".`);
+			"health",
+			"mana",
+			"capacity",
+			"classSkills",
+			"skills",
+			"critChance"
+		], o, t), typeof a != "string" || !/^[a-z0-9-]+$/.test(a) ? t.push(N("id-format", void 0, ...o)) : i.has(a) ? t.push(N("id-repeated", void 0, ...o)) : i.add(a), ri(e, "health", o, t), ri(e, "mana", o, t), ri(e, "capacity", o, t), e.critChance !== void 0 && ni(e, "critChance", 0, 100, o, t), oi(e, o, t);
+		let s = e.skills;
+		if (!$r(s)) t.push(N("profession-skills-object", {
+			field: "skills",
+			...ii()
+		}, ...o));
 		else {
-			let a = l === "kill" ? "monster" : "item", o = l === "kill" ? "item" : "monster", c = e[a];
-			if (typeof c != "string" || !ni.test(c)) i.push(`${s}: a "${l}" task needs "${a}" as a non-empty id.`);
-			else {
-				let e = l === "kill" ? t : n;
-				e !== void 0 && !e.includes(c) ? i.push(`${s}: the ${a} "${c}" does not exist.`) : l === "bring" && r?.includes(c) === !0 && i.push(`${s}: the item "${c}" is a container (an item with slots) and cannot be handed in.`);
+			ti(s, M, [...o, ["profession-group", "skills"]], t);
+			for (let e of M) {
+				let r = $r(n) ? n[e] : void 0;
+				si(s, e, $r(r) ? r.start : void 0, o, t);
 			}
-			e[o] !== void 0 && i.push(`${s}: a "${l}" task must not have "${o}".`);
 		}
-		let u = e.reward;
-		ri(u) ? si(u, s, n, i) : i.push(`${s}: "reward" must be an object.`);
-	}), i;
+	});
+	for (let e of Qr) i.has(e) || t.push(N("profession-required", { id: e }));
+	return t;
 }
 // ../../packages/shared/src/route.ts
 var li = 2e4;
@@ -5032,14 +5032,14 @@ function ia(e, n) {
 	}
 	let i = r["items.json"], a = r["monsters.json"], o = r["quests.json"], s = r["npcs.json"], c = r["achievements.json"], l = r["tiles.json"], u = () => a.monsters.map((e) => e.id), d = () => i.items.map((e) => e.id), f = [
 		["items.json", () => Ct(i).map(mi)],
-		["professions.json", () => Wr(r["professions.json"]).map(mi)],
+		["professions.json", () => ci(r["professions.json"]).map(mi)],
 		["monsters.json", () => It(a, i).map(mi)],
 		["quests.json", () => nn(o, i).map(mi)],
 		["npcs.json", () => Nr(s, o, i).map(mi)],
 		["achievements.json", () => _n(c)],
 		["achievements.json", () => ra(c, u())],
-		["store.json", () => ti(r["store.json"], c)],
-		["daily.json", () => ci(r["daily.json"], u(), d(), i.items.filter((e) => e.slots !== void 0).map((e) => e.id))],
+		["store.json", () => Zr(r["store.json"], c)],
+		["daily.json", () => Br(r["daily.json"], u(), d(), i.items.filter((e) => e.slots !== void 0).map((e) => e.id))],
 		["stalls.json", () => Sn(n.stalls, i.items)],
 		["taming.json", () => Ht(n.taming, new Set(u()), new Set(d()))],
 		["The live map", () => Ze(r["maps/test.json"], l, u(), s.npcs.map((e) => e.id), i.items, a.monsters.filter((e) => e.homeWait === !0).map((e) => e.id)).map(mi)],

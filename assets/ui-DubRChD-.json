@@ -837,9 +837,17 @@
       "en": "The guide has gone home. Come back after 8:00.",
       "text": "Stróż domu poszedł już do siebie. Wróć po 8:00."
     },
+    "note.house-gone": {
+      "en": "Your house is no longer on the map.",
+      "text": "Twojego domu nie ma już na mapie."
+    },
     "note.house-lost": {
       "en": "Your house was lost: the rent was not paid. Its items are in your depot.",
       "text": "Twój dom przepadł: czynsz nie został opłacony. Rzeczy z domu są w twoim depozycie."
+    },
+    "note.house-returned": {
+      "en": "Your house is no longer on the map. Your things are in your depot.",
+      "text": "Twojego domu nie ma już na mapie. Twoje rzeczy są w depozycie."
     },
     "note.language-failed": {
       "en": "The language could not be loaded. Try again.",
