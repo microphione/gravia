@@ -143,73 +143,73 @@ function p(e, t) {
 function m(e, t) {
 	return p(e * t, 1e3);
 }
-// ../../packages/shared/src/nest.ts
-var h = "chest";
-function g(e, t) {
-	return t.find((t) => t.id === e.kind)?.slots ?? 0;
-}
 // ../../packages/shared/src/depot.ts
-var _ = 1e3, v = /^held-[1-9][0-9]*-(.+)$/;
-function y(e) {
-	return v.exec(e)?.[1] ?? null;
+var h = 1e3, g = /^held-[1-9][0-9]*-(.+)$/;
+function _(e) {
+	return g.exec(e)?.[1] ?? null;
 }
-var b = ["kind", "count"], x = [
-	...b,
+var v = ["kind", "count"], y = [
+	...v,
 	"items",
 	"label",
 	"stamped"
-], S = /^[a-z0-9-]+$/;
-function C(e, t) {
+], b = /^[a-z0-9-]+$/;
+function x(e, t) {
 	if (!Array.isArray(e)) return ["The depot is not a list."];
 	let n = [];
-	return e.length > 1e3 && n.push(`The depot has ${e.length} slots, more than ${_}.`), e.forEach((e, r) => {
-		e !== null && n.push(...w(e, `Depot slot ${r}`, t, !1));
+	return e.length > 1e3 && n.push(`The depot has ${e.length} slots, more than ${h}.`), e.forEach((e, r) => {
+		e !== null && n.push(...S(e, `Depot slot ${r}`, t, !1));
 	}), n;
 }
-function w(e, t, n, r) {
+function S(e, t, n, r) {
 	if (typeof e != "object" || !e || Array.isArray(e)) return [`${t} is not a stack.`];
 	let i = e, a = i.kind, o = i.count;
 	if (typeof a != "string" || typeof o != "number" || !Number.isInteger(o) || o < 1) return [`${t} is not a stack of a kind and a whole count of 1 or more.`];
-	let s = [], c = a === A, l = Object.keys(i).filter((e) => !(c && !r ? x : b).includes(e));
+	let s = [], c = a === O, l = Object.keys(i).filter((e) => !(c && !r ? y : v).includes(e));
 	l.length > 0 && s.push(`${t} has ${l.join(", ")}, which a depot stack never has.`);
 	let u = ee(n, a);
 	if (u === void 0 || a.endsWith("-corpse") ? s.push(`${t} is of the kind "${a}", which cannot be kept here.`) : u.houseBound === !0 ? s.push(`${t} is a house-bound "${a}", which a depot never keeps.`) : o > u.stackLimit && s.push(`${t} holds more than the stack limit of ${u.stackLimit} of "${a}".`), r && (a === "backpack" || c) && s.push(`${t} is a container, which a parcel never holds.`), c && !r) {
-		s.push(...j(i, t));
+		s.push(...k(i, t));
 		let e = i.items;
 		if (e !== void 0 && !Array.isArray(e)) s.push(`${t} has items that are not a list.`);
 		else if (e !== void 0) {
-			let r = g({
+			let r = j({
 				kind: a,
 				count: o
 			}, n);
 			e.length > r && s.push(`${t} holds more than ${r} slots.`), e.forEach((e, r) => {
-				e !== null && s.push(...w(e, `${t}, item ${r}`, n, !0));
+				e !== null && s.push(...S(e, `${t}, item ${r}`, n, !0));
 			});
 		}
 	}
 	return s;
 }
-var T = /^(?:\p{L}\p{M}*|[ \u0027’-])*$/u, E = /\p{L}/u;
-function D(e) {
+var C = /^(?:\p{L}\p{M}*|[ \u0027’-])*$/u, w = /\p{L}/u;
+function T(e) {
 	return e.normalize("NFC").trim();
 }
-function O(e) {
-	let t = D(e), n = Array.from(t).length;
-	return n < 2 ? "short" : n > 16 ? "long" : !T.test(t) || !E.test(t) ? "chars" : t.includes("  ") ? "double-space" : null;
+function E(e) {
+	let t = T(e), n = Array.from(t).length;
+	return n < 2 ? "short" : n > 16 ? "long" : !C.test(t) || !w.test(t) ? "chars" : t.includes("  ") ? "double-space" : null;
 }
-function k(e) {
-	return typeof e == "string" && O(e) === null ? D(e) : null;
+function D(e) {
+	return typeof e == "string" && E(e) === null ? T(e) : null;
 }
 // ../../packages/shared/src/parcel.ts
-var A = "parcel";
-function j(e, t) {
-	let n = [], r = e.kind === A, i = e.label;
+var O = "parcel";
+function k(e, t) {
+	let n = [], r = e.kind === O, i = e.label;
 	if (i !== void 0) {
 		let e = typeof i == "object" && i && !Array.isArray(i) ? i : void 0, a = e?.town;
-		r ? e !== void 0 && Object.keys(e).length === 2 && typeof e.name == "string" && k(e.name) === e.name && typeof a == "string" && S.test(a) || n.push(`${t} has a label that is not exactly a good character name and a town id.`) : n.push(`${t} has a label, which only a parcel has.`);
+		r ? e !== void 0 && Object.keys(e).length === 2 && typeof e.name == "string" && D(e.name) === e.name && typeof a == "string" && b.test(a) || n.push(`${t} has a label that is not exactly a good character name and a town id.`) : n.push(`${t} has a label, which only a parcel has.`);
 	}
 	let a = e.stamped;
 	return a === void 0 || r && a === !0 || n.push(`${t} has a stamp that is not true or is not on a parcel.`), n;
+}
+// ../../packages/shared/src/nest.ts
+var A = "chest";
+function j(e, t) {
+	return t.find((t) => t.id === e.kind)?.slots ?? 0;
 }
 d.indexOf("backpack");
 // ../../packages/shared/src/backpack.ts
@@ -982,7 +982,7 @@ function Je(e, t, n) {
 			"area"
 		], [c], r);
 		let l = e.id;
-		Ie(l) ? l === "none" ? r.push(N("map-town-id-reserved", { id: Ee }, c)) : y(l) === null ? i.has(l) ? r.push(N("map-town-id-twice", void 0, c)) : i.add(l) : r.push(N("map-town-id-held", { id: l }, c)) : r.push(N("map-slug", { field: "id" }, c));
+		Ie(l) ? l === "none" ? r.push(N("map-town-id-reserved", { id: Ee }, c)) : _(l) === null ? i.has(l) ? r.push(N("map-town-id-twice", void 0, c)) : i.add(l) : r.push(N("map-town-id-held", { id: l }, c)) : r.push(N("map-slug", { field: "id" }, c));
 		let u = e.name, d = typeof u == "string" ? Array.from(u).length : 0;
 		typeof u != "string" || d < De || d > Oe || u !== u.trim() ? r.push(N("map-town-name", {
 			min: De,
@@ -1027,7 +1027,7 @@ function Ye(e, t, n, r, i) {
 			let { x0: t, y0: a, x1: o, y1: s, level: c = 0, ...l } = F(e) ? e : {};
 			return I(c) && c >= 0 && c < i && I(t) && I(a) && I(o) && I(s) && t >= 0 && a >= 0 && t <= o && a <= s && o < n && s < r && Object.keys(l).length === 0;
 		});
-		return o.add(s), Ie(s) && y(s) !== null ? [N("map-town-id-held", { id: s }, ["markers"])] : d ? [] : [N("map-closed-entry", { index: t })];
+		return o.add(s), Ie(s) && _(s) !== null ? [N("map-town-id-held", { id: s }, ["markers"])] : d ? [] : [N("map-closed-entry", { index: t })];
 	});
 }
 function Xe(e, t, n, r, i) {
@@ -1881,7 +1881,7 @@ function rt(e, t, n, r) {
 		r.push(N("map-loot-list", { max: 25 }, ...t));
 		return;
 	}
-	let i = n?.find((e) => e.id === h)?.slots;
+	let i = n?.find((e) => e.id === A)?.slots;
 	i !== void 0 && e.length > i && r.push(N("map-loot-chest-slots", {
 		count: e.length,
 		slots: i
@@ -3018,7 +3018,7 @@ function Sn(e, t, n) {
 			i.push(`${o}: the stand must be made of whole numbers.`);
 			return;
 		}
-		if (typeof u != "string" || k(u) !== u) {
+		if (typeof u != "string" || D(u) !== u) {
 			i.push(`${o}: the owner must be a character name.`);
 			return;
 		}
@@ -3038,7 +3038,7 @@ function Sn(e, t, n) {
 				return;
 			}
 			let a = ee(t, e.item);
-			C([{
+			x([{
 				kind: e.item,
 				count: e.count
 			}], t).length > 0 || e.item === "gold-coin" ? (i.push(`${r}: "${e.item}" must be a known item that may be set out, in a count of 1 up to its stack limit.`), f = !1) : bn(e.price, a?.value ?? 1, 1e5) || (i.push(`${r}: the price must be whole, from the item's value (${a?.value ?? 1}) to ${vn}.`), f = !1);
@@ -4782,7 +4782,7 @@ var Ii = Y(1, _i), Z = Y(0, vi), Li = Y(0, 54), Ri = Y(0, 49), Q = Ei(64), zi = 
 		x: Z,
 		y: Z,
 		level: Ui,
-		page: Y(0, _ - 1),
+		page: Y(0, h - 1),
 		town: Bi
 	}
 }), Gi = Ni(Wi), Ki = Fi("side", {
@@ -4819,7 +4819,7 @@ var Ii = Y(1, _i), Z = Y(0, vi), Li = Y(0, 54), Ri = Y(0, 49), Q = Ei(64), zi = 
 	quickLoot: { ref: Gi },
 	close: { ref: Gi },
 	page: {
-		page: Y(0, _ - 1),
+		page: Y(0, h - 1),
 		ref: Gi
 	},
 	put: {
