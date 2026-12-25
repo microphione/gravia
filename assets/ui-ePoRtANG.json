@@ -877,6 +877,10 @@
       "en": "The map was updated. Reloading in 5 s.",
       "text": "Mapa została zaktualizowana. Strona odświeży się za 5 s."
     },
+    "note.not-invited": {
+      "en": "You are not invited here.",
+      "text": "Nie masz tu zaproszenia."
+    },
     "note.outfit-worn": {
       "en": "Wearing {name}.",
       "text": "Nosisz strój: {name}."
