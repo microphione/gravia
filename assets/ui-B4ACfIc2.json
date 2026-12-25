@@ -913,6 +913,10 @@
       "en": "Too heavy.",
       "text": "Za ciężkie."
     },
+    "note.shove-held": {
+      "en": "Not yours yet.",
+      "text": "Jeszcze nie twoje."
+    },
     "note.shove-mana": {
       "en": "Not enough mana.",
       "text": "Za mało many."
