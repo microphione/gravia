@@ -2949,8 +2949,9 @@ function gn(e, t, n, r, i) {
 		"name",
 		"description",
 		"condition",
-		"outfit"
-	], o, i), fn(a) ? n.has(a) ? i.push(`${o}: the id is used more than once.`) : n.add(a) : i.push(`${o}: the id must be a non-empty string of lower case letters, digits and hyphens.`), pn(e.name) || i.push(`${o}: "name" must be a non-empty string.`), pn(e.description) || i.push(`${o}: "description" must be a non-empty string.`), mn(e.condition, o, i);
+		"outfit",
+		"retired"
+	], o, i), e.retired !== void 0 && e.retired !== !0 && i.push(`${o}: "retired" must be true or absent.`), fn(a) ? n.has(a) ? i.push(`${o}: the id is used more than once.`) : n.add(a) : i.push(`${o}: the id must be a non-empty string of lower case letters, digits and hyphens.`), pn(e.name) || i.push(`${o}: "name" must be a non-empty string.`), pn(e.description) || i.push(`${o}: "description" must be a non-empty string.`), mn(e.condition, o, i);
 	let s = e.outfit;
 	typeof s != "string" || !r.has(s) ? i.push(`${o}: "outfit" must be the id of an outfit of the file.`) : s === "default" && i.push(`${o}: "outfit" must not be "${sn}", which needs no achievement.`);
 }
@@ -3969,6 +3970,7 @@ function ci(e, t, n, r) {
 	ai(e, ["format", "tasks"], "The daily file", i), e.format !== 1 && i.push("The daily file must have format 1.");
 	let a = e.tasks;
 	if (!Array.isArray(a) || a.length === 0) return i.push("The daily file must have a non-empty \"tasks\" list."), i;
+	a.every((e) => ri(e) && e.retired === !0) && i.push("The daily file must keep at least one task that is not retired.");
 	let o = [];
 	return a.forEach((e, a) => {
 		let s = `Daily task ${a}`;
@@ -3983,8 +3985,9 @@ function ci(e, t, n, r) {
 			"monster",
 			"item",
 			"count",
-			"reward"
-		], s, i);
+			"reward",
+			"retired"
+		], s, i), e.retired !== void 0 && e.retired !== !0 && i.push(`${s}: "retired" must be true or absent.`);
 		let c = e.id;
 		typeof c != "string" || !ni.test(c) ? i.push(`${s}: "id" must be a non-empty string of lower case letters, digits and hyphens.`) : o.includes(c) ? i.push(`${s}: the id "${c}" is used more than once.`) : o.push(c), (typeof e.text != "string" || e.text.length === 0) && i.push(`${s}: "text" must be a non-empty string.`), oi(e, "count", 1, 100, s, i);
 		let l = e.kind;
