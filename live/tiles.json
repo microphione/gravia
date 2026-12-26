@@ -400,6 +400,9 @@
     { "id": 411, "name": "great-fire", "image": "flame-high", "layer": 1, "blocks": false, "glow": 3, "flat": true, "fire": "high" },
     { "id": 412, "name": "burned-house-door-h-barred", "image": "burned-house-door-h-barred", "layer": 1, "blocks": true, "barred": true },
     { "id": 413, "name": "window-barred-h", "image": "house-window-h-closed", "layer": 1, "blocks": true, "opens": "window", "openImage": "house-window-h-closed", "barred": true },
-    { "id": 414, "name": "window-barred-v", "image": "house-window-v-closed", "layer": 1, "blocks": true, "opens": "window", "openImage": "house-window-v-closed", "barred": true }
+    { "id": 414, "name": "window-barred-v", "image": "house-window-v-closed", "layer": 1, "blocks": true, "opens": "window", "openImage": "house-window-v-closed", "barred": true },
+    { "id": 415, "name": "well-draw", "image": "well-right", "layer": 1, "blocks": true, "container": true, "quest": true },
+    { "id": 416, "name": "hay-bale-search", "image": "hay-bale", "layer": 1, "blocks": true, "container": true, "quest": true },
+    { "id": 417, "name": "feast-table-pie", "image": "feast-table", "layer": 1, "blocks": true, "container": true, "raises": 1, "quest": true }
   ]
 }

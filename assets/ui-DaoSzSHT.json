@@ -201,6 +201,10 @@
       "en": "Close",
       "text": "Zamknij"
     },
+    "choice.draw-water": {
+      "en": "Draw water",
+      "text": "Nabierz wody"
+    },
     "choice.drink": {
       "en": "Drink",
       "text": "Pij"
@@ -257,6 +261,10 @@
       "en": "Rotate",
       "text": "Obróć"
     },
+    "choice.search-hay": {
+      "en": "Search the hay",
+      "text": "Przeszukaj siano"
+    },
     "choice.sew": {
       "en": "Sew",
       "text": "Szyj"
@@ -280,6 +288,10 @@
     "choice.stall": {
       "en": "Stall",
       "text": "Stragan"
+    },
+    "choice.take-pie": {
+      "en": "Take the pie",
+      "text": "Weź placek"
     },
     "choice.talk": {
       "en": "Talk",
@@ -2573,6 +2585,58 @@
       "en": "Building",
       "text": "Budowanie"
     },
+    "ui.hud.held-attack": {
+      "en": "{name}: attack",
+      "text": "{name}: atakuj"
+    },
+    "ui.hud.held-drink": {
+      "en": "{name}: drink",
+      "text": "{name}: wypij"
+    },
+    "ui.hud.held-eat": {
+      "en": "{name}: eat",
+      "text": "{name}: zjedz"
+    },
+    "ui.hud.held-heal": {
+      "en": "{name}: heal yourself",
+      "text": "{name}: ulecz się"
+    },
+    "ui.hud.held-light": {
+      "en": "{name}: gives light; you hit with your fist",
+      "text": "{name}: świeci; uderzasz pięścią"
+    },
+    "ui.hud.held-open": {
+      "en": "{name}: open",
+      "text": "{name}: otwórz"
+    },
+    "ui.hud.held-tame": {
+      "en": "{name}: tame an animal",
+      "text": "{name}: oswój zwierzę"
+    },
+    "ui.hud.lesson-button": {
+      "en": "The big button uses it:",
+      "text": "Duży przycisk jej używa:"
+    },
+    "ui.hud.lesson-drink": {
+      "en": "drink",
+      "text": "wypijasz"
+    },
+    "ui.hud.lesson-eat": {
+      "en": "eat",
+      "text": "zjadasz"
+    },
+    "ui.hud.lesson-key": {
+      "en": "F uses it:",
+      "text": "Klawisz F jej używa:"
+    },
+    "ui.hud.lesson-strike": {
+      "en": "strike",
+      "text": "bijesz"
+    },
+    "ui.hud.lesson-title": {
+      "en": "The lit slot is the item in your hand.",
+      "text": "Podświetlone pole to rzecz w Twojej ręce."
+    },
     "ui.hud.moving": {
       "en": "Moving",
       "text": "Przenosisz"
@@ -2580,58 +2644,6 @@
     "ui.hud.moving-thing": {
       "en": "Moving {name}",
       "text": "Przenosisz: {name}"
-    },
-    "ui.hud.held-attack": {
-      "en": "{name}: attack",
-      "text": "{name}: atakuj"
-    },
-    "ui.hud.held-eat": {
-      "en": "{name}: eat",
-      "text": "{name}: zjedz"
-    },
-    "ui.hud.held-drink": {
-      "en": "{name}: drink",
-      "text": "{name}: wypij"
-    },
-    "ui.hud.held-light": {
-      "en": "{name}: gives light; you hit with your fist",
-      "text": "{name}: świeci; uderzasz pięścią"
-    },
-    "ui.hud.held-tame": {
-      "en": "{name}: tame an animal",
-      "text": "{name}: oswój zwierzę"
-    },
-    "ui.hud.held-heal": {
-      "en": "{name}: heal yourself",
-      "text": "{name}: ulecz się"
-    },
-    "ui.hud.held-open": {
-      "en": "{name}: open",
-      "text": "{name}: otwórz"
-    },
-    "ui.hud.lesson-title": {
-      "en": "The lit slot is the item in your hand.",
-      "text": "Podświetlone pole to rzecz w Twojej ręce."
-    },
-    "ui.hud.lesson-key": {
-      "en": "F uses it:",
-      "text": "Klawisz F jej używa:"
-    },
-    "ui.hud.lesson-button": {
-      "en": "The big button uses it:",
-      "text": "Duży przycisk jej używa:"
-    },
-    "ui.hud.lesson-strike": {
-      "en": "strike",
-      "text": "bijesz"
-    },
-    "ui.hud.lesson-eat": {
-      "en": "eat",
-      "text": "zjadasz"
-    },
-    "ui.hud.lesson-drink": {
-      "en": "drink",
-      "text": "wypijasz"
     },
     "ui.hud.quests": {
       "en": "Quests",

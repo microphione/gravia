@@ -5649,6 +5649,34 @@
       "en": "I will let you sleep.",
       "text": "Śpij dalej."
     },
+    "npc.guest-otto.choice.done-bye.text": {
+      "en": "Rest well.",
+      "text": "Odpoczywaj."
+    },
+    "npc.guest-otto.choice.done-filler-ask.reply": {
+      "en": "Soon. The ground and I have not finished talking.",
+      "text": "Niedługo. Jeszcze nie skończyliśmy rozmowy z trawą."
+    },
+    "npc.guest-otto.choice.done-filler-ask.text": {
+      "en": "Will you get up now?",
+      "text": "Wstaniesz teraz?"
+    },
+    "npc.guest-otto.choice.done-filler-cheeky.reply": {
+      "en": "Grand indeed. Only the bed is missing.",
+      "text": "Pełna gala. Brakuje tylko łóżka."
+    },
+    "npc.guest-otto.choice.done-filler-cheeky.text": {
+      "en": "Breakfast in bed. Very grand.",
+      "text": "Śniadanie do łóżka. Pańskie życie."
+    },
+    "npc.guest-otto.choice.done-filler-yes.reply": {
+      "en": "Mmm. If anybody asks, I was never asleep.",
+      "text": "Mmm. Jakby kto pytał, wcale nie spałem."
+    },
+    "npc.guest-otto.choice.done-filler-yes.text": {
+      "en": "Enjoy it, Otto.",
+      "text": "Smacznego, Otto."
+    },
     "npc.guest-otto.choice.first-filler-ask.reply": {
       "en": "Mmm... play it slower, fiddler... zzz.",
       "text": "Mmm... wolniej graj, grajku... chrrr."
@@ -5673,6 +5701,58 @@
       "en": "Sleep it off, Otto.",
       "text": "Wyśpij się, Otto."
     },
+    "npc.guest-otto.choice.give.text": {
+      "en": "Otto, here is your pie.",
+      "text": "Otto, oto twój placek."
+    },
+    "npc.guest-otto.choice.help.text": {
+      "en": "Otto, wake up. I will get you something.",
+      "text": "Otto, pobudka. Przyniosę ci coś."
+    },
+    "npc.guest-otto.choice.job-bye.text": {
+      "en": "Sleep on, then.",
+      "text": "To śpij dalej."
+    },
+    "npc.guest-otto.choice.job-filler-ask.reply": {
+      "en": "Zzz... corner of the square... south and east... zzz.",
+      "text": "Chrrr... róg placu... na południowym wschodzie... chrrr."
+    },
+    "npc.guest-otto.choice.job-filler-ask.text": {
+      "en": "Which table, Otto?",
+      "text": "Na którym stole, Otto?"
+    },
+    "npc.guest-otto.choice.job-filler-cheeky.reply": {
+      "en": "Mmm... best time for it... zzz.",
+      "text": "Mmm... to najlepsza pora... chrrr."
+    },
+    "npc.guest-otto.choice.job-filler-cheeky.text": {
+      "en": "Are you hungry even in your sleep?",
+      "text": "Głodny nawet przez sen?"
+    },
+    "npc.guest-otto.choice.take.text": {
+      "en": "I will fetch you that pie.",
+      "text": "Przyniosę ci ten placek."
+    },
+    "npc.guest-otto.choice.wait-bye.text": {
+      "en": "Back soon.",
+      "text": "Zaraz wracam."
+    },
+    "npc.guest-otto.choice.wait-filler-ask.reply": {
+      "en": "No... yes... pie first... zzz.",
+      "text": "Nie... tak... najpierw placek... chrrr."
+    },
+    "npc.guest-otto.choice.wait-filler-ask.text": {
+      "en": "Still asleep, Otto?",
+      "text": "Dalej śpisz, Otto?"
+    },
+    "npc.guest-otto.choice.wait-filler-cheeky.reply": {
+      "en": "Zzz... you would not dare...",
+      "text": "Chrrr... ani mi się waż..."
+    },
+    "npc.guest-otto.choice.wait-filler-cheeky.text": {
+      "en": "Shall I eat it for you?",
+      "text": "Może zjem go za ciebie?"
+    },
     "npc.guest-otto.line": {
       "en": "Zzz... one more dance... no, the cow goes first... zzz.",
       "text": "Chrrr... jeszcze jeden taniec... nie, najpierw krowa... chrrr."
@@ -5681,9 +5761,49 @@
       "en": "Otto",
       "text": "Otto"
     },
+    "npc.guest-otto.node.done.line": {
+      "en": "Mmm! Pie! I am awake. Well, this end of me is. You have a heart of gold.",
+      "text": "Mmm! Placek! Nie śpię. No, przynajmniej ten koniec mnie. Złote masz serce."
+    },
+    "npc.guest-otto.node.job.line": {
+      "en": "Mmm... hungry... pie... there was pie... on the table by the square... zzz.",
+      "text": "Mmm... głodny... placek... był placek... na stole przy placu... chrrr."
+    },
+    "npc.guest-otto.node.wait.line": {
+      "en": "Zzz... pie... square... table... hurry... zzz.",
+      "text": "Chrrr... placek... plac... stół... szybko... chrrr."
+    },
     "npc.guest-rolf.choice.bye.text": {
       "en": "Rest your fingers.",
       "text": "Daj palcom odpocząć."
+    },
+    "npc.guest-rolf.choice.done-bye.text": {
+      "en": "Play something soft.",
+      "text": "Zagraj coś cichego."
+    },
+    "npc.guest-rolf.choice.done-filler-ask.reply": {
+      "en": "The groom's, for one dance. He has not asked for it since.",
+      "text": "Pana młodego, przez jeden taniec. Od tamtej pory o niego nie pytał."
+    },
+    "npc.guest-rolf.choice.done-filler-ask.text": {
+      "en": "Whose hat was it?",
+      "text": "Czyj to kapelusz?"
+    },
+    "npc.guest-rolf.choice.done-filler-cheeky.reply": {
+      "en": "No. The barn has suffered enough.",
+      "text": "Nie. Stodoła swoje już wycierpiała."
+    },
+    "npc.guest-rolf.choice.done-filler-cheeky.text": {
+      "en": "Do dancing lessons come with it?",
+      "text": "A lekcje tańca w zestawie?"
+    },
+    "npc.guest-rolf.choice.done-filler-yes.reply": {
+      "en": "Tilt it a little. That is how a wedding is worn.",
+      "text": "Lekko na bakier. Tak się nosi wesele."
+    },
+    "npc.guest-rolf.choice.done-filler-yes.text": {
+      "en": "I will wear it with pride.",
+      "text": "Będę go nosić z dumą."
     },
     "npc.guest-rolf.choice.first-filler-ask.reply": {
       "en": "Three broken benches and one broken string. I remember none better.",
@@ -5709,6 +5829,58 @@
       "en": "You played beautifully.",
       "text": "Pięknie grałeś."
     },
+    "npc.guest-rolf.choice.give.text": {
+      "en": "I found your bow.",
+      "text": "Mam twój smyczek."
+    },
+    "npc.guest-rolf.choice.help.text": {
+      "en": "You look like you lost something.",
+      "text": "Wygląda na to, że coś ci zginęło."
+    },
+    "npc.guest-rolf.choice.job-bye.text": {
+      "en": "Do not fret, Rolf.",
+      "text": "Nie martw się, Rolfie."
+    },
+    "npc.guest-rolf.choice.job-filler-ask.reply": {
+      "en": "Two bales west of the cottage. Try the northern one.",
+      "text": "Dwie kostki leżą na zachód od chaty. Zajrzyj do tej północnej."
+    },
+    "npc.guest-rolf.choice.job-filler-ask.text": {
+      "en": "Which hay is it?",
+      "text": "W którym to sianie?"
+    },
+    "npc.guest-rolf.choice.job-filler-cheeky.reply": {
+      "en": "I tried. They threw a boot.",
+      "text": "Próbowałem. Poleciał but."
+    },
+    "npc.guest-rolf.choice.job-filler-cheeky.text": {
+      "en": "Can a fiddler not just hum?",
+      "text": "A nie da się po prostu nucić?"
+    },
+    "npc.guest-rolf.choice.take.text": {
+      "en": "I will search the hay.",
+      "text": "Przeszukam siano."
+    },
+    "npc.guest-rolf.choice.wait-bye.text": {
+      "en": "Back soon.",
+      "text": "Zaraz wracam."
+    },
+    "npc.guest-rolf.choice.wait-filler-ask.reply": {
+      "en": "I can pluck. Nobody dances to plucking.",
+      "text": "Mogę szarpać struny. Do tego nikt nie tańczy."
+    },
+    "npc.guest-rolf.choice.wait-filler-ask.text": {
+      "en": "Can you not play without it?",
+      "text": "Bez smyczka nie zagrasz?"
+    },
+    "npc.guest-rolf.choice.wait-filler-cheeky.reply": {
+      "en": "I checked. Twice. And the other ear.",
+      "text": "Sprawdziłem. Dwa razy. I za drugim też."
+    },
+    "npc.guest-rolf.choice.wait-filler-cheeky.text": {
+      "en": "Is it not behind your ear?",
+      "text": "A nie masz go za uchem?"
+    },
     "npc.guest-rolf.line": {
       "en": "We played until dawn. I stopped, but my fingers have not noticed.",
       "text": "Graliśmy do świtu. Ja przestałem, ale palce jeszcze o tym nie wiedzą."
@@ -5717,9 +5889,49 @@
       "en": "Rolf",
       "text": "Rolf"
     },
+    "npc.guest-rolf.node.done.line": {
+      "en": "My bow! And the hat on my drum has waited long enough for a head. It is yours.",
+      "text": "Mój smyczek! A kapelusz z mojego bębna dość się naczekał na głowę. Jest twój."
+    },
+    "npc.guest-rolf.node.job.line": {
+      "en": "My bow. I went out for air, sat in the hay by the cottage north of here, and came back without it.",
+      "text": "Smyczek. Wyszedłem się przewietrzyć, siadłem w sianie przy chacie na północ stąd i wróciłem bez niego."
+    },
+    "npc.guest-rolf.node.wait.line": {
+      "en": "North of here, west of the cottage, in the hay. A bow hides well, but not that well.",
+      "text": "Na północ stąd, na zachód od chaty, w sianie. Smyczek umie się schować, ale nie aż tak."
+    },
     "npc.guest-tilda.choice.bye.text": {
       "en": "I will leave you in peace.",
       "text": "Zostawiam cię w spokoju."
+    },
+    "npc.guest-tilda.choice.done-bye.text": {
+      "en": "Rest your head.",
+      "text": "Daj głowie odpocząć."
+    },
+    "npc.guest-tilda.choice.done-filler-ask.reply": {
+      "en": "Much. I can nearly bear the birds.",
+      "text": "Dużo. Prawie znoszę już ptaki."
+    },
+    "npc.guest-tilda.choice.done-filler-ask.text": {
+      "en": "Better now?",
+      "text": "Już lepiej?"
+    },
+    "npc.guest-tilda.choice.done-filler-cheeky.reply": {
+      "en": "Say dance once more and I faint.",
+      "text": "Powiedz jeszcze raz „taniec”, a zemdleję."
+    },
+    "npc.guest-tilda.choice.done-filler-cheeky.text": {
+      "en": "Ready to dance again?",
+      "text": "Gotowa na kolejny taniec?"
+    },
+    "npc.guest-tilda.choice.done-filler-yes.reply": {
+      "en": "Slowly is the only way I have left.",
+      "text": "Inaczej już nie umiem."
+    },
+    "npc.guest-tilda.choice.done-filler-yes.text": {
+      "en": "Drink it slowly.",
+      "text": "Pij powoli."
     },
     "npc.guest-tilda.choice.first-filler-ask.reply": {
       "en": "The whole village is. Look into the barn by the south lane, if you can stand the smell.",
@@ -5745,6 +5957,58 @@
       "en": "My head is splitting too.",
       "text": "Mnie też pęka głowa."
     },
+    "npc.guest-tilda.choice.give.text": {
+      "en": "Here is your water.",
+      "text": "Oto twoja woda."
+    },
+    "npc.guest-tilda.choice.help.text": {
+      "en": "Let me help you with that head.",
+      "text": "Poradzę coś na tę głowę."
+    },
+    "npc.guest-tilda.choice.job-bye.text": {
+      "en": "Stay still, Tilda.",
+      "text": "Nie ruszaj się, Tildo."
+    },
+    "npc.guest-tilda.choice.job-filler-ask.reply": {
+      "en": "The bucket is on the right side. Lift it out, full.",
+      "text": "Wiadro jest z prawej strony studni. Wystarczy je wyjąć, pełne."
+    },
+    "npc.guest-tilda.choice.job-filler-ask.text": {
+      "en": "How do I draw it?",
+      "text": "Jak ją nabrać?"
+    },
+    "npc.guest-tilda.choice.job-filler-cheeky.reply": {
+      "en": "Do not be clever at me. Clever is loud.",
+      "text": "Nie mądrz się. Mądrzenie się jest głośne."
+    },
+    "npc.guest-tilda.choice.job-filler-cheeky.text": {
+      "en": "A whole well, and you are thirsty.",
+      "text": "Cała studnia obok, a tobie sucho."
+    },
+    "npc.guest-tilda.choice.take.text": {
+      "en": "I will draw you some water.",
+      "text": "Nabiorę ci wody."
+    },
+    "npc.guest-tilda.choice.wait-bye.text": {
+      "en": "Back soon.",
+      "text": "Zaraz wracam."
+    },
+    "npc.guest-tilda.choice.wait-filler-ask.reply": {
+      "en": "Still on. Sadly.",
+      "text": "Nadal na miejscu. Niestety."
+    },
+    "npc.guest-tilda.choice.wait-filler-ask.text": {
+      "en": "How is your head?",
+      "text": "Jak tam głowa?"
+    },
+    "npc.guest-tilda.choice.wait-filler-cheeky.reply": {
+      "en": "Do, and I drop you after it.",
+      "text": "Chlupnij, a polecisz za nim."
+    },
+    "npc.guest-tilda.choice.wait-filler-cheeky.text": {
+      "en": "Shall I drop the bucket, loudly?",
+      "text": "Chlupnąć wiadrem z całej siły?"
+    },
     "npc.guest-tilda.line": {
       "en": "Shh. Not so loud. Even the well is spinning.",
       "text": "Ciii. Nie tak głośno. Nawet studnia się kręci."
@@ -5752,6 +6016,18 @@
     "npc.guest-tilda.name": {
       "en": "Tilda",
       "text": "Tilda"
+    },
+    "npc.guest-tilda.node.done.line": {
+      "en": "Cold water. The well has stopped spinning. You are my favourite now.",
+      "text": "Zimna woda. Studnia przestała się kręcić. Od dziś lubię cię najbardziej."
+    },
+    "npc.guest-tilda.node.job.line": {
+      "en": "Water. Cold, from the well. It is right behind me, but the ground will not hold still.",
+      "text": "Wody. Zimnej, ze studni. Jest tuż za mną, ale ziemia nie chce stać w miejscu."
+    },
+    "npc.guest-tilda.node.wait.line": {
+      "en": "My water is still in the well. The right side of it, and gently.",
+      "text": "Moja woda dalej siedzi w studni. Z prawej strony, i po cichu."
     },
     "npc.handyman.choice.bye.text": {
       "en": "Not now.",

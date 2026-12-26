@@ -2840,6 +2840,27 @@ var e = {
 						x: 301,
 						y: 15,
 						id: 404
+					},
+					{
+						level: 8,
+						layer: 1,
+						x: 306,
+						y: 25,
+						id: 101
+					},
+					{
+						level: 8,
+						layer: 1,
+						x: 299,
+						y: 32,
+						id: 369
+					},
+					{
+						level: 8,
+						layer: 1,
+						x: 313,
+						y: 27,
+						id: 394
 					}
 				]
 			},
@@ -3929,6 +3950,27 @@ var e = {
 						x: 301,
 						y: 15,
 						id: 404
+					},
+					{
+						level: 8,
+						layer: 1,
+						x: 306,
+						y: 25,
+						id: 101
+					},
+					{
+						level: 8,
+						layer: 1,
+						x: 299,
+						y: 32,
+						id: 369
+					},
+					{
+						level: 8,
+						layer: 1,
+						x: 313,
+						y: 27,
+						id: 394
 					}
 				]
 			},
@@ -5025,6 +5067,27 @@ var e = {
 						x: 301,
 						y: 15,
 						id: 404
+					},
+					{
+						level: 8,
+						layer: 1,
+						x: 306,
+						y: 25,
+						id: 101
+					},
+					{
+						level: 8,
+						layer: 1,
+						x: 299,
+						y: 32,
+						id: 369
+					},
+					{
+						level: 8,
+						layer: 1,
+						x: 313,
+						y: 27,
+						id: 394
 					}
 				]
 			},
@@ -6147,6 +6210,27 @@ var e = {
 						x: 301,
 						y: 15,
 						id: 404
+					},
+					{
+						level: 8,
+						layer: 1,
+						x: 306,
+						y: 25,
+						id: 101
+					},
+					{
+						level: 8,
+						layer: 1,
+						x: 299,
+						y: 32,
+						id: 369
+					},
+					{
+						level: 8,
+						layer: 1,
+						x: 313,
+						y: 27,
+						id: 394
 					}
 				]
 			}
@@ -6209,6 +6293,11 @@ var e = {
 						y: 57,
 						level: 8
 					}
+				],
+				quests: [
+					"ottos-pie",
+					"tildas-water",
+					"rolfs-bow"
 				]
 			},
 			{

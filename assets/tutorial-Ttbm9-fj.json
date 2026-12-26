@@ -261,7 +261,10 @@
       { "level": 8, "layer": 3, "x": 321, "y": 27, "id": 403 },
       { "level": 8, "layer": 3, "x": 318, "y": 26, "id": 403 },
       { "level": 8, "layer": 3, "x": 306, "y": 30, "id": 403 },
-      { "level": 8, "layer": 3, "x": 301, "y": 15, "id": 404 }
+      { "level": 8, "layer": 3, "x": 301, "y": 15, "id": 404 },
+      { "level": 8, "layer": 1, "x": 306, "y": 25, "id": 101 },
+      { "level": 8, "layer": 1, "x": 299, "y": 32, "id": 369 },
+      { "level": 8, "layer": 1, "x": 313, "y": 27, "id": 394 }
     ] },
     { "id": "dad-down", "steps": ["witness-dad"], "night": true, "strike": { "x": 299, "y": 15, "level": 8 }, "burn": [{ "x0": 294, "y0": 8, "x1": 333, "y1": 47, "level": 8 }, { "x0": 294, "y0": 8, "x1": 333, "y1": 47, "level": 9 }], "writes": [
       { "level": 8, "layer": 1, "x": 302, "y": 19, "id": 412 },
@@ -415,7 +418,10 @@
       { "level": 8, "layer": 3, "x": 318, "y": 26, "id": 403 },
       { "level": 8, "layer": 3, "x": 306, "y": 30, "id": 403 },
       { "level": 8, "layer": 1, "x": 299, "y": 15, "id": 399 },
-      { "level": 8, "layer": 3, "x": 301, "y": 15, "id": 404 }
+      { "level": 8, "layer": 3, "x": 301, "y": 15, "id": 404 },
+      { "level": 8, "layer": 1, "x": 306, "y": 25, "id": 101 },
+      { "level": 8, "layer": 1, "x": 299, "y": 32, "id": 369 },
+      { "level": 8, "layer": 1, "x": 313, "y": 27, "id": 394 }
     ] },
     { "id": "both-down", "steps": ["witness-mum"], "night": true, "strike": { "x": 299, "y": 16, "level": 8 }, "burn": [{ "x0": 294, "y0": 8, "x1": 333, "y1": 47, "level": 8 }, { "x0": 294, "y0": 8, "x1": 333, "y1": 47, "level": 9 }], "writes": [
       { "level": 8, "layer": 1, "x": 302, "y": 19, "id": 412 },
@@ -570,7 +576,10 @@
       { "level": 8, "layer": 3, "x": 306, "y": 30, "id": 403 },
       { "level": 8, "layer": 1, "x": 299, "y": 15, "id": 399 },
       { "level": 8, "layer": 1, "x": 299, "y": 16, "id": 398 },
-      { "level": 8, "layer": 3, "x": 301, "y": 15, "id": 404 }
+      { "level": 8, "layer": 3, "x": 301, "y": 15, "id": 404 },
+      { "level": 8, "layer": 1, "x": 306, "y": 25, "id": 101 },
+      { "level": 8, "layer": 1, "x": 299, "y": 32, "id": 369 },
+      { "level": 8, "layer": 1, "x": 313, "y": 27, "id": 394 }
     ] },
     { "id": "after", "steps": ["keepsake", "ambush-sneak", "ambush-walk", "ambush-aim", "ambush-strike", "escape", "ferryman", "boat", "leave"], "night": true, "burn": [{ "x0": 294, "y0": 8, "x1": 333, "y1": 47, "level": 8 }, { "x0": 294, "y0": 8, "x1": 333, "y1": 47, "level": 9 }], "writes": [
       { "level": 8, "layer": 1, "x": 302, "y": 19, "id": 412 },
@@ -728,11 +737,14 @@
       { "level": 8, "layer": 3, "x": 298, "y": 17, "id": 403 },
       { "level": 8, "layer": 1, "x": 299, "y": 15, "id": 399 },
       { "level": 8, "layer": 1, "x": 299, "y": 16, "id": 398 },
-      { "level": 8, "layer": 3, "x": 301, "y": 15, "id": 404 }
+      { "level": 8, "layer": 3, "x": 301, "y": 15, "id": 404 },
+      { "level": 8, "layer": 1, "x": 306, "y": 25, "id": 101 },
+      { "level": 8, "layer": 1, "x": 299, "y": 32, "id": 369 },
+      { "level": 8, "layer": 1, "x": 313, "y": 27, "id": 394 }
     ] }
   ],
   "cast": [
-    { "steps": ["wake", "trousers", "dress", "equip", "dress-all", "downstairs", "eat", "eat-sit", "eat-look", "ask-mum", "knife-tile", "knife", "smith-walk", "smith", "mum-walk", "back-to-mum", "dad-walk", "dad", "to-store", "pitchfork", "rats", "hay", "nap"], "npcs": [520, 521, 522, 524, 525, 526, 527, 528, 529, 530, 539, 540, 541], "homes": [{ "x": 306, "y": 56, "level": 8 }, { "x": 306, "y": 58, "level": 8 }, { "x": 307, "y": 57, "level": 8 }] },
+    { "steps": ["wake", "trousers", "dress", "equip", "dress-all", "downstairs", "eat", "eat-sit", "eat-look", "ask-mum", "knife-tile", "knife", "smith-walk", "smith", "mum-walk", "back-to-mum", "dad-walk", "dad", "to-store", "pitchfork", "rats", "hay", "nap"], "npcs": [520, 521, 522, 524, 525, 526, 527, 528, 529, 530, 539, 540, 541], "homes": [{ "x": 306, "y": 56, "level": 8 }, { "x": 306, "y": 58, "level": 8 }, { "x": 307, "y": 57, "level": 8 }], "quests": ["ottos-pie", "tildas-water", "rolfs-bow"] },
     { "steps": ["night-wake", "warning", "night-home", "witness", "witness-dad", "witness-mum", "keepsake", "ambush-sneak", "ambush-walk", "ambush-aim", "ambush-strike", "escape", "ferryman"], "npcs": [531] },
     { "steps": ["leave"], "npcs": [532] },
     { "steps": ["night-wake", "warning", "night-home", "witness", "witness-dad", "witness-mum", "keepsake", "ambush-sneak", "ambush-walk", "ambush-aim", "ambush-strike", "escape", "ferryman", "boat", "leave"], "npcs": [533, 534, 535], "homes": [{ "x": 310, "y": 31, "level": 8 }, { "x": 307, "y": 26, "level": 8 }, { "x": 317, "y": 20, "level": 8 }, { "x": 306, "y": 23, "level": 8 }, { "x": 315, "y": 28, "level": 8 }] },

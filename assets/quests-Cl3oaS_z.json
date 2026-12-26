@@ -73,6 +73,10 @@
       "en": "Mum's kitchen knife",
       "text": "Nóż kuchenny mamy"
     },
+    "quest.ottos-pie.name": {
+      "en": "Pie for Otto",
+      "text": "Placek dla Ottona"
+    },
     "quest.rat-tails.name": {
       "en": "Rat tails",
       "text": "Szczurze ogony"
@@ -80,6 +84,10 @@
     "quest.reeve-ledger.name": {
       "en": "The reeve ledger",
       "text": "Księga wójta"
+    },
+    "quest.rolfs-bow.name": {
+      "en": "Rolf's lost bow",
+      "text": "Zgubiony smyczek Rolfa"
     },
     "quest.silk-for-the-loom.name": {
       "en": "Silk for the loom",
@@ -112,6 +120,10 @@
     "quest.the-maze.name": {
       "en": "The maze",
       "text": "Labirynt"
+    },
+    "quest.tildas-water.name": {
+      "en": "Water for Tilda",
+      "text": "Woda dla Tildy"
     },
     "quest.torn-chart.name": {
       "en": "The torn chart",

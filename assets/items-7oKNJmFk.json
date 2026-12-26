@@ -5,10 +5,6 @@
       "en": "Abbey psalter",
       "text": "Psałterz z opactwa"
     },
-    "item.abbey-psalter.name#one": {
-      "en": "Abbey psalter",
-      "text": "psałterz z opactwa"
-    },
     "item.abbey-psalter.name#few": {
       "en": "Abbey psalter",
       "text": "psałterze z opactwa"
@@ -17,13 +13,13 @@
       "en": "Abbey psalter",
       "text": "psałterzy z opactwa"
     },
+    "item.abbey-psalter.name#one": {
+      "en": "Abbey psalter",
+      "text": "psałterz z opactwa"
+    },
     "item.adder-skin.name": {
       "en": "Adder skin",
       "text": "Żmijowa skóra"
-    },
-    "item.adder-skin.name#one": {
-      "en": "Adder skin",
-      "text": "żmijową skórę"
     },
     "item.adder-skin.name#few": {
       "en": "Adder skin",
@@ -32,6 +28,10 @@
     "item.adder-skin.name#many": {
       "en": "Adder skin",
       "text": "żmijowych skór"
+    },
+    "item.adder-skin.name#one": {
+      "en": "Adder skin",
+      "text": "żmijową skórę"
     },
     "item.apple.name": {
       "en": "Apple",
@@ -53,10 +53,6 @@
       "en": "Bear claw",
       "text": "Niedźwiedzi pazur"
     },
-    "item.bear-claw.name#one": {
-      "en": "Bear claw",
-      "text": "niedźwiedzi pazur"
-    },
     "item.bear-claw.name#few": {
       "en": "Bear claw",
       "text": "niedźwiedzie pazury"
@@ -64,6 +60,10 @@
     "item.bear-claw.name#many": {
       "en": "Bear claw",
       "text": "niedźwiedzich pazurów"
+    },
+    "item.bear-claw.name#one": {
+      "en": "Bear claw",
+      "text": "niedźwiedzi pazur"
     },
     "item.bear-hide.name": {
       "en": "Bear hide",
@@ -77,10 +77,6 @@
       "en": "Bearward's horn",
       "text": "Róg niedźwiednika"
     },
-    "item.bearwards-horn.name#one": {
-      "en": "Bearward's horn",
-      "text": "róg niedźwiednika"
-    },
     "item.bearwards-horn.name#few": {
       "en": "Bearward's horn",
       "text": "rogi niedźwiednika"
@@ -88,6 +84,10 @@
     "item.bearwards-horn.name#many": {
       "en": "Bearward's horn",
       "text": "rogów niedźwiednika"
+    },
+    "item.bearwards-horn.name#one": {
+      "en": "Bearward's horn",
+      "text": "róg niedźwiednika"
     },
     "item.bed.name": {
       "en": "Bed",
@@ -105,10 +105,6 @@
       "en": "Boar tusk",
       "text": "Kieł dzika"
     },
-    "item.boar-tusk.name#one": {
-      "en": "Boar tusk",
-      "text": "kieł dzika"
-    },
     "item.boar-tusk.name#few": {
       "en": "Boar tusk",
       "text": "kły dzika"
@@ -117,13 +113,13 @@
       "en": "Boar tusk",
       "text": "kłów dzika"
     },
+    "item.boar-tusk.name#one": {
+      "en": "Boar tusk",
+      "text": "kieł dzika"
+    },
     "item.bone-dust.name": {
       "en": "Bone dust",
       "text": "Kościany pył"
-    },
-    "item.bone-dust.name#one": {
-      "en": "Bone dust",
-      "text": "kościany pył"
     },
     "item.bone-dust.name#few": {
       "en": "Bone dust",
@@ -133,6 +129,10 @@
       "en": "Bone dust",
       "text": "kościanych pyłów"
     },
+    "item.bone-dust.name#one": {
+      "en": "Bone dust",
+      "text": "kościany pył"
+    },
     "item.bread.name": {
       "en": "Bread",
       "text": "Chleb"
@@ -140,10 +140,6 @@
     "item.burrow-tail.name": {
       "en": "Burrow tail",
       "text": "Ogon szczura z nor"
-    },
-    "item.burrow-tail.name#one": {
-      "en": "Burrow tail",
-      "text": "ogon szczura z nor"
     },
     "item.burrow-tail.name#few": {
       "en": "Burrow tail",
@@ -153,6 +149,10 @@
       "en": "Burrow tail",
       "text": "ogonów szczura z nor"
     },
+    "item.burrow-tail.name#one": {
+      "en": "Burrow tail",
+      "text": "ogon szczura z nor"
+    },
     "item.cairn-keepers-fork.name": {
       "en": "Cairn-keeper's fork",
       "text": "Widły stróża kopca"
@@ -160,10 +160,6 @@
     "item.cairn-seal.name": {
       "en": "Cairn seal",
       "text": "Pieczęć kopca"
-    },
-    "item.cairn-seal.name#one": {
-      "en": "Cairn seal",
-      "text": "pieczęć kopca"
     },
     "item.cairn-seal.name#few": {
       "en": "Cairn seal",
@@ -173,13 +169,13 @@
       "en": "Cairn seal",
       "text": "pieczęci kopca"
     },
+    "item.cairn-seal.name#one": {
+      "en": "Cairn seal",
+      "text": "pieczęć kopca"
+    },
     "item.captains-signet.name": {
       "en": "Captain's signet",
       "text": "Sygnet kapitana"
-    },
-    "item.captains-signet.name#one": {
-      "en": "Captain's signet",
-      "text": "sygnet kapitana"
     },
     "item.captains-signet.name#few": {
       "en": "Captain's signet",
@@ -188,6 +184,10 @@
     "item.captains-signet.name#many": {
       "en": "Captain's signet",
       "text": "sygnetów kapitana"
+    },
+    "item.captains-signet.name#one": {
+      "en": "Captain's signet",
+      "text": "sygnet kapitana"
     },
     "item.captains-warhammer.name": {
       "en": "Captain's warhammer",
@@ -201,10 +201,6 @@
       "en": "Chart scrap",
       "text": "Skrawek mapy"
     },
-    "item.chart-scrap.name#one": {
-      "en": "Chart scrap",
-      "text": "skrawek mapy"
-    },
     "item.chart-scrap.name#few": {
       "en": "Chart scrap",
       "text": "skrawki mapy"
@@ -212,6 +208,10 @@
     "item.chart-scrap.name#many": {
       "en": "Chart scrap",
       "text": "skrawków mapy"
+    },
+    "item.chart-scrap.name#one": {
+      "en": "Chart scrap",
+      "text": "skrawek mapy"
     },
     "item.cheese.name": {
       "en": "Cheese",
@@ -225,10 +225,6 @@
       "en": "Chipped kitchen knife",
       "text": "Wyszczerbiony nóż kuchenny"
     },
-    "item.chipped-knife.name#one": {
-      "en": "Chipped kitchen knife",
-      "text": "wyszczerbiony nóż kuchenny"
-    },
     "item.chipped-knife.name#few": {
       "en": "Chipped kitchen knife",
       "text": "wyszczerbione noże kuchenne"
@@ -236,6 +232,10 @@
     "item.chipped-knife.name#many": {
       "en": "Chipped kitchen knife",
       "text": "wyszczerbionych noży kuchennych"
+    },
+    "item.chipped-knife.name#one": {
+      "en": "Chipped kitchen knife",
+      "text": "wyszczerbiony nóż kuchenny"
     },
     "item.copper-ring.name": {
       "en": "Copper ring",
@@ -253,10 +253,6 @@
       "en": "Dad's loaf",
       "text": "Bochen taty"
     },
-    "item.dads-loaf.name#one": {
-      "en": "Dad's loaf",
-      "text": "bochen taty"
-    },
     "item.dads-loaf.name#few": {
       "en": "Dad's loaf",
       "text": "bochny taty"
@@ -264,6 +260,26 @@
     "item.dads-loaf.name#many": {
       "en": "Dad's loaf",
       "text": "bochnów taty"
+    },
+    "item.dads-loaf.name#one": {
+      "en": "Dad's loaf",
+      "text": "bochen taty"
+    },
+    "item.fiddle-bow.name": {
+      "en": "Fiddle bow",
+      "text": "Smyczek"
+    },
+    "item.fiddle-bow.name#few": {
+      "en": "Fiddle bow",
+      "text": "smyczki"
+    },
+    "item.fiddle-bow.name#many": {
+      "en": "Fiddle bow",
+      "text": "smyczków"
+    },
+    "item.fiddle-bow.name#one": {
+      "en": "Fiddle bow",
+      "text": "smyczek"
     },
     "item.flint-dagger.name": {
       "en": "Flint dagger",
@@ -273,10 +289,6 @@
       "en": "Foreman's tally",
       "text": "Rachunki nadzorcy"
     },
-    "item.foremans-tally.name#one": {
-      "en": "Foreman's tally",
-      "text": "rachunek nadzorcy"
-    },
     "item.foremans-tally.name#few": {
       "en": "Foreman's tally",
       "text": "rachunki nadzorcy"
@@ -284,6 +296,10 @@
     "item.foremans-tally.name#many": {
       "en": "Foreman's tally",
       "text": "rachunków nadzorcy"
+    },
+    "item.foremans-tally.name#one": {
+      "en": "Foreman's tally",
+      "text": "rachunek nadzorcy"
     },
     "item.fox-pelt.name": {
       "en": "Fox pelt",
@@ -293,10 +309,6 @@
       "en": "Goblin ear",
       "text": "Ucho goblina"
     },
-    "item.goblin-ear.name#one": {
-      "en": "Goblin ear",
-      "text": "ucho goblina"
-    },
     "item.goblin-ear.name#few": {
       "en": "Goblin ear",
       "text": "uszy goblina"
@@ -305,13 +317,13 @@
       "en": "Goblin ear",
       "text": "uszu goblina"
     },
+    "item.goblin-ear.name#one": {
+      "en": "Goblin ear",
+      "text": "ucho goblina"
+    },
     "item.gold-coin.name": {
       "en": "Zloty",
       "text": "Złoty"
-    },
-    "item.gold-coin.name#one": {
-      "en": "Zloty",
-      "text": "sztuka złota"
     },
     "item.gold-coin.name#few": {
       "en": "Zloty",
@@ -320,6 +332,10 @@
     "item.gold-coin.name#many": {
       "en": "Zloty",
       "text": "sztuk złota"
+    },
+    "item.gold-coin.name#one": {
+      "en": "Zloty",
+      "text": "sztuka złota"
     },
     "item.grey-fang.name": {
       "en": "Grey fang",
@@ -341,10 +357,6 @@
       "en": "Healing herb",
       "text": "Zioło lecznicze"
     },
-    "item.healing-herb.name#one": {
-      "en": "Healing herb",
-      "text": "zioło lecznicze"
-    },
     "item.healing-herb.name#few": {
       "en": "Healing herb",
       "text": "zioła lecznicze"
@@ -353,13 +365,13 @@
       "en": "Healing herb",
       "text": "ziół leczniczych"
     },
+    "item.healing-herb.name#one": {
+      "en": "Healing herb",
+      "text": "zioło lecznicze"
+    },
     "item.health-potion.name": {
       "en": "Health potion",
       "text": "Mikstura zdrowia"
-    },
-    "item.health-potion.name#one": {
-      "en": "Health potion",
-      "text": "miksturę zdrowia"
     },
     "item.health-potion.name#few": {
       "en": "Health potion",
@@ -369,13 +381,13 @@
       "en": "Health potion",
       "text": "mikstur zdrowia"
     },
+    "item.health-potion.name#one": {
+      "en": "Health potion",
+      "text": "miksturę zdrowia"
+    },
     "item.hide-jerkin.name": {
       "en": "Hide jerkin",
       "text": "Skórzany kaftan"
-    },
-    "item.hide-jerkin.name#one": {
-      "en": "Hide jerkin",
-      "text": "skórzany kaftan"
     },
     "item.hide-jerkin.name#few": {
       "en": "Hide jerkin",
@@ -384,6 +396,10 @@
     "item.hide-jerkin.name#many": {
       "en": "Hide jerkin",
       "text": "skórzanych kaftanów"
+    },
+    "item.hide-jerkin.name#one": {
+      "en": "Hide jerkin",
+      "text": "skórzany kaftan"
     },
     "item.hold-key.name": {
       "en": "Hold key",
@@ -397,10 +413,6 @@
       "en": "Horn fragment",
       "text": "Odłamek rogu"
     },
-    "item.horn-fragment.name#one": {
-      "en": "Horn fragment",
-      "text": "odłamek rogu"
-    },
     "item.horn-fragment.name#few": {
       "en": "Horn fragment",
       "text": "odłamki rogu"
@@ -408,6 +420,10 @@
     "item.horn-fragment.name#many": {
       "en": "Horn fragment",
       "text": "odłamków rogu"
+    },
+    "item.horn-fragment.name#one": {
+      "en": "Horn fragment",
+      "text": "odłamek rogu"
     },
     "item.hornsteel-blade.name": {
       "en": "Hornsteel blade",
@@ -433,10 +449,6 @@
       "en": "Iron ore",
       "text": "Ruda żelaza"
     },
-    "item.iron-ore.name#one": {
-      "en": "Iron ore",
-      "text": "rudę żelaza"
-    },
     "item.iron-ore.name#few": {
       "en": "Iron ore",
       "text": "rudy żelaza"
@@ -445,13 +457,13 @@
       "en": "Iron ore",
       "text": "rud żelaza"
     },
+    "item.iron-ore.name#one": {
+      "en": "Iron ore",
+      "text": "rudę żelaza"
+    },
     "item.iron-shield.name": {
       "en": "Iron shield",
       "text": "Żelazna tarcza"
-    },
-    "item.iron-shield.name#one": {
-      "en": "Iron shield",
-      "text": "żelazną tarczę"
     },
     "item.iron-shield.name#few": {
       "en": "Iron shield",
@@ -461,13 +473,13 @@
       "en": "Iron shield",
       "text": "żelaznych tarcz"
     },
+    "item.iron-shield.name#one": {
+      "en": "Iron shield",
+      "text": "żelazną tarczę"
+    },
     "item.kitchen-knife.name": {
       "en": "Kitchen knife",
       "text": "Nóż kuchenny"
-    },
-    "item.kitchen-knife.name#one": {
-      "en": "Kitchen knife",
-      "text": "nóż kuchenny"
     },
     "item.kitchen-knife.name#few": {
       "en": "Kitchen knife",
@@ -476,6 +488,10 @@
     "item.kitchen-knife.name#many": {
       "en": "Kitchen knife",
       "text": "noży kuchennych"
+    },
+    "item.kitchen-knife.name#one": {
+      "en": "Kitchen knife",
+      "text": "nóż kuchenny"
     },
     "item.leather-boots.name": {
       "en": "Leather boots",
@@ -521,10 +537,6 @@
       "en": "Log",
       "text": "Kłoda"
     },
-    "item.log.name#one": {
-      "en": "Log",
-      "text": "kłodę"
-    },
     "item.log.name#few": {
       "en": "Log",
       "text": "kłody"
@@ -532,6 +544,10 @@
     "item.log.name#many": {
       "en": "Log",
       "text": "kłód"
+    },
+    "item.log.name#one": {
+      "en": "Log",
+      "text": "kłodę"
     },
     "item.masons-maul.name": {
       "en": "Mason's maul",
@@ -557,10 +573,6 @@
       "en": "Old ledger",
       "text": "Stara księga"
     },
-    "item.old-ledger.name#one": {
-      "en": "Old ledger",
-      "text": "starą księgę"
-    },
     "item.old-ledger.name#few": {
       "en": "Old ledger",
       "text": "stare księgi"
@@ -568,6 +580,10 @@
     "item.old-ledger.name#many": {
       "en": "Old ledger",
       "text": "starych ksiąg"
+    },
+    "item.old-ledger.name#one": {
+      "en": "Old ledger",
+      "text": "starą księgę"
     },
     "item.old-pitchfork.name": {
       "en": "Old rusty pitchfork",
@@ -625,10 +641,6 @@
       "en": "Rat hide",
       "text": "Szczurza skóra"
     },
-    "item.rat-hide.name#one": {
-      "en": "Rat hide",
-      "text": "szczurzą skórę"
-    },
     "item.rat-hide.name#few": {
       "en": "Rat hide",
       "text": "szczurze skóry"
@@ -637,13 +649,13 @@
       "en": "Rat hide",
       "text": "szczurzych skór"
     },
+    "item.rat-hide.name#one": {
+      "en": "Rat hide",
+      "text": "szczurzą skórę"
+    },
     "item.rat-tail.name": {
       "en": "Rat tail",
       "text": "Szczurzy ogon"
-    },
-    "item.rat-tail.name#one": {
-      "en": "Rat tail",
-      "text": "szczurzy ogon"
     },
     "item.rat-tail.name#few": {
       "en": "Rat tail",
@@ -652,6 +664,10 @@
     "item.rat-tail.name#many": {
       "en": "Rat tail",
       "text": "szczurzych ogonów"
+    },
+    "item.rat-tail.name#one": {
+      "en": "Rat tail",
+      "text": "szczurzy ogon"
     },
     "item.shaft-key.name": {
       "en": "Shaft key",
@@ -673,10 +689,6 @@
       "en": "Spider silk",
       "text": "Pajęczy jedwab"
     },
-    "item.spider-silk.name#one": {
-      "en": "Spider silk",
-      "text": "pajęczy jedwab"
-    },
     "item.spider-silk.name#few": {
       "en": "Spider silk",
       "text": "pajęcze jedwabie"
@@ -684,6 +696,10 @@
     "item.spider-silk.name#many": {
       "en": "Spider silk",
       "text": "pajęczych jedwabi"
+    },
+    "item.spider-silk.name#one": {
+      "en": "Spider silk",
+      "text": "pajęczy jedwab"
     },
     "item.stash.name": {
       "en": "Chest",
@@ -709,10 +725,6 @@
       "en": "Torch",
       "text": "Pochodnia"
     },
-    "item.torch.name#one": {
-      "en": "Torch",
-      "text": "pochodnię"
-    },
     "item.torch.name#few": {
       "en": "Torch",
       "text": "pochodnie"
@@ -720,6 +732,10 @@
     "item.torch.name#many": {
       "en": "Torch",
       "text": "pochodni"
+    },
+    "item.torch.name#one": {
+      "en": "Torch",
+      "text": "pochodnię"
     },
     "item.troll-tooth.name": {
       "en": "Troll tooth",
@@ -729,10 +745,6 @@
       "en": "Venison",
       "text": "Udziec"
     },
-    "item.venison.name#one": {
-      "en": "Venison",
-      "text": "udziec"
-    },
     "item.venison.name#few": {
       "en": "Venison",
       "text": "udźce"
@@ -740,6 +752,10 @@
     "item.venison.name#many": {
       "en": "Venison",
       "text": "udźców"
+    },
+    "item.venison.name#one": {
+      "en": "Venison",
+      "text": "udziec"
     },
     "item.ward-charm.name": {
       "en": "Warding charm",
@@ -749,10 +765,6 @@
       "en": "Warden's shard",
       "text": "Odłamek strażnika"
     },
-    "item.warden-shard.name#one": {
-      "en": "Warden's shard",
-      "text": "odłamek strażnika"
-    },
     "item.warden-shard.name#few": {
       "en": "Warden's shard",
       "text": "odłamki strażnika"
@@ -761,13 +773,13 @@
       "en": "Warden's shard",
       "text": "odłamków strażnika"
     },
+    "item.warden-shard.name#one": {
+      "en": "Warden's shard",
+      "text": "odłamek strażnika"
+    },
     "item.warg-fang.name": {
       "en": "Warg fang",
       "text": "Kieł warga"
-    },
-    "item.warg-fang.name#one": {
-      "en": "Warg fang",
-      "text": "kieł warga"
     },
     "item.warg-fang.name#few": {
       "en": "Warg fang",
@@ -776,6 +788,46 @@
     "item.warg-fang.name#many": {
       "en": "Warg fang",
       "text": "kłów warga"
+    },
+    "item.warg-fang.name#one": {
+      "en": "Warg fang",
+      "text": "kieł warga"
+    },
+    "item.wedding-hat.name": {
+      "en": "Wedding hat",
+      "text": "Weselny kapelusz"
+    },
+    "item.wedding-pie.name": {
+      "en": "Wedding pie",
+      "text": "Weselny placek"
+    },
+    "item.wedding-pie.name#few": {
+      "en": "Wedding pie",
+      "text": "weselne placki"
+    },
+    "item.wedding-pie.name#many": {
+      "en": "Wedding pie",
+      "text": "weselnych placków"
+    },
+    "item.wedding-pie.name#one": {
+      "en": "Wedding pie",
+      "text": "weselny placek"
+    },
+    "item.well-water.name": {
+      "en": "Bucket of water",
+      "text": "Wiadro wody"
+    },
+    "item.well-water.name#few": {
+      "en": "Bucket of water",
+      "text": "wiadra wody"
+    },
+    "item.well-water.name#many": {
+      "en": "Bucket of water",
+      "text": "wiader wody"
+    },
+    "item.well-water.name#one": {
+      "en": "Bucket of water",
+      "text": "wiadro wody"
     },
     "item.wolf-corpse.name": {
       "en": "Wolf corpse",
@@ -789,10 +841,6 @@
       "en": "Wolf pelt",
       "text": "Wilcza skóra"
     },
-    "item.wolf-pelt.name#one": {
-      "en": "Wolf pelt",
-      "text": "wilczą skórę"
-    },
     "item.wolf-pelt.name#few": {
       "en": "Wolf pelt",
       "text": "wilcze skóry"
@@ -800,6 +848,10 @@
     "item.wolf-pelt.name#many": {
       "en": "Wolf pelt",
       "text": "wilczych skór"
+    },
+    "item.wolf-pelt.name#one": {
+      "en": "Wolf pelt",
+      "text": "wilczą skórę"
     },
     "item.wooden-amulet.name": {
       "en": "Wooden amulet",

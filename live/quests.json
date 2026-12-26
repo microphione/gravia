@@ -766,6 +766,67 @@
         "standing": []
       },
       "minLevel": 1
+    },
+    {
+      "id": "ottos-pie",
+      "name": "Pie for Otto",
+      "giver": "guest-otto",
+      "want": {
+        "item": "wedding-pie",
+        "count": 1
+      },
+      "reward": {
+        "items": [
+          {
+            "item": "gold-coin",
+            "count": 5
+          }
+        ],
+        "standing": []
+      },
+      "minLevel": 1
+    },
+    {
+      "id": "tildas-water",
+      "name": "Water for Tilda",
+      "giver": "guest-tilda",
+      "want": {
+        "item": "well-water",
+        "count": 1
+      },
+      "reward": {
+        "items": [
+          {
+            "item": "gold-coin",
+            "count": 5
+          }
+        ],
+        "standing": []
+      },
+      "minLevel": 1
+    },
+    {
+      "id": "rolfs-bow",
+      "name": "Rolf's lost bow",
+      "giver": "guest-rolf",
+      "want": {
+        "item": "fiddle-bow",
+        "count": 1
+      },
+      "reward": {
+        "items": [
+          {
+            "item": "gold-coin",
+            "count": 5
+          },
+          {
+            "item": "wedding-hat",
+            "count": 1
+          }
+        ],
+        "standing": []
+      },
+      "minLevel": 1
     }
   ],
   "stories": [
@@ -843,7 +904,10 @@
       "quests": [
         "mums-knife",
         "smith-knife",
-        "dads-loaf"
+        "dads-loaf",
+        "ottos-pie",
+        "tildas-water",
+        "rolfs-bow"
       ]
     }
   ],

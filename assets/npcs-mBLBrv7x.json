@@ -6461,7 +6461,76 @@
         { "id": "first-filler-ask", "text": "Otto, are you all right?", "effect": "say", "tone": "ask", "reply": "Mmm... play it slower, fiddler... zzz." },
         { "id": "first-filler-cheeky", "text": "Nice bed. Is there room for one more?", "effect": "say", "tone": "cheeky", "reply": "Zzz... find your own ditch... zzz." },
         { "id": "first-filler-yes", "text": "Sleep it off, Otto.", "effect": "say", "tone": "yes", "reply": "Zzz... lovely wedding... who got married?..." },
+        { "id": "help", "text": "Otto, wake up. I will get you something.", "effect": "say", "tone": "yes", "next": "job", "requires": [{ "type": "quest", "quest": "mums-knife", "state": "done" }, { "type": "quest", "quest": "ottos-pie", "state": "none" }] },
         { "id": "bye", "text": "I will let you sleep.", "effect": "end", "tone": "no" }
+      ],
+      "nodes": [
+        {
+          "id": "job",
+          "line": "Mmm... hungry... pie... there was pie... on the table by the square... zzz.",
+          "choices": [
+            { "id": "job-filler-ask", "text": "Which table, Otto?", "effect": "say", "tone": "ask", "reply": "Zzz... corner of the square... south and east... zzz." },
+            { "id": "job-filler-cheeky", "text": "Are you hungry even in your sleep?", "effect": "say", "tone": "cheeky", "reply": "Mmm... best time for it... zzz." },
+            {
+              "id": "take",
+              "text": "I will fetch you that pie.",
+              "effect": "quest-start",
+              "tone": "yes",
+              "next": "wait",
+              "quest": "ottos-pie",
+              "requires": [
+                { "type": "level", "min": 1 },
+                { "type": "quest", "quest": "mums-knife", "state": "done" },
+                { "type": "quest", "quest": "ottos-pie", "state": "none" }
+              ]
+            },
+            { "id": "job-bye", "text": "Sleep on, then.", "effect": "end", "tone": "no" }
+          ]
+        },
+        {
+          "id": "wait",
+          "line": "Zzz... pie... square... table... hurry... zzz.",
+          "choices": [
+            { "id": "wait-filler-ask", "text": "Still asleep, Otto?", "effect": "say", "tone": "ask", "reply": "No... yes... pie first... zzz." },
+            { "id": "wait-filler-cheeky", "text": "Shall I eat it for you?", "effect": "say", "tone": "cheeky", "reply": "Zzz... you would not dare..." },
+            {
+              "id": "give",
+              "text": "Otto, here is your pie.",
+              "effect": "quest-done",
+              "tone": "yes",
+              "quest": "ottos-pie",
+              "next": "done",
+              "requires": [
+                { "type": "quest", "quest": "ottos-pie", "state": "active" }
+              ]
+            },
+            { "id": "wait-bye", "text": "Back soon.", "effect": "end", "tone": "no" }
+          ]
+        },
+        {
+          "id": "done",
+          "line": "Mmm! Pie! I am awake. Well, this end of me is. You have a heart of gold.",
+          "choices": [
+            { "id": "done-filler-ask", "text": "Will you get up now?", "effect": "say", "tone": "ask", "reply": "Soon. The ground and I have not finished talking." },
+            { "id": "done-filler-cheeky", "text": "Breakfast in bed. Very grand.", "effect": "say", "tone": "cheeky", "reply": "Grand indeed. Only the bed is missing." },
+            { "id": "done-filler-yes", "text": "Enjoy it, Otto.", "effect": "say", "tone": "yes", "reply": "Mmm. If anybody asks, I was never asleep." },
+            { "id": "done-bye", "text": "Rest well.", "effect": "end", "tone": "no" }
+          ]
+        }
+      ],
+      "openings": [
+        {
+          "node": "wait",
+          "requires": [
+            { "type": "quest", "quest": "ottos-pie", "state": "active" }
+          ]
+        },
+        {
+          "node": "done",
+          "requires": [
+            { "type": "quest", "quest": "ottos-pie", "state": "done" }
+          ]
+        }
       ]
     },
     {
@@ -6473,7 +6542,76 @@
         { "id": "first-filler-ask", "text": "Are you back from the wedding too?", "effect": "say", "tone": "ask", "reply": "The whole village is. Look into the barn by the south lane, if you can stand the smell." },
         { "id": "first-filler-cheeky", "text": "I could sing you something soft.", "effect": "say", "tone": "cheeky", "reply": "Sing, and I jump into the well." },
         { "id": "first-filler-yes", "text": "My head is splitting too.", "effect": "say", "tone": "yes", "reply": "Then we are family. Drink water and speak to nobody." },
+        { "id": "help", "text": "Let me help you with that head.", "effect": "say", "tone": "yes", "next": "job", "requires": [{ "type": "quest", "quest": "mums-knife", "state": "done" }, { "type": "quest", "quest": "tildas-water", "state": "none" }] },
         { "id": "bye", "text": "I will leave you in peace.", "effect": "end", "tone": "no" }
+      ],
+      "nodes": [
+        {
+          "id": "job",
+          "line": "Water. Cold, from the well. It is right behind me, but the ground will not hold still.",
+          "choices": [
+            { "id": "job-filler-ask", "text": "How do I draw it?", "effect": "say", "tone": "ask", "reply": "The bucket is on the right side. Lift it out, full." },
+            { "id": "job-filler-cheeky", "text": "A whole well, and you are thirsty.", "effect": "say", "tone": "cheeky", "reply": "Do not be clever at me. Clever is loud." },
+            {
+              "id": "take",
+              "text": "I will draw you some water.",
+              "effect": "quest-start",
+              "tone": "yes",
+              "next": "wait",
+              "quest": "tildas-water",
+              "requires": [
+                { "type": "level", "min": 1 },
+                { "type": "quest", "quest": "mums-knife", "state": "done" },
+                { "type": "quest", "quest": "tildas-water", "state": "none" }
+              ]
+            },
+            { "id": "job-bye", "text": "Stay still, Tilda.", "effect": "end", "tone": "no" }
+          ]
+        },
+        {
+          "id": "wait",
+          "line": "My water is still in the well. The right side of it, and gently.",
+          "choices": [
+            { "id": "wait-filler-ask", "text": "How is your head?", "effect": "say", "tone": "ask", "reply": "Still on. Sadly." },
+            { "id": "wait-filler-cheeky", "text": "Shall I drop the bucket, loudly?", "effect": "say", "tone": "cheeky", "reply": "Do, and I drop you after it." },
+            {
+              "id": "give",
+              "text": "Here is your water.",
+              "effect": "quest-done",
+              "tone": "yes",
+              "quest": "tildas-water",
+              "next": "done",
+              "requires": [
+                { "type": "quest", "quest": "tildas-water", "state": "active" }
+              ]
+            },
+            { "id": "wait-bye", "text": "Back soon.", "effect": "end", "tone": "no" }
+          ]
+        },
+        {
+          "id": "done",
+          "line": "Cold water. The well has stopped spinning. You are my favourite now.",
+          "choices": [
+            { "id": "done-filler-ask", "text": "Better now?", "effect": "say", "tone": "ask", "reply": "Much. I can nearly bear the birds." },
+            { "id": "done-filler-cheeky", "text": "Ready to dance again?", "effect": "say", "tone": "cheeky", "reply": "Say dance once more and I faint." },
+            { "id": "done-filler-yes", "text": "Drink it slowly.", "effect": "say", "tone": "yes", "reply": "Slowly is the only way I have left." },
+            { "id": "done-bye", "text": "Rest your head.", "effect": "end", "tone": "no" }
+          ]
+        }
+      ],
+      "openings": [
+        {
+          "node": "wait",
+          "requires": [
+            { "type": "quest", "quest": "tildas-water", "state": "active" }
+          ]
+        },
+        {
+          "node": "done",
+          "requires": [
+            { "type": "quest", "quest": "tildas-water", "state": "done" }
+          ]
+        }
       ]
     },
     {
@@ -6485,7 +6623,76 @@
         { "id": "first-filler-ask", "text": "Was it a good wedding?", "effect": "say", "tone": "ask", "reply": "Three broken benches and one broken string. I remember none better." },
         { "id": "first-filler-cheeky", "text": "Did anybody see me dance?", "effect": "say", "tone": "cheeky", "reply": "The whole barn did. We moved the tables, to be safe." },
         { "id": "first-filler-yes", "text": "You played beautifully.", "effect": "say", "tone": "yes", "reply": "You asked for the same song nine times. So I hope so." },
+        { "id": "help", "text": "You look like you lost something.", "effect": "say", "tone": "yes", "next": "job", "requires": [{ "type": "quest", "quest": "mums-knife", "state": "done" }, { "type": "quest", "quest": "rolfs-bow", "state": "none" }] },
         { "id": "bye", "text": "Rest your fingers.", "effect": "end", "tone": "no" }
+      ],
+      "nodes": [
+        {
+          "id": "job",
+          "line": "My bow. I went out for air, sat in the hay by the cottage north of here, and came back without it.",
+          "choices": [
+            { "id": "job-filler-ask", "text": "Which hay is it?", "effect": "say", "tone": "ask", "reply": "Two bales west of the cottage. Try the northern one." },
+            { "id": "job-filler-cheeky", "text": "Can a fiddler not just hum?", "effect": "say", "tone": "cheeky", "reply": "I tried. They threw a boot." },
+            {
+              "id": "take",
+              "text": "I will search the hay.",
+              "effect": "quest-start",
+              "tone": "yes",
+              "next": "wait",
+              "quest": "rolfs-bow",
+              "requires": [
+                { "type": "level", "min": 1 },
+                { "type": "quest", "quest": "mums-knife", "state": "done" },
+                { "type": "quest", "quest": "rolfs-bow", "state": "none" }
+              ]
+            },
+            { "id": "job-bye", "text": "Do not fret, Rolf.", "effect": "end", "tone": "no" }
+          ]
+        },
+        {
+          "id": "wait",
+          "line": "North of here, west of the cottage, in the hay. A bow hides well, but not that well.",
+          "choices": [
+            { "id": "wait-filler-ask", "text": "Can you not play without it?", "effect": "say", "tone": "ask", "reply": "I can pluck. Nobody dances to plucking." },
+            { "id": "wait-filler-cheeky", "text": "Is it not behind your ear?", "effect": "say", "tone": "cheeky", "reply": "I checked. Twice. And the other ear." },
+            {
+              "id": "give",
+              "text": "I found your bow.",
+              "effect": "quest-done",
+              "tone": "yes",
+              "quest": "rolfs-bow",
+              "next": "done",
+              "requires": [
+                { "type": "quest", "quest": "rolfs-bow", "state": "active" }
+              ]
+            },
+            { "id": "wait-bye", "text": "Back soon.", "effect": "end", "tone": "no" }
+          ]
+        },
+        {
+          "id": "done",
+          "line": "My bow! And the hat on my drum has waited long enough for a head. It is yours.",
+          "choices": [
+            { "id": "done-filler-ask", "text": "Whose hat was it?", "effect": "say", "tone": "ask", "reply": "The groom's, for one dance. He has not asked for it since." },
+            { "id": "done-filler-cheeky", "text": "Do dancing lessons come with it?", "effect": "say", "tone": "cheeky", "reply": "No. The barn has suffered enough." },
+            { "id": "done-filler-yes", "text": "I will wear it with pride.", "effect": "say", "tone": "yes", "reply": "Tilt it a little. That is how a wedding is worn." },
+            { "id": "done-bye", "text": "Play something soft.", "effect": "end", "tone": "no" }
+          ]
+        }
+      ],
+      "openings": [
+        {
+          "node": "wait",
+          "requires": [
+            { "type": "quest", "quest": "rolfs-bow", "state": "active" }
+          ]
+        },
+        {
+          "node": "done",
+          "requires": [
+            { "type": "quest", "quest": "rolfs-bow", "state": "done" }
+          ]
+        }
       ]
     }
   ]
