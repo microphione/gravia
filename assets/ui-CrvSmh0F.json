@@ -2789,6 +2789,14 @@
       "en": "arm {armour}",
       "text": "pancerz {armour}"
     },
+    "ui.item.atk": {
+      "en": "atk {min}-{max}",
+      "text": "atak {min}-{max}"
+    },
+    "ui.item.atk-one": {
+      "en": "atk {attack}",
+      "text": "atak {attack}"
+    },
     "ui.item.count": {
       "en": "Count: {count}",
       "text": "Liczba: {count}"
