@@ -185,6 +185,10 @@
       "en": "Build",
       "text": "Buduj"
     },
+    "choice.cancel": {
+      "en": "Cancel",
+      "text": "Anuluj"
+    },
     "choice.chop": {
       "en": "Chop",
       "text": "Zetnij"
@@ -241,6 +245,10 @@
       "en": "Light",
       "text": "Zapal"
     },
+    "choice.look": {
+      "en": "Look",
+      "text": "Spójrz"
+    },
     "choice.mine": {
       "en": "Mine",
       "text": "Kop"
@@ -296,6 +304,10 @@
     "choice.talk": {
       "en": "Talk",
       "text": "Mów"
+    },
+    "choice.trade": {
+      "en": "Trade",
+      "text": "Handel"
     },
     "choice.unshutter": {
       "en": "Unshutter",
@@ -556,6 +568,10 @@
     "hint.light": {
       "en": "Light the {name}",
       "text": "Zapal: {name}"
+    },
+    "hint.look": {
+      "en": "Look at {name}",
+      "text": "Spójrz: {name}"
     },
     "hint.mine": {
       "en": "Mine {name}",
@@ -1060,6 +1076,62 @@
     "note.stall-weight": {
       "en": "Too heavy.",
       "text": "Za ciężkie."
+    },
+    "note.trade-asked": {
+      "en": "You asked {name} to trade",
+      "text": "Pytanie o handel: {name}"
+    },
+    "note.trade-busy": {
+      "en": "{name} is busy.",
+      "text": "{name}: zajęty handel."
+    },
+    "note.trade-declined": {
+      "en": "{name} does not want to trade now.",
+      "text": "{name} nie chce teraz handlować."
+    },
+    "note.trade-done": {
+      "en": "Done.",
+      "text": "Gotowe."
+    },
+    "note.trade-far": {
+      "en": "{name} is too far away.",
+      "text": "{name}: za daleko."
+    },
+    "note.trade-fight": {
+      "en": "The trade stopped: a fight.",
+      "text": "Handel przerwany: walka."
+    },
+    "note.trade-gone": {
+      "en": "{name} is gone.",
+      "text": "{name}: brak w grze."
+    },
+    "note.trade-no-room": {
+      "en": "You have no room for this.",
+      "text": "Nie masz na to miejsca."
+    },
+    "note.trade-stopped": {
+      "en": "The trade was stopped.",
+      "text": "Handel przerwany."
+    },
+    "note.trade-their-no-room": {
+      "en": "{name} has no room for this.",
+      "text": "{name}: brak miejsca na te rzeczy."
+    },
+    "note.trade-their-too-heavy": {
+      "en": "{name} cannot carry this.",
+      "text": "{name}: za ciężko."
+    },
+    "note.trade-too-heavy": {
+      "en": "You cannot carry this.",
+      "text": "Nie udźwigniesz tego."
+    },
+    "note.trade-unanswered": {
+      "en": "{name} did not answer.",
+      "text": "{name}: brak odpowiedzi."
+    },
+    "note.trade-wait": {
+      "en": "Try again in a while.",
+      "text": "Spróbuj za chwilę."
     },
     "note.work-full": {
       "en": "No room.",
@@ -2305,6 +2377,14 @@
       "en": "Worn: {name}",
       "text": "Założono: {name}"
     },
+    "ui.ask.no": {
+      "en": "No",
+      "text": "Nie"
+    },
+    "ui.ask.wants": {
+      "en": "{name} wants to trade with you",
+      "text": "{name} chce z tobą handlować"
+    },
     "ui.boot.failed": {
       "en": "The game could not start: {reason}",
       "text": "Nie udało się uruchomić gry: {reason}"
@@ -3272,6 +3352,54 @@
     "ui.store.worn": {
       "en": "Worn",
       "text": "Noszony"
+    },
+    "ui.swap.accept": {
+      "en": "Accept",
+      "text": "Zgadzam się"
+    },
+    "ui.swap.accepted": {
+      "en": "Accepted",
+      "text": "Zgoda"
+    },
+    "ui.swap.agrees": {
+      "en": "{name}: agrees",
+      "text": "{name}: zgoda"
+    },
+    "ui.swap.get": {
+      "en": "You get",
+      "text": "Dostajesz"
+    },
+    "ui.swap.give": {
+      "en": "You give",
+      "text": "Dajesz"
+    },
+    "ui.swap.gives-nothing": {
+      "en": "{name} gives nothing.",
+      "text": "{name} nic nie daje."
+    },
+    "ui.swap.nothing-to-put": {
+      "en": "Nothing to put in.",
+      "text": "Nie masz czego dołożyć."
+    },
+    "ui.swap.put-in": {
+      "en": "Put in",
+      "text": "Dołóż"
+    },
+    "ui.swap.take-out": {
+      "en": "Take out {name}",
+      "text": "Wyjmij: {name}"
+    },
+    "ui.swap.title": {
+      "en": "Trade with {name}",
+      "text": "Handel: {name}"
+    },
+    "ui.swap.waiting": {
+      "en": "{name}: has not agreed yet",
+      "text": "{name}: jeszcze bez zgody"
+    },
+    "ui.swap.you-have": {
+      "en": "you have {count}",
+      "text": "masz {count}"
     },
     "ui.talk.confirm": {
       "en": "Again to confirm",

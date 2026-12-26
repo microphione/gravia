@@ -10429,6 +10429,7 @@ var ai = [
 	"linen-shirt",
 	"leather-boots",
 	"mums-meal",
+	"bread",
 	"plank-shield-1",
 	"plank-shield-3",
 	"old-ledger",
