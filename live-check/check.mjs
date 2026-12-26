@@ -586,30 +586,16 @@ var e = {
 					}
 				},
 				guide: "Hold the pitchfork. Go in, kill the rats.",
-				hints: [
-					{
-						item: "old-pitchfork",
-						state: "wear",
-						guide: "Another slot is lit. Click the pitchfork.",
-						touchGuide: "Another slot is lit. Tap the pitchfork."
-					},
-					{
-						item: "old-pitchfork",
-						state: "fetch",
-						guide: "Move the pitchfork from your bag to the bar."
-					},
-					{
-						item: "small-health-potion",
-						state: "wear",
-						guide: "Hurt? Click the potion, then press F.",
-						touchGuide: "Hurt? Tap the potion, then the big button."
-					},
-					{
-						item: "small-health-potion",
-						state: "fetch",
-						guide: "Hurt? Move the potion from bag to bar."
-					}
-				],
+				hints: [{
+					item: "old-pitchfork",
+					state: "wear",
+					guide: "Another slot is lit. Click the pitchfork.",
+					touchGuide: "Another slot is lit. Tap the pitchfork."
+				}, {
+					item: "old-pitchfork",
+					state: "fetch",
+					guide: "Move the pitchfork from your bag to the bar."
+				}],
 				remind: "You were to chase the rats out of the storehouse. Dad will be cross."
 			},
 			{
@@ -627,30 +613,16 @@ var e = {
 					count: 3
 				},
 				guide: "Fork in hand: push the hay to the wall.",
-				hints: [
-					{
-						item: "old-pitchfork",
-						state: "wear",
-						guide: "Another slot is lit. Click the pitchfork.",
-						touchGuide: "Another slot is lit. Tap the pitchfork."
-					},
-					{
-						item: "old-pitchfork",
-						state: "fetch",
-						guide: "Move the pitchfork from your bag to the bar."
-					},
-					{
-						item: "small-health-potion",
-						state: "wear",
-						guide: "Hurt? Click the potion, then press F.",
-						touchGuide: "Hurt? Tap the potion, then the big button."
-					},
-					{
-						item: "small-health-potion",
-						state: "fetch",
-						guide: "Hurt? Move the potion from bag to bar."
-					}
-				],
+				hints: [{
+					item: "old-pitchfork",
+					state: "wear",
+					guide: "Another slot is lit. Click the pitchfork.",
+					touchGuide: "Another slot is lit. Tap the pitchfork."
+				}, {
+					item: "old-pitchfork",
+					state: "fetch",
+					guide: "Move the pitchfork from your bag to the bar."
+				}],
 				remind: "You were to fork the hay over in the storehouse. Dad will be cross."
 			},
 			{
@@ -1036,6 +1008,47 @@ var e = {
 				},
 				guide: "Sneak (C) past the soldiers to the dock.",
 				touchGuide: "Sneak again, past the soldiers to the dock.",
+				hints: [
+					{
+						item: "old-pitchfork",
+						state: "wear",
+						guide: "Another slot is lit. Click the pitchfork.",
+						touchGuide: "Another slot is lit. Tap the pitchfork."
+					},
+					{
+						item: "old-pitchfork",
+						state: "fetch",
+						guide: "Move the pitchfork from your bag to the bar."
+					},
+					{
+						item: "old-pitchfork",
+						state: "held",
+						guide: "Finish him with the fork in your hand."
+					},
+					{
+						item: "small-health-potion",
+						state: "body",
+						guide: "He has a potion. Click his body.",
+						touchGuide: "He has a potion. Tap his body."
+					},
+					{
+						item: "small-health-potion",
+						state: "fetch",
+						guide: "Drag the potion onto your bar."
+					},
+					{
+						item: "small-health-potion",
+						state: "wear",
+						guide: "Click the potion on your bar.",
+						touchGuide: "Tap the potion on your bar."
+					},
+					{
+						item: "small-health-potion",
+						state: "held",
+						guide: "Press F: you heal from the bar.",
+						touchGuide: "Big button: you heal from the bar."
+					}
+				],
 				remind: "You were to find the ferryman at the burned dock."
 			},
 			{
@@ -1230,15 +1243,6 @@ var e = {
 				item: "old-pitchfork",
 				at: {
 					x: 307,
-					y: 52,
-					level: 8
-				}
-			},
-			{
-				step: "rats",
-				item: "small-health-potion",
-				at: {
-					x: 306,
 					y: 52,
 					level: 8
 				}
@@ -6612,7 +6616,12 @@ var e = {
 				y: 23,
 				level: 8
 			},
-			percent: 75
+			percent: 75,
+			drop: {
+				item: "small-health-potion",
+				step: "escape"
+			},
+			answer: 25
 		}
 	}
 }, t = [

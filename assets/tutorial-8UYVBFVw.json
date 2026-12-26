@@ -357,9 +357,53 @@
       "en": "Sneak (C) past the soldiers to the dock.",
       "text": "Skradaj się (C) obok żołnierzy na pomost."
     },
+    "tutorial.escape.old-pitchfork.fetch.guide": {
+      "en": "Move the pitchfork from your bag to the bar.",
+      "text": "Przełóż widły z torby na pasek."
+    },
+    "tutorial.escape.old-pitchfork.held.guide": {
+      "en": "Finish him with the fork in your hand.",
+      "text": "Dobij go widłami, które masz w ręce."
+    },
+    "tutorial.escape.old-pitchfork.wear.guide": {
+      "en": "Another slot is lit. Click the pitchfork.",
+      "text": "Świeci inne pole. Kliknij widły na pasku."
+    },
+    "tutorial.escape.old-pitchfork.wear.touchGuide": {
+      "en": "Another slot is lit. Tap the pitchfork.",
+      "text": "Świeci inne pole. Stuknij widły na pasku."
+    },
     "tutorial.escape.remind": {
       "en": "You were to find the ferryman at the burned dock.",
       "text": "{g:Miałeś|Miałaś} znaleźć przewoźnika przy spalonym pomoście."
+    },
+    "tutorial.escape.small-health-potion.body.guide": {
+      "en": "He has a potion. Click his body.",
+      "text": "Ma miksturę. Kliknij jego ciało."
+    },
+    "tutorial.escape.small-health-potion.body.touchGuide": {
+      "en": "He has a potion. Tap his body.",
+      "text": "Ma miksturę. Stuknij jego ciało."
+    },
+    "tutorial.escape.small-health-potion.fetch.guide": {
+      "en": "Drag the potion onto your bar.",
+      "text": "Przeciągnij miksturę na pasek."
+    },
+    "tutorial.escape.small-health-potion.held.guide": {
+      "en": "Press F: you heal from the bar.",
+      "text": "Naciśnij F: leczysz się z paska."
+    },
+    "tutorial.escape.small-health-potion.held.touchGuide": {
+      "en": "Big button: you heal from the bar.",
+      "text": "Duży przycisk: leczysz się z paska."
+    },
+    "tutorial.escape.small-health-potion.wear.guide": {
+      "en": "Click the potion on your bar.",
+      "text": "Kliknij miksturę na pasku."
+    },
+    "tutorial.escape.small-health-potion.wear.touchGuide": {
+      "en": "Tap the potion on your bar.",
+      "text": "Stuknij miksturę na pasku."
     },
     "tutorial.escape.touchGuide": {
       "en": "Sneak again, past the soldiers to the dock.",
@@ -392,18 +436,6 @@
     "tutorial.hay.remind": {
       "en": "You were to fork the hay over in the storehouse. Dad will be cross.",
       "text": "{g:Miałeś|Miałaś} przerzucić siano w magazynie. Ojciec będzie zły."
-    },
-    "tutorial.hay.small-health-potion.fetch.guide": {
-      "en": "Hurt? Move the potion from bag to bar.",
-      "text": "Ranny? Przełóż miksturę z torby na pasek."
-    },
-    "tutorial.hay.small-health-potion.wear.guide": {
-      "en": "Hurt? Click the potion, then press F.",
-      "text": "Ranny? Kliknij miksturę i wciśnij F."
-    },
-    "tutorial.hay.small-health-potion.wear.touchGuide": {
-      "en": "Hurt? Tap the potion, then the big button.",
-      "text": "Ranny? Stuknij miksturę i duży przycisk."
     },
     "tutorial.keepsake.closed.guide": {
       "en": "Press E, then 1: open the window.",
@@ -576,18 +608,6 @@
     "tutorial.rats.remind": {
       "en": "You were to chase the rats out of the storehouse. Dad will be cross.",
       "text": "{g:Miałeś|Miałaś} przegonić szczury z magazynu. Ojciec będzie zły."
-    },
-    "tutorial.rats.small-health-potion.fetch.guide": {
-      "en": "Hurt? Move the potion from bag to bar.",
-      "text": "Ranny? Przełóż miksturę z torby na pasek."
-    },
-    "tutorial.rats.small-health-potion.wear.guide": {
-      "en": "Hurt? Click the potion, then press F.",
-      "text": "Ranny? Kliknij miksturę i wciśnij F."
-    },
-    "tutorial.rats.small-health-potion.wear.touchGuide": {
-      "en": "Hurt? Tap the potion, then the big button.",
-      "text": "Ranny? Stuknij miksturę i duży przycisk."
     },
     "tutorial.smith-walk.guide": {
       "en": "Follow the arrow to the smithy.",

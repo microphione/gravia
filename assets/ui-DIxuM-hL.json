@@ -2730,8 +2730,8 @@
       "text": "{name}: oswój zwierzę"
     },
     "ui.hud.lesson-button": {
-      "en": "The big button uses it:",
-      "text": "Duży przycisk jej używa:"
+      "en": "Lit slot. The big button:",
+      "text": "Podświetlone pole. Duży przycisk:"
     },
     "ui.hud.lesson-drink": {
       "en": "drink",
@@ -2742,16 +2742,16 @@
       "text": "zjadasz"
     },
     "ui.hud.lesson-key": {
-      "en": "F uses it:",
-      "text": "Klawisz F jej używa:"
+      "en": "Lit slot. F uses it:",
+      "text": "Podświetlone pole. Klawisz F:"
     },
     "ui.hud.lesson-strike": {
       "en": "strike",
       "text": "bijesz"
     },
     "ui.hud.lesson-title": {
-      "en": "The lit slot is the item in your hand.",
-      "text": "Podświetlone pole to rzecz w Twojej ręce."
+      "en": "You strike with what is in your hand.",
+      "text": "Bijesz tym, co trzymasz w ręce."
     },
     "ui.hud.moving": {
       "en": "Moving",
