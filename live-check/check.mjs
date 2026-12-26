@@ -11779,6 +11779,10 @@ fa("type", {
 		channel: X(Xi),
 		text: ra(200)
 	},
+	whisper: {
+		to: pa,
+		text: ra(200)
+	},
 	ping: {},
 	command: { command: ka },
 	bye: {}
@@ -11802,10 +11806,18 @@ fa("type", {
 		mapParts: ua(oa)
 	},
 	chat: {
+		id: Aa,
 		from: sa,
 		channel: X(Xi),
 		text: sa
 	},
+	whisper: {
+		id: Aa,
+		name: sa,
+		text: sa,
+		mine: ca
+	},
+	whisperGone: { id: Aa },
 	pong: {},
 	refused: { problem: X(Zi) }
 });

@@ -821,6 +821,10 @@
       "en": "Use",
       "text": "Użyj"
     },
+    "menu.whisper": {
+      "en": "Whisper",
+      "text": "Szepcz"
+    },
     "name.backpack": {
       "en": "Backpack",
       "text": "Plecak"
@@ -2437,9 +2441,29 @@
       "en": "All",
       "text": "Wszyscy"
     },
+    "ui.chat.back": {
+      "en": "Back to chat",
+      "text": "Wróć do czatu"
+    },
+    "ui.chat.block": {
+      "en": "Block {name}",
+      "text": "Zablokuj: {name}"
+    },
+    "ui.chat.blocked": {
+      "en": "{name} is blocked until you reload the game.",
+      "text": "{name}: blokada do ponownego wczytania gry."
+    },
+    "ui.chat.close": {
+      "en": "Close this chat",
+      "text": "Zamknij rozmowę"
+    },
     "ui.chat.flood": {
       "en": "Slow down: wait a moment before you speak again.",
       "text": "Zwolnij: odczekaj chwilę, zanim znów coś powiesz."
+    },
+    "ui.chat.gone": {
+      "en": "{name} is not in the game. The message did not arrive.",
+      "text": "{name}: brak w grze. Wiadomość nie dotarła."
     },
     "ui.chat.local": {
       "en": "Local",
@@ -2505,9 +2529,21 @@
       "en": "Send",
       "text": "Wyślij"
     },
+    "ui.chat.talk-empty": {
+      "en": "Only you and {name} see this. It is not saved.",
+      "text": "Widzicie to tylko Ty i {name}. Nic nie jest zapisywane."
+    },
     "ui.chat.title": {
       "en": "Chat",
       "text": "Czat"
+    },
+    "ui.chat.to": {
+      "en": "To {name}",
+      "text": "Do: {name}"
+    },
+    "ui.chat.whisper-note": {
+      "en": "Whisper from: {name}. Open.",
+      "text": "Szept od: {name}. Otwórz."
     },
     "ui.chat.you": {
       "en": "You",
@@ -2782,8 +2818,8 @@
       "text": "Wstecz"
     },
     "ui.login.chat-note": {
-      "en": "Chat lines are kept so the game's keeper can keep play fair.",
-      "text": "Rozmowy na czacie są zapisywane, żeby opiekun gry mógł dbać o uczciwą grę."
+      "en": "Local and All chat lines are kept so the game's keeper can keep play fair. Whispers are not kept.",
+      "text": "Czat lokalny i do wszystkich jest zapisywany, żeby opiekun gry mógł dbać o uczciwą grę. Szepty nie są zapisywane."
     },
     "ui.login.continue": {
       "en": "Continue",
