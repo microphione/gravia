@@ -1,0 +1,565 @@
+{
+  "format": 1,
+  "entries": {
+    "tile.alchemy-table.name": {
+      "en": "Alchemy table",
+      "text": "Stół alchemika"
+    },
+    "tile.arena-gate.name": {
+      "en": "Arena gate",
+      "text": "Brama areny"
+    },
+    "tile.barred-window.name": {
+      "en": "Barred window",
+      "text": "Zaryglowane okno"
+    },
+    "tile.barrel.name": {
+      "en": "Barrel",
+      "text": "Beczka"
+    },
+    "tile.beacon.name": {
+      "en": "Beacon",
+      "text": "Ogień sygnałowy"
+    },
+    "tile.bed.name": {
+      "en": "Bed",
+      "text": "Łóżko"
+    },
+    "tile.bell.name": {
+      "en": "Fallen bell",
+      "text": "Strącony dzwon"
+    },
+    "tile.bench.name": {
+      "en": "Bench",
+      "text": "Ławka"
+    },
+    "tile.berry-bush.name": {
+      "en": "Berry bush",
+      "text": "Krzak z jagodami"
+    },
+    "tile.birch.name": {
+      "en": "Birch",
+      "text": "Brzoza"
+    },
+    "tile.boat.name": {
+      "en": "Rowing boat",
+      "text": "Łódź wiosłowa"
+    },
+    "tile.body.name": {
+      "en": "Body",
+      "text": "Ciało"
+    },
+    "tile.bog.name": {
+      "en": "Bog",
+      "text": "Bagno"
+    },
+    "tile.bollard.name": {
+      "en": "Bollard",
+      "text": "Słupek cumowniczy"
+    },
+    "tile.bones.name": {
+      "en": "Bones",
+      "text": "Kości"
+    },
+    "tile.boulder.name": {
+      "en": "Boulder",
+      "text": "Głaz"
+    },
+    "tile.brazier.name": {
+      "en": "Brazier",
+      "text": "Misa ogniowa"
+    },
+    "tile.brick-street.name": {
+      "en": "Brick paving",
+      "text": "Ceglany bruk"
+    },
+    "tile.brick-wall.name": {
+      "en": "Brick wall",
+      "text": "Ceglana ściana"
+    },
+    "tile.bush.name": {
+      "en": "Bush",
+      "text": "Krzak"
+    },
+    "tile.candle-hook.name": {
+      "en": "Candle hook",
+      "text": "Świeca na haku"
+    },
+    "tile.candle.name": {
+      "en": "Candle",
+      "text": "Świeca"
+    },
+    "tile.cart.name": {
+      "en": "Cart",
+      "text": "Wóz"
+    },
+    "tile.cave-floor.name": {
+      "en": "Cave floor",
+      "text": "Podłoże jaskini"
+    },
+    "tile.cave-wall.name": {
+      "en": "Cave wall",
+      "text": "Ściana jaskini"
+    },
+    "tile.cellar-floor.name": {
+      "en": "Cellar floor",
+      "text": "Podłoga w piwnicy"
+    },
+    "tile.chain-post.name": {
+      "en": "Chain post",
+      "text": "Słup z łańcuchem"
+    },
+    "tile.chair.name": {
+      "en": "Chair",
+      "text": "Krzesło"
+    },
+    "tile.chest.name": {
+      "en": "Chest",
+      "text": "Skrzynia"
+    },
+    "tile.cliff.name": {
+      "en": "Cliff",
+      "text": "Urwisko"
+    },
+    "tile.cobbles.name": {
+      "en": "Cobblestones",
+      "text": "Bruk"
+    },
+    "tile.cobweb.name": {
+      "en": "Cobweb",
+      "text": "Pajęczyna"
+    },
+    "tile.coffin.name": {
+      "en": "Coffin",
+      "text": "Trumna"
+    },
+    "tile.cooking-pot.name": {
+      "en": "Cooking pot",
+      "text": "Garnek"
+    },
+    "tile.counter.name": {
+      "en": "Counter",
+      "text": "Lada"
+    },
+    "tile.crate.name": {
+      "en": "Crate",
+      "text": "Skrzynka"
+    },
+    "tile.crypt-gate.name": {
+      "en": "Crypt gate",
+      "text": "Brama krypty"
+    },
+    "tile.cupboard.name": {
+      "en": "Cupboard",
+      "text": "Kredens"
+    },
+    "tile.dad-body.name": {
+      "en": "Dad's body",
+      "text": "Ciało taty"
+    },
+    "tile.dead-tree.name": {
+      "en": "Dead tree",
+      "text": "Uschnięte drzewo"
+    },
+    "tile.depot.name": {
+      "en": "Depot",
+      "text": "Depozyt"
+    },
+    "tile.dirt.name": {
+      "en": "Dirt",
+      "text": "Ziemia"
+    },
+    "tile.door.name": {
+      "en": "Door",
+      "text": "Drzwi"
+    },
+    "tile.drum.name": {
+      "en": "Drum",
+      "text": "Bęben"
+    },
+    "tile.dungeon-floor.name": {
+      "en": "Dungeon floor",
+      "text": "Posadzka lochu"
+    },
+    "tile.embers.name": {
+      "en": "Embers",
+      "text": "Żar"
+    },
+    "tile.fallen-log.name": {
+      "en": "Fallen log",
+      "text": "Zwalona kłoda"
+    },
+    "tile.feast-table.name": {
+      "en": "Feast table",
+      "text": "Stół biesiadny"
+    },
+    "tile.fence-gate.name": {
+      "en": "Wicket gate",
+      "text": "Furtka"
+    },
+    "tile.fence.name": {
+      "en": "Fence",
+      "text": "Płot"
+    },
+    "tile.fir.name": {
+      "en": "Fir",
+      "text": "Jodła"
+    },
+    "tile.fire.name": {
+      "en": "Fire",
+      "text": "Ogień"
+    },
+    "tile.flagstones.name": {
+      "en": "Flagstones",
+      "text": "Kamienne płyty"
+    },
+    "tile.flower-bed.name": {
+      "en": "Flower bed",
+      "text": "Rabatka"
+    },
+    "tile.flower-pot.name": {
+      "en": "Flower pot",
+      "text": "Doniczka"
+    },
+    "tile.flower.name": {
+      "en": "Flower",
+      "text": "Kwiatek"
+    },
+    "tile.forge.name": {
+      "en": "Forge",
+      "text": "Kuźnia"
+    },
+    "tile.garland.name": {
+      "en": "Garland",
+      "text": "Girlanda"
+    },
+    "tile.gate.name": {
+      "en": "Gate",
+      "text": "Brama"
+    },
+    "tile.grass.name": {
+      "en": "Grass",
+      "text": "Trawa"
+    },
+    "tile.grave-cross.name": {
+      "en": "Grave cross",
+      "text": "Krzyż na grobie"
+    },
+    "tile.grave-slab.name": {
+      "en": "Grave slab",
+      "text": "Płyta nagrobna"
+    },
+    "tile.hay-bale.name": {
+      "en": "Hay bale",
+      "text": "Kostka siana"
+    },
+    "tile.hay.name": {
+      "en": "Bundle of hay",
+      "text": "Wiązka siana"
+    },
+    "tile.hedge.name": {
+      "en": "Hedge",
+      "text": "Żywopłot"
+    },
+    "tile.herb.name": {
+      "en": "Healing herb",
+      "text": "Zioło lecznicze"
+    },
+    "tile.hook-board.name": {
+      "en": "Hook board",
+      "text": "Deska z hakami"
+    },
+    "tile.house-wall.name": {
+      "en": "House wall",
+      "text": "Ściana domu"
+    },
+    "tile.iron-ore.name": {
+      "en": "Iron ore",
+      "text": "Złoże żelaza"
+    },
+    "tile.keg.name": {
+      "en": "Keg",
+      "text": "Beczułka"
+    },
+    "tile.kitchen-counter.name": {
+      "en": "Kitchen counter",
+      "text": "Blat kuchenny"
+    },
+    "tile.ladder.name": {
+      "en": "Ladder",
+      "text": "Drabina"
+    },
+    "tile.lamp-post.name": {
+      "en": "Lamp post",
+      "text": "Latarnia"
+    },
+    "tile.lancet.name": {
+      "en": "Lancet window",
+      "text": "Ostrołukowe okno"
+    },
+    "tile.letter-box.name": {
+      "en": "Letter box",
+      "text": "Pudło na listy"
+    },
+    "tile.linden.name": {
+      "en": "Linden",
+      "text": "Lipa"
+    },
+    "tile.locked-door.name": {
+      "en": "Locked door",
+      "text": "Drzwi na klucz"
+    },
+    "tile.log-pile.name": {
+      "en": "Log pile",
+      "text": "Stos drewna"
+    },
+    "tile.loom.name": {
+      "en": "Loom",
+      "text": "Krosno"
+    },
+    "tile.mill-sails.name": {
+      "en": "Mill sails",
+      "text": "Skrzydła wiatraka"
+    },
+    "tile.millstone.name": {
+      "en": "Millstone",
+      "text": "Kamień młyński"
+    },
+    "tile.mountain-ground.name": {
+      "en": "Mountain ground",
+      "text": "Górski grunt"
+    },
+    "tile.mountain-path.name": {
+      "en": "Mountain path",
+      "text": "Górska ścieżka"
+    },
+    "tile.mugs.name": {
+      "en": "Mugs",
+      "text": "Kufle"
+    },
+    "tile.mum-body.name": {
+      "en": "Mum's body",
+      "text": "Ciało mamy"
+    },
+    "tile.mushrooms.name": {
+      "en": "Mushrooms",
+      "text": "Grzyby"
+    },
+    "tile.nets.name": {
+      "en": "Fishing nets",
+      "text": "Sieci rybackie"
+    },
+    "tile.notice-board.name": {
+      "en": "Notice board",
+      "text": "Tablica ogłoszeń"
+    },
+    "tile.ore-vein.name": {
+      "en": "Ore vein",
+      "text": "Żyła rudy"
+    },
+    "tile.ossuary-floor.name": {
+      "en": "Bone floor",
+      "text": "Posadzka z kośćmi"
+    },
+    "tile.pebble.name": {
+      "en": "Rock",
+      "text": "Kamień"
+    },
+    "tile.pier.name": {
+      "en": "Pier",
+      "text": "Pomost"
+    },
+    "tile.portal.name": {
+      "en": "Portal",
+      "text": "Portal"
+    },
+    "tile.quay.name": {
+      "en": "Quay",
+      "text": "Nabrzeże"
+    },
+    "tile.reeds.name": {
+      "en": "Reeds",
+      "text": "Trzciny"
+    },
+    "tile.return-stone.name": {
+      "en": "Rebirth stone",
+      "text": "Kamień odrodzenia"
+    },
+    "tile.rock-wall.name": {
+      "en": "Rock wall",
+      "text": "Skalna ściana"
+    },
+    "tile.rocky-ground.name": {
+      "en": "Rocky ground",
+      "text": "Kamienisty grunt"
+    },
+    "tile.roof.name": {
+      "en": "Roof",
+      "text": "Dach"
+    },
+    "tile.rug.name": {
+      "en": "Rug",
+      "text": "Dywan"
+    },
+    "tile.ruin.name": {
+      "en": "Ruined wall",
+      "text": "Zrujnowany mur"
+    },
+    "tile.sack.name": {
+      "en": "Sack",
+      "text": "Worek"
+    },
+    "tile.sale-sign.name": {
+      "en": "For sale sign",
+      "text": "Szyld sprzedaży"
+    },
+    "tile.sand.name": {
+      "en": "Sand",
+      "text": "Piasek"
+    },
+    "tile.scarecrow.name": {
+      "en": "Scarecrow",
+      "text": "Strach na wróble"
+    },
+    "tile.shaft-floor.name": {
+      "en": "Shaft floor",
+      "text": "Dno szybu"
+    },
+    "tile.shaft-gate.name": {
+      "en": "Shaft gate",
+      "text": "Brama szybu"
+    },
+    "tile.shelf.name": {
+      "en": "Shelf",
+      "text": "Półka"
+    },
+    "tile.shrine.name": {
+      "en": "Shrine",
+      "text": "Kapliczka"
+    },
+    "tile.sign-anvil.name": {
+      "en": "Smithy sign",
+      "text": "Szyld kowala"
+    },
+    "tile.sign-chest.name": {
+      "en": "Depot sign",
+      "text": "Szyld depozytu"
+    },
+    "tile.sign-key.name": {
+      "en": "Reeve's sign",
+      "text": "Szyld wójta"
+    },
+    "tile.sign-spool.name": {
+      "en": "Tailor's sign",
+      "text": "Szyld krawca"
+    },
+    "tile.signpost.name": {
+      "en": "Signpost",
+      "text": "Drogowskaz"
+    },
+    "tile.slate-roof.name": {
+      "en": "Slate roof",
+      "text": "Dach z łupka"
+    },
+    "tile.stairs-down.name": {
+      "en": "Stairs down",
+      "text": "Schody w dół"
+    },
+    "tile.stairs.name": {
+      "en": "Stairs",
+      "text": "Schody"
+    },
+    "tile.stall.name": {
+      "en": "Stall",
+      "text": "Stragan"
+    },
+    "tile.standing-torch.name": {
+      "en": "Standing torch",
+      "text": "Stojąca pochodnia"
+    },
+    "tile.stone-wall.name": {
+      "en": "Stone wall",
+      "text": "Kamienny mur"
+    },
+    "tile.stones.name": {
+      "en": "Stones",
+      "text": "Kamienie"
+    },
+    "tile.stool.name": {
+      "en": "Stool",
+      "text": "Stołek"
+    },
+    "tile.stove.name": {
+      "en": "Stove",
+      "text": "Piec"
+    },
+    "tile.straw-bed.name": {
+      "en": "Hay bed",
+      "text": "Posłanie z siana"
+    },
+    "tile.straw.name": {
+      "en": "Straw",
+      "text": "Słoma"
+    },
+    "tile.stump.name": {
+      "en": "Stump",
+      "text": "Pniak"
+    },
+    "tile.sump-floor.name": {
+      "en": "Shallow water",
+      "text": "Płytka woda"
+    },
+    "tile.table.name": {
+      "en": "Table",
+      "text": "Stół"
+    },
+    "tile.tall-grass.name": {
+      "en": "Tall grass",
+      "text": "Wysoka trawa"
+    },
+    "tile.tally-board.name": {
+      "en": "Tally board",
+      "text": "Tablica rachunków"
+    },
+    "tile.thatch-roof.name": {
+      "en": "Thatched roof",
+      "text": "Strzecha"
+    },
+    "tile.toadstools.name": {
+      "en": "Toadstool ring",
+      "text": "Krąg muchomorów"
+    },
+    "tile.tree.name": {
+      "en": "Tree",
+      "text": "Drzewo"
+    },
+    "tile.wall-torch.name": {
+      "en": "Wall torch",
+      "text": "Pochodnia ścienna"
+    },
+    "tile.wardrobe.name": {
+      "en": "Wardrobe",
+      "text": "Szafa"
+    },
+    "tile.water.name": {
+      "en": "Water",
+      "text": "Woda"
+    },
+    "tile.well.name": {
+      "en": "Well",
+      "text": "Studnia"
+    },
+    "tile.wheat.name": {
+      "en": "Wheat",
+      "text": "Pszenica"
+    },
+    "tile.window.name": {
+      "en": "Window",
+      "text": "Okno"
+    },
+    "tile.wood-floor.name": {
+      "en": "Wooden floor",
+      "text": "Drewniana podłoga"
+    }
+  }
+}
