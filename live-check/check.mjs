@@ -9110,6 +9110,7 @@ function $t(e, t, n) {
 	}
 	return !1;
 }
+k.indexOf("shield");
 // ../../packages/shared/src/quest.ts
 var en = ["village", "guard"], tn = -100;
 function nn(e, t) {
