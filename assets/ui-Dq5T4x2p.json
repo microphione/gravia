@@ -1934,8 +1934,8 @@
       "text": "Wybierz pozycję do kupienia."
     },
     "stall.hint-closed": {
-      "en": "Closed. The gold waits for room in the depot.",
-      "text": "Zamknięty. Złoto czeka na miejsce w depozycie."
+      "en": "Closed. What is left waits for room in the depot.",
+      "text": "Zamknięty. Reszta czeka na miejsce w depozycie."
     },
     "stall.hint-empty": {
       "en": "Nothing is on sale here.",
