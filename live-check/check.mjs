@@ -248,7 +248,7 @@ var e = {
 						items: ["linen-trousers"]
 					}]
 				},
-				guide: "Open the equipment, drag the trousers on.",
+				guide: "Drag the trousers onto the equipment.",
 				touchGuide: "Tap the bag button, drag the trousers on."
 			},
 			{
@@ -257,7 +257,7 @@ var e = {
 					type: "worn",
 					items: ["linen-trousers"]
 				},
-				guide: "Open the equipment, drag the trousers on.",
+				guide: "Drag the trousers onto the equipment.",
 				touchGuide: "Tap the bag button, drag the trousers on."
 			},
 			{
@@ -282,7 +282,7 @@ var e = {
 					{
 						item: "linen-trousers",
 						state: "wear",
-						guide: "Open the equipment, drag the trousers on.",
+						guide: "Drag the trousers onto the equipment.",
 						touchGuide: "Tap the bag button, drag the trousers on."
 					},
 					{
@@ -294,7 +294,7 @@ var e = {
 					{
 						item: "linen-shirt",
 						state: "wear",
-						guide: "Open the equipment, drag the shirt on.",
+						guide: "Drag the shirt onto the equipment.",
 						touchGuide: "Tap the bag button, drag the shirt on."
 					},
 					{
@@ -306,7 +306,7 @@ var e = {
 					{
 						item: "leather-boots",
 						state: "wear",
-						guide: "Open the equipment, drag the boots on.",
+						guide: "Drag the boots onto the equipment.",
 						touchGuide: "Tap the bag button, drag the boots on."
 					}
 				]
