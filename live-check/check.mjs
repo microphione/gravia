@@ -6873,10 +6873,13 @@ function D(e) {
 			n.push(`"${e}" must be an object with "en" and "text".`);
 			continue;
 		}
-		let { en: t, text: a, ...o } = i, s = [["en", E(t)], ["text", E(a)]].filter(([, e]) => e !== null);
-		n.push(...s.map(([t, n]) => `"${t}" of "${e}" ${n}.`)), n.push(...Object.keys(o).map((t) => `"${e}" has the unknown key "${t}".`)), s.length === 0 && r.set(e, {
+		let { en: t, text: a, english: o, ...s } = i, c = [["en", E(t)], ["text", E(a)]].filter(([, e]) => e !== null);
+		n.push(...c.map(([t, n]) => `"${t}" of "${e}" ${n}.`));
+		let l = o === "missing" || o === "check" ? o : void 0;
+		o !== l && n.push(`"english" of "${e}" must be "missing" or "check".`), n.push(...Object.keys(s).map((t) => `"${e}" has the unknown key "${t}".`)), c.length === 0 && r.set(e, {
 			en: t,
-			text: a
+			text: a,
+			...l === void 0 ? {} : { english: l }
 		});
 	}
 	return {
