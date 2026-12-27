@@ -793,6 +793,10 @@
       "en": "Player",
       "text": "Gracz"
     },
+    "look.profession": {
+      "en": "Profession: {profession}",
+      "text": "Profesja: {profession}"
+    },
     "look.unknown": {
       "en": "Unknown",
       "text": "Nieznane"
@@ -2461,6 +2465,10 @@
       "en": "Slow down: wait a moment before you speak again.",
       "text": "Zwolnij: odczekaj chwilę, zanim znów coś powiesz."
     },
+    "ui.chat.fold": {
+      "en": "Fold chat",
+      "text": "Zwiń czat"
+    },
     "ui.chat.gone": {
       "en": "{name} is not in the game. The message did not arrive.",
       "text": "{name}: brak w grze. Wiadomość nie dotarła."
@@ -2468,6 +2476,10 @@
     "ui.chat.local": {
       "en": "Local",
       "text": "Tutaj"
+    },
+    "ui.chat.open": {
+      "en": "Open chat",
+      "text": "Otwórz czat"
     },
     "ui.chat.placeholder": {
       "en": "Say something",
@@ -2525,6 +2537,10 @@
       "en": "Town crier",
       "text": "Herold"
     },
+    "ui.chat.resize": {
+      "en": "Resize chat",
+      "text": "Zmień rozmiar czatu"
+    },
     "ui.chat.send": {
       "en": "Send",
       "text": "Wyślij"
@@ -2544,6 +2560,10 @@
     "ui.chat.whisper-note": {
       "en": "Whisper from: {name}. Open.",
       "text": "Szept od: {name}. Otwórz."
+    },
+    "ui.chat.whisper-hidden": {
+      "en": "Whisper from: {name}. The chat is off.",
+      "text": "Szept od: {name}. Czat jest wyłączony."
     },
     "ui.chat.you": {
       "en": "You",
@@ -3132,6 +3152,14 @@
     "ui.settings.daily": {
       "en": "Daily task",
       "text": "Zadanie dnia"
+    },
+    "ui.settings.chat-off": {
+      "en": "Chat: off",
+      "text": "Czat: wyłączony"
+    },
+    "ui.settings.chat-on": {
+      "en": "Chat: on",
+      "text": "Czat: włączony"
     },
     "ui.settings.edit-layout": {
       "en": "Edit layout",
