@@ -9267,8 +9267,9 @@ function mn(e, t) {
 			"want",
 			"stages",
 			"minLevel",
-			"reward"
-		], [c], n), an(r) ? o.has(r) ? n.push(M("id-repeated", void 0, c)) : o.add(r) : n.push(M("id-format", void 0, c));
+			"reward",
+			"retired"
+		], [c], n), e.retired !== void 0 && e.retired !== !0 && n.push(M("true-when-written", { field: "retired" }, c)), an(r) ? o.has(r) ? n.push(M("id-repeated", void 0, c)) : o.add(r) : n.push(M("id-format", void 0, c));
 		let l = e.name;
 		if ((typeof l != "string" || l.trim() === "") && n.push(M("text-required", { field: "name" }, c)), an(e.giver) || n.push(M("quest-giver", void 0, c)), cn(e.want, [c, ["quest-field", "want"]], i, n, a), e.stages !== void 0) {
 			let t = e.reward, r = rn(t) && Array.isArray(t.teaches) ? t.teaches : [];
@@ -11245,6 +11246,9 @@ var Oa = {
 	"link-no-take": "{at}: its giver {giver} has no choice that takes it",
 	"link-cycle": "prerequisite cycle among quests: {list}",
 	"link-unreachable": "{at}: can never be reached, every way to it needs a quest that can never be done",
+	"link-needs-retired": "{at}: a new player cannot get it without a withdrawn quest",
+	"link-service-retired": "{at}: a new player could not use it without a withdrawn quest",
+	"link-unfinished-retired": "{at}: a new player could take it but not finish it without a withdrawn quest",
 	"leak-crosses-house": "A diagonal step from ({x}, {y}) to ({tx}, {ty}) on level {level} crosses the outline of house \"{id}\" through a corner; close ({tx}, {y}) or ({x}, {ty}).",
 	"leak-crosses-zone": "A diagonal step from ({x}, {y}) to ({tx}, {ty}) on level {level} crosses the outline of protection zone {index} through a corner; close ({tx}, {y}) or ({x}, {ty}).",
 	"leak-opens-yard": "A diagonal step from ({x}, {y}) to ({tx}, {ty}) on level {level} opens a closed yard of {size} free tiles through a corner; close ({tx}, {y}) or ({x}, {ty}).",
