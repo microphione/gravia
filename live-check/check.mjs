@@ -11869,7 +11869,11 @@ function Ma(e) {
 	return ja(e, Oa, ka);
 }
 // ../../packages/shared/src/protocol.ts
-var Na = 2147483647, Pa = 1e6, Fa = 1048574, Ia = 1023, La = ["local", "global"], Ra = [
+var Na = 2147483647, Pa = 1e6, Fa = 1048574, Ia = 1023, La = [
+	"local",
+	"global",
+	"guild"
+], Ra = [
 	"too-large",
 	"not-json",
 	"too-deep",
@@ -12177,7 +12181,17 @@ var eo = Y(1, Fa), Z = Y(0, Ia), to = Y(0, 54), no = Y(0, 49), Q = Wa(64), ro = 
 		count: Y(0, Pa)
 	},
 	tradeAccept: { rev: Y(1, Na) },
-	tradeClose: {}
+	tradeClose: {},
+	guildFound: { name: Q },
+	guildInvite: { name: Q },
+	guildAnswer: {
+		guild: Y(1, Na),
+		join: X([!0, !1])
+	},
+	guildLeave: {},
+	guildRemove: { id: eo },
+	guildLead: { id: eo },
+	guildHouse: {}
 });
 $a("type", {
 	hello: {
