@@ -934,8 +934,8 @@
       "text": "Brak kamyków."
     },
     "note.shove-barred": {
-      "en": "Barred from protection zones: {time}.",
-      "text": "Wstęp do stref ochronnych wzbroniony: {time}."
+      "en": "Zone shut: {time}.",
+      "text": "Wstęp do strefy za {time}."
     },
     "note.shove-budge": {
       "en": "It will not budge.",
