@@ -2445,6 +2445,10 @@
       "en": "All",
       "text": "Wszyscy"
     },
+    "ui.chat.guild": {
+      "en": "Guild",
+      "text": "Gildia"
+    },
     "ui.chat.back": {
       "en": "Back to chat",
       "text": "Wróć do czatu"
@@ -3552,6 +3556,294 @@
     "ui.trade.sell": {
       "en": "Sell",
       "text": "Sprzedaj"
+    },
+    "edit.page-guild": {
+      "en": "Guild",
+      "text": "Gildia"
+    },
+    "ui.settings.guild": {
+      "en": "Guild",
+      "text": "Gildia"
+    },
+    "ui.guild.title": {
+      "en": "Guild",
+      "text": "Gildia"
+    },
+    "ui.guild.close": {
+      "en": "Close guild window",
+      "text": "Zamknij okno gildii"
+    },
+    "ui.guild.none": {
+      "en": "You are in no guild.",
+      "text": "Nie należysz do żadnej gildii."
+    },
+    "ui.guild.name": {
+      "en": "Name of the guild",
+      "text": "Nazwa gildii"
+    },
+    "ui.guild.found#one": {
+      "en": "Found a guild ({count} zloty)",
+      "text": "Załóż gildię ({count} złoty)"
+    },
+    "ui.guild.found#other": {
+      "en": "Found a guild ({count} zloty)",
+      "text": "Załóż gildię ({count} złotego)"
+    },
+    "ui.guild.found#few": {
+      "en": "Found a guild ({count} zloty)",
+      "text": "Załóż gildię ({count} złote)"
+    },
+    "ui.guild.found#many": {
+      "en": "Found a guild ({count} zloty)",
+      "text": "Załóż gildię ({count} złotych)"
+    },
+    "ui.guild.invitations": {
+      "en": "Invitations",
+      "text": "Zaproszenia"
+    },
+    "ui.guild.join": {
+      "en": "Join",
+      "text": "Dołącz"
+    },
+    "ui.guild.no": {
+      "en": "No",
+      "text": "Nie"
+    },
+    "ui.guild.count": {
+      "en": "{members} of {max}",
+      "text": "{members} z {max}"
+    },
+    "ui.guild.flag-yours": {
+      "en": "Flag: yours, +{percent}% experience",
+      "text": "Flaga: wasza, +{percent}% doświadczenia"
+    },
+    "ui.guild.flag-held": {
+      "en": "Flag: {name}",
+      "text": "Flaga: {name}"
+    },
+    "ui.guild.flag-free": {
+      "en": "Flag: free",
+      "text": "Flaga: wolna"
+    },
+    "ui.guild.next": {
+      "en": "Next fight: {day} {time}",
+      "text": "Następna walka: {day} {time}"
+    },
+    "ui.guild.fight-on": {
+      "en": "The fight is on",
+      "text": "Trwa walka"
+    },
+    "ui.guild.day-sunday": {
+      "en": "Sunday",
+      "text": "niedziela"
+    },
+    "ui.guild.day-monday": {
+      "en": "Monday",
+      "text": "poniedziałek"
+    },
+    "ui.guild.day-tuesday": {
+      "en": "Tuesday",
+      "text": "wtorek"
+    },
+    "ui.guild.day-wednesday": {
+      "en": "Wednesday",
+      "text": "środa"
+    },
+    "ui.guild.day-thursday": {
+      "en": "Thursday",
+      "text": "czwartek"
+    },
+    "ui.guild.day-friday": {
+      "en": "Friday",
+      "text": "piątek"
+    },
+    "ui.guild.day-saturday": {
+      "en": "Saturday",
+      "text": "sobota"
+    },
+    "ui.guild.house": {
+      "en": "House: {house}",
+      "text": "Dom: {house}"
+    },
+    "ui.guild.house-unnamed": {
+      "en": "The guild has a house",
+      "text": "Gildia ma dom"
+    },
+    "ui.guild.no-house": {
+      "en": "No guild house",
+      "text": "Gildia nie ma domu"
+    },
+    "ui.guild.leader": {
+      "en": "leader",
+      "text": "przywódca"
+    },
+    "ui.guild.from-tomorrow": {
+      "en": "counts from tomorrow",
+      "text": "liczy się od jutra"
+    },
+    "ui.guild.invited": {
+      "en": "invited",
+      "text": "zaproszenie wysłane"
+    },
+    "ui.guild.here": {
+      "en": "here",
+      "text": "w grze"
+    },
+    "ui.guild.away": {
+      "en": "away",
+      "text": "poza grą"
+    },
+    "ui.guild.invite": {
+      "en": "Invite",
+      "text": "Zaproś"
+    },
+    "ui.guild.player": {
+      "en": "Name",
+      "text": "Imię"
+    },
+    "ui.guild.back": {
+      "en": "Back",
+      "text": "Wstecz"
+    },
+    "ui.guild.use-house": {
+      "en": "Use this house",
+      "text": "Użyj tego domu"
+    },
+    "ui.guild.stop-house": {
+      "en": "Stop using this house",
+      "text": "Przestań używać domu"
+    },
+    "ui.guild.leave": {
+      "en": "Leave",
+      "text": "Odejdź"
+    },
+    "ui.guild.make-leader": {
+      "en": "Make leader",
+      "text": "Przekaż przywództwo"
+    },
+    "ui.guild.remove": {
+      "en": "Remove",
+      "text": "Usuń"
+    },
+    "ui.guild.ask-leave": {
+      "en": "Leave the guild?",
+      "text": "Odejść z gildii?"
+    },
+    "ui.guild.ask-last": {
+      "en": "You are the last member. The guild will end.",
+      "text": "Jesteś ostatnim członkiem. Gildia przestanie istnieć."
+    },
+    "ui.guild.ask-remove": {
+      "en": "Remove {name} from the guild?",
+      "text": "Usunąć z gildii: {name}?"
+    },
+    "ui.guild.ask-lead": {
+      "en": "Make {name} the leader? You will be an ordinary member.",
+      "text": "Przekazać przywództwo: {name}? Zostaniesz zwykłym członkiem."
+    },
+    "ui.guild.ask-house": {
+      "en": "Members will be able to enter this house and open its chests.",
+      "text": "Członkowie będą mogli wchodzić do tego domu i otwierać skrzynie."
+    },
+    "note.guild-no-character": {
+      "en": "Your character is not in the world.",
+      "text": "Twojej postaci nie ma teraz w świecie."
+    },
+    "note.guild-no-name": {
+      "en": "Your character needs a name first.",
+      "text": "Twoja postać musi najpierw mieć imię."
+    },
+    "note.guild-tutorial": {
+      "en": "Finish the tutorial first.",
+      "text": "Najpierw ukończ samouczek."
+    },
+    "note.guild-level": {
+      "en": "A guild needs level {level}.",
+      "text": "Do gildii potrzebny jest poziom {level}."
+    },
+    "note.guild-in-guild": {
+      "en": "A player can be in one guild only.",
+      "text": "Można należeć tylko do jednej gildii."
+    },
+    "note.guild-name-short": {
+      "en": "A guild name needs at least {min} characters.",
+      "text": "Nazwa gildii potrzebuje co najmniej {min} znaków."
+    },
+    "note.guild-name-long": {
+      "en": "A guild name has at most {max} characters.",
+      "text": "Nazwa gildii może mieć najwyżej {max} znaków."
+    },
+    "note.guild-name-chars": {
+      "en": "A guild name holds only letters, spaces, ' and -.",
+      "text": "W nazwie gildii mogą być tylko litery, spacje, ' i -."
+    },
+    "note.guild-name-double-space": {
+      "en": "A guild name has no two spaces in a row.",
+      "text": "W nazwie gildii nie może być dwóch spacji z rzędu."
+    },
+    "note.guild-name-taken": {
+      "en": "There is a guild of that name already.",
+      "text": "Gildia o takiej nazwie już istnieje."
+    },
+    "note.guild-poor#one": {
+      "en": "Founding a guild takes {count} zloty, and you have less.",
+      "text": "Na założenie gildii potrzeba {count} złotego, a masz mniej."
+    },
+    "note.guild-poor#other": {
+      "en": "Founding a guild takes {count} zloty, and you have less.",
+      "text": "Na założenie gildii potrzeba {count} złotego, a masz mniej."
+    },
+    "note.guild-poor#few": {
+      "en": "Founding a guild takes {count} zloty, and you have less.",
+      "text": "Na założenie gildii potrzeba {count} złotych, a masz mniej."
+    },
+    "note.guild-poor#many": {
+      "en": "Founding a guild takes {count} zloty, and you have less.",
+      "text": "Na założenie gildii potrzeba {count} złotych, a masz mniej."
+    },
+    "note.guild-no-guild": {
+      "en": "You are in no guild.",
+      "text": "Nie należysz do żadnej gildii."
+    },
+    "note.guild-not-leader": {
+      "en": "Only the leader can do that.",
+      "text": "To może zrobić tylko przywódca."
+    },
+    "note.guild-not-here": {
+      "en": "No player of that name is in the world.",
+      "text": "W grze nie ma teraz gracza o takim imieniu."
+    },
+    "note.guild-already-invited": {
+      "en": "That player has an invitation already.",
+      "text": "Ta osoba ma już zaproszenie."
+    },
+    "note.guild-declined-today": {
+      "en": "That player said no today. Invite again after 05:00.",
+      "text": "Ta osoba dziś odmówiła. Zaproś ją znów po 05:00."
+    },
+    "note.guild-full": {
+      "en": "The guild is full.",
+      "text": "Gildia jest już pełna."
+    },
+    "note.guild-invites-full": {
+      "en": "The guild has {max} open invitations already.",
+      "text": "Gildia ma już {max} zaproszeń bez odpowiedzi."
+    },
+    "note.guild-not-invited": {
+      "en": "That invitation is gone.",
+      "text": "To zaproszenie nie jest już ważne."
+    },
+    "note.guild-self": {
+      "en": "Pick another member.",
+      "text": "Wybierz kogoś innego z gildii."
+    },
+    "note.guild-not-member": {
+      "en": "That player is not in your guild any more.",
+      "text": "Tej osoby nie ma już w twojej gildii."
+    },
+    "note.guild-no-house": {
+      "en": "Stand in a house of your own first.",
+      "text": "Najpierw stań we własnym domu."
     }
   }
 }
