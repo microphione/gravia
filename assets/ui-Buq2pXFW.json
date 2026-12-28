@@ -3844,6 +3844,38 @@
     "note.guild-no-house": {
       "en": "Stand in a house of your own first.",
       "text": "Najpierw stań we własnym domu."
+    },
+    "edit.page-flag-score": {
+      "en": "Flag score",
+      "text": "Wynik walki"
+    },
+    "ui.flag.time": {
+      "en": "Flag {time}",
+      "text": "Flaga {time}"
+    },
+    "ui.flag.you": {
+      "en": "You {time}",
+      "text": "Wy {time}"
+    },
+    "ui.death.flag-title": {
+      "en": "You fell at the flag",
+      "text": "Upadek przy fladze"
+    },
+    "ui.death.flag-line": {
+      "en": "Nothing is lost.",
+      "text": "Nic nie tracisz."
+    },
+    "note.flag-soon": {
+      "en": "The flag fight starts at {time}.",
+      "text": "Walka o flagę zaczyna się o {time}."
+    },
+    "note.flag-over": {
+      "en": "The fight is over.",
+      "text": "Walka skończona."
+    },
+    "note.guild-flag-ground": {
+      "en": "The flag ground is closed during the fight.",
+      "text": "Teren flagi jest zamknięty na czas walki."
     }
   }
 }
