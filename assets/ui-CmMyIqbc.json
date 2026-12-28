@@ -3876,6 +3876,74 @@
     "note.guild-flag-ground": {
       "en": "The flag ground is closed during the fight.",
       "text": "Teren flagi jest zamknięty na czas walki."
+    },
+    "ui.practice.start": {
+      "en": "Practice fight",
+      "text": "Próbna walka"
+    },
+    "ui.practice.stop": {
+      "en": "Stop practice",
+      "text": "Przerwij próbę"
+    },
+    "ui.practice.title": {
+      "en": "Practice fight",
+      "text": "Próbna walka"
+    },
+    "ui.practice.not-saved": {
+      "en": "Nothing here is saved.",
+      "text": "Nic z próby się nie zapisuje."
+    },
+    "ui.practice.no-guild": {
+      "en": "A practice fight needs no guild.",
+      "text": "Do próbnej walki nie trzeba gildii."
+    },
+    "ui.practice.guild-own": {
+      "en": "Practice",
+      "text": "Próba"
+    },
+    "ui.practice.guild-rivals": {
+      "en": "Rivals",
+      "text": "Rywale"
+    },
+    "ui.practice.ally": {
+      "en": "Ally",
+      "text": "Sojusznik"
+    },
+    "ui.practice.rival": {
+      "en": "Rival {number}",
+      "text": "Rywal {number}"
+    },
+    "note.practice-battle": {
+      "en": "Not while you are fighting.",
+      "text": "Nie w trakcie walki."
+    },
+    "note.practice-boat": {
+      "en": "Not on a boat.",
+      "text": "Nie na łodzi."
+    },
+    "note.practice-trade": {
+      "en": "Finish the trade first.",
+      "text": "Najpierw zakończ wymianę."
+    },
+    "note.practice-flag-fight": {
+      "en": "A flag fight is on. Try after it.",
+      "text": "Trwa walka o flagę. Spróbuj po niej."
+    },
+    "note.practice-won": {
+      "en": "Practice over: you took the flag.",
+      "text": "Koniec próby: flaga jest wasza."
+    },
+    "note.practice-lost": {
+      "en": "Practice over: the rivals took the flag.",
+      "text": "Koniec próby: flagę wzięli rywale."
+    },
+    "note.practice-none": {
+      "en": "Practice over: nobody took the flag.",
+      "text": "Koniec próby: nikt nie zdobył flagi."
+    },
+    "note.practice-stopped": {
+      "en": "Practice stopped.",
+      "text": "Próba przerwana."
     }
   }
 }
