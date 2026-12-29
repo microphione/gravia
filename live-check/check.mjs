@@ -10406,7 +10406,7 @@ function ai(e, t) {
 }
 function oi(e, t, n) {
 	let r = e.id, i = typeof r == "string" ? ["item", r] : ["item-unnamed"], a = e.recipe;
-	if (e.kind !== "potion-health" && e.kind !== "potion-mana" && e.slot === void 0 && n.push(M("item-recipe-kind", void 0, i)), e.station !== void 0 && !ni.some((t) => t === e.station) && n.push(M("item-one-of", {
+	if (e.kind !== "potion-health" && e.kind !== "potion-mana" && e.kind !== "weapon" && e.slot === void 0 && n.push(M("item-recipe-kind", void 0, i)), e.station !== void 0 && !ni.some((t) => t === e.station) && n.push(M("item-one-of", {
 		field: "station",
 		list: ni.join(", ")
 	}, i)), !Array.isArray(a) || a.length < 1 || a.length > 4) {
@@ -11498,9 +11498,9 @@ var Ra = {
 	"item-grade-gap": "{at}: there is no grade {below} of \"{base}\" below it; grades must be contiguous from 1.",
 	"item-grade-armour": "{at}: its \"armour\" must be above the armour of the grade below.",
 	"item-grade-value": "{at}: its \"value\" must be at least twice the value of the grade below.",
-	"item-recipe-kind": "{at}: \"recipe\" is only for an item of the kind potion-health or potion-mana, or an item with a \"slot\".",
+	"item-recipe-kind": "{at}: \"recipe\" is only for an item of the kind potion-health or potion-mana, of the kind weapon, or with a \"slot\".",
 	"item-recipe-list": "{at}: \"recipe\" must be a list of 1 to 4 inputs.",
-	"item-recipe-self": "{at}: a potion cannot be an input of its own recipe.",
+	"item-recipe-self": "{at}: an item cannot be an input of its own recipe.",
 	"item-recipe-twice": "{at}: the item \"{item}\" is used more than once.",
 	"item-attack-skill-together": "{at}: \"attack\" and \"skill\" are written together.",
 	"item-attack-shape": "{at}: \"attack\" must be a \"min\" and a \"max\", whole numbers from 1 to 20, min at most max.",
