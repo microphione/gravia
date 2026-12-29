@@ -7005,7 +7005,7 @@ function xe(e, t) {
 }
 // ../../packages/shared/src/hunger.ts
 var Se = 3540;
-Math.floor(k / 1e3);
+Math.floor(k / 1e3), Object.freeze({});
 var Ce = [0];
 for (let e = 1; e <= 100; e += 1) {
 	let t = e - 1;
@@ -10926,7 +10926,27 @@ var Zi = 2147483647, Qi = 1e6, $i = 1048574, ea = 1023, ta = [
 	"stale-seq",
 	"rate-limited",
 	"no-hello"
-], ra = 1e4, ia = "house-lost-note";
+], ra = 1e4;
+[...[
+	["meleePercent", 1e3],
+	["hurtMeleePercent", 1e3],
+	["shotPercent", 1e3],
+	["surprisePercent", 1e3],
+	["mendPercent", 1e3],
+	["companionPercent", 1e3],
+	["ammoBreakPercent", 100],
+	["regenPercent", 100],
+	["sneakSpeedPercent", 100],
+	["splashPercent", 100],
+	["healthPercent", 100],
+	["armour", 10],
+	["shotRange", 10],
+	["mendReachTiles", 10],
+	["critPoints", 100],
+	["speedPoints", 100]
+].map(([e]) => e)];
+// ../../packages/shared/src/house-rent.ts
+var ia = "house-lost-note";
 // ../../packages/shared/src/item-uses.ts
 function aa(e) {
 	switch (e.type) {
