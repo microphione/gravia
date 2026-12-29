@@ -433,6 +433,10 @@
       "en": "Parcel address",
       "text": "Adres paczki"
     },
+    "edit.page-craft": {
+      "en": "Workshop",
+      "text": "Warsztat"
+    },
     "edit.page-quests": {
       "en": "Quests",
       "text": "Zadania"
@@ -3268,6 +3272,18 @@
     "ui.sound.music-on": {
       "en": "Music: on",
       "text": "Muzyka: wł."
+    },
+    "ui.craft.close": {
+      "en": "Close window",
+      "text": "Zamknij okno"
+    },
+    "ui.craft.need": {
+      "en": "{name} {held}/{count}",
+      "text": "{name} {held}/{count}"
+    },
+    "ui.craft.missing": {
+      "en": "Not enough ingredients",
+      "text": "Brakuje składników"
     },
     "ui.stall.buy": {
       "en": "Buy",
