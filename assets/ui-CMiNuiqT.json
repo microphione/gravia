@@ -2285,6 +2285,26 @@
       "en": "{count} {coin}",
       "text": "{count} {coin}"
     },
+    "trade.dealer-full": {
+      "en": "The dealer has enough of these.",
+      "text": "Handlarz ma już tego dość."
+    },
+    "trade.dealer-now": {
+      "en": "Now {price} {coin} · stock {stock}/{ceiling}",
+      "text": "Teraz {price} {coin} · pula {stock}/{ceiling}"
+    },
+    "trade.dealer-row": {
+      "en": "pays {price} {coin} · stock {stock}/{ceiling}",
+      "text": "płaci {price} {coin} · pula {stock}/{ceiling}"
+    },
+    "trade.dealer-row-full": {
+      "en": "full · stock {stock}/{ceiling}",
+      "text": "pełno · pula {stock}/{ceiling}"
+    },
+    "trade.dealer-total": {
+      "en": "{amount} for {total} {coin}",
+      "text": "{amount} szt. za {total} {coin}"
+    },
     "trade.failed": {
       "en": "That did not go through.",
       "text": "To się nie udało."
@@ -2312,6 +2332,10 @@
     "trade.pays-up-to": {
       "en": "trader pays up to {amount}",
       "text": "kupiec płaci do {amount}"
+    },
+    "trade.price-changed": {
+      "en": "The price changed.",
+      "text": "Cena się zmieniła."
     },
     "trade.skinning": {
       "en": "Skinning",

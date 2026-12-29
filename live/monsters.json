@@ -164,7 +164,8 @@
       "hide": { "item": "wolf-pelt", "count": 1 },
       "loot": [
         { "item": "wolf-fang", "chance": 100, "count": 1 },
-        { "item": "leather-cap-1", "chance": 2, "count": 1 }
+        { "item": "leather-cap-1", "chance": 2, "count": 1 },
+        { "item": "hide-jerkin", "chance": 2, "count": 1 }
       ]
     },
     {
@@ -327,7 +328,8 @@
         { "item": "horn-fragment", "chance": 80, "count": 1 },
         { "item": "gold-coin", "chance": 100, "count": 20, "countMax": 50 },
         { "item": "leather-cap-2", "chance": 4, "count": 1 },
-        { "item": "hornsteel-blade", "chance": 1, "count": 1 }
+        { "item": "hornsteel-blade", "chance": 1, "count": 1 },
+        { "item": "iron-shield", "chance": 2, "count": 1 }
       ]
     },
     {
@@ -494,7 +496,8 @@
       "hide": { "item": "wolf-pelt", "count": 1 },
       "loot": [
         { "item": "wolf-fang", "chance": 100, "count": 1 },
-        { "item": "leather-cap-1", "chance": 2, "count": 1 }
+        { "item": "leather-cap-1", "chance": 2, "count": 1 },
+        { "item": "hide-jerkin", "chance": 2, "count": 1 }
       ]
     },
     {

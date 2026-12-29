@@ -12996,6 +12996,38 @@
     "npc.victor.node.warning.line": {
       "en": "I am too old to row back, mind. Whoever crosses cannot return, for the island is closed behind you.",
       "text": "Jestem za stary, by wiosłować z powrotem, pamiętaj. Kto przepłynie, nie wróci, bo wyspa zamknie się za tobą."
+    },
+    "npc.wilmot.choice.bye.text": {
+      "en": "Another time.",
+      "text": "Innym razem."
+    },
+    "npc.wilmot.choice.first-filler-ask.reply": {
+      "en": "Back out there. When my shelf is bare, no beast carries it.",
+      "text": "Z powrotem w świat. Gdy moja półka jest pusta, żadna bestia tego nie nosi."
+    },
+    "npc.wilmot.choice.first-filler-ask.text": {
+      "en": "Where does it all go?",
+      "text": "Gdzie to wszystko potem trafia?"
+    },
+    "npc.wilmot.choice.first-filler-cheeky.reply": {
+      "en": "He wears one of my caps.",
+      "text": "Nosi jedną z moich czapek."
+    },
+    "npc.wilmot.choice.first-filler-cheeky.text": {
+      "en": "Does the reeve know about you?",
+      "text": "Czy sołtys o tobie wie?"
+    },
+    "npc.wilmot.choice.trade.text": {
+      "en": "Show me your prices.",
+      "text": "Pokaż, ile płacisz."
+    },
+    "npc.wilmot.line": {
+      "en": "Psst. Fresh off a workbench? I buy it, no questions. The more I hold, the less I pay.",
+      "text": "Psst. Prosto z warsztatu? Kupię i o nic nie pytam. Im więcej tego mam, tym mniej płacę."
+    },
+    "npc.wilmot.name": {
+      "en": "Wilmot",
+      "text": "Wilmot"
     }
   }
 }

@@ -6694,6 +6694,19 @@
           ]
         }
       ]
+    },
+    {
+      "id": "wilmot",
+      "name": "Wilmot",
+      "look": { "body": "man", "parts": ["plain-shirt","plain-trousers","plain-boots"], "colours": { "shirt": ["S","m","M","k"], "sleeve": ["S","m","M","k"], "legs": ["D","d","M","k"], "belt": ["y","Y","H","x"], "hair": ["m","d","k","O"] } },
+      "line": "Psst. Fresh off a workbench? I buy it, no questions. The more I hold, the less I pay.",
+      "blackMarket": true,
+      "choices": [
+        { "id": "trade", "text": "Show me your prices.", "effect": "trade", "tone": "yes" },
+        { "id": "first-filler-ask", "text": "Where does it all go?", "effect": "say", "tone": "ask", "reply": "Back out there. When my shelf is bare, no beast carries it." },
+        { "id": "first-filler-cheeky", "text": "Does the reeve know about you?", "effect": "say", "tone": "cheeky", "reply": "He wears one of my caps." },
+        { "id": "bye", "text": "Another time.", "effect": "end", "tone": "no" }
+      ]
     }
   ]
 }

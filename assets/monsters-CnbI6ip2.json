@@ -13,6 +13,7 @@
       "flees": "hurt",
       "pushesParcels": false,
       "leashTiles": 6,
+      "noticeTiles": 4,
       "respawnMs": 600000,
       "homeWait": true,
       "experience": 4,
@@ -70,6 +71,7 @@
       "flees": "hurt",
       "pushesParcels": false,
       "leashTiles": 6,
+      "noticeTiles": 4,
       "respawnMs": 7200000,
       "respawnMaxMs": 21600000,
       "experience": 6,
@@ -140,6 +142,7 @@
       "flees": "hurt",
       "pushesParcels": false,
       "leashTiles": 6,
+      "noticeTiles": 4,
       "respawnMs": 600000,
       "homeWait": true,
       "experience": 30,
@@ -158,13 +161,15 @@
       "pushesParcels": false,
       "switchesTarget": true,
       "leashTiles": 8,
+      "noticeTiles": 6,
       "respawnMs": 600000,
       "homeWait": true,
       "experience": 80,
       "hide": { "item": "wolf-pelt", "count": 1 },
       "loot": [
         { "item": "wolf-fang", "chance": 100, "count": 1 },
-        { "item": "leather-cap-1", "chance": 2, "count": 1 }
+        { "item": "leather-cap-1", "chance": 2, "count": 1 },
+        { "item": "hide-jerkin", "chance": 2, "count": 1 }
       ]
     },
     {
@@ -179,6 +184,7 @@
       "flees": "hurt",
       "pushesParcels": false,
       "leashTiles": 6,
+      "noticeTiles": 4,
       "respawnMs": 600000,
       "homeWait": true,
       "experience": 7,
@@ -197,9 +203,10 @@
       "damage": { "min": 2, "max": 7 },
       "attackIntervalMs": 2000,
       "critChance": 8,
-      "poison": { "chance": 30, "ms": 10000 },
+      "poison": { "ms": 10000 },
       "pushesParcels": false,
       "leashTiles": 6,
+      "noticeTiles": 5,
       "respawnMs": 600000,
       "homeWait": true,
       "experience": 50,
@@ -238,6 +245,7 @@
       "pushesParcels": true,
       "switchesTarget": true,
       "leashTiles": 7,
+      "noticeTiles": 3,
       "respawnMs": 600000,
       "homeWait": true,
       "experience": 190,
@@ -259,6 +267,7 @@
       "pushesParcels": true,
       "switchesTarget": true,
       "leashTiles": 7,
+      "noticeTiles": 4,
       "respawnMs": 600000,
       "homeWait": true,
       "experience": 260,
@@ -280,6 +289,7 @@
       "pushesParcels": false,
       "switchesTarget": true,
       "leashTiles": 8,
+      "noticeTiles": 7,
       "respawnMs": 600000,
       "homeWait": true,
       "experience": 330,
@@ -298,6 +308,7 @@
       "pushesParcels": true,
       "switchesTarget": true,
       "leashTiles": 7,
+      "noticeTiles": 3,
       "respawnMs": 600000,
       "homeWait": true,
       "experience": 480,
@@ -320,6 +331,7 @@
       "pushesParcels": true,
       "switchesTarget": true,
       "leashTiles": 8,
+      "noticeTiles": 6,
       "respawnMs": 600000,
       "homeWait": true,
       "experience": 650,
@@ -327,7 +339,8 @@
         { "item": "horn-fragment", "chance": 80, "count": 1 },
         { "item": "gold-coin", "chance": 100, "count": 20, "countMax": 50 },
         { "item": "leather-cap-2", "chance": 4, "count": 1 },
-        { "item": "hornsteel-blade", "chance": 1, "count": 1 }
+        { "item": "hornsteel-blade", "chance": 1, "count": 1 },
+        { "item": "iron-shield", "chance": 2, "count": 1 }
       ]
     },
     {
@@ -364,6 +377,7 @@
       "flees": "always",
       "pushesParcels": false,
       "leashTiles": 4,
+      "noticeTiles": 6,
       "respawnMs": 600000,
       "homeWait": true,
       "experience": 2,
@@ -383,6 +397,7 @@
       "flees": "always",
       "pushesParcels": false,
       "leashTiles": 4,
+      "noticeTiles": 7,
       "respawnMs": 600000,
       "homeWait": true,
       "experience": 6,
@@ -430,6 +445,7 @@
       "poison": { "ms": 8000 },
       "pushesParcels": false,
       "leashTiles": 6,
+      "noticeTiles": 5,
       "respawnMs": 600000,
       "homeWait": true,
       "experience": 50,
@@ -448,6 +464,7 @@
       "flees": "always",
       "pushesParcels": false,
       "leashTiles": 4,
+      "noticeTiles": 6,
       "respawnMs": 600000,
       "homeWait": true,
       "experience": 3,
@@ -487,6 +504,7 @@
       "pushesParcels": false,
       "switchesTarget": true,
       "leashTiles": 8,
+      "noticeTiles": 6,
       "respawnMs": 600000,
       "homeWait": true,
       "experience": 128,
@@ -494,7 +512,8 @@
       "hide": { "item": "wolf-pelt", "count": 1 },
       "loot": [
         { "item": "wolf-fang", "chance": 100, "count": 1 },
-        { "item": "leather-cap-1", "chance": 2, "count": 1 }
+        { "item": "leather-cap-1", "chance": 2, "count": 1 },
+        { "item": "hide-jerkin", "chance": 2, "count": 1 }
       ]
     },
     {
