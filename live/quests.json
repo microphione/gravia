@@ -827,6 +827,25 @@
         "standing": []
       },
       "minLevel": 1
+    },
+    {
+      "id": "before-the-choice",
+      "name": "Before the choice",
+      "giver": "anselm",
+      "want": {
+        "item": "warg-fang",
+        "count": 8
+      },
+      "reward": {
+        "items": [
+          {
+            "item": "health-potion",
+            "count": 2
+          }
+        ],
+        "standing": []
+      },
+      "minLevel": 15
     }
   ],
   "stories": [
@@ -877,6 +896,7 @@
         "claws-for-simon",
         "the-captains-signet",
         "warg-trail",
+        "before-the-choice",
         "the-maze",
         "cairn-lord"
       ]

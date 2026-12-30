@@ -3945,6 +3945,7 @@
           "choices": [
             { "id": "work-offer-3", "text": "What troubles your prayers, brother?", "effect": "say", "tone": "ask", "next": "offer-3", "requires": [{ "type": "quest", "quest": "iron-for-the-gate", "state": "done" }, { "type": "quest", "quest": "the-hill-wakes", "state": "none" }] },
             { "id": "after", "text": "How rests the hill now?", "effect": "say", "tone": "ask", "next": "after", "requires": [{ "type": "quest", "quest": "the-hill-wakes", "state": "done" }] },
+            { "id": "work-pupil", "text": "Did the trainer speak of me, brother?", "effect": "say", "tone": "ask", "next": "offer-pupil", "requires": [{ "type": "quest", "quest": "before-the-choice", "state": "none" }] },
             { "id": "work-back", "text": "Another matter, brother.", "effect": "say", "tone": "no" },
             { "id": "work-filler-ask", "text": "Do you ever get a quiet day, brother?", "effect": "say", "tone": "ask", "reply": "Most days are quiet, child. It is the nights that keep me up." },
             { "id": "work-filler-cheeky", "text": "Ready for what? Supper I can manage.", "effect": "say", "tone": "cheeky", "reply": "Supper is a fine start, child. It is seldom the whole task." },
@@ -4039,6 +4040,7 @@
             { "id": "work-offer-4", "text": "Can I bring them peace, brother?", "effect": "say", "tone": "ask", "next": "offer-4", "requires": [{ "type": "quest", "quest": "the-hill-wakes", "state": "done" }, { "type": "quest", "quest": "the-last-count", "state": "none" }] },
             { "id": "shaft-back", "text": "Not yet, brother.", "effect": "say", "tone": "no", "requires": [{ "type": "quest", "quest": "the-last-count", "state": "none" }] },
             { "id": "shaft-done-back", "text": "Their names are kept, brother.", "effect": "say", "tone": "no", "requires": [{ "type": "quest", "quest": "the-last-count", "state": "done" }] },
+            { "id": "shaft-active-back", "text": "I will see to their names, brother.", "effect": "say", "tone": "no", "requires": [{ "type": "quest", "quest": "the-last-count", "state": "active" }] },
             { "id": "shaft-filler-ask", "text": "Did you know any of the cutters?", "effect": "say", "tone": "ask", "reply": "Not one, child. That is no reason to forget them." },
             { "id": "shaft-filler-cheeky", "text": "You know a lot for a man who stays in.", "effect": "say", "tone": "cheeky", "reply": "People talk to a brother, child. I mostly listen." },
             { "id": "shaft-filler-yes", "text": "No one should be forgotten.", "effect": "say", "tone": "yes", "reply": "Amen to that, child. Not lords, and not men who cut stone." }
@@ -4355,6 +4357,7 @@
                 { "type": "quest", "quest": "a-light-for-the-chapel", "state": "active" }
               ]
             },
+            { "id": "hand-in-pupil-other", "text": "I have the crag’s fangs for you.", "effect": "quest-done", "tone": "yes", "quest": "before-the-choice", "next": "pupil-thanks", "requires": [{ "type": "quest", "quest": "before-the-choice", "state": "active" }] },
             { "id": "other-filler-yes", "text": "It is good to sit here a while.", "effect": "say", "tone": "yes", "reply": "Then sit, child. The bench asks for nothing." },
             { "id": "other-bye", "text": "Peace to this house, brother.", "effect": "end", "tone": "no" }
           ]
@@ -4426,6 +4429,7 @@
                 { "type": "quest", "quest": "abbey-book", "state": "none" }
               ]
             },
+            { "id": "chapel-out-pupil", "text": "Is there a task here for me?", "effect": "say", "tone": "ask", "next": "work", "requires": [{ "type": "level", "min": 15 }, { "type": "quest", "quest": "before-the-choice", "state": "none" }] },
             { "id": "chapel-out-filler-ask", "text": "Who lights the candles at night?", "effect": "say", "tone": "ask", "reply": "I do, child, and then the night and I keep watch." },
             { "id": "chapel-out-filler-cheeky", "text": "I plan to wake up elsewhere.", "effect": "say", "tone": "cheeky", "reply": "A fine plan, child. A place for you stays ready all the same." },
             { "id": "chapel-out-sell", "text": "Do you buy what I find out there?", "effect": "trade", "tone": "yes" },
@@ -4437,9 +4441,8 @@
           "line": "The Watch has its names and its rest, child, and you brought both about. Come and sit; the chapel is yours too.",
           "choices": [
             { "id": "done-signet-chapel", "text": "What does a quiet chapel do now?", "effect": "say", "tone": "ask", "next": "chapel" },
-            { "id": "done-signet-work", "text": "Is any errand left, brother?", "effect": "say", "tone": "ask", "next": "work", "requires": [{ "type": "quest", "quest": "the-last-count", "state": "none" }] },
+            { "id": "done-signet-work", "text": "Is any errand left, brother?", "effect": "say", "tone": "ask", "next": "work" },
             { "id": "done-signet-bones", "text": "Is all well under the hill?", "effect": "say", "tone": "ask", "next": "crypt-after" },
-            { "id": "done-signet-filler-yes", "text": "The chapel feels calm.", "effect": "say", "tone": "yes", "reply": "So it does, child. Calm is a good thing to come back to." },
             { "id": "done-signet-bye", "text": "Peace be with you, brother.", "effect": "end", "tone": "no" }
           ]
         },
@@ -4492,6 +4495,90 @@
             { "id": "done-light-filler-yes", "text": "The flames look cheerful.", "effect": "say", "tone": "yes", "reply": "They do, child, and so does my reading." },
             { "id": "done-light-bye", "text": "Peace be with you, brother.", "effect": "end", "tone": "no" }
           ]
+        },
+        {
+          "id": "offer-pupil",
+          "line": "The trainer has two ways on to show, child. He has asked me to see first whether a pupil is ready for them.",
+          "choices": [
+            { "id": "offer-more-pupil", "text": "How will you judge that, brother?", "effect": "say", "tone": "ask", "next": "offer-more-pupil" },
+            { "id": "ask-cheeky-pupil", "text": "A test in a chapel. Must I sit still?", "effect": "quest-start", "tone": "cheeky", "next": "cheeky-yes-pupil", "quest": "before-the-choice", "requires": [{ "type": "level", "min": 15 }, { "type": "quest", "quest": "before-the-choice", "state": "none" }] },
+            { "id": "ask-pupil", "text": "Judge me, then. I am ready to try.", "effect": "quest-start", "tone": "yes", "next": "pupil-yes", "quest": "before-the-choice", "requires": [{ "type": "level", "min": 15 }, { "type": "quest", "quest": "before-the-choice", "state": "none" }] },
+            { "id": "offer-no-pupil", "text": "Not today, brother.", "effect": "say", "tone": "no" }
+          ]
+        },
+        {
+          "id": "offer-more-pupil",
+          "line": "Eight warg fangs from Crown Crag, east of here; the stairs are at its foot. Wargs run fast, child, so you cannot simply walk away.",
+          "choices": [
+            { "id": "offer-more-pupil-back", "text": "Eight fangs, up the crag.", "effect": "say", "tone": "yes", "next": "offer-pupil" },
+            { "id": "offer-more-pupil-filler-ask", "text": "Why wargs, brother?", "effect": "say", "tone": "ask", "reply": "Because they bite back, child. The trainer should know what you do when something does." },
+            { "id": "offer-more-pupil-filler-cheeky", "text": "Could you not just take my word for it?", "effect": "say", "tone": "cheeky", "reply": "I could, child, and I would still like to see the fangs." },
+            { "id": "offer-more-pupil-bye", "text": "I will think it over, brother.", "effect": "end", "tone": "no" }
+          ]
+        },
+        {
+          "id": "cheeky-yes-pupil",
+          "line": "Sitting still would be easier, child. Bring me eight warg fangs from Crown Crag; the stairs are at its foot.",
+          "choices": [
+            { "id": "cheeky-yes-pupil-back", "text": "Less sitting, more climbing.", "effect": "say", "tone": "yes" },
+            { "id": "cheeky-yes-pupil-filler-ask", "text": "What will you tell him, brother?", "effect": "say", "tone": "ask", "reply": "What I see, child, and nothing more." },
+            { "id": "cheeky-yes-pupil-filler-cheeky", "text": "Will he take your word for it?", "effect": "say", "tone": "cheeky", "reply": "He has so far, child. I try to keep it that way." },
+            { "id": "cheeky-yes-pupil-bye", "text": "Pray for my fingers, brother.", "effect": "end", "tone": "no" }
+          ]
+        },
+        {
+          "id": "pupil-yes",
+          "line": "Go at your own pace, child. Bring me eight warg fangs from Crown Crag, east of here, and I will speak to the trainer.",
+          "choices": [
+            { "id": "pupil-yes-back", "text": "Eight, and back in one piece.", "effect": "say", "tone": "yes" },
+            { "id": "pupil-yes-filler-ask", "text": "Should I take potions, brother?", "effect": "say", "tone": "ask", "reply": "Take a few, child. Courage comes easier with a potion in your pack." },
+            { "id": "pupil-yes-filler-cheeky", "text": "What if a warg judges me first?", "effect": "say", "tone": "cheeky", "reply": "Then rest, child, and try again. Nobody is counting your attempts." },
+            { "id": "pupil-yes-bye", "text": "To the crag, then, brother.", "effect": "end", "tone": "no" }
+          ]
+        },
+        {
+          "id": "pupil-thanks",
+          "line": "Eight fangs, and you still on your feet: you are ready, child. Go to the trainer, here by the chapel; he will show you two ways to go on.",
+          "choices": [
+            { "id": "pupil-thanks-light", "text": "Do your lamps need anything, brother?", "effect": "say", "tone": "ask", "next": "light", "requires": [{ "type": "level", "min": 5 }, { "type": "quest", "quest": "a-light-for-the-chapel", "state": "none" }] },
+            { "id": "pupil-thanks-back", "text": "I will go to him now.", "effect": "say", "tone": "yes" },
+            { "id": "pupil-thanks-filler-ask", "text": "Did I do well, brother?", "effect": "say", "tone": "ask", "reply": "You came back, child. All good work starts there." },
+            { "id": "pupil-thanks-filler-cheeky", "text": "Do the fangs go on your desk?", "effect": "say", "tone": "cheeky", "reply": "In a drawer, child. I do not care to read beside them." },
+            { "id": "pupil-thanks-bye", "text": "Thank you, brother.", "effect": "end", "tone": "no" }
+          ]
+        },
+        {
+          "id": "pupil-out",
+          "line": "I am waiting for eight warg fangs from Crown Crag, child. How have the wargs treated you?",
+          "choices": [
+            { "id": "hand-in-pupil", "text": "Eight warg fangs, as you asked.", "effect": "quest-done", "tone": "yes", "quest": "before-the-choice", "next": "pupil-thanks", "requires": [{ "type": "quest", "quest": "before-the-choice", "state": "active" }] },
+            { "id": "pupil-out-other", "text": "Something else first, brother.", "effect": "say", "tone": "ask", "next": "pupil-matters" },
+            { "id": "hand-in-light-pupil", "text": "And two torches for your lamps.", "effect": "quest-done", "tone": "yes", "quest": "a-light-for-the-chapel", "next": "light-thanks", "requires": [{ "type": "quest", "quest": "a-light-for-the-chapel", "state": "active" }] },
+            { "id": "pupil-out-filler-cheeky", "text": "The wargs send no regards.", "effect": "say", "tone": "cheeky", "reply": "I did not expect any, child." },
+            { "id": "pupil-out-bye", "text": "Back to the crag, brother.", "effect": "end", "tone": "no" }
+          ]
+        },
+        {
+          "id": "pupil-matters",
+          "line": "Of course, child, the fangs can wait a moment. What is it?",
+          "choices": [
+            { "id": "hand-in-abbey-pupil", "text": "The old psalter is with me too.", "effect": "quest-done", "tone": "yes", "quest": "abbey-book", "next": "abbey-thanks", "requires": [{ "type": "quest", "quest": "abbey-book", "state": "active" }] },
+            { "id": "pupil-matters-chapel", "text": "What does this chapel hold for me?", "effect": "say", "tone": "ask", "next": "chapel-out" },
+            { "id": "pupil-matters-work", "text": "I would take another task, brother.", "effect": "say", "tone": "yes", "next": "work" },
+            { "id": "pupil-matters-bones", "text": "Is the ground under the hill calm?", "effect": "say", "tone": "ask", "next": "bones", "requires": [{ "type": "quest", "quest": "the-hill-wakes", "state": "done" }] },
+            { "id": "pupil-matters-filler-cheeky", "text": "Only your bench, brother. My legs insist.", "effect": "say", "tone": "cheeky", "reply": "Then rest, child. The bench asks nothing of you." },
+            { "id": "pupil-matters-bye", "text": "Never mind, brother.", "effect": "end", "tone": "no" }
+          ]
+        },
+        {
+          "id": "done-pupil",
+          "line": "I have told the trainer you are ready, child. Which way you take from here is between you and him.",
+          "choices": [
+            { "id": "done-pupil-chapel", "text": "Is there rest to be had here?", "effect": "say", "tone": "ask", "next": "chapel" },
+            { "id": "done-pupil-work", "text": "Is there more for ready hands?", "effect": "say", "tone": "ask", "next": "work" },
+            { "id": "done-pupil-filler-yes", "text": "So I passed, then.", "effect": "say", "tone": "yes", "reply": "You did, child. The wargs may see it differently." },
+            { "id": "done-pupil-bye", "text": "Peace be with you, brother.", "effect": "end", "tone": "no" }
+          ]
         }
       ],
       "shop": {
@@ -4524,6 +4611,12 @@
           "node": "shaft-out",
           "requires": [
             { "type": "quest", "quest": "the-last-count", "state": "active" }
+          ]
+        },
+        {
+          "node": "pupil-out",
+          "requires": [
+            { "type": "quest", "quest": "before-the-choice", "state": "active" }
           ]
         },
         {
@@ -4572,6 +4665,12 @@
           "node": "done-light",
           "requires": [
             { "type": "quest", "quest": "a-light-for-the-chapel", "state": "done" }
+          ]
+        },
+        {
+          "node": "done-pupil",
+          "requires": [
+            { "type": "quest", "quest": "before-the-choice", "state": "done" }
           ]
         }
       ]

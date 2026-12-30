@@ -917,6 +917,10 @@
       "en": "A captain, a crypt, a signet. A quiet afternoon.",
       "text": "Kapitan, krypta, sygnet. Spokojne popołudnie."
     },
+    "npc.anselm.choice.ask-cheeky-pupil.text": {
+      "en": "A test in a chapel. Must I sit still?",
+      "text": "Sprawdzian w kaplicy. Mam siedzieć cicho?"
+    },
     "npc.anselm.choice.ask-cheeky.text": {
       "en": "Dark, you say? I had quite missed it.",
       "text": "Ciemno, powiadasz? Jakoś mi to umknęło."
@@ -928,6 +932,10 @@
     "npc.anselm.choice.ask-light.text": {
       "en": "Light is on its way, brother.",
       "text": "Światło już w drodze, bracie."
+    },
+    "npc.anselm.choice.ask-pupil.text": {
+      "en": "Judge me, then. I am ready to try.",
+      "text": "Sprawdzaj, bracie. Jestem {g:gotów|gotowa}."
     },
     "npc.anselm.choice.ask-shaft.text": {
       "en": "Their names shall be spoken.",
@@ -1149,6 +1157,10 @@
       "en": "I plan to wake up elsewhere.",
       "text": "Zamierzam budzić się gdzie indziej."
     },
+    "npc.anselm.choice.chapel-out-pupil.text": {
+      "en": "Is there a task here for me?",
+      "text": "Czy jest tu dla mnie jakieś zadanie?"
+    },
     "npc.anselm.choice.chapel-out-sell.text": {
       "en": "Do you buy what I find out there?",
       "text": "Kupisz, co znajdę po drodze?"
@@ -1304,6 +1316,30 @@
     "npc.anselm.choice.cheeky-yes-filler-cheeky.text": {
       "en": "Did the candles really complain?",
       "text": "Świece naprawdę się skarżyły?"
+    },
+    "npc.anselm.choice.cheeky-yes-pupil-back.text": {
+      "en": "Less sitting, more climbing.",
+      "text": "Mniej siedzenia, więcej wspinaczki."
+    },
+    "npc.anselm.choice.cheeky-yes-pupil-bye.text": {
+      "en": "Pray for my fingers, brother.",
+      "text": "Pomódl się za moje palce, bracie."
+    },
+    "npc.anselm.choice.cheeky-yes-pupil-filler-ask.reply": {
+      "en": "What I see, child, and nothing more.",
+      "text": "To, co zobaczę, dziecko. Nic ponadto."
+    },
+    "npc.anselm.choice.cheeky-yes-pupil-filler-ask.text": {
+      "en": "What will you tell him, brother?",
+      "text": "Co mu powiesz, bracie?"
+    },
+    "npc.anselm.choice.cheeky-yes-pupil-filler-cheeky.reply": {
+      "en": "He has so far, child. I try to keep it that way.",
+      "text": "Dotąd wierzył, dziecko. Staram się, żeby tak zostało."
+    },
+    "npc.anselm.choice.cheeky-yes-pupil-filler-cheeky.text": {
+      "en": "Will he take your word for it?",
+      "text": "A on ci uwierzy na słowo?"
     },
     "npc.anselm.choice.crypt-after-back.text": {
       "en": "I see.",
@@ -1525,6 +1561,26 @@
       "en": "Is there more to carry for you?",
       "text": "Przynieść ci coś jeszcze?"
     },
+    "npc.anselm.choice.done-pupil-bye.text": {
+      "en": "Peace be with you, brother.",
+      "text": "Pokój z tobą, bracie."
+    },
+    "npc.anselm.choice.done-pupil-chapel.text": {
+      "en": "Is there rest to be had here?",
+      "text": "Można tu trochę odpocząć?"
+    },
+    "npc.anselm.choice.done-pupil-filler-yes.reply": {
+      "en": "You did, child. The wargs may see it differently.",
+      "text": "Zdane, dziecko. Wargowie mogą być innego zdania."
+    },
+    "npc.anselm.choice.done-pupil-filler-yes.text": {
+      "en": "So I passed, then.",
+      "text": "Czyli zdane."
+    },
+    "npc.anselm.choice.done-pupil-work.text": {
+      "en": "Is there more for ready hands?",
+      "text": "Znajdzie się coś jeszcze dla chętnych rąk?"
+    },
     "npc.anselm.choice.done-signet-bones.text": {
       "en": "Is all well under the hill?",
       "text": "Pod wzgórzem już dobrze?"
@@ -1536,14 +1592,6 @@
     "npc.anselm.choice.done-signet-chapel.text": {
       "en": "What does a quiet chapel do now?",
       "text": "Czym żyje teraz kaplica?"
-    },
-    "npc.anselm.choice.done-signet-filler-yes.reply": {
-      "en": "So it does, child. Calm is a good thing to come back to.",
-      "text": "Prawda, dziecko. Do takiego spokoju dobrze wracać."
-    },
-    "npc.anselm.choice.done-signet-filler-yes.text": {
-      "en": "The chapel feels calm.",
-      "text": "W kaplicy czuć spokój."
     },
     "npc.anselm.choice.done-signet-work.text": {
       "en": "Is any errand left, brother?",
@@ -1560,6 +1608,10 @@
     "npc.anselm.choice.hand-in-abbey-other.text": {
       "en": "I found your psalter, brother.",
       "text": "{g:Znalazłem|Znalazłam} twój psałterz, bracie."
+    },
+    "npc.anselm.choice.hand-in-abbey-pupil.text": {
+      "en": "The old psalter is with me too.",
+      "text": "Mam też przy sobie stary psałterz."
     },
     "npc.anselm.choice.hand-in-abbey.text": {
       "en": "The abbey psalter, safe and whole.",
@@ -1581,9 +1633,21 @@
       "en": "Here are the torches for your lamps.",
       "text": "Oto pochodnie do kaplicy."
     },
+    "npc.anselm.choice.hand-in-light-pupil.text": {
+      "en": "And two torches for your lamps.",
+      "text": "I jeszcze dwie pochodnie do twoich lamp."
+    },
     "npc.anselm.choice.hand-in-light.text": {
       "en": "Two torches, as promised.",
       "text": "Dwie pochodnie, jak się umówiliśmy."
+    },
+    "npc.anselm.choice.hand-in-pupil-other.text": {
+      "en": "I have the crag’s fangs for you.",
+      "text": "Mam dla ciebie kły z turni."
+    },
+    "npc.anselm.choice.hand-in-pupil.text": {
+      "en": "Eight warg fangs, as you asked.",
+      "text": "Osiem kłów warga, jak chciałeś."
     },
     "npc.anselm.choice.hand-in-shaft-bones.text": {
       "en": "I bring the foreman's board as well.",
@@ -1961,6 +2025,34 @@
       "en": "Should I bring them already lit?",
       "text": "Mam je przynieść już zapalone?"
     },
+    "npc.anselm.choice.offer-more-pupil-back.text": {
+      "en": "Eight fangs, up the crag.",
+      "text": "Osiem kłów, na turni."
+    },
+    "npc.anselm.choice.offer-more-pupil-bye.text": {
+      "en": "I will think it over, brother.",
+      "text": "Przemyślę to, bracie."
+    },
+    "npc.anselm.choice.offer-more-pupil-filler-ask.reply": {
+      "en": "Because they bite back, child. The trainer should know what you do when something does.",
+      "text": "Bo gryzą, dziecko. Trener powinien wiedzieć, co wtedy robisz."
+    },
+    "npc.anselm.choice.offer-more-pupil-filler-ask.text": {
+      "en": "Why wargs, brother?",
+      "text": "Czemu akurat wargowie, bracie?"
+    },
+    "npc.anselm.choice.offer-more-pupil-filler-cheeky.reply": {
+      "en": "I could, child, and I would still like to see the fangs.",
+      "text": "Wystarczy, dziecko, ale kły i tak chciałbym zobaczyć."
+    },
+    "npc.anselm.choice.offer-more-pupil-filler-cheeky.text": {
+      "en": "Could you not just take my word for it?",
+      "text": "A nie wystarczy ci moje słowo?"
+    },
+    "npc.anselm.choice.offer-more-pupil.text": {
+      "en": "How will you judge that, brother?",
+      "text": "Jak chcesz to sprawdzić, bracie?"
+    },
     "npc.anselm.choice.offer-more.text": {
       "en": "How many torches, and from whom?",
       "text": "Ile pochodni i od kogo?"
@@ -1984,6 +2076,10 @@
     "npc.anselm.choice.offer-no-crypt.text": {
       "en": "Let me ready myself first.",
       "text": "Najpierw się przygotuję."
+    },
+    "npc.anselm.choice.offer-no-pupil.text": {
+      "en": "Not today, brother.",
+      "text": "Nie dzisiaj, bracie."
     },
     "npc.anselm.choice.offer-no.text": {
       "en": "Not just now, brother.",
@@ -2012,6 +2108,102 @@
     "npc.anselm.choice.other-filler-yes.text": {
       "en": "It is good to sit here a while.",
       "text": "Dobrze tu chwilę posiedzieć."
+    },
+    "npc.anselm.choice.pupil-matters-bones.text": {
+      "en": "Is the ground under the hill calm?",
+      "text": "Czy pod wzgórzem spokojnie?"
+    },
+    "npc.anselm.choice.pupil-matters-bye.text": {
+      "en": "Never mind, brother.",
+      "text": "Nieważne, bracie."
+    },
+    "npc.anselm.choice.pupil-matters-chapel.text": {
+      "en": "What does this chapel hold for me?",
+      "text": "Co ta kaplica może mi dać?"
+    },
+    "npc.anselm.choice.pupil-matters-filler-cheeky.reply": {
+      "en": "Then rest, child. The bench asks nothing of you.",
+      "text": "To odpocznij, dziecko. Ławka niczego od ciebie nie chce."
+    },
+    "npc.anselm.choice.pupil-matters-filler-cheeky.text": {
+      "en": "Only your bench, brother. My legs insist.",
+      "text": "Tylko ławka, bracie. Nogi się upierają."
+    },
+    "npc.anselm.choice.pupil-matters-work.text": {
+      "en": "I would take another task, brother.",
+      "text": "Wezmę jeszcze jakieś zadanie, bracie."
+    },
+    "npc.anselm.choice.pupil-out-bye.text": {
+      "en": "Back to the crag, brother.",
+      "text": "Wracam na turnię, bracie."
+    },
+    "npc.anselm.choice.pupil-out-filler-cheeky.reply": {
+      "en": "I did not expect any, child.",
+      "text": "Na to nie liczyłem, dziecko."
+    },
+    "npc.anselm.choice.pupil-out-filler-cheeky.text": {
+      "en": "The wargs send no regards.",
+      "text": "Wargowie cię nie pozdrawiają."
+    },
+    "npc.anselm.choice.pupil-out-other.text": {
+      "en": "Something else first, brother.",
+      "text": "Wpierw coś innego, bracie."
+    },
+    "npc.anselm.choice.pupil-thanks-back.text": {
+      "en": "I will go to him now.",
+      "text": "Już do niego idę."
+    },
+    "npc.anselm.choice.pupil-thanks-bye.text": {
+      "en": "Thank you, brother.",
+      "text": "Dziękuję, bracie."
+    },
+    "npc.anselm.choice.pupil-thanks-filler-ask.reply": {
+      "en": "You came back, child. All good work starts there.",
+      "text": "{g:Wróciłeś|Wróciłaś}, dziecko. Od tego zaczyna się każda dobra robota."
+    },
+    "npc.anselm.choice.pupil-thanks-filler-ask.text": {
+      "en": "Did I do well, brother?",
+      "text": "Dobrze mi poszło, bracie?"
+    },
+    "npc.anselm.choice.pupil-thanks-filler-cheeky.reply": {
+      "en": "In a drawer, child. I do not care to read beside them.",
+      "text": "Do szuflady, dziecko. Nie lubię przy nich czytać."
+    },
+    "npc.anselm.choice.pupil-thanks-filler-cheeky.text": {
+      "en": "Do the fangs go on your desk?",
+      "text": "Kły trafią na pulpit?"
+    },
+    "npc.anselm.choice.pupil-thanks-light.text": {
+      "en": "Do your lamps need anything, brother?",
+      "text": "Czy twoim lampom czegoś trzeba, bracie?"
+    },
+    "npc.anselm.choice.pupil-yes-back.text": {
+      "en": "Eight, and back in one piece.",
+      "text": "Osiem kłów i wracam w jednym kawałku."
+    },
+    "npc.anselm.choice.pupil-yes-bye.text": {
+      "en": "To the crag, then, brother.",
+      "text": "No to na turnię, bracie."
+    },
+    "npc.anselm.choice.pupil-yes-filler-ask.reply": {
+      "en": "Take a few, child. Courage comes easier with a potion in your pack.",
+      "text": "Weź kilka, dziecko. Z miksturą w plecaku łatwiej o odwagę."
+    },
+    "npc.anselm.choice.pupil-yes-filler-ask.text": {
+      "en": "Should I take potions, brother?",
+      "text": "Wziąć ze sobą mikstury, bracie?"
+    },
+    "npc.anselm.choice.pupil-yes-filler-cheeky.reply": {
+      "en": "Then rest, child, and try again. Nobody is counting your attempts.",
+      "text": "To odpocznij, dziecko, i spróbuj jeszcze raz. Nikt ci prób nie liczy."
+    },
+    "npc.anselm.choice.pupil-yes-filler-cheeky.text": {
+      "en": "What if a warg judges me first?",
+      "text": "A jak warg oceni mnie pierwszy?"
+    },
+    "npc.anselm.choice.shaft-active-back.text": {
+      "en": "I will see to their names, brother.",
+      "text": "Zajmę się ich imionami, bracie."
     },
     "npc.anselm.choice.shaft-back.text": {
       "en": "Not yet, brother.",
@@ -2181,6 +2373,10 @@
       "en": "Shall I fetch light for the dark?",
       "text": "Mam przynieść światło w ciemność?"
     },
+    "npc.anselm.choice.work-pupil.text": {
+      "en": "Did the trainer speak of me, brother?",
+      "text": "Czy trener o mnie wspominał, bracie?"
+    },
     "npc.anselm.choice.work.text": {
       "en": "Any service I can render, brother?",
       "text": "Mogę ci w czymś usłużyć, bracie?"
@@ -2273,6 +2469,10 @@
       "en": "Quiet, child, but not empty. The iron door is in the east wall of the ruin; bring me the captain's signet.",
       "text": "Cicho, dziecko, ale nie pusto. Żelazne drzwi są we wschodniej ścianie ruiny; przynieś mi sygnet kapitana."
     },
+    "npc.anselm.node.cheeky-yes-pupil.line": {
+      "en": "Sitting still would be easier, child. Bring me eight warg fangs from Crown Crag; the stairs are at its foot.",
+      "text": "Siedzieć cicho byłoby łatwiej, dziecko. Przynieś mi osiem kłów warga z Koronnej Turni; schody są u jej stóp."
+    },
     "npc.anselm.node.cheeky-yes.line": {
       "en": "The candles noticed, child. Bring me two torches; Helen sells them at her stall on the green.",
       "text": "Świece zauważyły, dziecko. Przynieś mi dwie pochodnie; Helen sprzedaje je na swoim straganie na placu."
@@ -2316,6 +2516,10 @@
     "npc.anselm.node.done-light.line": {
       "en": "Your two torches burn by my desk, child, and I read without squinting. Mind the wand; its sparks cost a little mana.",
       "text": "Twoje dwie pochodnie palą się przy pulpicie, dziecko, i czytam bez mrużenia oczu. Uważaj z różdżką; jej iskry kosztują trochę many."
+    },
+    "npc.anselm.node.done-pupil.line": {
+      "en": "I have told the trainer you are ready, child. Which way you take from here is between you and him.",
+      "text": "Powiedziałem trenerowi, że jesteś {g:gotowy|gotowa}, dziecko. Którą drogą dalej pójdziesz, to już sprawa między wami."
     },
     "npc.anselm.node.done-signet.line": {
       "en": "The Watch has its names and its rest, child, and you brought both about. Come and sit; the chapel is yours too.",
@@ -2393,9 +2597,17 @@
       "en": "An iron door in the east wall of the ruin on Watch Hill. Bring me the captain's signet, and take a torch to the hall of lamps.",
       "text": "Żelazne drzwi we wschodniej ścianie ruiny na Wzgórzu Straży. Przynieś mi sygnet kapitana, a do sali lamp weź pochodnię."
     },
+    "npc.anselm.node.offer-more-pupil.line": {
+      "en": "Eight warg fangs from Crown Crag, east of here; the stairs are at its foot. Wargs run fast, child, so you cannot simply walk away.",
+      "text": "Osiem kłów warga z Koronnej Turni, na wschód stąd; schody są u jej stóp. Wargowie są szybcy, dziecko, więc tak po prostu im nie odejdziesz."
+    },
     "npc.anselm.node.offer-more.line": {
       "en": "Two torches, child. Helen sells them at her stall on the green.",
       "text": "Dwie pochodnie, dziecko. Helen sprzedaje je na swoim straganie na placu."
+    },
+    "npc.anselm.node.offer-pupil.line": {
+      "en": "The trainer has two ways on to show, child. He has asked me to see first whether a pupil is ready for them.",
+      "text": "Trener ma do pokazania dwie dalsze drogi, dziecko. Poprosił mnie, żebym najpierw sprawdzał, czy uczeń jest na nie gotowy."
     },
     "npc.anselm.node.offer.line": {
       "en": "Light is a small gift, child, and the chapel has few givers.",
@@ -2404,6 +2616,22 @@
     "npc.anselm.node.other.line": {
       "en": "Speak freely, child. The chapel is in no hurry.",
       "text": "Mów śmiało, dziecko. Kaplica się nie spieszy."
+    },
+    "npc.anselm.node.pupil-matters.line": {
+      "en": "Of course, child, the fangs can wait a moment. What is it?",
+      "text": "Oczywiście, dziecko, kły mogą chwilę poczekać. O co chodzi?"
+    },
+    "npc.anselm.node.pupil-out.line": {
+      "en": "I am waiting for eight warg fangs from Crown Crag, child. How have the wargs treated you?",
+      "text": "Czekam na osiem kłów warga z Koronnej Turni, dziecko. Jak cię tam przyjęli wargowie?"
+    },
+    "npc.anselm.node.pupil-thanks.line": {
+      "en": "Eight fangs, and you still on your feet: you are ready, child. Go to the trainer, here by the chapel; he will show you two ways to go on.",
+      "text": "Osiem kłów, a ty wciąż na nogach: jesteś {g:gotowy|gotowa}, dziecko. Idź do trenera, tu przy kaplicy; pokaże ci dwie dalsze drogi."
+    },
+    "npc.anselm.node.pupil-yes.line": {
+      "en": "Go at your own pace, child. Bring me eight warg fangs from Crown Crag, east of here, and I will speak to the trainer.",
+      "text": "Nie spiesz się, dziecko. Przynieś mi osiem kłów warga z Koronnej Turni, na wschód stąd, a porozmawiam z trenerem."
     },
     "npc.anselm.node.shaft-out.line": {
       "en": "I have left a space in the evening prayer, child, for the names of the cutters.",

@@ -2381,6 +2381,206 @@
       "en": "The time to change your profession has passed.",
       "text": "Czas na zmianę profesji minął."
     },
+    "subclass.knight": {
+      "en": "Knight",
+      "text": "Rycerz"
+    },
+    "subclass.barbarian": {
+      "en": "Barbarian",
+      "text": "Barbarzyńca"
+    },
+    "subclass.marksman": {
+      "en": "Marksman",
+      "text": "Strzelec"
+    },
+    "subclass.assassin": {
+      "en": "Assassin",
+      "text": "Skrytobójca"
+    },
+    "subclass.battle-mage": {
+      "en": "Battle mage",
+      "text": "Mag bitewny"
+    },
+    "subclass.druid": {
+      "en": "Druid",
+      "text": "Druid"
+    },
+    "subclass.monk": {
+      "en": "Monk",
+      "text": "Mnich"
+    },
+    "subclass.brigand": {
+      "en": "Brigand",
+      "text": "Zbój"
+    },
+    "subclass.plays-knight": {
+      "en": "You last longer and draw monsters away from your friends.",
+      "text": "Dłużej wytrzymujesz i odciągasz potwory od przyjaciół."
+    },
+    "subclass.plays-barbarian": {
+      "en": "You hit harder, hardest when you are badly hurt.",
+      "text": "Bijesz mocniej, a najmocniej, gdy masz ciężkie rany."
+    },
+    "subclass.plays-marksman": {
+      "en": "You shoot harder and from farther away.",
+      "text": "Strzelasz mocniej i z większej odległości."
+    },
+    "subclass.plays-assassin": {
+      "en": "You creep up unseen and open with one heavy blow.",
+      "text": "Podkradasz się niepostrzeżenie i zaczynasz jednym ciężkim ciosem."
+    },
+    "subclass.plays-battle-mage": {
+      "en": "Your shot also burns the monsters beside the target.",
+      "text": "Twój strzał parzy też potwory obok celu."
+    },
+    "subclass.plays-druid": {
+      "en": "You heal others as well as yourself and live with animals.",
+      "text": "Leczysz nie tylko siebie, ale i innych, i żyjesz wśród zwierząt."
+    },
+    "subclass.plays-monk": {
+      "en": "You fight with bare hands and your wounds close quickly.",
+      "text": "Walczysz gołymi rękami, a rany szybko ci się goją."
+    },
+    "subclass.plays-brigand": {
+      "en": "You strike lucky blows and nobody catches you.",
+      "text": "Zadajesz szczęśliwe ciosy i nikt cię nie dogoni."
+    },
+    "effect.health-percent": {
+      "en": "{value}% more life.",
+      "text": "Życie większe o {value}%."
+    },
+    "effect.armour": {
+      "en": "Armour +{value}.",
+      "text": "Pancerz +{value}."
+    },
+    "effect.pull": {
+      "en": "Most monsters you hit turn on you while you are in reach.",
+      "text": "Trafiony potwór zwykle rzuca się na ciebie, póki cię dosięga."
+    },
+    "effect.melee-percent": {
+      "en": "Your melee blows are {value}% stronger.",
+      "text": "Ciosy z bliska mocniejsze o {value}%."
+    },
+    "effect.hurt-melee-percent": {
+      "en": "Under half life: melee blows {value}% stronger instead.",
+      "text": "Poniżej połowy życia premia do ciosów z bliska to {value}%."
+    },
+    "effect.shot-percent": {
+      "en": "Your shots are {value}% stronger.",
+      "text": "Strzały mocniejsze o {value}%."
+    },
+    "effect.shot-range": {
+      "en": "Your shots reach farther: range +{value}.",
+      "text": "Dalsze strzały: zasięg +{value}."
+    },
+    "effect.ammo-break-percent": {
+      "en": "Your ammunition breaks in at most {value}% of shots.",
+      "text": "Amunicja pęka najwyżej w {value}% strzałów."
+    },
+    "effect.surprise-percent": {
+      "en": "A surprise blow does {value}% of your usual damage.",
+      "text": "Cios z zaskoczenia: {value}% zwykłych obrażeń."
+    },
+    "effect.crit-points": {
+      "en": "Chance of a critical hit +{value}%.",
+      "text": "Szansa na cios krytyczny +{value}%."
+    },
+    "effect.sneak-speed-percent": {
+      "en": "Sneaking, you keep {value}% of your walking speed.",
+      "text": "Skradając się, zachowujesz {value}% szybkości chodu."
+    },
+    "effect.teaches": {
+      "en": "You learn {lesson}.",
+      "text": "Poznajesz: {lesson}."
+    },
+    "effect.splash-percent": {
+      "en": "Monsters beside your target take {value}% of your shot.",
+      "text": "Potwory obok celu dostają {value}% siły twojego strzału."
+    },
+    "effect.mend-percent": {
+      "en": "Mending heals {value}% as much, except in player fights.",
+      "text": "Leczenie: {value}% zwykłej siły, poza walką z graczami."
+    },
+    "effect.mend-reach-tiles": {
+      "en": "Mending heals a hurt player near you first (range {value}).",
+      "text": "Leczysz najpierw rannego gracza w pobliżu (zasięg {value})."
+    },
+    "effect.companion-percent": {
+      "en": "Your animal companion's bonus is {value}% of normal.",
+      "text": "Premia od zwierzęcego towarzysza: {value}% zwykłej."
+    },
+    "effect.gives": {
+      "en": "You receive: {item}.",
+      "text": "Dostajesz: {item}."
+    },
+    "effect.fist": {
+      "en": "Your bare hand strikes for {min} to {max}.",
+      "text": "Cios gołą ręką: od {min} do {max}."
+    },
+    "effect.regen-percent": {
+      "en": "Life returns by itself: the wait is {value}% shorter.",
+      "text": "Życie wraca częściej: przerwy krótsze o {value}%."
+    },
+    "effect.speed-points": {
+      "en": "You walk faster: speed +{value}.",
+      "text": "Chodzisz szybciej: szybkość +{value}."
+    },
+    "ui.subclass.now": {
+      "en": "Now: {profession}, {subclass}",
+      "text": "Teraz: {profession}, {subclass}"
+    },
+    "ui.subclass.with-profession": {
+      "en": "{profession}: {subclass}",
+      "text": "{profession}: {subclass}"
+    },
+    "ui.subclass.change-profession": {
+      "en": "Change profession",
+      "text": "Zmień profesję"
+    },
+    "ui.subclass.settled": {
+      "en": "Your profession is settled for good.",
+      "text": "Twoja profesja jest ustalona na zawsze."
+    },
+    "ui.subclass.warning": {
+      "en": "This settles your profession for good: the trainer will not change it again.",
+      "text": "To ustala twoją profesję na zawsze: trener już jej nie zmieni."
+    },
+    "ui.subclass.warning-villager": {
+      "en": "You will stay a Peasant for good: you can no longer become a warrior, a rogue or a mage.",
+      "text": "Twoją profesją na zawsze będzie Chłop: drogi wojownika, łotrzyka i maga się zamkną."
+    },
+    "ui.subclass.price": {
+      "en": "{price} zloty: from the backpack, the rest from the depot of this town",
+      "text": "{price} zł: z plecaka, a reszta z depozytu w tym mieście"
+    },
+    "ui.subclass.task": {
+      "en": "Brother Anselm, near the trainer, has a task for you first.",
+      "text": "Najpierw Brat Anselm, obok trenera, ma dla ciebie zadanie."
+    },
+    "ui.subclass.coins": {
+      "en": "Not enough zloty in your backpack and this town's depot.",
+      "text": "W plecaku i depozycie w tym mieście jest za mało zł."
+    },
+    "ui.subclass.choose": {
+      "en": "Choose",
+      "text": "Wybierz"
+    },
+    "ui.subclass.change-for": {
+      "en": "Change for {price} zloty",
+      "text": "Zmień za {price} zł"
+    },
+    "ui.subclass.back": {
+      "en": "Back",
+      "text": "Wstecz"
+    },
+    "ui.subclass.you-are-a": {
+      "en": "You are now a {subclass}.",
+      "text": "Jesteś teraz: {subclass}."
+    },
+    "ui.subclass.you-are-an": {
+      "en": "You are now an {subclass}.",
+      "text": "Jesteś teraz: {subclass}."
+    },
     "ui.achievements.close": {
       "en": "Close achievements",
       "text": "Zamknij osiągnięcia"
@@ -2768,6 +2968,10 @@
     "ui.hud.held-heal": {
       "en": "{name}: heal yourself",
       "text": "{name}: ulecz się"
+    },
+    "ui.hud.held-heal-friend": {
+      "en": "{name}: heal a friend or yourself",
+      "text": "{name}: ulecz przyjaciela lub siebie"
     },
     "ui.hud.held-light": {
       "en": "{name}: gives light; you hit with your fist",
