@@ -4225,9 +4225,29 @@
       "en": "Practice stopped.",
       "text": "Próba przerwana."
     },
+    "outfit.antlers": {
+      "en": "Antlers and Leaves",
+      "text": "Poroże i liście"
+    },
     "outfit.castellan": {
       "en": "Castellan's Coat",
       "text": "Płaszcz kasztelana"
+    },
+    "outfit.ember": {
+      "en": "Ember Robe",
+      "text": "Szata żaru"
+    },
+    "outfit.habit": {
+      "en": "Undyed Habit",
+      "text": "Zgrzebny habit"
+    },
+    "outfit.highwayman": {
+      "en": "Highwayman's Vest",
+      "text": "Kamizelka rozbójnika"
+    },
+    "outfit.knifehand": {
+      "en": "Knifehand's Scarf",
+      "text": "Szal nożownika"
     },
     "outfit.minstrel": {
       "en": "Minstrel's Motley",
@@ -4253,6 +4273,14 @@
       "en": "Stargazer's Robe",
       "text": "Szata gwiazdarza"
     },
+    "outfit.tracker": {
+      "en": "Tracker's Hood",
+      "text": "Kaptur tropiciela"
+    },
+    "outfit.warden": {
+      "en": "Warden's Surcoat",
+      "text": "Tunika strażnika"
+    },
     "outfit.wayfarer": {
       "en": "Wayfarer's Cloak",
       "text": "Płaszcz wędrowca"
@@ -4260,6 +4288,10 @@
     "outfit.winter": {
       "en": "Winter Furs",
       "text": "Zimowe futro"
+    },
+    "outfit.wolfskin": {
+      "en": "Wolfskin",
+      "text": "Wilcza skóra"
     }
   }
 }
