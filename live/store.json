@@ -11,8 +11,34 @@
       "id": "dusk-courier",
       "name": "Dusk Courier",
       "colours": { "shirt": ["K", "J", "d", "M"], "sleeve": ["J", "d", "M", "M"], "legs": ["s", "S", "m", "M"], "belt": ["N", "A", "D", "m"], "boots": ["S", "m", "M", "M"], "hair": ["t", "s", "S", "m"] }
+    },
+    {
+      "id": "castellan",
+      "name": "Castellan's Coat",
+      "colours": { "shirt": ["E", "r", "R", "I"], "sleeve": ["X", "i", "N", "A"], "legs": ["o", "u", "U", "x"], "belt": ["W", "x", "k", "k"], "boots": ["w", "W", "x", "k"], "hair": ["v", "w", "W", "x"] }
+    },
+    {
+      "id": "raven",
+      "name": "Raven Feathers",
+      "colours": { "shirt": ["E", "r", "R", "I"], "sleeve": ["X", "i", "N", "A"], "legs": ["o", "u", "U", "x"], "belt": ["W", "x", "k", "k"], "boots": ["w", "W", "x", "k"], "hair": ["v", "w", "W", "x"] }
+    },
+    {
+      "id": "stargazer",
+      "name": "Stargazer's Robe",
+      "colours": { "shirt": ["E", "r", "R", "I"], "sleeve": ["X", "i", "N", "A"], "legs": ["o", "u", "U", "x"], "belt": ["W", "x", "k", "k"], "boots": ["w", "W", "x", "k"], "hair": ["v", "w", "W", "x"] }
+    },
+    {
+      "id": "winter",
+      "name": "Winter Furs",
+      "colours": { "shirt": ["E", "r", "R", "I"], "sleeve": ["X", "i", "N", "A"], "legs": ["o", "u", "U", "x"], "belt": ["W", "x", "k", "k"], "boots": ["w", "W", "x", "k"], "hair": ["v", "w", "W", "x"] }
     }
   ],
-  "offers": [{ "outfit": "dusk-courier", "price": 600, "category": "outfits" }],
+  "offers": [
+    { "outfit": "dusk-courier", "price": 600, "category": "outfits" },
+    { "outfit": "castellan", "price": 600, "category": "outfits" },
+    { "outfit": "raven", "price": 600, "category": "outfits" },
+    { "outfit": "stargazer", "price": 600, "category": "outfits" },
+    { "outfit": "winter", "price": 300, "category": "outfits" }
+  ],
   "services": [{ "id": "gender", "price": 600 }, { "id": "name", "price": 600 }]
 }

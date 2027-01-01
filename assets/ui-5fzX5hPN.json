@@ -921,10 +921,6 @@
       "en": "You are not invited here.",
       "text": "Nie masz tu zaproszenia."
     },
-    "note.outfit-worn": {
-      "en": "Wearing {name}.",
-      "text": "Nosisz strój: {name}."
-    },
     "note.respawn": {
       "en": "You will wake up here.",
       "text": "Obudzisz się tutaj."
@@ -2133,6 +2129,10 @@
       "en": "A wallet holds at most {cap} diamonds.",
       "text": "Portfel mieści najwyżej {cap} diamentów."
     },
+    "store.other-profession": {
+      "en": "Only a {profession} may buy this outfit.",
+      "text": "Ten strój kupi tylko {profession}."
+    },
     "talk.a-lesson": {
       "en": "a lesson",
       "text": "lekcja"
@@ -2605,13 +2605,13 @@
       "en": "Achievements",
       "text": "Osiągnięcia"
     },
-    "ui.achievements.wear": {
-      "en": "Wear: {name}",
-      "text": "Załóż: {name}"
-    },
     "ui.achievements.worn": {
       "en": "Worn: {name}",
       "text": "Założono: {name}"
+    },
+    "ui.achievements.outfit": {
+      "en": "Outfit: {name}",
+      "text": "Strój: {name}"
     },
     "ui.ask.no": {
       "en": "No",
@@ -3445,6 +3445,10 @@
       "en": "Close skills",
       "text": "Zamknij okno postaci"
     },
+    "ui.skills.outfit": {
+      "en": "Outfit",
+      "text": "Strój"
+    },
     "ui.skills.title": {
       "en": "Character",
       "text": "Postać"
@@ -3664,10 +3668,6 @@
     "ui.store.title": {
       "en": "Store",
       "text": "Sklep"
-    },
-    "ui.store.wear": {
-      "en": "Wear",
-      "text": "Załóż"
     },
     "ui.store.worn": {
       "en": "Worn",
@@ -4093,6 +4093,10 @@
       "en": "Flag score",
       "text": "Wynik walki"
     },
+    "edit.page-outfit": {
+      "en": "Outfit",
+      "text": "Strój"
+    },
     "ui.flag.time": {
       "en": "Flag {time}",
       "text": "Flaga {time}"
@@ -4157,6 +4161,38 @@
       "en": "Rival {number}",
       "text": "Rywal {number}"
     },
+    "ui.outfit.close": {
+      "en": "Close outfits",
+      "text": "Zamknij stroje"
+    },
+    "ui.outfit.default": {
+      "en": "What you wear",
+      "text": "To, co nosisz"
+    },
+    "ui.outfit.level": {
+      "en": "Level {level}",
+      "text": "Poziom {level}"
+    },
+    "ui.outfit.locked": {
+      "en": "{name} is locked: {reason}.",
+      "text": "Strój {name} jest zablokowany: {reason}."
+    },
+    "ui.outfit.refused": {
+      "en": "This outfit cannot be worn now.",
+      "text": "Tego stroju nie można teraz założyć."
+    },
+    "ui.outfit.title": {
+      "en": "Outfit",
+      "text": "Strój"
+    },
+    "ui.outfit.where": {
+      "en": "Outfits are chosen in the Character window.",
+      "text": "Strój wybiera się w oknie postaci."
+    },
+    "ui.outfit.worn": {
+      "en": "Worn",
+      "text": "Noszony"
+    },
     "note.practice-battle": {
       "en": "Not while you are fighting.",
       "text": "Nie w trakcie walki."
@@ -4188,6 +4224,42 @@
     "note.practice-stopped": {
       "en": "Practice stopped.",
       "text": "Próba przerwana."
+    },
+    "outfit.castellan": {
+      "en": "Castellan's Coat",
+      "text": "Płaszcz kasztelana"
+    },
+    "outfit.minstrel": {
+      "en": "Minstrel's Motley",
+      "text": "Kubrak grajka"
+    },
+    "outfit.poacher": {
+      "en": "Poacher's Patches",
+      "text": "Łaty kłusownika"
+    },
+    "outfit.raven": {
+      "en": "Raven Feathers",
+      "text": "Krucze pióra"
+    },
+    "outfit.scrivener": {
+      "en": "Scrivener's Gown",
+      "text": "Toga skryby"
+    },
+    "outfit.sellsword": {
+      "en": "Sellsword's Stripes",
+      "text": "Kubrak zaciężnych"
+    },
+    "outfit.stargazer": {
+      "en": "Stargazer's Robe",
+      "text": "Szata gwiazdarza"
+    },
+    "outfit.wayfarer": {
+      "en": "Wayfarer's Cloak",
+      "text": "Płaszcz wędrowca"
+    },
+    "outfit.winter": {
+      "en": "Winter Furs",
+      "text": "Zimowe futro"
     }
   }
 }

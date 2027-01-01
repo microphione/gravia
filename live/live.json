@@ -1,9 +1,9 @@
 {
   "format": 4,
-  "rev": 85,
-  "savedAt": "2026-12-30T07:53:26.697Z",
+  "rev": 86,
+  "savedAt": "2027-01-01T12:29:20.619Z",
   "by": "script",
-  "note": "T-600 the trainer's task",
+  "note": "T-593 four outfits in the store",
   "files": {
     "maps/test.json": "dd353e58efe034faf0f51b82e7825a985a0fefce75096067cc82fb1110027960",
     "tiles.json": "09ef4f5785df6ad5f007c8bcb3471085aec62904a6da232a8638131ee430574f",
@@ -13,7 +13,7 @@
     "items.json": "8ddd1e29cdd2efe0f7ebe4858a6d95e098c701f5ce7d3e912f77d3a0c207c20e",
     "achievements.json": "8fa0bff2ad038b5979c354961c904ca3ab3f4adab4d633366da930ad80a01216",
     "daily.json": "968cddc1468129bf71669381320ee448905c61e9df0447051f5cbdb9bf0082bb",
-    "store.json": "f4db24746bcd160843c0ed473baab5be81b4b270684d61be228c3dbfe641fd61",
+    "store.json": "54d67b95e803f78c48960337fbc3e0432dd86435653ff28440fd5ac4f5850134",
     "professions.json": "d06f22461c41a756fc63c145d7c199910b8bbd47a93085550d91e0a0ca149e1f"
   }
 }
