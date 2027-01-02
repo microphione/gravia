@@ -10374,7 +10374,7 @@ function ui(e, t) {
 		}
 	}
 	return r.forEach((e) => {
-		W(e) && (hi(e, r, n), e.recipe === void 0 ? e.station !== void 0 && n.push(M("item-station-recipe", void 0, ["item", String(e.id)])) : fi(e, i, n));
+		W(e) && (hi(e, r, n), e.recipe === void 0 ? e.station !== void 0 && n.push(M("item-station-recipe", void 0, ["item", String(e.id)])) : fi(e, r, i, n));
 	}), di(r, n), n;
 }
 function di(e, t) {
@@ -10427,25 +10427,25 @@ function di(e, t) {
 		(!G(f) || typeof p == "number" && f < 2 * p) && t.push(M("item-grade-value", void 0, a));
 	}
 }
-function fi(e, t, n) {
-	let r = e.id, i = typeof r == "string" ? ["item", r] : ["item-unnamed"], a = e.recipe;
-	if (e.kind !== "potion-health" && e.kind !== "potion-mana" && e.kind !== "weapon" && e.slot === void 0 && n.push(M("item-recipe-kind", void 0, i)), e.station !== void 0 && !ci.some((t) => t === e.station) && n.push(M("item-one-of", {
+function fi(e, t, n, r) {
+	let i = e.id, a = typeof i == "string" ? ["item", i] : ["item-unnamed"], o = e.recipe;
+	if (e.kind !== "potion-health" && e.kind !== "potion-mana" && e.kind !== "weapon" && e.slot === void 0 && r.push(M("item-recipe-kind", void 0, a)), e.station !== void 0 && !ci.some((t) => t === e.station) && r.push(M("item-one-of", {
 		field: "station",
 		list: ci.join(", ")
-	}, i)), !Array.isArray(a) || a.length < 1 || a.length > 4) {
-		n.push(M("item-recipe-list", void 0, i));
+	}, a)), !Array.isArray(o) || o.length < 1 || o.length > 4) {
+		r.push(M("item-recipe-list", void 0, a));
 		return;
 	}
-	let o = /* @__PURE__ */ new Set();
-	a.forEach((e, a) => {
-		let s = [i, ["item-recipe-input", a]];
+	let s = /* @__PURE__ */ new Set();
+	o.forEach((e, o) => {
+		let c = [a, ["item-recipe-input", o]];
 		if (!W(e)) {
-			n.push(M("is-not-object", void 0, ...s));
+			r.push(M("is-not-object", void 0, ...c));
 			return;
 		}
-		li(e, ["item", "count"], s, n);
-		let c = e.item;
-		typeof c != "string" || !t.has(c) ? n.push(M("item-field-in-file", { field: "item" }, ...s)) : c === r ? n.push(M("item-recipe-self", void 0, ...s)) : o.has(c) ? n.push(M("item-recipe-twice", { item: c }, ...s)) : o.add(c), K(e, "count", 1, 20, s, n);
+		li(e, ["item", "count"], c, r);
+		let l = e.item;
+		typeof l != "string" || !n.has(l) ? r.push(M("item-field-in-file", { field: "item" }, ...c)) : l === i ? r.push(M("item-recipe-self", void 0, ...c)) : t.some((e) => W(e) && e.id === l && e.slots !== void 0) ? r.push(M("item-recipe-container", { item: l }, ...c)) : s.has(l) ? r.push(M("item-recipe-twice", { item: l }, ...c)) : s.add(l), K(e, "count", 1, 20, c, r);
 	});
 }
 function pi(e, t, n) {
@@ -11521,6 +11521,7 @@ var Ra = {
 	"item-recipe-kind": "{at}: \"recipe\" is only for an item of the kind potion-health or potion-mana, of the kind weapon, or with a \"slot\".",
 	"item-recipe-list": "{at}: \"recipe\" must be a list of 1 to 4 inputs.",
 	"item-recipe-self": "{at}: an item cannot be an input of its own recipe.",
+	"item-recipe-container": "{at}: the item \"{item}\" holds other items, so it cannot be an input: a craft would destroy what is inside.",
 	"item-recipe-twice": "{at}: the item \"{item}\" is used more than once.",
 	"item-attack-skill-together": "{at}: \"attack\" and \"skill\" are written together.",
 	"item-attack-shape": "{at}: \"attack\" must be a \"min\" and a \"max\", whole numbers from 1 to 20, min at most max.",

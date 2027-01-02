@@ -841,6 +841,34 @@
       "en": "Chest",
       "text": "Skrzynia"
     },
+    "name.door": {
+      "en": "door",
+      "text": "drzwi"
+    },
+    "name.window": {
+      "en": "window",
+      "text": "okno"
+    },
+    "name.boat": {
+      "en": "boat",
+      "text": "łódź"
+    },
+    "name.bed": {
+      "en": "bed",
+      "text": "łóżko"
+    },
+    "name.torch": {
+      "en": "torch",
+      "text": "pochodnia"
+    },
+    "name.stall": {
+      "en": "stall",
+      "text": "stragan"
+    },
+    "name.trainer": {
+      "en": "trainer",
+      "text": "trener"
+    },
     "name.depot": {
       "en": "Depot",
       "text": "Depozyt"
